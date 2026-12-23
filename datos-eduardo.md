@@ -20,3 +20,12 @@
 - Pilar vivió en Madrid con sus hermanas Loli y Mari
 - Madre Yolanda y tía Emma fueron al colegio de las Mercedarias (cree)
 - Hermano: Juan Ugarte Álvarez
+
+## Respuestas 23/12/2026 noche
+- Abuelo paterno: Eduardo Ugarte Martínez
+- Abuela paterna: Pilar Núñez-Polo Pellón
+- Abuelo materno: Cilinio Álvarez Vidal, de La Mata del Páramo
+- Abuela materna: Emma Rodríguez Tagarro, vivió en un molino de Sorriba del Esla
+- Padres de Emma (bisabuelos maternos): Teodoro Rodríguez Andrés y Elvia Tagarro Martínez; el molino era de ellos
+- Apellidos padre: Núñez-Polo Martínez Pellón [confirmado]
+- Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez, de Zamora, funcionario de prisiones en Madrid y Santoña
