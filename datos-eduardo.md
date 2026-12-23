@@ -30,3 +30,4 @@
 - Apellidos padre: Núñez-Polo Martínez Pellón [confirmado]
 - Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez, de Zamora, funcionario de prisiones en Madrid y Santoña
 - Padres de Cilinio (bisabuelos maternos): Salustiano Álvarez Pérez y Leonisa Vidal Vidal
+- Padres de Eduardo Ugarte Martínez (bisabuelos paternos): José Ugarte Ruiz y Alicia Martínez Céspedes
