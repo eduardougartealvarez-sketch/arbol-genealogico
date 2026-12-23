@@ -227,7 +227,7 @@ personas:
     nombre: "Leonisa [?]"
     primer_apellido: "[COMPLETAR]"
     segundo_apellido: "[COMPLETAR]"
-    nombre_completo: "Leonisa [?] [COMPLETAR] (Bisabuela materna)"
+    nombre_completo: "Leonisa Vidal Vidal"
     sexo: "F"
     estado_vital: "unknown"
     nivel_evidencia: "speculative"
@@ -343,6 +343,150 @@ personas:
       - "F002"
     notas: "Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar."
 
+  - id: "P014"
+    nombre: "José"
+    primer_apellido: "Ugarte"
+    segundo_apellido: "Ruiz"
+    nombre_completo: "José Ugarte Ruiz"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/José_Ugarte.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuelo paterno, padre de Eduardo Ugarte Martínez."
+
+  - id: "P015"
+    nombre: "Alicia"
+    primer_apellido: "Martínez"
+    segundo_apellido: "Céspedes"
+    nombre_completo: "Alicia Martínez Céspedes"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Alicia_Martínez.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuela paterna, madre de Eduardo Ugarte Martínez."
+
+  - id: "P016"
+    nombre: "Jesús"
+    primer_apellido: "Núñez-Polo"
+    segundo_apellido: "Gómez"
+    nombre_completo: "Jesús Núñez-Polo Gómez"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Jesús_Núñez-Polo.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuelo paterno, de Zamora, funcionario de prisiones en Madrid y Santoña. BOE: Subdirector-Administrador en el Dueso, separado 1939."
+
+  - id: "P017"
+    nombre: "Salustiano"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Pérez"
+    nombre_completo: "Salustiano Álvarez Pérez"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Salustiano_Álvarez.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuelo materno, padre de Cilinio Álvarez Vidal."
+
+  - id: "P018"
+    nombre: "Teodoro"
+    primer_apellido: "Rodríguez"
+    segundo_apellido: "Andrés"
+    nombre_completo: "Teodoro Rodríguez Andrés"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Teodoro_Rodríguez.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuelo materno, padre de Emma Rodríguez Tagarro, dueño del molino de Sorriba del Esla."
+
+  - id: "P019"
+    nombre: "Elvia"
+    primer_apellido: "Tagarro"
+    segundo_apellido: "Martínez"
+    nombre_completo: "Elvia Tagarro Martínez"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 3
+    nacimiento:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    defuncion:
+      fecha: "[COMPLETAR]"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Elvia_Tagarro.md"
+    fuentes:
+      - "F002"
+    notas: "Bisabuela materna, madre de Emma Rodríguez Tagarro, dueña del molino de Sorriba del Esla."
+
 familias:
   - id: "FAM001"
     tipo: "parental"
@@ -421,6 +565,39 @@ familias:
     fuentes:
       - "F002"
     notas: "Rama colateral materna (Emma P010 y Ramón Arteaga P011, con Pablo P012 y Miguel P013). Tanto el vínculo de pareja como la filiación exacta constan 'por confirmar' en F002."
+
+  - id: "FAM006"
+    tipo: "parental"
+    progenitores: ["P014", "P015"]
+    hijos: ["P005"]
+    matrimonio: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    nivel_evidencia: "moderate_signal"
+    fuentes: ["F002"]
+    notas: "Padres del abuelo paterno."
+  - id: "FAM007"
+    tipo: "parental"
+    progenitores: ["P016"]
+    hijos: ["P006"]
+    matrimonio: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    nivel_evidencia: "moderate_signal"
+    fuentes: ["F002"]
+    notas: "Padre de la abuela paterna Pilar."
+  - id: "FAM008"
+    tipo: "parental"
+    progenitores: ["P017", "P009"]
+    hijos: ["P007"]
+    matrimonio: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    nivel_evidencia: "moderate_signal"
+    fuentes: ["F002"]
+    notas: "Padres del abuelo materno Cilinio."
+  - id: "FAM009"
+    tipo: "parental"
+    progenitores: ["P018", "P019"]
+    hijos: ["P008"]
+    matrimonio: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    nivel_evidencia: "moderate_signal"
+    fuentes: ["F002"]
+    notas: "Padres de la abuela materna Emma, molino de Sorriba del Esla."
 
 fuentes:
   - id: "F001"

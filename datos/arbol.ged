@@ -58,6 +58,7 @@
 2 GIVN Eduardo
 1 SEX M
 1 OCCU Veterinario en Cantabria
+1 FAMC @FAM006@
 1 FAMS @FAM002@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Por convención española probablemente llevaba el apellido Ugarte, pendiente de confirmación documental. Según dictado oral (F002), era veterinario en Cantabria y su esposa Pilar (P006) le ayudaba.
@@ -67,6 +68,7 @@
 2 GIVN Pilar
 1 SEX F
 1 OCCU Ayudaba a su marido Eduardo en veterinaria
+1 FAMC @FAM007@
 1 FAMS @FAM002@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Abuela paterna de Eduardo Ugarte Álvarez (madre de P003). Apellidos pendientes de confirmar. Según dictado oral (F002), ayudaba a su marido Eduardo (P005) en veterinaria en Cantabria, y de joven vivió en Madrid con sus hermanas Loli y Mari (anotadas en boveda/Personas_Sin_Resolver.md hasta confirmar nombres completos y apellidos). Hipótesis por descartar: en F002 el recuerdo del molino cerca de Cistierna aparece con duda ('¿materna?'); atribuido de forma tentativa a P008, no se descarta del todo la rama paterna hasta confirmación.
@@ -76,6 +78,7 @@
 2 GIVN Cilinio [?]
 1 SEX M
 1 FAMC @FAM004@
+1 FAMC @FAM008@
 1 FAMS @FAM003@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: La Mata, Castilla y León, España [localidad exacta por confirmar]
@@ -86,6 +89,7 @@
 2 GIVN Emma
 1 SEX F
 1 OCCU Profesora en Santander (de mayor)
+1 FAMC @FAM009@
 1 FAMS @FAM003@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Apellidos pendientes de confirmar. Según dictado oral (F002), fue profesora en Santander de mayor. Hipótesis por confirmar: Eduardo cree que una abuela (posiblemente la materna) vivió en un molino de Castilla y León cerca de Cistierna.
@@ -95,6 +99,7 @@
 2 GIVN Leonisa [?]
 1 SEX F
 1 FAMS @FAM004@
+1 FAMS @FAM008@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno P007 Cilinio [?]). Según dictado oral (F002), se llamaba 'Leonisa o algo así' (nombre exacto y apellidos pendientes de confirmar). Cónyuge pendiente de [COMPLETAR].
 1 SOUR @F002@
@@ -138,6 +143,60 @@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar.
 1 SOUR @F002@
+0 @P014@ INDI
+1 NAME José /Ugarte Ruiz/
+2 GIVN José
+2 SURN Ugarte Ruiz
+1 SEX M
+1 FAMS @FAM006@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuelo paterno, padre de Eduardo Ugarte Martínez.
+1 SOUR @F002@
+0 @P015@ INDI
+1 NAME Alicia /Martínez Céspedes/
+2 GIVN Alicia
+2 SURN Martínez Céspedes
+1 SEX F
+1 FAMS @FAM006@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuela paterna, madre de Eduardo Ugarte Martínez.
+1 SOUR @F002@
+0 @P016@ INDI
+1 NAME Jesús /Núñez-Polo Gómez/
+2 GIVN Jesús
+2 SURN Núñez-Polo Gómez
+1 SEX M
+1 FAMS @FAM007@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuelo paterno, de Zamora, funcionario de prisiones en Madrid y Santoña. BOE: Subdirector-Administrador en el Dueso, separado 1939.
+1 SOUR @F002@
+0 @P017@ INDI
+1 NAME Salustiano /Álvarez Pérez/
+2 GIVN Salustiano
+2 SURN Álvarez Pérez
+1 SEX M
+1 FAMS @FAM008@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuelo materno, padre de Cilinio Álvarez Vidal.
+1 SOUR @F002@
+0 @P018@ INDI
+1 NAME Teodoro /Rodríguez Andrés/
+2 GIVN Teodoro
+2 SURN Rodríguez Andrés
+1 SEX M
+1 FAMS @FAM009@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuelo materno, padre de Emma Rodríguez Tagarro, dueño del molino de Sorriba del Esla.
+1 SOUR @F002@
+0 @P019@ INDI
+1 NAME Elvia /Tagarro Martínez/
+2 GIVN Elvia
+2 SURN Tagarro Martínez
+1 SEX F
+1 FAMS @FAM009@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuela materna, madre de Emma Rodríguez Tagarro, dueña del molino de Sorriba del Esla.
+1 SOUR @F002@
 0 @FAM001@ FAM
 1 HUSB @P003@
 1 WIFE @P004@
@@ -170,6 +229,29 @@
 1 CHIL @P012@
 1 CHIL @P013@
 1 NOTE Rama colateral materna (Emma P010 y Ramón Arteaga P011, con Pablo P012 y Miguel P013). Tanto el vínculo de pareja como la filiación exacta constan 'por confirmar' en F002.
+1 SOUR @F002@
+0 @FAM006@ FAM
+1 HUSB @P014@
+1 WIFE @P015@
+1 CHIL @P005@
+1 NOTE Padres del abuelo paterno.
+1 SOUR @F002@
+0 @FAM007@ FAM
+1 HUSB @P016@
+1 CHIL @P006@
+1 NOTE Padre de la abuela paterna Pilar.
+1 SOUR @F002@
+0 @FAM008@ FAM
+1 HUSB @P017@
+1 WIFE @P009@
+1 CHIL @P007@
+1 NOTE Padres del abuelo materno Cilinio.
+1 SOUR @F002@
+0 @FAM009@ FAM
+1 HUSB @P018@
+1 WIFE @P019@
+1 CHIL @P008@
+1 NOTE Padres de la abuela materna Emma, molino de Sorriba del Esla.
 1 SOUR @F002@
 0 @F001@ SOUR
 1 TITL Declaración inicial de datos conocidos
