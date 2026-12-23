@@ -1,0 +1,21 @@
+# Datos aportados por Eduardo (23/12/2026, dictado, verificar ortografía)
+- Eduardo Ugarte Álvarez
+- Padre: Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]
+- Madre: Yolanda Álvarez Rodríguez Vidal
+- Abuelos paternos: Pilar y Eduardo
+- Abuelos maternos: Cilinio [?] y Emma
+- Abuela (¿materna?) vivió en un molino de Castilla y León cerca de Cistierna (cree)
+- Abuelo materno era de La Mata, Castilla y León; su madre (bisabuela de Eduardo) se llamaba Leonisa o algo así
+- Sin primos carnales por parte de padre
+- Tía materna: Emma, vive en Santander, directora de Quinta Porrúa
+- Tío: Ramón Arteaga, abogado en Santander (pareja de Emma, por confirmar)
+- Primos: Pablo y Miguel (hijos de Emma y Ramón, por confirmar)
+- Padre de pequeño vivió en Ampuero y Laredo (Cantabria)
+- Padre jugaba al pasabolo (juego tradicional cántabro)
+- Padre jugaba también a frontón
+- Padre fue al instituto en Laredo y al colegio de curas de Limpias (Cantabria)
+- Abuela materna Emma fue profesora en Santander de mayor
+- Abuelo paterno Eduardo era veterinario en Cantabria y su mujer Pilar le ayudaba
+- Abuela paterna Pilar vivió de joven en Madrid
+- Pilar vivió en Madrid con sus hermanas Loli y Mari
+- Madre Yolanda y tía Emma fueron al colegio de las Mercedarias (cree)

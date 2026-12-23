@@ -1,0 +1,154 @@
+# Árbol Genealógico — Eduardo Ugarte Álvarez
+
+Espacio de investigación genealógica privada para documentar la historia familiar de **Eduardo Ugarte Álvarez**, adaptado al español a partir de la metodología de investigación rigurosa y verificable de [`mattprusak/autoresearch-genealogy`](https://github.com/mattprusak/autoresearch-genealogy).
+
+Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/arbol.yaml)), una bóveda de notas en Markdown compatible con Obsidian o cualquier editor ([boveda/_Indice.md](boveda/_Indice.md)), exportación automática a JSON y GEDCOM 5.5.1, un visor interactivo sin servidor ([visualizacion/index.html](visualizacion/index.html)) y prompts autónomos con tarjetas de revisión humana.
+
+> **AVISO DE PRIVACIDAD (LEER ANTES DE EDITAR O COMPARTIR):**
+> Este repositorio contiene información de personas vivas (`living`) o con estado vital sin confirmar (`unknown`). **Nunca registres fechas exactas de nacimiento, domicilios, teléfonos, correos electrónicos, documentos privados ni datos sensibles de personas vivas o desconocidas** en archivos que vayan a salir de tu equipo o pegarse en herramientas de IA públicas. **No hagas `git commit` ni `git push` de datos personales a repositorios remotos o públicos.** Consulta [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md) y [listas_verificacion/compartir-con-seguridad.md](listas_verificacion/compartir-con-seguridad.md).
+
+## Por dónde empezar
+
+- Si es tu primera vez en este proyecto, abre [EMPEZAR_AQUI.md](EMPEZAR_AQUI.md) para elegir la ruta según lo que tienes ahora mismo (memoria familiar, notas dictadas, fotos, Libro de Familia o uso de IA).
+- Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
+- Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
+
+## Estado actual del árbol (4 generaciones, 13 personas, 5 familias)
+
+El punto de partida combina los hechos iniciales (`F001`) y las notas dictadas de historia oral recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3, pendientes de verificación documental). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`, `[?]` o `[ortografía por confirmar]`:
+
+```text
+Generación -3 (Bisabuelos)
+└── [P009] Leonisa [?] [COMPLETAR] (unknown, speculative) ──(FAM004)──┐
+                                                                       │
+Generación -2 (Abuelos)                                                ▼
+├── Rama paterna (FAM002):
+│   ├── [P005] Eduardo [COMPLETAR] (veterinario en Cantabria, unknown)
+│   └── [P006] Pilar [COMPLETAR] (ayudaba en veterinaria; vivió en Madrid, unknown)
+└── Rama materna (FAM003):
+    ├── [P007] Cilinio [?] [COMPLETAR] (origen: La Mata, Castilla y León [por confirmar], unknown)
+    └── [P008] Emma [COMPLETAR] (profesora en Santander; hipótesis molino cerca de Cistierna, unknown)
+          │
+          ├──(FAM002 -> P003)   (FAM003 -> P004, P010)
+          ▼
+Generación -1 (Progenitores y rama colateral materna)
+├── [P003] Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar] (Ampuero/Laredo/Limpias, unknown)
+├── [P004] Yolanda Álvarez Rodríguez Vidal (unknown)
+│         │
+│         ▼  (FAM001)
+│   Generación 0 (Titular y hermano)
+│   ├── [P001] Eduardo Ugarte Álvarez (living | origen: Cantabria, Santander | residencia: Madrid)
+│   └── [P002] Hermano de Eduardo Ugarte Álvarez [COMPLETAR] (living)
+│
+└── Rama colateral materna (FAM005, vínculo/filiación por confirmar):
+    ├── [P010] Emma [COMPLETAR] (tía materna, living | Santander | Directora de Quinta Porrúa)
+    └── [P011] Ramón Arteaga [COMPLETAR] (tío político [por confirmar], living | abogado en Santander)
+              │
+              ▼
+        Generación 0 (Primos maternos, filiación por confirmar)
+        ├── [P012] Pablo [COMPLETAR] (unknown)
+        └── [P013] Miguel [COMPLETAR] (unknown)
+```
+
+## Estructura del repositorio
+
+```text
+arbol-genealogico/
+├── .gitignore                          # Excluye .obsidian/, .private/, auditorias-privacidad/, caché Python y logs
+├── README.md                           # Este documento: visión general, comandos y reglas de privacidad
+├── EMPEZAR_AQUI.md                     # Guía de entrada rápida según tu punto de partida
+├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
+├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
+├── datos/
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P013, FAM001–FAM005, F001–F002, Q001–Q006)
+│   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
+│   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
+│   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente
+├── boveda/                             # Bóveda Markdown (compatible con Obsidian o editor de texto)
+│   ├── _Indice.md                      # Índice maestro de la bóveda
+│   ├── Arbol_Familiar.md               # Árbol ASCII, diagrama Mermaid, índice de fragmentos y narrativa
+│   ├── Registro_Investigacion.md       # Diario cronológico de búsquedas positivas y negativas
+│   ├── Preguntas_Abiertas.md           # Preguntas de investigación priorizadas (Q001–Q006)
+│   ├── Inventario_Datos.md             # Inventario de documentos, fotos y certificados
+│   ├── Linea_Temporal.md               # Línea cronológica verificada
+│   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
+│   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Loli y Mari)
+│   ├── Estrategia_Investigacion.md     # Plan por fases para Cantabria, Castilla y León y Madrid
+│   ├── personas/                       # 13 fichas individuales (P001–P013 y futuras incorporaciones)
+│   ├── regiones/                       # Guías locales (Cantabria_Santander.md, Castilla_y_Leon.md, Madrid.md)
+│   ├── apellidos/                      # Notas por apellido (Ugarte.md, Alvarez.md)
+│   └── plantillas/                     # 8 plantillas reutilizables (persona, certificado, entrevista, etc.)
+├── guias/                              # Guías prácticas y de metodología en español
+│   ├── como-investigar-y-anadir-personas.md
+│   ├── archivos-espana-cantabria.md    # Archivos de España, Cantabria, Castilla y León (León/Cistierna) y Madrid
+│   ├── privacidad-y-fuentes.md
+│   └── formato-datos-y-gedcom.md
+├── prompts/                            # Prompts autoresearch (01 a 05) + guía de uso
+├── tarjetas_revision/                  # Tarjetas de revisión humana 1:1 para cada prompt (01 a 05)
+├── listas_verificacion/                # 4 listas prácticas para trabajar sin errores
+├── scripts/                            # Herramientas Python 3 (stdlib + PyYAML)
+│   ├── generar_vistas.py               # Sincroniza YAML -> arbol.json, arbol.ged y datos_arbol.js
+│   ├── validar_repo.py                 # Valida esquema, sincronización, enlaces, prompts y privacidad
+│   ├── manifiesto_fragmentos.py        # Lee la tabla de fragmentos de boveda/Arbol_Familiar.md
+│   └── localizador_arbol.py            # Indexa y verifica personas listadas en boveda/Arbol_Familiar*.md
+└── visualizacion/                      # Visor interactivo del árbol en navegador (sin dependencias externas)
+    ├── index.html
+    ├── styles.css
+    ├── app.js
+    └── datos_arbol.js                  # Generado automáticamente desde datos/arbol.yaml
+```
+
+## Inicio rápido y comandos habituales
+
+El flujo diario consiste en editar la fuente de verdad y la bóveda, regenerar las vistas derivadas y validar que no haya errores ni fugas de privacidad.
+
+1. **Editar los datos del árbol y las fichas:**
+   - Modifica [datos/arbol.yaml](datos/arbol.yaml) para completar campos `[COMPLETAR]`, confirmar ortografías o añadir nuevas personas (`P014`, etc.).
+   - Actualiza o crea la ficha correspondiente en `boveda/personas/` (por ejemplo [boveda/personas/Eduardo_Ugarte_Alvarez.md](boveda/personas/Eduardo_Ugarte_Alvarez.md)) y sincroniza [boveda/Arbol_Familiar.md](boveda/Arbol_Familiar.md).
+2. **Regenerar las vistas sincronizadas** (`datos/arbol.json`, `datos/arbol.ged` y `visualizacion/datos_arbol.js`):
+
+```bash
+python3 scripts/generar_vistas.py
+```
+
+3. **Validar todo el repositorio** (esquema YAML/JSON, integridad referencial, sincronización, frontmatter, prompts, tarjetas, enlaces internos y auditoría estricta de privacidad):
+
+```bash
+python3 scripts/validar_repo.py
+```
+
+4. **Comprobar el índice del árbol en la bóveda:**
+
+```bash
+python3 scripts/localizador_arbol.py --boveda boveda --check
+```
+
+5. **Abrir el visor interactivo del árbol:**
+   - **Directamente en el navegador (`file://`):** abre [visualizacion/index.html](visualizacion/index.html) con doble clic o desde tu navegador; funciona sin conexión gracias a `visualizacion/datos_arbol.js`.
+   - **Con servidor local opcional:**
+
+```bash
+python3 -m http.server 8000
+```
+
+   y visita `http://localhost:8000/visualizacion/`.
+
+## Principios de trabajo
+
+- **Verificar antes de expandir:** confirma fuentes y corrige discrepancias antes de añadir nuevas generaciones.
+- **Cero invenciones:** ningún dato se da por cierto sin respaldo. Todo dato pendiente se marca como `[COMPLETAR]`, `[?]` o `[por confirmar]`.
+- **Fuentes jerarquizadas:** los documentos primarios (Nivel 1) prevalecen sobre los secundarios (Nivel 2) y estos sobre la memoria oral o árboles de terceros (Nivel 3).
+- **Resultados negativos obligatorios:** registrar dónde buscaste y no encontraste nada evita repetir esfuerzos.
+- **Confianza separada de completitud:** una ficha puede ser un borrador (`profile_status: stub`) con evidencia sólida (`evidence_tier: strong_signal`), o viceversa.
+- **Revisión humana en cada ciclo con IA:** ningún prompt en [prompts/](prompts/README.md) se acepta sin pasar por su tarjeta en [tarjetas_revision/](tarjetas_revision/README.md).
+
+## Enlaces clave
+
+- Entrada guiada: [EMPEZAR_AQUI.md](EMPEZAR_AQUI.md)
+- Manual práctico paso a paso: [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md)
+- Archivos en España, Cantabria, Castilla y León y Madrid: [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md)
+- Privacidad, fuentes y niveles de evidencia: [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md)
+- Formato YAML, JSON, bóveda y GEDCOM 5.5.1: [guias/formato-datos-y-gedcom.md](guias/formato-datos-y-gedcom.md)
+- Reglas para asistentes de IA: [CLAUDE.md](CLAUDE.md)
+- Bóveda de investigación: [boveda/_Indice.md](boveda/_Indice.md)
+- Regiones documentadas: [Cantabria y Santander](boveda/regiones/Cantabria_Santander.md), [Castilla y León](boveda/regiones/Castilla_y_Leon.md) y [Madrid](boveda/regiones/Madrid.md)

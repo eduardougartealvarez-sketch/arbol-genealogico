@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árbol Genealógico — Visor Interactivo</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Cabecera editorial y barra de resumen -->
+    <header class="site-header">
+      <div class="header-top">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="14" cy="6" r="2.75"></circle>
+              <circle cx="6.5" cy="21" r="2.75"></circle>
+              <circle cx="21.5" cy="21" r="2.75"></circle>
+              <path d="M14 8.75v5.25M6.5 18.25v-2.25a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v2.25"></path>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1 id="tree-title" class="site-title">Árbol Genealógico</h1>
+            <p id="tree-subtitle" class="site-subtitle">Archivo familiar interactivo sin dependencias externas</p>
+          </div>
+        </div>
+
+        <div class="header-status">
+          <div id="privacy-pill" class="privacy-pill" role="note" title="No se registran fechas exactas de nacimiento ni datos sensibles de personas vivas">
+            <svg class="icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="10" height="7" rx="1.5"></rect>
+              <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"></path>
+            </svg>
+            <span id="privacy-pill-text">Privacidad activa: personas vivas protegidas</span>
+          </div>
+          <button type="button" id="mobile-panel-toggle" class="btn-secondary mobile-only" aria-expanded="false" aria-controls="detail-panel">
+            Ver panel de ficha
+          </button>
+        </div>
+      </div>
+
+      <section class="summary-bar" aria-label="Resumen del árbol">
+        <div class="metric-item">
+          <span class="metric-value" id="stat-personas">0</span>
+          <span class="metric-label">Personas</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value" id="stat-familias">0</span>
+          <span class="metric-label">Familias</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value" id="stat-fuentes">0</span>
+          <span class="metric-label">Fuentes</span>
+        </div>
+        <div class="metric-item metric-pending">
+          <span class="metric-value" id="stat-pendientes">0</span>
+          <span class="metric-label">Campos [COMPLETAR]</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value" id="stat-preguntas">0</span>
+          <span class="metric-label">Preguntas abiertas</span>
+        </div>
+      </section>
+
+      <!-- Barra de búsqueda, filtros y controles de zoom -->
+      <div class="toolbar" role="region" aria-label="Búsqueda y filtros del árbol">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.75"></circle>
+            <path d="M10.75 10.75L14 14"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Buscar por nombre, apellido, origen, residencia o ID (ej. P001)…"
+            autocomplete="off"
+            aria-label="Buscar personas en el árbol"
+          >
+          <button type="button" id="search-clear" class="search-clear" hidden aria-label="Limpiar búsqueda">×</button>
+        </div>
+
+        <div class="filter-chips" role="group" aria-label="Filtros rápidos">
+          <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" class="filter-chip" data-filter="pending" aria-pressed="false">Pendientes [COMPLETAR]</button>
+          <button type="button" class="filter-chip chip-strong" data-filter="strong_signal" aria-pressed="false">Evidencia fuerte</button>
+          <button type="button" class="filter-chip chip-moderate" data-filter="moderate_signal" aria-pressed="false">Evidencia moderada</button>
+          <button type="button" class="filter-chip chip-speculative" data-filter="speculative" aria-pressed="false">Especulativa</button>
+        </div>
+
+        <div class="toolbar-right">
+          <span id="filter-status" class="filter-status" aria-live="polite"></span>
+          <div class="zoom-controls" role="group" aria-label="Controles de vista y zoom">
+            <button type="button" id="btn-zoom-out" class="icon-btn" title="Alejar (−)" aria-label="Alejar vista">−</button>
+            <span id="zoom-level" class="zoom-readout" aria-live="polite">100%</span>
+            <button type="button" id="btn-zoom-in" class="icon-btn" title="Acercar (+)" aria-label="Acercar vista">+</button>
+            <button type="button" id="btn-zoom-reset" class="text-btn" title="Restablecer encuadre (0)">Restablecer</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Área principal: lienzo SVG + panel lateral -->
+    <main class="workspace">
+      <section class="canvas-stage" aria-label="Lienzo interactivo del árbol genealógico">
+        <div id="tree-viewport" class="tree-viewport" tabindex="0" aria-label="Arrastra para desplazar el árbol y usa la rueda del ratón para hacer zoom">
+          <svg id="tree-svg" class="tree-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama genealógico por generaciones">
+            <defs>
+              <pattern id="archival-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="1.5" cy="1.5" r="0.85" fill="#D5CCB8" opacity="0.7"></circle>
+              </pattern>
+            </defs>
+            <rect class="canvas-backdrop" width="100%" height="100%" fill="url(#archival-grid)"></rect>
+            <g id="tree-pan-zoom">
+              <g id="layer-generations"></g>
+              <g id="layer-edges"></g>
+              <g id="layer-hubs"></g>
+              <g id="layer-nodes"></g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Estado vacío / error de carga -->
+        <div id="empty-state" class="empty-state" hidden role="alert">
+          <div class="empty-card">
+            <div class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="12" x2="12" y2="16"></line>
+                <line x1="12" y1="19" x2="12.01" y2="19"></line>
+              </svg>
+            </div>
+            <h2 id="empty-title">No se han encontrado los datos del árbol</h2>
+            <p id="empty-message">
+              No ha sido posible cargar <code>visualizacion/datos_arbol.js</code> ni <code>datos/arbol.json</code>.
+              Genera los archivos sincronizados desde la raíz del repositorio y recarga esta página.
+            </p>
+            <pre class="code-command"><code>python3 scripts/generar_vistas.py</code></pre>
+            <p class="empty-hint">
+              Al abrir el visor directamente como archivo local (<code>file://</code>), el navegador lee <code>visualizacion/datos_arbol.js</code>.
+              Si prefieres servir la carpeta en local, ejecuta <code>python3 -m http.server</code> desde la raíz del proyecto.
+            </p>
+          </div>
+        </div>
+
+        <!-- Leyenda inferior izquierda -->
+        <aside class="canvas-legend" aria-label="Leyenda de niveles de evidencia">
+          <span class="legend-title">Evidencia:</span>
+          <span class="legend-item"><i class="legend-dot dot-strong"></i>Fuerte</span>
+          <span class="legend-item"><i class="legend-dot dot-moderate"></i>Moderada</span>
+          <span class="legend-item"><i class="legend-dot dot-speculative"></i>Especulativa</span>
+          <span class="legend-sep" aria-hidden="true"></span>
+          <span class="legend-item"><i class="legend-root"></i>Raíz</span>
+          <span class="legend-item"><i class="legend-pending"></i>[COMPLETAR]</span>
+        </aside>
+
+        <!-- Ayuda rápida inferior derecha -->
+        <div class="canvas-hint" aria-hidden="true">
+          Arrastra para mover · Rueda para zoom · Clic en una ficha para inspeccionar
+        </div>
+      </section>
+
+      <!-- Panel lateral de inspección -->
+      <aside id="detail-panel" class="detail-panel" aria-label="Panel de detalles del archivo">
+        <div class="panel-header">
+          <div class="panel-tabs" role="tablist" aria-label="Secciones del panel lateral">
+            <button type="button" class="panel-tab is-active" role="tab" id="tab-btn-person" data-tab="person" aria-selected="true" aria-controls="tab-person">
+              Ficha
+            </button>
+            <button type="button" class="panel-tab" role="tab" id="tab-btn-questions" data-tab="questions" aria-selected="false" aria-controls="tab-questions">
+              Preguntas <span id="tab-count-questions" class="tab-count">0</span>
+            </button>
+            <button type="button" class="panel-tab" role="tab" id="tab-btn-sources" data-tab="sources" aria-selected="false" aria-controls="tab-sources">
+              Fuentes <span id="tab-count-sources" class="tab-count">0</span>
+            </button>
+          </div>
+          <button type="button" id="mobile-panel-close" class="icon-btn mobile-only" aria-label="Cerrar panel">×</button>
+        </div>
+
+        <div class="panel-body">
+          <div id="tab-person" class="tab-content is-active" role="tabpanel" aria-labelledby="tab-btn-person">
+            <p class="panel-placeholder">Selecciona una persona en el árbol para consultar sus datos vitales, relaciones, fuentes y campos pendientes.</p>
+          </div>
+
+          <div id="tab-questions" class="tab-content" role="tabpanel" aria-labelledby="tab-btn-questions" hidden>
+            <p class="panel-placeholder">Cargando preguntas abiertas…</p>
+          </div>
+
+          <div id="tab-sources" class="tab-content" role="tabpanel" aria-labelledby="tab-btn-sources" hidden>
+            <p class="panel-placeholder">Cargando fuentes documentales…</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Datos generados localmente para funcionamiento 100% offline vía file:// -->
+  <script src="./datos_arbol.js" onerror="window.__ARBOL_SCRIPT_FAILED = true;"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

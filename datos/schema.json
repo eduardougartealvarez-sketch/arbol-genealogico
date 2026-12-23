@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.arbol-genealogico/datos/schema.json",
+  "title": "Esquema del Árbol Genealógico (datos/arbol.yaml y datos/arbol.json)",
+  "description": "Contrato de datos canónico para el proyecto de genealogía familiar adaptado de autoresearch-genealogy.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "personas",
+    "familias",
+    "fuentes",
+    "discrepancias",
+    "preguntas_abiertas"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "description": "Metadatos generales del repositorio genealógico.",
+      "additionalProperties": false,
+      "required": [
+        "titulo",
+        "persona_raiz",
+        "version_esquema",
+        "actualizado",
+        "privacidad_personas_vivas",
+        "marcador_pendiente"
+      ],
+      "properties": {
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "persona_raiz": {
+          "type": "string",
+          "pattern": "^P[0-9]{3,}$"
+        },
+        "version_esquema": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+$"
+        },
+        "actualizado": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "privacidad_personas_vivas": {
+          "type": "boolean"
+        },
+        "marcador_pendiente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "personas": {
+      "type": "array",
+      "description": "Lista de individuos documentados o reservados en el árbol.",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/persona"
+      }
+    },
+    "familias": {
+      "type": "array",
+      "description": "Núcleos familiares que conectan progenitores e hijos.",
+      "items": {
+        "$ref": "#/$defs/familia"
+      }
+    },
+    "fuentes": {
+      "type": "array",
+      "description": "Catálogo de fuentes documentales y orales citadas por personas y familias.",
+      "items": {
+        "$ref": "#/$defs/fuente"
+      }
+    },
+    "discrepancias": {
+      "type": "array",
+      "description": "Registro explícito de conflictos entre fuentes (nunca sobrescribir en silencio).",
+      "items": {
+        "$ref": "#/$defs/discrepancia"
+      }
+    },
+    "preguntas_abiertas": {
+      "type": "array",
+      "description": "Brechas de investigación priorizadas y accionables.",
+      "items": {
+        "$ref": "#/$defs/pregunta_abierta"
+      }
+    }
+  },
+  "$defs": {
+    "evento_vital": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fecha", "lugar"],
+      "properties": {
+        "fecha": {
+          "type": ["string", "null"],
+          "description": "Fecha documentada, '[COMPLETAR]' o null. Para personas con estado_vital 'living' o 'unknown' NUNCA debe contener una fecha exacta."
+        },
+        "lugar": {
+          "type": ["string", "null"],
+          "description": "Lugar del evento, '[COMPLETAR]' o null."
+        }
+      }
+    },
+    "nivel_evidencia": {
+      "type": "string",
+      "enum": ["strong_signal", "moderate_signal", "speculative"],
+      "description": "Nivel de evidencia desacoplado de la completitud del perfil."
+    },
+    "estado_vital": {
+      "type": "string",
+      "enum": ["living", "deceased", "unknown"],
+      "description": "Estado vital (equivalente a life_status en boveda/)."
+    },
+    "estado_perfil": {
+      "type": "string",
+      "enum": ["complete", "partial", "stub"],
+      "description": "Grado de completitud del perfil (equivalente a profile_status en boveda/)."
+    },
+    "persona": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nombre",
+        "primer_apellido",
+        "segundo_apellido",
+        "nombre_completo",
+        "sexo",
+        "estado_vital",
+        "nivel_evidencia",
+        "estado_perfil",
+        "generacion",
+        "nacimiento",
+        "defuncion",
+        "origen",
+        "residencia_actual",
+        "ocupacion",
+        "ficha_boveda",
+        "fuentes",
+        "notas"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^P[0-9]{3,}$"
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primer_apellido": {
+          "type": "string",
+          "minLength": 1
+        },
+        "segundo_apellido": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nombre_completo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sexo": {
+          "type": "string",
+          "enum": ["M", "F", "U", "[COMPLETAR]"]
+        },
+        "estado_vital": {
+          "$ref": "#/$defs/estado_vital"
+        },
+        "nivel_evidencia": {
+          "$ref": "#/$defs/nivel_evidencia"
+        },
+        "estado_perfil": {
+          "$ref": "#/$defs/estado_perfil"
+        },
+        "generacion": {
+          "type": "integer",
+          "description": "0 = persona raíz y hermanos, -1 = progenitores, -2 = abuelos, +1 = hijos."
+        },
+        "nacimiento": {
+          "$ref": "#/$defs/evento_vital"
+        },
+        "defuncion": {
+          "$ref": "#/$defs/evento_vital"
+        },
+        "origen": {
+          "type": ["string", "null"]
+        },
+        "residencia_actual": {
+          "type": ["string", "null"]
+        },
+        "ocupacion": {
+          "type": ["string", "null"]
+        },
+        "ficha_boveda": {
+          "type": "string",
+          "pattern": "^boveda/.+\\.md$"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^F[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "notas": {
+          "type": "string"
+        }
+      }
+    },
+    "familia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tipo",
+        "progenitores",
+        "hijos",
+        "matrimonio",
+        "nivel_evidencia",
+        "fuentes",
+        "notas"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^FAM[0-9]{3,}$"
+        },
+        "tipo": {
+          "type": "string",
+          "enum": ["parental", "conyugal", "pareja", "otra"]
+        },
+        "progenitores": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "hijos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "matrimonio": {
+          "$ref": "#/$defs/evento_vital"
+        },
+        "nivel_evidencia": {
+          "$ref": "#/$defs/nivel_evidencia"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^F[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "notas": {
+          "type": "string"
+        }
+      }
+    },
+    "fuente": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "nivel",
+        "tipo",
+        "fecha_registro",
+        "ubicacion",
+        "notas"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^F[0-9]{3,}$"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nivel": {
+          "type": "integer",
+          "enum": [1, 2, 3],
+          "description": "1 = primaria oficial/contemporánea, 2 = secundaria, 3 = terciaria / historia oral."
+        },
+        "tipo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fecha_registro": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "ubicacion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notas": {
+          "type": "string"
+        }
+      }
+    },
+    "discrepancia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "persona_id",
+        "campo",
+        "fuente_a",
+        "valor_a",
+        "fuente_b",
+        "valor_b",
+        "resolucion",
+        "estado"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^D[0-9]{3,}$"
+        },
+        "persona_id": {
+          "type": "string",
+          "pattern": "^P[0-9]{3,}$"
+        },
+        "campo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente_a": {
+          "type": "string",
+          "minLength": 1
+        },
+        "valor_a": {
+          "type": "string"
+        },
+        "fuente_b": {
+          "type": "string",
+          "minLength": 1
+        },
+        "valor_b": {
+          "type": "string"
+        },
+        "resolucion": {
+          "type": "string"
+        },
+        "estado": {
+          "type": "string",
+          "enum": ["abierta", "resuelta"]
+        }
+      }
+    },
+    "pregunta_abierta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "prioridad",
+        "persona_ids",
+        "pregunta",
+        "siguiente_paso",
+        "estado"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^Q[0-9]{3,}$"
+        },
+        "prioridad": {
+          "type": "string",
+          "enum": ["alta", "media", "baja"]
+        },
+        "persona_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^P[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "siguiente_paso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "estado": {
+          "type": "string",
+          "enum": ["abierta", "en_progreso", "resuelta"]
+        }
+      }
+    }
+  }
+}

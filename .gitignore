@@ -1,0 +1,18 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+
+# Obsidian (configuración local del espacio de trabajo)
+.obsidian/
+
+# Datos privados y auditorías locales (NUNCA subir ni compartir)
+.private/
+auditorias-privacidad/
+
+# Entornos y artefactos de Python
+__pycache__/
+*.pyc
+.venv/
+
+# Registros locales de automatización
+antigravity-swarm.log

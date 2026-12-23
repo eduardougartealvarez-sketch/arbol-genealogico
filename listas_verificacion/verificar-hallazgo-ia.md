@@ -1,0 +1,32 @@
+# Lista de verificación: verificar un hallazgo de IA
+
+Usa esta lista antes de aceptar cualquier dato, parentesco o fuente sugerida por un asistente de IA.
+
+## Comprobación de la fuente
+
+- [ ] ¿Ha proporcionado la IA un nombre exacto de fuente, referencia de archivo, enlace o transcripción verificable?
+- [ ] ¿Has abierto y leído tú mismo la fuente original?
+- [ ] ¿Dice la fuente realmente lo que afirma la IA, sin extrapolaciones ni rellenos?
+- [ ] ¿Has identificado si la fuente es primaria (Nivel 1), secundaria (Nivel 2) o terciaria (Nivel 3)?
+- [ ] ¿Has comprobado que no se trate de una copia en cadena de un mismo árbol de internet?
+- [ ] ¿Ha quedado registrada la fuente (o el resultado negativo) en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md)?
+
+## Comprobación de identidad
+
+- [ ] ¿Coinciden el nombre y los dos apellidos españoles, considerando variantes ortográficas plausibles?
+- [ ] ¿Encajan las fechas en la cronología biológica de padres, hijos y cónyuges?
+- [ ] ¿Coincide el municipio y la provincia con el contexto geográfico conocido de la familia?
+- [ ] ¿Respaldan la coincidencia otros datos de contexto (cónyuge, padres, hijos, testigos, profesión)?
+- [ ] ¿Podría corresponder el registro a otra persona distinta con el mismo nombre y apellidos (homónimo)?
+
+## Comprobación de privacidad
+
+- [ ] ¿Se aseguró la IA de NO realizar búsquedas web sobre personas `living` o `unknown`?
+- [ ] ¿Están ausentes fechas exactas de nacimiento, domicilios y contactos de personas `living` o `unknown`?
+
+## Decisión final
+
+- [ ] Acepta el hallazgo como confirmado (`strong_signal` o `moderate_signal`) solo si fuente, identidad, cronología, geografía y parentesco cuadran.
+- [ ] Mantenlo como `speculative` (y en [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md)) si es una pista útil pero aún no demostrada.
+- [ ] Recházalo si falta la fuente, si la fuente no menciona a la persona o si procede únicamente de un árbol sin verificar.
+- [ ] Contrasta además la tarjeta de revisión correspondiente en [tarjetas_revision/README.md](../tarjetas_revision/README.md) y ejecuta `python3 scripts/validar_repo.py` tras cualquier edición.
