@@ -37,3 +37,6 @@
 - Molino de Teodoro, Sorriba del Esla: Samuel Rodríguez lo pasó a su hijo Teodoro Rodríguez y Elvia Tagarro, y ellos a Emma, Teodoro y Emilio Rodríguez Tagarro, últimos propietarios hasta expropiación CHD 1994 (MOLINUM nov-dic 2011, Beatriz Rodríguez Rodríguez).
 - Quinta Porrúa: Emma Álvarez Rodríguez era jefa de estudios (colvet.es).
 - Veterinario Eduardo Ugarte: sin resultados (solo homónimo La Barraca).
+- Ramón Arteaga Ranero, abogado en Santander (despacho Isabel II 23), asesoría jurídica Colegio de Enfermería de Cantabria.
+- Cilinio/Salustiano y José/Alicia: sin resultados web útiles.
+- Eduardo confirma: todo verdad menos lo de La Barraca (homónimo).
