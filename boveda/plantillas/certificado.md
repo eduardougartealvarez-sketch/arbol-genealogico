@@ -11,6 +11,10 @@ updated: "2026-12-23"
 tags: [genealogia, transcripcion, certificado, plantilla]
 ocr_method: "[COMPLETAR: manual | tesseract | multimodal]"
 ocr_quality: "[COMPLETAR: buena | parcial | deficiente]"
+originality: "[COMPLETAR: original | image-of-original | official-extract | index | transcription | derivative | unknown]"
+independence_group: "[COMPLETAR: p. ej. RC-SANTANDER-1895-ACT42]"
+legibility: "[COMPLETAR: clear | partial | poor | unreadable]"
+sha256: "[COMPLETAR: hash SHA-256 solo de copia local privada]"
 ---
 
 # Certificado de [COMPLETAR: tipo]: [COMPLETAR: Persona]
@@ -26,7 +30,9 @@ ocr_quality: "[COMPLETAR: buena | parcial | deficiente]"
 | Fecha del hecho | [COMPLETAR] |
 | Jurisdicción / Registro | [COMPLETAR: Registro Civil o Parroquia, Municipio, Provincia] |
 | Tomo / Folio / Página / Asiento | [COMPLETAR] |
-| Declarante / Informante | [COMPLETAR] |
+| Declarante / Informante (y relación) | [COMPLETAR: distinto del oficial y del sujeto si no coinciden] |
+| Firmante / Escribiente (firma a ruego si aplica) | [COMPLETAR] |
+| Enmiendas o notas marginales | [COMPLETAR: texto literal, fecha y autoridad de la enmienda, aparte de la fecha del hecho] |
 
 ## Transcripción completa
 
@@ -34,16 +40,16 @@ ocr_quality: "[COMPLETAR: buena | parcial | deficiente]"
 
 ## Hechos extraídos
 
-| Campo | Valor según certificado | Confianza | Notas |
-|---|---|---|---|
-| Nombre y dos apellidos | [COMPLETAR] | Alta | |
-| Fecha del hecho | [COMPLETAR] | Alta | |
-| Lugar del hecho | [COMPLETAR] | Alta | |
-| Padre (nombre y apellidos) | [COMPLETAR] | Alta | |
-| Madre (nombre y apellidos) | [COMPLETAR] | Alta | En España conserva sus dos apellidos de soltera |
-| Abuelos paternos | [COMPLETAR] | Alta | Habitual en certificados literales españoles |
-| Abuelos maternos | [COMPLETAR] | Alta | Habitual en certificados literales españoles |
-| Notas marginales | [COMPLETAR] | Alta | Suelen incluir matrimonios o defunciones posteriores |
+| Campo | Valor según certificado | Tipo info / Evidencia | Grupo de independencia | Notas |
+|---|---|---|---|---|
+| Nombre y dos apellidos | [COMPLETAR] | `primary` / `direct` | [COMPLETAR] | |
+| Fecha del hecho | [COMPLETAR] | `primary` / `direct` | [COMPLETAR] | |
+| Lugar del hecho | [COMPLETAR] | [COMPLETAR: `primary` / `secondary`] / `direct` | [COMPLETAR] | Verificar si quien declara nació allí o lo conoce de oídas |
+| Padre (nombre y apellidos) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | Campo en blanco ≠ «desconocido» |
+| Madre (nombre y apellidos) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | En España conserva sus dos apellidos de soltera |
+| Abuelos paternos | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | Habitual en certificados literales españoles |
+| Abuelos maternos | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | Habitual en certificados literales españoles |
+| Notas marginales | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] | Separar fecha de la nota marginal de la fecha del hecho |
 
 ## Discrepancias con otras fuentes
 

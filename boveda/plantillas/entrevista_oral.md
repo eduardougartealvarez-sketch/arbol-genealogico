@@ -10,6 +10,7 @@ created: "2026-12-23"
 updated: "2026-12-23"
 tags: [genealogia, historia-oral, entrevista, plantilla]
 evidence_tier: "speculative"
+independence_group: "[COMPLETAR: p. ej. ORAL-F003]"
 ---
 
 # Entrevista oral: [COMPLETAR: Informante]
@@ -19,10 +20,11 @@ evidence_tier: "speculative"
 
 ## Contexto de la entrevista
 
-- **Informante**: [COMPLETAR]
-- **Relación con la rama**: [COMPLETAR]
-- **Cómo conoce los hechos**: [COMPLETAR: testigo directo / escuchado de padres o abuelos]
-- **Preguntas preparadas**: Consultar `listas_verificacion/entrevistar-familiar.md`
+- **Informante** (usar código opaco en copias compartidas): [COMPLETAR]
+- **Relación con la rama y perspectiva de parentesco**: [COMPLETAR: p. ej. «el abuelo» se refiere al padre del informante]
+- **Procedencia del recuerdo**: [COMPLETAR: testigo directo / escuchado de padres o abuelos / inferencia propia]
+- **Grupo de independencia**: [COMPLETAR: p. ej. `ORAL-F003` — varios relatos de la misma persona comparten grupo]
+- **Preguntas preparadas**: Consultar `listas_verificacion/entrevistar-familiar.md` (mantener hipótesis fuera de las preguntas iniciales)
 
 ## Relato y notas literales
 
@@ -30,9 +32,9 @@ evidence_tier: "speculative"
 
 ## Datos recogidos (pendientes de verificación documental)
 
-| Persona / Familia | Dato aportado | Seguridad del informante | Documento para verificar |
-|---|---|---|---|
-| [COMPLETAR] | [COMPLETAR] | Alta / Media / Dudosa | [COMPLETAR: Libro de Familia, Registro Civil, parroquia...] |
+| Persona / Familia | Dato aportado (literal) | Procedencia del recuerdo | ¿Pregunta sugestiva? | Seguridad del informante | Documento para verificar |
+|---|---|---|---|---|---|
+| [COMPLETAR] | [COMPLETAR] | Directo / oídas / inferencia | No / Sí (repregunta) | Alta / Media / Dudosa | [COMPLETAR: Libro de Familia, Registro Civil, parroquia...] |
 
 ## Documentos o fotos mencionados
 

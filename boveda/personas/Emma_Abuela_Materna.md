@@ -46,11 +46,17 @@ Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según
 
 `[COMPLETAR]`: Apellidos completos de soltera, localidad exacta de nacimiento, verificación de la historia del molino cerca de Cistierna, y centro donde ejerció como profesora en Santander.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; apellidos y episodio del molino sin confirmar).
+- **Verificación arista por arista**: confirmar por separado su maternidad respecto a `P004` y `P010`, su unión con `P007` (`FAM003`) y la atribución del molino cerca de Cistierna (sin descartar `P006`).
+- **Criterio de refutación**: entrevista directa con `P004`/`P010` que atribuya el molino a la rama paterna (`P006`) o a otra generación refutaría esta hipótesis en `P008`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

@@ -38,15 +38,21 @@ tags: [genealogia, persona, ugarte, alvarez, pendiente]
 
 ## Biografía
 
-Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`F001`).
+Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Su existencia proviene exclusivamente de `F001` (no mencionado en [datos-eduardo.md](../../datos-eduardo.md) / `F002`).
 
 `[COMPLETAR]`: Nombre de pila, confirmación de apellidos y cualquier nota general que corresponda (respetando la privacidad y consentimiento de persona viva).
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: stub`)*: `Unresolved` (mención única de historia oral Nivel 3, sin nombre ni documento).
+- **Verificación arista por arista**: la filiación respecto a `P003` y `P004` se asume provisionalmente dentro de `FAM001`, pero debe confirmarse por separado (padre y madre) en el Libro de Familia; no asumir mismos apellidos completos sin verificar.
+- **Criterio de refutación**: confirmación familiar o Libro de Familia que muestre distinta filiación (p. ej. medio hermano) obligaría a ajustar `FAM001`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
 
 ## Discrepancias de datos
 

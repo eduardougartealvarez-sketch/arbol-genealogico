@@ -9,6 +9,8 @@ Usa esta lista antes de incorporar un nuevo familiar o antepasado a [datos/arbol
 - [ ] El rango de fechas (o la generación estimada) es biológica e históricamente coherente.
 - [ ] La geografía (Cantabria, Castilla y León, Madrid u otro lugar) encaja con la historia documentada de la familia.
 - [ ] El parentesco se apoya en evidencia o en testimonio directo claramente etiquetado, no solo en coincidir en un apellido.
+- [ ] Cada progenitor (padre y madre) se evalúa **arista por arista** por separado: un apellido o convivencia no prueba filiación, y un campo en blanco en un registro no equivale a «desconocido» ni a negación explícita.
+- [ ] Si existen candidatos homónimos, se han comparado en una tabla multi-atributo (dos apellidos, fechas/edades, municipio/parroquia, progenitores, cónyuge, oficio, testigos/padrinos) y se han mantenido separados mientras persista la duda.
 
 ## Bloqueos (no añadir como hecho confirmado si ocurre esto)
 
@@ -16,6 +18,8 @@ Usa esta lista antes de incorporar un nuevo familiar o antepasado a [datos/arbol
 - [ ] No asignes un padre o madre solo porque los nombres o apellidos coincidan.
 - [ ] No fusiones dos personas distintas solo porque compartan año aproximado o provincia.
 - [ ] No trates un índice sin imagen, una historia oral sin contrastar ni un pie de foto como prueba definitiva de Nivel 1.
+- [ ] No cuentes copias, índices y árboles derivados del mismo documento como pruebas independientes (comparten un solo `independence_group`).
+- [ ] No promedies edades contradictorias ni conviertas un rango estimado en una fecha exacta de nacimiento.
 - [ ] No añadas ninguna persona `living` o `unknown` sin comprobar las reglas de privacidad (sin fechas exactas de nacimiento, domicilios ni contactos).
 
 ## Después de añadir la persona

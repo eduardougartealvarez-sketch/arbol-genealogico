@@ -40,11 +40,17 @@ Primo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según 
 
 `[COMPLETAR]`: Confirmar apellidos, filiación exacta y estado vital (`living` si corresponde).
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (historia oral Nivel 3; filiación marcada «por confirmar»).
+- **Verificación arista por arista**: confirmar por separado su maternidad (`P010`), su paternidad (`P011`) y su condición de hermano completo de `P012`.
+- **Criterio de refutación**: confirmación familiar directa que indique otra filiación obligaría a actualizar `FAM005`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

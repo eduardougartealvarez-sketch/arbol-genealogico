@@ -14,10 +14,11 @@ Cantabria es el principal eje geográfico conocido del árbol familiar: origen d
 
 ### Santander
 - **Personas vinculadas**:
-  - [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`) — origen declarado: Cantabria (Santander).
+  - [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`) — origen declarado: Cantabria (Santander) según `F001`.
   - [Emma (Abuela materna)](../personas/Emma_Abuela_Materna.md) (`P008`) — profesora en Santander de mayor (`F002`, por verificar documentalmente).
-  - [Emma (Tía materna)](../personas/Emma_Tia_Materna.md) (`P010`) — reside en Santander, directora de Quinta Porrúa (`F002`).
-  - [Ramón Arteaga](../personas/Ramon_Arteaga.md) (`P011`) — abogado en Santander (`F002`, vínculo por confirmar).
+  - [Emma (Tía materna)](../personas/Emma_Tia_Materna.md) (`P010`) — reside en Santander, directora de Quinta Porrúa (`F002`; revisar privacidad antes de compartir externamente).
+  - [Ramón Arteaga](../personas/Ramon_Arteaga.md) (`P011`) — abogado en Santander (`F002`, vínculo por confirmar; revisar privacidad antes de compartir externamente).
+  - *(Por confirmar sede)*: [Yolanda Álvarez Rodríguez Vidal](../personas/Madre_Alvarez.md) (`P004`) y [Emma (Tía materna)](../personas/Emma_Tia_Materna.md) (`P010`) — dato oral (`F002`, «cree»): fueron al colegio de las Mercedarias (localidad exacta `[COMPLETAR]`, no asumir Santander sin confirmación; ver `Q007`).
 - **Localidad / parroquia exacta**: `[COMPLETAR]`
 
 ### Ampuero, Laredo y Limpias (Cantabria Oriental)
@@ -39,9 +40,22 @@ Cantabria es el principal eje geográfico conocido del árbol familiar: origen d
 
 Ver también la guía detallada en [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).
 
+## Cobertura y lagunas conocidas
+
+Antes de dar por negativo cualquier rastreo en Cantabria, comprobar la supervivencia real de los libros y los años cubiertos (especialmente pérdidas o destrucciones locales en el siglo XX):
+
+| Registro / Fondo | Años | Supervivencia / lagunas | Online / Índice | Siguiente vía |
+|---|---|---|---|---|
+| Registro Civil (Santander, Laredo, Ampuero, Limpias) | 1871–presente | `[COMPLETAR: comprobar integridad por juzgado/tomo]` | Parcial (solicitud vía Sede Electrónica Ministerio de Justicia) | Certificado literal `offline`/`hybrid` (solo con datos suficientes o defunción confirmada) |
+| Libros parroquiales (Archivo Histórico Diocesano de Santander) | ~1550–s. XX (variable por parroquia) | `[COMPLETAR: verificar lagunas por parroquia antes de buscar]` | Parcial / FamilySearch según parroquia | Consulta en catálogo y solicitud presencial/`hybrid` tras fijar parroquia |
+| Padrones municipales y quintas (Archivos Municipales) | s. XIX–XX | `[COMPLETAR: comprobar conservación de series por municipio]` | Limitado / presencial | Consulta directa de series conservadas por década aproximada |
+| Protocolos notariales y Catastro de Ensenada (AHPC) | s. XVI–XX | `[COMPLETAR: verificar inventarios por partido]` | Índices parciales en PARES | Consulta presencial de legajos y protocolos |
+| Colegio Oficial de Veterinarios de Cantabria / BOP | s. XX | `[COMPLETAR: verificar fechas digitalizadas y fondo histórico]` | Parcial | Revisar solo para `deceased` confirmados |
+
 ## Preguntas abiertas en Cantabria
 
 - `[COMPLETAR]` Municipio y parroquia exacta de nacimiento de `P003`, `P004`, `P005` y `P006`.
 - `[COMPLETAR]` Localidad donde ejerció como veterinario el abuelo paterno `P005` (¿Ampuero, Laredo u otro municipio cántabro?).
 - `[COMPLETAR]` Centro educativo donde ejerció como profesora la abuela materna `P008` en Santander.
 - `[COMPLETAR]` Confirmar colegio de Limpias e instituto de Laredo frecuentados por `P003`.
+- `[COMPLETAR]` Confirmar localidad exacta del colegio de las Mercedarias mencionado en `F002` («cree») para `P004` y `P010` (`Q007`).

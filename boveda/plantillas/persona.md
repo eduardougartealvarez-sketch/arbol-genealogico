@@ -21,23 +21,25 @@ tags: [genealogia, persona, plantilla]
 
 ## Información vital
 
-| Campo | Valor | Fuente |
-|---|---|---|
-| ID en `datos/arbol.yaml` | `P000` | [COMPLETAR] |
-| Nombre completo | [COMPLETAR] | [COMPLETAR] |
-| Sexo | [COMPLETAR] | [COMPLETAR] |
-| Estado vital | `unknown` (`living` / `deceased` / `unknown`) | [COMPLETAR] |
-| Nacimiento (fecha) | [COMPLETAR] | [COMPLETAR] |
-| Nacimiento (lugar) | [COMPLETAR] | [COMPLETAR] |
-| Defunción (fecha) | [COMPLETAR] | [COMPLETAR] |
-| Defunción (lugar) | [COMPLETAR] | [COMPLETAR] |
-| Origen familiar | [COMPLETAR] | [COMPLETAR] |
-| Residencia | [COMPLETAR] | [COMPLETAR] |
-| Ocupación | [COMPLETAR] | [COMPLETAR] |
-| Padre | [COMPLETAR] | [COMPLETAR] |
-| Madre | [COMPLETAR] | [COMPLETAR] |
-| Pareja / Cónyuge | [COMPLETAR] | [COMPLETAR] |
-| Hijos | [COMPLETAR] | [COMPLETAR] |
+| Campo | Valor | Informante / Fuente | Grupo de independencia |
+|---|---|---|---|
+| ID en `datos/arbol.yaml` | `P000` | [COMPLETAR] | [COMPLETAR] |
+| Nombre completo | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Sexo | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Estado vital | `unknown` (`living` / `deceased` / `unknown`) | [COMPLETAR] | [COMPLETAR] |
+| Nacimiento (fecha) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Nacimiento (lugar) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Defunción (fecha) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Defunción (lugar) | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Origen familiar | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Residencia | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Ocupación | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Padre | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Madre | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Pareja / Cónyuge | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Hijos | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+
+> **Verificación arista por arista y homónimos**: Evalúa por separado el vínculo con el padre, con la madre, con la pareja y con cada hijo (un campo en blanco no equivale a «desconocido» ni a negación). Si existen candidatos homónimos, mantenlos separados hasta contar con un dato discriminante independiente.
 
 ## Biografía
 
@@ -45,9 +47,9 @@ tags: [genealogia, persona, plantilla]
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Enlace / Ubicación |
-|---|---|---|---|
-| `F001` | [COMPLETAR: Descripción de la fuente] | [COMPLETAR] | [COMPLETAR] |
+| ID | Documento | Nivel (1–3) | Originalidad / Informante | Grupo de independencia | Enlace / Ubicación |
+|---|---|---|---|---|---|
+| `F001` | [COMPLETAR: Descripción de la fuente] | [COMPLETAR] | [COMPLETAR: original / imagen / índice / oral] | [COMPLETAR: p. ej. ORAL-F001] | [COMPLETAR] |
 
 ## Discrepancias de datos
 
@@ -57,4 +59,5 @@ tags: [genealogia, persona, plantilla]
 
 ## Notas de investigación
 
-- [COMPLETAR: Preguntas abiertas, variantes ortográficas de apellidos, próximos documentos a solicitar.]
+- **Criterio de refutación / próximo documento decisivo**: [COMPLETAR: Qué acta o dato confirmaría o descartaría los vínculos pendientes.]
+- [COMPLETAR: Preguntas abiertas, variantes ortográficas de apellidos, candidatos homónimos excluidos y próximos documentos a solicitar.]

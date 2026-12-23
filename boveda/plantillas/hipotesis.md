@@ -27,11 +27,16 @@ decisive_record: "[COMPLETAR: Registro específico que confirmaría o refutaría
 
 ## Análisis
 
-[COMPLETAR: Balance objetivo de pruebas. Indica qué alternativas siguen abiertas.]
+[COMPLETAR: Balance objetivo de pruebas distinguiendo cadenas independientes (`independence_group`) de copias o relatos repetidos.]
 
-## Documento decisivo
+## Alternativas viables
 
-[COMPLETAR: Qué certificado literal, partida parroquial, padrón o escritura resolvería definitivamente la duda.]
+- [COMPLETAR: Otras hipótesis o candidatos homónimos que siguen abiertos y no pueden descartarse aún.]
+
+## Criterio de refutación y documento decisivo
+
+- **Qué refutaría esta hipótesis**: [COMPLETAR: Por ejemplo, defunción previa del candidato, otros progenitores en partida literal o localidad incompatible.]
+- **Documento decisivo**: [COMPLETAR: Qué certificado literal, partida parroquial, padrón o escritura (y qué campo exacto) confirmaría o descartaría definitivamente la duda.]
 
 ## Historial de estado
 

@@ -43,16 +43,26 @@ tags: [genealogia, persona, alvarez, cantabria]
 
 ## Biografía
 
-Madre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`), su nombre completo es **Yolanda Álvarez Rodríguez Vidal**, hija de `P007` (Cilinio `[?]`) y `P008` (Emma), y hermana de [Emma (Tía materna)](./Emma_Tia_Materna.md) (`P010`).
+Madre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`):
+
+- Su nombre completo es **Yolanda Álvarez Rodríguez Vidal**, hija de `P007` (Cilinio `[?]`) y `P008` (Emma), y hermana de [Emma (Tía materna)](./Emma_Tia_Materna.md) (`P010`).
+- **Educación (hipótesis oral, `F002`, «cree»)**: Yolanda y su hermana Emma fueron al **colegio de las Mercedarias** (localidad exacta `[COMPLETAR]`, sin asumir Santander hasta confirmación; ver `Q007` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md)).
 
 `[COMPLETAR]`: Confirmar si «Rodríguez Vidal» es un segundo apellido compuesto en el Registro Civil o corresponde a dos apellidos sucesivos (por ejemplo, primer apellido de la madre y segundo apellido materno), así como su lugar de nacimiento, estudios y ocupación.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (historia oral Nivel 3; falta confirmación documental Nivel 1).
+- **Verificación arista por arista**: confirmar por separado `P007 -> P004`, `P008 -> P004`, `P004 <-> P010` y la unión `FAM001` con `P003`.
+- **Independencia de fuentes**: `F001` y `F002` comparten informante principal (`P001`); no constituyen doble prueba independiente.
+- **Criterio de refutación**: un certificado literal de nacimiento de `P004` o entrevista directa refutaría la composición `Rodríguez Vidal` o la asistencia al colegio de las Mercedarias si constan otros datos.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | [Registro_Investigacion.md](../Registro_Investigacion.md) |
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` *(mismo informante que `ORAL-F001`)* | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 
@@ -64,5 +74,5 @@ Madre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las nota
 
 1. Confirmar en el Libro de Familia o certificado literal de nacimiento la grafía oficial de sus apellidos (`Álvarez` / `Rodríguez Vidal`) y si tuvo más hermanos aparte de Emma (`P010`).
 2. Confirmar estado vital (`living` o `deceased`), localidad de nacimiento y residencia general.
-3. Preguntarle (o contrastar con documentos familiares) los nombres exactos y apellidos de sus padres (`P007`, `P008`) y de su abuela paterna (`P009`, Leonisa `[?]`), así como la localidad exacta de «La Mata» y el molino cerca de Cistierna (ver `Q003` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md)).
+3. Preguntarle (o contrastar con documentos familiares) los nombres exactos y apellidos de sus padres (`P007`, `P008`) y de su abuela paterna (`P009`, Leonisa `[?]`), la localidad exacta de «La Mata», el molino cerca de Cistierna (ver `Q003`) y el colegio de las Mercedarias (ver `Q007` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md)).
 4. Revisar la ficha del apellido [Álvarez](../apellidos/Alvarez.md).

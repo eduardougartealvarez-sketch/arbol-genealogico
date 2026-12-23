@@ -40,16 +40,23 @@ tags: [genealogia, persona, ugarte, alvarez, cantabria, madrid]
 
 ## Biografía
 
-Eduardo Ugarte Álvarez es la persona raíz (`generacion: 0`) de este proyecto genealógico. Procede de Cantabria (Santander) y reside actualmente en Madrid (`F001`). Tiene un hermano (`P002`, datos pendientes de completar).
+Eduardo Ugarte Álvarez es la persona raíz (`generacion: 0`) de este proyecto genealógico. Su nombre completo figura en `F001` y `F002`; el origen declarado en Cantabria (Santander), la residencia actual en Madrid y la existencia de un hermano (`P002`, datos pendientes de completar) proceden exclusivamente de `F001` (no constan en [datos-eduardo.md](../../datos-eduardo.md)).
 
 `[COMPLETAR]`: Añade aquí únicamente notas biográficas generales que desees conservar (sin fechas exactas ni datos sensibles de contacto).
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (solo fuentes de historia oral Nivel 3; ninguna relación está `Proven` sin documentación Nivel 1).
+- **Verificación arista por arista**: los vínculos `P001 -> P003`, `P001 -> P004` y `P001 <-> P002` deben comprobarse por separado con el Libro de Familia o certificados literales; un campo en blanco equivale a desconocido, no a negación.
+- **Independencia de fuentes**: `F001` y `F002` comparten el mismo informante principal (`P001`), por lo que `ORAL-F001` y `ORAL-F002` no se suman como dos pruebas independientes.
+- **Criterio de refutación**: un certificado literal de nacimiento con otra filiación o localidad refutaría los datos de partida.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | [Registro_Investigacion.md](../Registro_Investigacion.md) |
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` *(mismo informante que `ORAL-F001`)* | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

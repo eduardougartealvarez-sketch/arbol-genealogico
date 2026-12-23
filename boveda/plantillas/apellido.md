@@ -15,7 +15,7 @@ evidence_tier: "speculative"
 - **Tipo**: [COMPLETAR: patronímico / toponímico / ocupacional / descriptivo]
 - **Área histórica principal**: [COMPLETAR]
 
-> **Advertencia metodológica**: Compartir un apellido NO demuestra parentesco. La información etimológica y geográfica sirve solo como contexto general; cada vínculo familiar debe demostrarse generación a generación con documentos.
+> **Advertencia metodológica**: Compartir un apellido NO demuestra parentesco. La información etimológica y geográfica sirve solo como contexto general; cada vínculo familiar debe demostrarse generación a generación con documentos y cadenas independientes (`independence_group`).
 
 ## Distribución geográfica
 
@@ -25,7 +25,8 @@ evidence_tier: "speculative"
 
 - **Antepasado más antiguo documentado**: [COMPLETAR]
 - **Localidades documentadas**: [COMPLETAR]
-- **Variantes ortográficas detectadas**: [COMPLETAR]
+- **Variantes ortográficas detectadas**: [COMPLETAR: revisar `b/v`, `s/z/c`, `y/i`, `g/j`, `h` inicial, tildes y grafías compuestas/separadas]
+- **Fuentes y grupo de independencia**: [COMPLETAR]
 
 ## Notas
 

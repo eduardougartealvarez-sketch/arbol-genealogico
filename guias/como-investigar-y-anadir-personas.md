@@ -120,20 +120,59 @@ python3 scripts/localizador_arbol.py --boveda boveda --check
 
 Por último, abre [visualizacion/index.html](../visualizacion/index.html) en el navegador y recarga la página para ver la nueva persona en el árbol interactivo.
 
-## 3. Registrar fuentes y búsquedas negativas en `Registro_Investigacion.md`
+## 3. Cobertura previa, control de falsos negativos y registro en `Registro_Investigacion.md`
 
-Cada sesión de búsqueda —tanto si encuentras un documento como si no encuentras nada— debe quedar anotada en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md).
+### Antes de buscar: comprobar lagunas y pérdidas de archivo
 
-Anota siempre seis datos mínimos:
+Antes de invertir tiempo en una colección o registro (especialmente antes de 1871), comprueba y anota:
+
+1. Jurisdicción histórica exacta (municipio, partido judicial, parroquia, diócesis) en el año del hecho.
+2. Qué años sobreviven y si existen pérdidas documentadas (incendios, guerras) frente a meros huecos de digitalización o de índice.
+3. Si existen copias duplicadas (por ejemplo, libros parroquiales frente a duplicados diocesanos o índices anuales).
+
+### Evitar falsos negativos y falsos aciertos (9 comprobaciones)
+
+Antes de dar por bueno un resultado vacío o ruidoso, revisa estos fallos técnicos y metodológicos:
+
+1. **Aplicabilidad de la consulta:** un filtro por apellido del novio no excluye a esa persona como testigo ni como madre.
+2. **Semántica real del campo indexado:** «lugar» puede referirse a residencia o reclutamiento, no a lugar de nacimiento.
+3. **Tablas JS sin cargar:** una web que muestra encabezados vacíos o `0` antes de terminar de cargar no prueba ausencia (`parcial`/`bloqueado`, nunca `negativo`).
+4. **Filtros URL ignorados:** comprueba visualmente que la interfaz aplicó el rango de años y la localidad solicitados.
+5. **Control positivo y codificación:** si un método nuevo devuelve 0 resultados, pruébalo con un registro cuya existencia conozcas; revisa que no haya errores de codificación de tildes o caracteres (`ñ`, `á`, `é`).
+6. **Respuestas degradadas o límite de tasa:** si aparecen filas ajenas al filtro o el total de la colección, detén la consulta y anota `bloqueado`/`parcial`.
+7. **Paginación:** verifica primera y última página y que el recuento único coincida.
+8. **Unidad de coincidencia:** en texto completo/OCR, un apellido y un pueblo en la misma página pueden pertenecer a dos actas distintas.
+9. **Campos bloqueados o difuminados:** nunca extraigas datos provisionales ocultos tras un muro de pago.
+
+### Cómo registrar cada búsqueda en `Registro_Investigacion.md`
+
+Cada sesión —tanto si encuentras un documento como si no aparece nada— debe quedar anotada en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md) con:
 
 1. **Fecha** de la búsqueda.
-2. **Objetivo** (persona o pregunta `Q001`–`Q006`, etc.).
-3. **Fuente o archivo consultado** (por ejemplo: Registro Civil de Laredo, Archivo Histórico Diocesano de León, PARES, FamilySearch, entrevista familiar).
-4. **Consulta exacta** (apellidos buscados, años, municipio o parroquia).
-5. **Resultado** (positivo con referencia exacta, o **NEGATIVO: sin coincidencias**).
-6. **Implicación y siguiente paso** (qué hipótesis se descarta y dónde conviene buscar ahora).
+2. **Objetivo** (persona o pregunta `Q001`–`Q###`).
+3. **Fuente o archivo consultado** (Registro Civil de Laredo, Archivo Histórico Diocesano de León, PARES, FamilySearch, entrevista familiar).
+4. **Consulta exacta** (apellidos y variantes, años, municipio o parroquia, filtros).
+5. **Cobertura verificada y lagunas** (qué años/folios/índices están cubiertos y si se inspeccionó la imagen original o solo el índice).
+6. **Resultado** (`positivo`, `negativo verificado`, `parcial` o `bloqueado`), `independence_group` asociado e **implicación / siguiente paso**.
 
-Registrar resultados negativos evita que tú o un asistente de IA repitáis la misma consulta sin fruto meses después.
+Registrar resultados negativos verificados evita que tú o un asistente de IA repitáis la misma consulta sin fruto meses después.
+
+### Citas por capas
+
+Cuando incorpores un hallazgo documental, redacta la cita en tres capas separadas por punto y coma para que cualquiera pueda verificarla:
+
+1. **El registro:** autoridad/parroquia, tipo de libro, año/volumen, folio/página, número de asiento, evento, persona y fecha literal.
+2. **Lo que realmente consultaste:** `imagen digital`, `entrada de índice`, `transcripción`, `certificado literal` u `original en archivo`, portal/repositorio, identificador estable o URL, fecha de consulta y número de imagen/fotograma (si solo viste índice, añade *«imagen original no vista»*).
+3. **`citando:`** la signatura o referencia exacta que el archivo original asigna al libro o legajo.
+
+### Protocolo para líneas estancadas y decodificación de topónimos/grafías
+
+Cuando una rama se bloquea, avanza de menor a mayor esfuerzo:
+
+1. **Relee lo que ya tienes:** padrinos, testigos, notas marginales, oficios, «hijo de difunto» y relectura del original.
+2. **Construye la línea temporal y revisa el entorno (FAN club):** sigue a familiares, asociados, vecinos, testigos repetidos y colaterales (la partida de matrimonio o defunción de un hermano suele aportar padres y pueblo que faltan en la del antepasado).
+3. **Amplía geografía, periodo y tipo de registro:** parroquias vecinas (el matrimonio suele inscribirse en la parroquia de la novia), padrones, protocolos notariales, expedientes militares, prensa/Gazeta/BOE y colegios profesionales.
+4. **Decodificación en 7 pasos para grafías o topónimos dudosos** (útil para `Cilinio [?]`, `Leonisa [?]`, `Núñezpolo` y qué `La Mata` corresponde): (1) preserva el literal exacto; (2) recoge registros coetáneos de la misma comarca/diócesis; (3) contrasta con nomenclátores y mapas históricos de esa jurisdicción; (4) explica la transformación concreta (fonética, confusión de trazos manuscritos, síncopa), sin inventar cambios arbitrarios; (5) busca grafías convergentes independientes; (6) comprueba independencia (`independence_group`); (7) mantén el topónimo o nombre como `speculative` hasta confirmarlo en el registro local.
 
 ## 4. Cómo gestionar discrepancias sin sobrescribir datos
 
@@ -141,10 +180,11 @@ En genealogía es muy frecuente encontrar contradicciones: el dictado oral recue
 
 **Nunca borres el dato antiguo en silencio.** Sigue este procedimiento:
 
-1. Compara la jerarquía de fuentes en [privacidad-y-fuentes.md](privacidad-y-fuentes.md) (Nivel 1 > Nivel 2 > Nivel 3).
-2. Registra el conflicto en el bloque `discrepancias:` de [datos/arbol.yaml](../datos/arbol.yaml) indicando `persona_id`, campo afectado, ambos valores, sus fuentes y qué valor se adopta (o si queda pendiente).
+1. Compara la jerarquía de fuentes en [privacidad-y-fuentes.md](privacidad-y-fuentes.md) (Nivel 1 > Nivel 2 > Nivel 3) y comprueba si ambas fuentes son realmente independientes (`independence_group`) o si en realidad describen a dos **homónimos** distintos.
+2. Registra el conflicto en el bloque `discrepancias:` de [datos/arbol.yaml](../datos/arbol.yaml) indicando `persona_id`, campo afectado, ambos valores literales, sus fuentes, informantes y qué valor se adopta (o si queda pendiente).
 3. Documenta la misma contradicción en la tabla `## Discrepancias de datos` de la ficha en `boveda/personas/`.
-4. Si la contradicción sigue sin resolverse con un documento primario, añade una entrada en [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md) y mantén el `nivel_evidencia` conservador (`moderate_signal` o `speculative`).
+4. Formula una **prueba refutadora**: identifica qué registro independiente y qué campo concreto (por ejemplo, padres en la partida literal de matrimonio o lugar de naturaleza) confirmaría una versión y descartaría la otra.
+5. Si la contradicción sigue sin resolverse con un documento primario, añade o actualiza una entrada en [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md) y mantén el `nivel_evidencia` conservador (`moderate_signal` o `speculative`).
 
 ## 5. Usar los prompts y tarjetas de revisión con seguridad
 

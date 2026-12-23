@@ -18,6 +18,7 @@ tags: [genealogia, persona, arteaga, cantabria, santander]
 # Ramón Arteaga [COMPLETAR]
 
 > **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
+> **Aviso prudencial de privacidad**: esta ficha conserva los datos literales aportados en `F002` (`Abogado en Santander`). Antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar la ocupación y ciudad actual.
 > **Vínculo por confirmar**: En `F002`, su relación como pareja de Emma (`P010`) y la filiación de Pablo (`P012`) y Miguel (`P013`) figuran explícitamente como «por confirmar».
 
 ## Información vital
@@ -41,11 +42,17 @@ Según las notas dictadas (`F002`), **Ramón Arteaga** es tío de [Eduardo Ugart
 
 `[COMPLETAR]`: Confirmar segundo apellido, naturaleza del vínculo en `FAM005` y filiación de `P012` y `P013`.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (historia oral Nivel 3; vínculo `FAM005` expresamente marcado «por confirmar»).
+- **Verificación arista por arista**: confirmar por separado el vínculo de pareja con `P010` y la paternidad de `P012` y `P013` antes de dar por cerrada `FAM005`.
+- **Criterio de refutación**: confirmación familiar directa que niegue o precise otro vínculo descartaría la asignación actual en `FAM005`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

@@ -44,11 +44,17 @@ Por convención onomástica española, se presume que su primer apellido era **U
 
 `[COMPLETAR]`: Municipio(s) donde ejerció como veterinario (comprobar posible relación con Ampuero, Laredo o Santander), lugar donde cursó Veterinaria, padres (bisabuelos paternos) y años aproximados.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; apellido `Ugarte` solo inferido por convención española).
+- **Verificación arista por arista**: confirmar por separado su filiación hacia `P003`, su unión con `P006` (`FAM002`) y su posible condición de padre único de `P003`.
+- **Criterio de refutación**: el certificado literal de nacimiento de `P003` o registros colegiales de veterinaria con otro nombre/apellido obligarían a corregir la atribución actual.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

@@ -40,6 +40,18 @@ Castilla y León es el origen geográfico atribuido por historia oral (`F002`) a
 
 Ver también [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).
 
+## Cobertura y lagunas conocidas
+
+Antes de registrar un resultado negativo en León o Castilla y León, confirmar qué parroquia y municipio corresponden a «La Mata» y verificar si los libros se conservan completos:
+
+| Registro / Fondo | Años | Supervivencia / lagunas | Online / Índice | Siguiente vía |
+|---|---|---|---|---|
+| Registros Civiles / Juzgados de Paz (zona de Cistierna y municipios candidatos) | 1871–presente | `[COMPLETAR: comprobar integridad por municipio]` | Parcial (Sede Electrónica Ministerio de Justicia / solicitud) | Solicitud literal tras desambiguar «La Mata» y apellidos |
+| Libros parroquiales (Archivo Histórico Diocesano de León, AHDL) | ~1550–s. XX (según parroquia) | `[COMPLETAR: comprobar lagunas y traslados de libros]` | Limitado / índices parciales | Confirmar parroquia exacta y consultar inventario del AHDL |
+| AHPL (protocolos, Catastro de Ensenada, padrones) | s. XVI–XX | `[COMPLETAR: verificar series conservadas de molinos y padrones]` | Índices parciales en Portal de Archivos CyL / PARES | Revisión presencial o solicitud de reproducción |
+| Real Chancillería de Valladolid | s. XV–XIX | Variable según sala/escribanía | Índices parciales en PARES | Solo para `deceased` confirmados con apellidos y lugar fijados |
+| FamilySearch (León / Castilla y León) | Variable | Depende de si la parroquia fue microfilmada/indexada | Parcial (no confundir índice con imagen) | Verificar cobertura del catálogo antes de concluir ausencia |
+
 ## Preguntas abiertas en Castilla y León
 
 - `[COMPLETAR]` ¿A qué localidad exacta corresponde «La Mata» (¿La Mata de Monteagudo, La Mata de la Riba u otra)?

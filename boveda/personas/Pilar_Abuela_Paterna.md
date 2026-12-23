@@ -44,14 +44,21 @@ Abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según
 - Se llamaba **Pilar** (apellidos pendientes de confirmar; comprobar si su primer apellido corresponde a la secuencia `Núñezpolo Martínez Pellón [ortografía por confirmar]` transmitida a `P003`).
 - Ayudaba a su marido [Eduardo](./Eduardo_Abuelo_Paterno.md) (`P005`) en su actividad como veterinario en Cantabria.
 - De joven vivió en [Madrid](../regiones/Madrid.md) con sus hermanas **Loli** y **Mari**.
+- **Hipótesis pendiente por descartar (`F002`)**: en el dictado, el recuerdo de que una abuela vivió en un molino de Castilla y León cerca de Cistierna aparece con duda (`¿materna?`). Aunque se ha anotado de forma tentativa en [Emma (Abuela materna)](./Emma_Abuela_Materna.md) (`P008`), no se descarta la rama paterna (`P006`) hasta confirmación familiar o documental (ver `Q003`).
 
 `[COMPLETAR]`: Apellidos completos de soltera, localidad de nacimiento, nombres completos de sus hermanas Loli y Mari, y padres (bisabuelos paternos).
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; apellidos pendientes).
+- **Verificación arista por arista**: confirmar por separado su maternidad respecto a `P003`, su vínculo con `P005` (`FAM002`) y su parentesco con Loli y Mari (sin asumir mismos padres hasta verificar).
+- **Criterio de refutación**: el certificado literal de nacimiento de `P003` descartaría la relación de sus apellidos con `Núñezpolo Martínez Pellón` si constan otros apellidos maternos; confirmación familiar sobre el molino descartaría `P006` si correspondió a `P008`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

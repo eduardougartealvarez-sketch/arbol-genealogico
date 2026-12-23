@@ -51,7 +51,7 @@ personas:
     fuentes:
       - "F001"
       - "F002"
-    notas: "Persona raíz del árbol. Procedente de Cantabria (Santander); reside en Madrid."
+    notas: "Persona raíz del árbol. Nombre confirmado en F001 y F002; origen Cantabria (Santander) y residencia actual en Madrid provienen exclusivamente de F001 (no de datos-eduardo.md). Fuente oral compartida (ORAL-F001/ORAL-F002)."
 
   - id: "P002"
     nombre: "[COMPLETAR]"
@@ -75,7 +75,7 @@ personas:
     ficha_boveda: "boveda/personas/Hermano_Ugarte_Alvarez.md"
     fuentes:
       - "F001"
-    notas: "Hermano de Eduardo Ugarte Álvarez. Nombre, apellidos confirmados y datos básicos pendientes de [COMPLETAR]."
+    notas: "Hermano de Eduardo Ugarte Álvarez. Su existencia proviene exclusivamente de F001 (no mencionado en datos-eduardo.md / F002). Nombre, apellidos confirmados y datos básicos pendientes de [COMPLETAR]."
 
   - id: "P003"
     nombre: "Eduardo"
@@ -125,7 +125,7 @@ personas:
     fuentes:
       - "F001"
       - "F002"
-    notas: "Madre de Eduardo Ugarte Álvarez. Según dictado oral (F002), nombre completo Yolanda Álvarez Rodríguez Vidal (confirmar en documentación oficial si 'Rodríguez Vidal' es segundo apellido compuesto o apellidos combinados). Hermana de Emma (P010)."
+    notas: "Madre de Eduardo Ugarte Álvarez. Según dictado oral (F002), nombre completo Yolanda Álvarez Rodríguez Vidal (confirmar en documentación oficial si 'Rodríguez Vidal' es segundo apellido compuesto o apellidos combinados). Hermana de Emma (P010). Dato oral (F002, 'cree'): Yolanda y su hermana Emma fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad)."
 
   - id: "P005"
     nombre: "Eduardo"
@@ -173,7 +173,7 @@ personas:
     ficha_boveda: "boveda/personas/Pilar_Abuela_Paterna.md"
     fuentes:
       - "F002"
-    notas: "Abuela paterna de Eduardo Ugarte Álvarez (madre de P003). Apellidos pendientes de confirmar. Según dictado oral (F002), ayudaba a su marido Eduardo (P005) en veterinaria en Cantabria, y de joven vivió en Madrid con sus hermanas Loli y Mari (anotadas en boveda/Personas_Sin_Resolver.md hasta confirmar nombres completos y apellidos)."
+    notas: "Abuela paterna de Eduardo Ugarte Álvarez (madre de P003). Apellidos pendientes de confirmar. Según dictado oral (F002), ayudaba a su marido Eduardo (P005) en veterinaria en Cantabria, y de joven vivió en Madrid con sus hermanas Loli y Mari (anotadas en boveda/Personas_Sin_Resolver.md hasta confirmar nombres completos y apellidos). Hipótesis por descartar: en F002 el recuerdo del molino cerca de Cistierna aparece con duda ('¿materna?'); atribuido de forma tentativa a P008, no se descarta del todo la rama paterna hasta confirmación."
 
   - id: "P007"
     nombre: "Cilinio [?]"
@@ -269,7 +269,7 @@ personas:
     ficha_boveda: "boveda/personas/Emma_Tia_Materna.md"
     fuentes:
       - "F002"
-    notas: "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Vive en Santander y es directora de Quinta Porrúa según F002. Apellidos pendientes de confirmar. Relación de pareja con Ramón Arteaga (P011) y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación."
+    notas: "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Vive en Santander y es directora de Quinta Porrúa según F002. Apellidos pendientes de confirmar. Dato oral (F002, 'cree'): Emma y su hermana Yolanda (P004) fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad). Relación de pareja con Ramón Arteaga (P011) y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM."
 
   - id: "P011"
     nombre: "Ramón"
@@ -293,7 +293,7 @@ personas:
     ficha_boveda: "boveda/personas/Ramon_Arteaga.md"
     fuentes:
       - "F002"
-    notas: "Tío político de Eduardo Ugarte Álvarez (pareja de Emma, P010, vínculo por confirmar según F002). Abogado en Santander. Segundo apellido y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación."
+    notas: "Tío político de Eduardo Ugarte Álvarez (pareja de Emma, P010, vínculo por confirmar según F002). Abogado en Santander. Segundo apellido y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM."
 
   - id: "P012"
     nombre: "Pablo"
@@ -404,7 +404,7 @@ familias:
     nivel_evidencia: "speculative"
     fuentes:
       - "F002"
-    notas: "Vínculo bisabuela materna Leonisa [?] (P009) -> abuelo materno Cilinio [?] (P007). Cónyuge de P009 pendiente de [COMPLETAR]."
+    notas: "Vínculo bisabuela materna Leonisa [?] (P009) -> abuelo materno Cilinio [?] (P007). Bisabuelo materno desconocido: cónyuge de P009 y padre de P007 pendiente de identificar y registrar como nueva persona ([COMPLETAR])."
 
   - id: "FAM005"
     tipo: "pareja"
@@ -448,7 +448,7 @@ preguntas_abiertas:
       - "P002"
       - "P003"
       - "P004"
-    pregunta: "[COMPLETAR] Confirmar nombre y datos básicos del hermano (P002), la ortografía exacta de los apellidos de Eduardo padre ('Núñezpolo Martínez Pellón', P003) y la composición oficial de los apellidos de Yolanda (P004)."
+    pregunta: "[COMPLETAR] Confirmar nombre y datos básicos del hermano (P002), la ortografía exacta de los apellidos de Eduardo padre ('Núñezpolo Martínez Pellón', P003; verificar posible separación o apellido compuesto como 'Núñez Polo' / 'Núñez-Polo' sin darlo por supuesto) y la composición oficial de los apellidos de Yolanda (P004)."
     siguiente_paso: "Consultar Libro de Familia, DNI/certificados literales de nacimiento y realizar entrevista familiar guiada con listas_verificacion/entrevistar-familiar.md."
     estado: "abierta"
 
@@ -468,7 +468,7 @@ preguntas_abiertas:
       - "P007"
       - "P008"
       - "P009"
-    pregunta: "[COMPLETAR] Confirmar ortografía real de 'Cilinio [?]' (P007) y 'Leonisa [?]' (P009), apellidos de ambos y de Emma (P008), identificar exactamente qué localidad 'La Mata' en Castilla y León corresponde a P007 y confirmar si fue P008 quien vivió en un molino cerca de Cistierna (León)."
+    pregunta: "[COMPLETAR] Confirmar ortografía real de 'Cilinio [?]' (P007) y 'Leonisa [?]' (P009), apellidos de ambos y de Emma (P008), identificar al bisabuelo materno desconocido (cónyuge de P009 y padre de P007 en FAM004), determinar exactamente qué localidad 'La Mata' en Castilla y León corresponde a P007 y confirmar si fue P008 (y no P006) quien vivió en un molino cerca de Cistierna (León)."
     siguiente_paso: "Contrastar con familiares (por ejemplo Yolanda P004 o Emma P010), revisar municipios llamados 'La Mata' cercanos a Cistierna (p. ej. La Mata de Monteagudo, La Mata de la Riba, La Mata de Curueño en León) y consultar Registro Civil / Archivo Histórico Diocesano de León."
     estado: "abierta"
 
@@ -501,4 +501,13 @@ preguntas_abiertas:
       - "P004"
     pregunta: "[COMPLETAR] Inventariar documentos físicos ya en poder de la familia (Libros de Familia, certificados antiguos, recordatorios, fotografías con inscripciones, títulos de veterinaria o magisterio, cartas)."
     siguiente_paso: "Catalogar cada documento hallado en boveda/Inventario_Datos.md y crear su transcripción con boveda/plantillas/transcripcion.md o boveda/plantillas/certificado.md."
+    estado: "abierta"
+
+  - id: "Q007"
+    prioridad: "media"
+    persona_ids:
+      - "P004"
+      - "P010"
+    pregunta: "[COMPLETAR] Confirmar si Yolanda (P004) y Emma (P010) estudiaron efectivamente en el colegio de las Mercedarias (dato oral 'cree' en F002), en qué localidad y centro exacto se ubicaba (no asumir Santander sin confirmación) y en qué etapa aproximada (sin registrar fechas exactas de personas living/unknown)."
+    siguiente_paso: "Contrastar con entrevista familiar no sugestiva a P004/P010 usando listas_verificacion/entrevistar-familiar.md y documentar posibles archivos escolares/orlas si procede; criterio de refutación: confirmación directa de haber cursado estudios en otro centro."
     estado: "abierta"

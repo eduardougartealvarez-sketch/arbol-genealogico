@@ -27,6 +27,12 @@ evidence_tier: "speculative"
 | Archivo Diocesano / Parroquia | ~1550–1900+ | Presencial / consulta | Libros sacramentales |
 | Archivo Histórico Provincial | Variado | Presencial / PARES | Protocolos, padrones, catastro |
 
+## Cobertura y lagunas conocidas
+
+| Institución / Parroquia | Tipo de registro | Periodo | Supervivencia | Acceso (`online` / `hybrid` / `offline`) | Siguiente vía |
+|---|---|---|---|---|---|
+| [COMPLETAR] | Registro Civil / Parroquial / Padrón | [COMPLETAR] | Conservado / pérdida documentada / desconocido | [COMPLETAR] | [COMPLETAR] |
+
 ## Personas conectadas
 
 | Persona | Vínculo | Periodo | Ficha |

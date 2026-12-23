@@ -10,28 +10,37 @@ updated: "2026-12-23"
 tags: [genealogia, transcripcion, plantilla]
 ocr_method: "[COMPLETAR: manual | tesseract | multimodal]"
 ocr_quality: "[COMPLETAR: buena | parcial | deficiente]"
+originality: "[COMPLETAR: original | image-of-original | official-extract | index | transcription | derivative | unknown]"
+independence_group: "[COMPLETAR: identificador de la cadena documental única]"
+legibility: "[COMPLETAR: clear | partial | poor | unreadable]"
+sha256: "[COMPLETAR: hash SHA-256 solo de copia local privada]"
 ---
 
 # Transcripción: [COMPLETAR: Título del documento]
 
 ## Transcripción literal
 
-[COMPLETAR: Transcribe el texto respetando la ortografía original. Marca los fragmentos ilegibles con `[ilegible]` y las lecturas dudosas con `[dudoso: mejor lectura]`.]
+[COMPLETAR: Transcribe el texto respetando la ortografía original, signos de puntuación y dudas. Marca los fragmentos ilegibles con `[ilegible]`, los espacios vacíos con `[en blanco]`, lo que quede fuera del encuadre con `[fuera de recorte]` y las lecturas dudosas con `[dudoso: mejor lectura]`.]
+
+## Interpretación y normalización (separada del literal)
+
+[COMPLETAR: Separa aquí cualquier traducción, expansión de abreviatura, estimación de edad o normalización de topónimo/apellido, sin mezclarla con la transcripción literal.]
 
 ## Hechos extraídos
 
-| Hecho | Valor literal | Confianza |
-|---|---|---|
-| Persona mencionada | [COMPLETAR] | Alta / Media / Baja |
-| Fecha mencionada | [COMPLETAR] | Alta / Media / Baja |
-| Lugar mencionado | [COMPLETAR] | Alta / Media / Baja |
-| Parentesco declarado | [COMPLETAR] | Alta / Media / Baja |
-| Testigos / Padrinos / Informante | [COMPLETAR] | Alta / Media / Baja |
+| Hecho | Valor literal | Tipo info / Evidencia | Grupo de independencia |
+|---|---|---|---|
+| Persona mencionada | [COMPLETAR] | [COMPLETAR: `primary`/`secondary`/`indeterminable` + `direct`/`indirect`] | [COMPLETAR] |
+| Fecha mencionada | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Lugar mencionado | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Parentesco declarado | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
+| Testigos / Padrinos / Informante | [COMPLETAR] | [COMPLETAR] | [COMPLETAR] |
 
-## Imagen de evidencia y cita archivística
+## Imagen de evidencia y cita archivística (por capas)
 
 - **Recorte**: `[COMPLETAR: ruta al archivo de recorte]`
-- **Cita completa**: [COMPLETAR: Archivo, fondo/sección, libro/folio, imagen ID, número de asiento]
+- **Cita por capas**: `[COMPLETAR: Registro/autoridad, libro, folio/página, asiento, fecha literal; vista consultada (imagen digital / índice / transcripción), repositorio, URL estable, fecha acceso, imagen n.; citando: archivo y signatura original]`
+- **SHA-256 local**: `[COMPLETAR: calculado con hash_artifact.py si se guarda escaneo privado]`
 
 ## Notas
 

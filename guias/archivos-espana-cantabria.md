@@ -24,7 +24,8 @@ Guía de archivos, registros civiles, fondos eclesiásticos y portales históric
 El Registro Civil moderno comenzó en España el **1 de enero de 1871** (aunque en municipios rurales la cobertura completa tardó algunos años). Es la **fuente primaria (Nivel 1)** fundamental para nacimientos, matrimonios y defunciones de los últimos 150 años.
 
 ### Sede Electrónica del Ministerio de Justicia
-- **Portal:** `https://sede.mjusticia.gob.es/`
+- **Portal:** `https://sede.mjusticia.gob.es/` (información general: `https://www.mjusticia.gob.es/es/ciudadania/estado-civil/registro-civil`)
+- **Canal de tramitación y entrega (`online` / `hybrid` / `offline`):** clasifica siempre cada registro según tres ejes: (1) elegibilidad y cadena de parentesco desde el solicitante hasta la persona fallecida; (2) presentación vs. entrega (`online` si permite solicitud y recepción remota, `hybrid` si se pide en línea pero exige recogida presencial o correo nacional, `offline` si requiere ventanilla o correo postal); (3) requisitos de tasas o envío internacional. Nunca inventes nombres en formularios para buscar hijos desconocidos: aporta los nombres de ambos progenitores, localidad y rango de años acotado.
 - **Qué pedir:** solicita siempre **certificado literal** (no extracto), ya que el literal incluye hora, lugar exacto, nombres y origen de padres, abuelos paternos y maternos, y notas marginales de matrimonio o defunción.
 - **Coste:** gratuito para solicitudes ordinarias al Registro Civil o Juzgado de Paz correspondiente.
 - **Requisitos:** nombre completo, fecha (o rango acotado) y municipio donde se inscribió el hecho. Para personas fallecidas hace menos de los plazos legales de reserva o datos restringidos puede requerirse acreditar parentesco directo o interés legítimo.
@@ -95,7 +96,7 @@ La familia tiene vinculación actual con Madrid (`P001`) y un antecedente en la 
 ## Portales y fondos nacionales e internacionales
 
 ### PARES (Portal de Archivos Españoles)
-- **URL:** `https://pares.mcu.es/`
+- **URL:** `https://pares.cultura.gob.es/` (dominio histórico anterior `https://pares.mcu.es/` — comprueba la redirección vigente antes de consultar).
 - **Cobertura:** Archivo Histórico Nacional, Archivo General de Simancas, Archivo General de Indias y **Archivo de la Real Chancillería de Valladolid** (muy relevante tanto para Cantabria/La Montaña como para León por los pleitos y ejecutorias de hidalguía de los siglos XVI–XIX).
 - **Coste:** gratuito.
 - **Accesibilidad para IA:** descripciones parcialmente buscables; imágenes manuscritas solo lectura humana.
@@ -114,10 +115,29 @@ La familia tiene vinculación actual con Madrid (`P001`) y un antecedente en la 
 - **Hemeroteca Digital BNE (`https://hemerotecadigital.bne.es/`):** prensa nacional y regional desde el siglo XVII al XX (esquelas, noticias, oposiciones).
 - **Gazeta de Madrid / BOE histórico (`https://www.boe.es/buscar/gazeta.php`):** excelente para localizar nombramientos oficiales de **veterinarios titulares** (`P005`) y **maestros/profesores nacionales** (`P008`), donde a menudo aparecen nombre completo, dos apellidos, destino exacto (municipio) y fecha de toma de posesión.
 
+### Términos de búsqueda recomendados en español (*query pack*)
+
+Combina `[tipo de registro] + [variante de nombre/apellidos] + [municipio/parroquia] + [rango de años] + [término de archivo]`:
+
+- `registro civil`, `partida literal`, `partida de nacimiento`, `matrimonio`, `defunción`, `entierro`, `notas marginales`.
+- `libro parroquial`, `partida de bautismo`, `expediente matrimonial`, `dispensa`, `padrón de habitantes`, `censo`, `índice onomástico`.
+- `protocolo notarial`, `testamento`, `partija`, `escritura`, `expediente militar`, `quintas`, `archivo diocesano`, `catastro de Ensenada`.
+- **Variantes ortográficas en español:** prueba siempre `b/v`, `s/z/c`, `y/i`, `g/j`, presencia/ausencia de `h` inicial, tildes y grafías compuestas o separadas (especialmente relevante para `Núñezpolo`, `Cilinio [?]` y `Leonisa [?]`).
+
+## Control de cobertura y lagunas antes de pedir o buscar
+
+Antes de solicitar un certificado o dar por agotado un archivo, registra en la ficha regional o en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md):
+
+| Municipio / Parroquia | Tipo de registro | Periodo | Estado de supervivencia | Acceso (`online` / `hybrid` / `offline`) | Siguiente vía |
+|---|---|---|---|---|---|
+| `[COMPLETAR]` | Registro Civil / Parroquial / Padrón | `[COMPLETAR]` | Conservado / pérdida documentada / desconocido | `[COMPLETAR]` | `[COMPLETAR]` |
+
+Una pérdida local de un libro (por ejemplo, por incendio o guerra) debe confirmarse en el inventario del archivo o mediante respuesta oficial; nunca se asume solo porque falte un año en un índice en línea.
+
 ## Estrategia recomendada de búsqueda
 
-1. **Confirma primero con la familia y el Libro de Familia:** resuelve ortografías (`Núñezpolo Martínez Pellón`, `Cilinio [?]`, `Leonisa [?]`), estado vital y municipios exactos antes de solicitar certificados.
-2. **Consulta la Gazeta/BOE y la prensa histórica para antepasados fallecidos (`deceased`):** los nombramientos de veterinaria en Cantabria y docencia en Santander suelen dejar rastro oficial público con los dos apellidos completos.
+1. **Confirma primero con la familia y el Libro de Familia:** resuelve ortografías (`Núñezpolo Martínez Pellón`, `Cilinio [?]`, `Leonisa [?]`), estado vital y municipios exactos antes de solicitar certificados. **Recordatorio:** en el estado actual del árbol ninguna persona está confirmada aún como `deceased`; no ejecutes búsquedas web nominales hasta confirmar ese estado.
+2. **Consulta la Gazeta/BOE y la prensa histórica únicamente para antepasados confirmados como `deceased`:** los nombramientos de veterinaria en Cantabria y docencia en Santander suelen dejar rastro oficial público con los dos apellidos completos.
 3. **Solicita partidas literales en el Registro Civil (1871+):** Santander, Laredo, Ampuero, Limpias, Cistierna/León o Madrid según corresponda.
 4. **Salta a los archivos diocesanos (antes de 1871):** Archivo Histórico Diocesano de Santander (Santillana del Mar) para Cantabria y Archivo Histórico Diocesano de León para la montaña leonesa.
 5. **Amplía con protocolos notariales, padrones y PARES:** Archivo Histórico Provincial de Cantabria, Archivo Histórico Provincial de León, Archivo de Villa de Madrid, Catastro de Ensenada y Real Chancillería de Valladolid.

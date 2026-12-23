@@ -41,13 +41,19 @@ Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (mad
 
 Según las notas dictadas (`F002`), se llamaba «Leonisa o algo así». No constan todavía apellidos, fechas, cónyuge ni lugar exacto de nacimiento, aunque su hijo `P007` era originario de «La Mata» en [Castilla y León](../regiones/Castilla_y_Leon.md).
 
-`[COMPLETAR]`: Confirmar nombre exacto (p. ej. Leonisa, Leonisia, Dionisia u otra variante según registro), apellidos, cónyuge y fechas vitales.
+`[COMPLETAR]`: Confirmar nombre exacto (p. ej. Leonisa, Leonisia, Dionisia u otra variante según registro), apellidos, identidad del **bisabuelo materno desconocido** (cónyuge de `P009` y padre de `P007` en `FAM004`) y fechas vitales.
+
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; nombre aproximado «Leonisa o algo así»).
+- **Verificación arista por arista**: el vínculo `P009 -> P007` requiere confirmación literal (nacimiento o matrimonio de `P007`); el progenitor paterno de `P007` (cónyuge de `P009`) permanece expresamente vacío (`[COMPLETAR]`) en `FAM004`.
+- **Criterio de refutación**: el acta literal de nacimiento de `P007` refutaría la grafía o la identidad si figura otra madre.
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

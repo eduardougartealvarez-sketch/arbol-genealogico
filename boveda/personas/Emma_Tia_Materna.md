@@ -18,6 +18,7 @@ tags: [genealogia, persona, alvarez, cantabria, santander]
 # Emma [COMPLETAR] (Tía materna)
 
 > **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
+> **Aviso prudencial de privacidad**: esta ficha conserva la ocupación literal aportada en `F002` (`Directora de Quinta Porrúa`). Antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar el centro de trabajo actual.
 
 ## Información vital
 
@@ -39,17 +40,26 @@ tags: [genealogia, persona, alvarez, cantabria, santander]
 
 ## Biografía
 
-Tía materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (hermana de `P004`, Yolanda). Según las notas dictadas (`F002`), vive en **Santander** y es **directora de Quinta Porrúa**.
+Tía materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (hermana de `P004`, Yolanda). Según las notas dictadas (`F002`):
+
+- Vive en **Santander** y es **directora de Quinta Porrúa**.
+- **Educación (hipótesis oral, `F002`, «cree»)**: Emma y su hermana Yolanda (`P004`) fueron al **colegio de las Mercedarias** (localidad exacta `[COMPLETAR]`, sin asumir Santander hasta confirmación; ver `Q007` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md)).
 
 Es además una informante clave potencial para confirmar la memoria de la rama materna (nombres exactos de `P007` Cilinio `[?]` y `P009` Leonisa `[?]`, la localidad exacta de «La Mata» y el molino cerca de Cistierna).
 
 `[COMPLETAR]`: Apellidos completos confirmados, confirmación de vínculo con `P011` y de filiación de `P012` y `P013`.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (historia oral Nivel 3; apellidos, pareja y filiación de hijos pendientes de confirmación).
+- **Verificación arista por arista**: confirmar por separado su filiación respecto a `P007` y `P008`, su vínculo de pareja con `P011` (`FAM005`) y la filiación de `P012` y `P013`.
+- **Criterio de refutación**: confirmación directa de `P010` que indique haber estudiado en otro centro refutaría el dato del colegio de las Mercedarias; igualmente respecto al vínculo con `P011` o filiación de `P012`/`P013`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

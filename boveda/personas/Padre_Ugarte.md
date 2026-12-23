@@ -44,7 +44,7 @@ tags: [genealogia, persona, ugarte, cantabria, ampuero, laredo, limpias]
 
 Padre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`):
 
-- Su cadena de apellidos fue dictada como **Ugarte Núñezpolo Martínez Pellón**, pendiente de confirmar su ortografía exacta y separación oficial en documentación civil.
+- Su cadena de apellidos fue dictada como **Ugarte Núñezpolo Martínez Pellón**, pendiente de confirmar su ortografía exacta y separación oficial en documentación civil (sin descartar ni dar por supuesto un compuesto tipo «Núñez Polo» o «Núñez-Polo»).
 - De pequeño vivió en **Ampuero** y **Laredo** ([Cantabria](../regiones/Cantabria_Santander.md)).
 - Estudió en el **instituto de Laredo** y en el **colegio de curas de Limpias** (Cantabria).
 - Jugaba al **pasabolo** (juego tradicional cántabro) y también al **frontón**.
@@ -52,12 +52,19 @@ Padre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las nota
 
 `[COMPLETAR]`: Confirmar localidad de nacimiento, estudios superiores, trayectoria profesional y datos del matrimonio (`FAM001`).
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: partial`)*: `Possible` / `Unresolved` (historia oral Nivel 3 con ortografía por confirmar).
+- **Verificación arista por arista**: probar por separado la filiación respecto a `P005` (padre), `P006` (madre), la unión `FAM001` con `P004` y la condición de hijo único.
+- **Independencia de fuentes**: `F001` y `F002` comparten el mismo informante principal (`P001`); no constituyen dos pruebas independientes.
+- **Criterio de refutación**: el certificado literal de nacimiento de `P003` refutaría la grafía dictada de apellidos o la hipótesis de hijo único si aparecen hermanos en registros de `P005`/`P006`.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | [Registro_Investigacion.md](../Registro_Investigacion.md) |
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` *(mismo informante que `ORAL-F001`)* | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

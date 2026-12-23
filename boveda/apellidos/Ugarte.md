@@ -28,7 +28,13 @@ El apellido **Ugarte** presenta presencia histórica consolidada en el País Vas
 - **Generación -2**: [Eduardo (Abuelo paterno)](../personas/Eduardo_Abuelo_Paterno.md) (`P005`) — veterinario en Cantabria (`F002`; confirmación documental del apellido Ugarte y segundo apellido: `[COMPLETAR]`).
 - **Antepasado más antiguo documentado**: `[COMPLETAR]`
 - **Localidades documentadas con fuente Nivel 1**: `[COMPLETAR]`
-- **Variantes ortográficas detectadas**: `[COMPLETAR]` *(revisar también en `P003` la cadena de apellidos maternos dictada como `Núñezpolo Martínez Pellón [ortografía por confirmar]`, probablemente asociada a la línea de Pilar `P006` o a un apellido compuesto familiar).*
+- **Variantes ortográficas detectadas**: `[COMPLETAR]` *(en registros antiguos vigilar variantes gráficas y fonéticas españolas: `de Ugarte`, `Hugarte`, `Ugarti`, intercambio `b/v`, `s/z/c`, `y/i`, `h` inicial o ausencia de tildes; revisar también en `P003` la cadena de apellidos maternos dictada como `Núñezpolo Martínez Pellón [ortografía por confirmar]`, verificando posible separación/compuesto `Núñez Polo`, `Núñez-Polo`, `Nunez`/`Nuñez`, `Martinez`/`Martínez`, `Pellon`/`Pellón`).*
+
+## Independencia de fuentes y criterios de verificación
+
+- **Grupo de independencia actual**: `ORAL-F001` / `ORAL-F002` (mismo informante principal: Eduardo Ugarte Álvarez, `P001`). **No** constituyen dos pruebas independientes entre sí ni bastan un índice y una imagen del mismo registro para duplicar evidencia.
+- **Verificación arista por arista**: aunque `P001` y `P003` lleven `Ugarte`, la atribución del apellido a `P005` sigue siendo inferencia por convención española hasta leer el certificado literal de nacimiento de `P003`.
+- **Criterio de refutación**: un certificado literal de nacimiento de `P003` con otro apellido paterno para `P005` refutaría la hipótesis actual.
 
 ## Notas de investigación
 

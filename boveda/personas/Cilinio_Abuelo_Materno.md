@@ -50,11 +50,17 @@ Abuelo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según
 
 `[COMPLETAR]`: Confirmar nombre exacto, apellidos, localidad exacta de «La Mata», ocupación, traslado a Cantabria y estado vital.
 
+## Evaluación de evidencia (GPS orientativo)
+
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; nombre y topónimo por confirmar).
+- **Verificación arista por arista**: comprobar por separado `P009 -> P007`, la identidad del padre desconocido de `P007` (`FAM004`), la unión `P007 + P008` (`FAM003`) y la filiación de `P004` y `P010`.
+- **Criterio de refutación**: un certificado literal de nacimiento de `P004` o `P007` con otro nombre de pila, otro apellido o distinta localidad «La Mata» obligaría a revisar las candidatas toponímicas actuales.
+
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Ubicación |
-|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
+|---|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 
 ## Discrepancias de datos
 

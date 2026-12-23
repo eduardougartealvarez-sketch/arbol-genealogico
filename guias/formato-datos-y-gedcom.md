@@ -99,7 +99,7 @@ El archivo [datos/arbol.ged](../datos/arbol.ged) se genera en UTF-8 con la sigui
 
 - Para personas con `estado_vital` igual a `living` o `unknown`, el generador **omite cualquier fecha exacta de nacimiento** e inserta una nota de protección de privacidad.
 - Los marcadores `[COMPLETAR]` se omiten limpiamente de etiquetas `DATE` y `PLAC` para que el archivo GEDCOM sea siempre válido al importarlo.
-- Si vas a compartir un `.ged` fuera de tu equipo, ejecuta además el protocolo de revisión de [prompts/05-completitud-gedcom.md](../prompts/05-completitud-gedcom.md) y la lista [listas_verificacion/compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
+- Si vas a compartir un `.ged` fuera de tu equipo, ejecuta además el protocolo de revisión de [prompts/05-completitud-gedcom.md](../prompts/05-completitud-gedcom.md) y la lista [listas_verificacion/compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md), incluyendo un barrido manual de líneas `CONC`/`CONT`, notas y títulos de fuentes.
 
 ## Visor interactivo (`visualizacion/datos_arbol.js`)
 
@@ -120,3 +120,18 @@ python3 scripts/validar_repo.py
 # Comprobar coherencia del índice de personas en la bóveda
 python3 scripts/localizador_arbol.py --boveda boveda --check
 ```
+
+## Herramientas externas opcionales (`sliday/genealogy-research`)
+
+No se copian scripts externos dentro de este repositorio para mantenerlo limpio y autocontenido. Si dispones de una copia local externa de `sliday/genealogy-research` (por ejemplo, en un directorio temporal fuera del repo), puedes ejecutar estas utilidades en modo local y de solo lectura sobre tus exportaciones o documentos privados:
+
+| Script externo | Requisitos | Uso recomendado en este proyecto |
+|---|---|---|
+| `gedcom_check.py` | Python stdlib | Auditoría complementaria de `datos/arbol.ged`: reciprocidad `INDI`↔`FAM`, referencias rotas, advertencias cronológicas, eventos sin cita `SOUR`, posibles personas vivas y comparación `--baseline` antes/después de cambios. |
+| `hash_artifact.py` | Python stdlib | Calcula el SHA-256 y valida los *magic bytes* de escaneos, PDF o fotos guardados en privado (detecta páginas HTML de error o login guardadas por error como imagen/PDF). |
+| `scan_log.py` | Python stdlib | Bitácora por imagen (`--unit`, `--image`, `--status`, `--resume`) para revisar libros parroquiales o padrones sin digitalizar índice a índice. |
+| `scan_montage.py` | Python + `Pillow` | Genera tiras de contacto y vistas enfrentadas (`--spread`) para triaje rápido de lotes uniformes de escaneos propios. |
+| `evidence_crop.py` | Python + `Pillow` | Recorta entradas marcadas de un escaneo con margen, vista de página marcada y manifiesto JSON con SHA-256. |
+| `htr_search.py` | Python stdlib | Búsqueda difusa en transcripciones OCR/HTR locales (PAGE/ALTO/JSON/TXT) respetando tildes y variantes. |
+
+Mantén siempre los escaneos originales, transcripciones crudas y carpetas de trabajo con datos de personas vivas fuera de Git (por ejemplo en `.private/` o en un directorio externo al repositorio).

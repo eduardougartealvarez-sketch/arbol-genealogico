@@ -1,0 +1,182 @@
+0 HEAD
+1 SOUR AUTORESEARCH-GENEALOGIA-ES
+2 NAME Autoresearch Genealogia ES
+2 VERS 1.0
+1 DEST ANY
+1 DATE 23 DEC 2026
+1 FILE arbol.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Árbol Genealógico — Eduardo Ugarte Álvarez
+0 @P001@ INDI
+1 NAME Eduardo /Ugarte Álvarez/
+2 GIVN Eduardo
+2 SURN Ugarte Álvarez
+1 SEX M
+1 RESI
+2 PLAC Madrid, España
+1 FAMC @FAM001@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Origen: Cantabria (Santander), España
+1 NOTE Persona raíz del árbol. Nombre confirmado en F001 y F002; origen Cantabria (Santander) y residencia actual en Madrid provienen exclusivamente de F001 (no de datos-eduardo.md). Fuente oral compartida (ORAL-F001/ORAL-F002).
+1 SOUR @F001@
+1 SOUR @F002@
+0 @P002@ INDI
+1 NAME Hermano de Eduardo Ugarte Álvarez //
+1 SEX M
+1 FAMC @FAM001@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Hermano de Eduardo Ugarte Álvarez. Su existencia proviene exclusivamente de F001 (no mencionado en datos-eduardo.md / F002). Nombre, apellidos confirmados y datos básicos pendientes de [COMPLETAR].
+1 SOUR @F001@
+0 @P003@ INDI
+1 NAME Eduardo /Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]/
+2 GIVN Eduardo
+2 SURN Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]
+1 SEX M
+1 FAMC @FAM002@
+1 FAMS @FAM001@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Origen: Ampuero y Laredo, Cantabria, España [localidad de nacimiento por confirmar]
+1 NOTE Padre de Eduardo Ugarte Álvarez. Según dictado oral (F002), la secuencia 'Núñezpolo Martínez Pellón' tiene ortografía por confirmar. De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo (juego tradicional cántabro) y al frontón. Sin primos carnales por rama paterna (confirmar si es hijo único).
+1 SOUR @F001@
+1 SOUR @F002@
+0 @P004@ INDI
+1 NAME Yolanda /Álvarez Rodríguez Vidal/
+2 GIVN Yolanda
+2 SURN Álvarez Rodríguez Vidal
+1 SEX F
+1 FAMC @FAM003@
+1 FAMS @FAM001@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Madre de Eduardo Ugarte Álvarez. Según dictado oral (F002), nombre completo Yolanda Álvarez Rodríguez Vidal (confirmar en documentación oficial si 'Rodríguez Vidal' es segundo apellido compuesto o apellidos combinados). Hermana de Emma (P010). Dato oral (F002, 'cree'): Yolanda y su hermana Emma fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad).
+1 SOUR @F001@
+1 SOUR @F002@
+0 @P005@ INDI
+1 NAME Eduardo //
+2 GIVN Eduardo
+1 SEX M
+1 OCCU Veterinario en Cantabria
+1 FAMS @FAM002@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Por convención española probablemente llevaba el apellido Ugarte, pendiente de confirmación documental. Según dictado oral (F002), era veterinario en Cantabria y su esposa Pilar (P006) le ayudaba.
+1 SOUR @F002@
+0 @P006@ INDI
+1 NAME Pilar //
+2 GIVN Pilar
+1 SEX F
+1 OCCU Ayudaba a su marido Eduardo en veterinaria
+1 FAMS @FAM002@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Abuela paterna de Eduardo Ugarte Álvarez (madre de P003). Apellidos pendientes de confirmar. Según dictado oral (F002), ayudaba a su marido Eduardo (P005) en veterinaria en Cantabria, y de joven vivió en Madrid con sus hermanas Loli y Mari (anotadas en boveda/Personas_Sin_Resolver.md hasta confirmar nombres completos y apellidos). Hipótesis por descartar: en F002 el recuerdo del molino cerca de Cistierna aparece con duda ('¿materna?'); atribuido de forma tentativa a P008, no se descarta del todo la rama paterna hasta confirmación.
+1 SOUR @F002@
+0 @P007@ INDI
+1 NAME Cilinio [?] //
+2 GIVN Cilinio [?]
+1 SEX M
+1 FAMC @FAM004@
+1 FAMS @FAM003@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Origen: La Mata, Castilla y León, España [localidad exacta por confirmar]
+1 NOTE Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Nombre dictado como 'Cilinio [?]' (ortografía pendiente de confirmar). Por convención española probablemente llevaba el apellido Álvarez, pendiente de confirmación documental. Según F002, era originario de 'La Mata' en Castilla y León (localidad exacta por determinar) y su madre era Leonisa [?] (P009).
+1 SOUR @F002@
+0 @P008@ INDI
+1 NAME Emma //
+2 GIVN Emma
+1 SEX F
+1 OCCU Profesora en Santander (de mayor)
+1 FAMS @FAM003@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Apellidos pendientes de confirmar. Según dictado oral (F002), fue profesora en Santander de mayor. Hipótesis por confirmar: Eduardo cree que una abuela (posiblemente la materna) vivió en un molino de Castilla y León cerca de Cistierna.
+1 SOUR @F002@
+0 @P009@ INDI
+1 NAME Leonisa [?] //
+2 GIVN Leonisa [?]
+1 SEX F
+1 FAMS @FAM004@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno P007 Cilinio [?]). Según dictado oral (F002), se llamaba 'Leonisa o algo así' (nombre exacto y apellidos pendientes de confirmar). Cónyuge pendiente de [COMPLETAR].
+1 SOUR @F002@
+0 @P010@ INDI
+1 NAME Emma //
+2 GIVN Emma
+1 SEX F
+1 RESI
+2 PLAC Santander, Cantabria, España
+1 OCCU Directora de Quinta Porrúa
+1 FAMC @FAM003@
+1 FAMS @FAM005@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Vive en Santander y es directora de Quinta Porrúa según F002. Apellidos pendientes de confirmar. Dato oral (F002, 'cree'): Emma y su hermana Yolanda (P004) fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad). Relación de pareja con Ramón Arteaga (P011) y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM.
+1 SOUR @F002@
+0 @P011@ INDI
+1 NAME Ramón /Arteaga/
+2 GIVN Ramón
+2 SURN Arteaga
+1 SEX M
+1 RESI
+2 PLAC Santander, Cantabria, España
+1 OCCU Abogado en Santander
+1 FAMS @FAM005@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Tío político de Eduardo Ugarte Álvarez (pareja de Emma, P010, vínculo por confirmar según F002). Abogado en Santander. Segundo apellido y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM.
+1 SOUR @F002@
+0 @P012@ INDI
+1 NAME Pablo //
+2 GIVN Pablo
+1 SEX M
+1 FAMC @FAM005@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar.
+1 SOUR @F002@
+0 @P013@ INDI
+1 NAME Miguel //
+2 GIVN Miguel
+1 SEX M
+1 FAMC @FAM005@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar.
+1 SOUR @F002@
+0 @FAM001@ FAM
+1 HUSB @P003@
+1 WIFE @P004@
+1 CHIL @P001@
+1 CHIL @P002@
+1 NOTE Núcleo familiar de origen de Eduardo Ugarte Álvarez y su hermano. Fecha y lugar de matrimonio, nombre de P002 y ortografía exacta de apellidos de P003 pendientes de confirmación.
+1 SOUR @F001@
+1 SOUR @F002@
+0 @FAM002@ FAM
+1 HUSB @P005@
+1 WIFE @P006@
+1 CHIL @P003@
+1 NOTE Núcleo familiar de los abuelos paternos (Eduardo y Pilar). Confirmar apellidos completos, si P003 es hijo único (Eduardo indica no tener primos carnales paternos) y lugares/fechas.
+1 SOUR @F002@
+0 @FAM003@ FAM
+1 HUSB @P007@
+1 WIFE @P008@
+1 CHIL @P004@
+1 CHIL @P010@
+1 NOTE Núcleo familiar de los abuelos maternos (Cilinio [?] y Emma), progenitores de Yolanda (P004) y Emma (P010). Confirmar si hubo otros hijos, apellidos y orígenes en Castilla y León / Cantabria.
+1 SOUR @F002@
+0 @FAM004@ FAM
+1 WIFE @P009@
+1 CHIL @P007@
+1 NOTE Vínculo bisabuela materna Leonisa [?] (P009) -> abuelo materno Cilinio [?] (P007). Bisabuelo materno desconocido: cónyuge de P009 y padre de P007 pendiente de identificar y registrar como nueva persona ([COMPLETAR]).
+1 SOUR @F002@
+0 @FAM005@ FAM
+1 HUSB @P011@
+1 WIFE @P010@
+1 CHIL @P012@
+1 CHIL @P013@
+1 NOTE Rama colateral materna (Emma P010 y Ramón Arteaga P011, con Pablo P012 y Miguel P013). Tanto el vínculo de pareja como la filiación exacta constan 'por confirmar' en F002.
+1 SOUR @F002@
+0 @F001@ SOUR
+1 TITL Declaración inicial de datos conocidos
+1 NOTE Nivel 3 | Tipo: historia_oral | Ubicación: boveda/Registro_Investigacion.md
+1 NOTE Hechos iniciales de partida (Eduardo Ugarte Álvarez, Cantabria/Santander, residencia Madrid, un hermano). Pendiente de verificar con documentación oficial.
+0 @F002@ SOUR
+1 TITL Notas dictadas por Eduardo Ugarte Álvarez (historia oral)
+1 NOTE Nivel 3 | Tipo: historia_oral | Ubicación: datos-eduardo.md
+1 NOTE Notas tomadas al dictado con advertencia explícita de verificar ortografía, nombres aproximados ('Cilinio [?]', 'Leonisa o algo así'), apellidos compuestos ('Núñezpolo Martínez Pellón') y vínculos/localidades pendientes de confirmar.
+0 TRLR

@@ -35,12 +35,13 @@ Estimados señores:
 Me pongo en contacto con ustedes en el marco de una investigación genealógica familiar para solicitar información o copia del siguiente documento:
 
 - **Tipo de acta**: [COMPLETAR: nacimiento / bautismo / matrimonio / defunción]
-- **Persona(s)**: [COMPLETAR]
+- **Persona(s)**: [COMPLETAR — nunca inventes un nombre si buscas hijos desconocidos: aporta ambos progenitores y rango de años]
 - **Periodo aproximado**: [COMPLETAR]
 - **Municipio / Parroquia**: [COMPLETAR]
 - **Otros datos útiles (progenitores, cónyuge)**: [COMPLETAR]
+- **Campos concretos solicitados**: [COMPLETAR: p. ej. copia literal completa con nombres de abuelos, naturaleza, profesión y notas marginales de matrimonio o defunción]
 
-Les agradecería que me indicaran el procedimiento habitual de consulta o expedición, así como las tasas aplicables si las hubiera.
+Les agradecería que me confirmaran si el fondo se conserva para ese periodo, si ya existe digitalización o copia previa, así como el procedimiento habitual, el plazo estimado y cualquier tasa aplicable **antes de iniciar ninguna búsqueda o reproducción de pago**.
 
 Muchas gracias de antemano por su atención y ayuda.
 
@@ -51,8 +52,11 @@ Atentamente,
 
 ---
 
-## Seguimiento
+## Canal de tramitación y seguimiento
+
+- **Canal (`online` / `hybrid` / `offline`)**: [COMPLETAR: p. ej. solicitud en línea con recogida presencial = `hybrid`]
+- **Grupo de independencia de la respuesta**: [COMPLETAR: el resumen del archivero y el escaneo adjunto comparten el mismo grupo]
 
 | Fecha | Acción | Resultado |
 |---|---|---|
-| [COMPLETAR] | Solicitud enviada | [COMPLETAR: pendiente / respondida / sin resultado] |
+| [COMPLETAR] | Solicitud enviada | [COMPLETAR: pendiente / respondida / negativo verificado / sin cobertura] |

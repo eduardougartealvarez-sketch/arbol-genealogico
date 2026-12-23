@@ -30,7 +30,13 @@ Su concentración histórica es especialmente alta en Asturias, León (incluida 
 - **Generación -2**: [Cilinio [?] (Abuelo materno)](../personas/Cilinio_Abuelo_Materno.md) (`P007`) — originario de «La Mata, Castilla y León» (`F002`; apellido Álvarez inferido por convención española, pendiente de confirmación documental).
 - **Antepasado más antiguo documentado**: `[COMPLETAR]`
 - **Localidades documentadas con fuente Nivel 1**: `[COMPLETAR]`
-- **Variantes ortográficas detectadas**: `[COMPLETAR]` *(en actas antiguas puede aparecer sin tilde como `Alvarez` o `Albarez`; comprobar además la composición exacta de `Rodríguez Vidal` en `P004`).*
+- **Variantes ortográficas detectadas**: `[COMPLETAR]` *(en actas antiguas o índices pueden aparecer variantes gráficas y fonéticas habituales en español: ausencia de tilde `Alvarez`, intercambio `b/v` como `Albarez` o `Alvares`, `s/z`, `h` muda, o `Álbares`; comprobar además la composición exacta de `Rodríguez Vidal` en `P004`, posible `Rodrigues` / `Bidal` en transcripciones antiguas).*
+
+## Independencia de fuentes y criterios de verificación
+
+- **Grupo de independencia actual**: `ORAL-F001` / `ORAL-F002` (mismo informante principal: Eduardo Ugarte Álvarez, `P001`). **No** cuentan como dos fuentes independientes entre sí ni prueban filiación por sí solas.
+- **Verificación arista por arista**: el apellido `Álvarez` en `P001` no demuestra automáticamente los apellidos de `P007` ni de `P010`; cada vínculo (`P001 -> P004`, `P004 -> P007`, `P004 <-> P010`) requiere fuente Nivel 1 independiente (certificado literal o libro parroquial).
+- **Criterio de refutación**: un certificado literal de nacimiento de `P004` o `P007` con otro primer apellido paterno obligaría a revisar la atribución del apellido `Álvarez` a la línea de `Cilinio [?]`.
 
 ## Notas de investigación
 
