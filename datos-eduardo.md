@@ -29,3 +29,4 @@
 - Padres de Emma (bisabuelos maternos): Teodoro Rodríguez Andrés y Elvia Tagarro Martínez; el molino era de ellos
 - Apellidos padre: Núñez-Polo Martínez Pellón [confirmado]
 - Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez, de Zamora, funcionario de prisiones en Madrid y Santoña
+- Padres de Cilinio (bisabuelos maternos): Salustiano Álvarez Pérez y Leonisa Vidal Vidal
