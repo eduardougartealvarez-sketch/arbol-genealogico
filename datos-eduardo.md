@@ -19,3 +19,4 @@
 - Abuela paterna Pilar vivió de joven en Madrid
 - Pilar vivió en Madrid con sus hermanas Loli y Mari
 - Madre Yolanda y tía Emma fueron al colegio de las Mercedarias (cree)
+- Hermano: Juan Ugarte Álvarez
