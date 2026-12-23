@@ -44,11 +44,11 @@ Generación -1 (Progenitores y rama colateral materna)
 │         ▼ (FAM001, moderate_signal)
 │   Generación 0 (Titular y hermano)
 │   ├── [P001] Eduardo Ugarte Álvarez (living, moderate_signal) — raíz; origen Cantabria, reside Madrid
-│   └── [P002] Hermano de Eduardo Ugarte Álvarez [COMPLETAR] (living, moderate_signal)
+│   └── [P002] Juan Ugarte Álvarez (living, moderate_signal)
 │
 └── Rama colateral materna (FAM005, vínculo/filiación por confirmar, speculative):
     ├── [P010] Emma [COMPLETAR] (living, moderate_signal) — Santander, directora de Quinta Porrúa
-    └── [P011] Ramón Arteaga [COMPLETAR] (living, speculative) — abogado en Santander
+    └── [P011] Ramón Arteaga Ranero (living, speculative) — abogado en Santander
               │
               ▼
         Generación 0 (Primos maternos, filiación por confirmar)
@@ -75,7 +75,7 @@ flowchart TD
         P003["P003: Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar] (unknown · speculative)"]
         P004["P004: Yolanda Álvarez Rodríguez Vidal (unknown · moderate_signal)"]
         P010["P010: Emma [COMPLETAR] (Tía materna · living · moderate_signal)"]
-        P011["P011: Ramón Arteaga [COMPLETAR] (Tío político [por confirmar] · living · speculative)"]
+        P011["P011: Ramón Arteaga Ranero (Tío político [por confirmar] · living · speculative)"]
     end
 
     subgraph G0["Generación 0 (Titular, hermano y primos)"]
@@ -132,12 +132,12 @@ flowchart TD
 - **Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]** (P003, unknown, speculative; profile_status: partial; padre de P001 y P002; vivió de pequeño en Ampuero y Laredo, estudió en el instituto de Laredo y el colegio de curas de Limpias, jugaba al pasabolo y al frontón según F002) — [Padre_Ugarte.md](personas/Padre_Ugarte.md)
 - **Yolanda Álvarez Rodríguez Vidal** (P004, unknown, moderate_signal; profile_status: partial; madre de P001 y P002, hermana de P010; confirmar composición oficial de «Rodríguez Vidal»; dato oral F002 «cree»: colegio de las Mercedarias, localidad [COMPLETAR]) — [Madre_Alvarez.md](personas/Madre_Alvarez.md)
 - **Emma [COMPLETAR] [Tía materna]** (P010, living, moderate_signal; profile_status: partial; hermana de P004; reside en Santander y es directora de Quinta Porrúa según F002; dato oral «cree»: colegio de las Mercedarias, localidad [COMPLETAR]; vínculo con P011 y filiación de P012/P013 por confirmar) — [Emma_Tia_Materna.md](personas/Emma_Tia_Materna.md)
-- **Ramón Arteaga [COMPLETAR]** (P011, living, speculative; profile_status: stub; tío político, pareja de P010 por confirmar; abogado en Santander según F002; segundo apellido y filiación de P012/P013 por confirmar) — [Ramon_Arteaga.md](personas/Ramon_Arteaga.md)
+- **Ramón Arteaga Ranero** (P011, living, speculative; profile_status: stub; tío político, pareja de P010 por confirmar; abogado en Santander según F002; segundo apellido y filiación de P012/P013 por confirmar) — [Ramon_Arteaga.md](personas/Ramon_Arteaga.md)
 
 ### Generación 0
 
 - **Eduardo Ugarte Álvarez** (P001, living, moderate_signal; profile_status: partial; persona raíz del árbol; nombre en F001 y F002; origen Cantabria/Santander y residencia actual Madrid según F001) — [Eduardo_Ugarte_Alvarez.md](personas/Eduardo_Ugarte_Alvarez.md)
-- **Hermano de Eduardo Ugarte Álvarez [COMPLETAR]** (P002, living, moderate_signal; profile_status: stub; existencia declarada exclusivamente en F001; nombre y datos básicos pendientes) — [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md)
+- **Juan Ugarte Álvarez** (P002, living, moderate_signal; profile_status: stub; existencia declarada exclusivamente en F001; nombre y datos básicos pendientes) — [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md)
 - **Pablo [COMPLETAR] [Primo materno]** (P012, unknown, speculative; profile_status: stub; hijo de P010 y P011 por confirmar según F002; apellidos y estado vital pendientes) — [Pablo_Primo_Materno.md](personas/Pablo_Primo_Materno.md)
 - **Miguel [COMPLETAR] [Primo materno]** (P013, unknown, speculative; profile_status: stub; hijo de P010 y P011 por confirmar según F002; apellidos y estado vital pendientes) — [Miguel_Primo_Materno.md](personas/Miguel_Primo_Materno.md)
 

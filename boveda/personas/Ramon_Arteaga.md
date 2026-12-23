@@ -1,7 +1,7 @@
 ---
 id: "P011"
 type: person
-name: "Ramón Arteaga [COMPLETAR]"
+name: "Ramón Arteaga Ranero"
 born: "[COMPLETAR]"
 died: null
 life_status: "living"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, arteaga, cantabria, santander]
 ---
 
-# Ramón Arteaga [COMPLETAR]
+# Ramón Arteaga Ranero
 
 > **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
 > **Aviso prudencial de privacidad**: esta ficha conserva los datos literales aportados en `F002` (`Abogado en Santander`). Antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar la ocupación y ciudad actual.
@@ -33,7 +33,7 @@ tags: [genealogia, persona, arteaga, cantabria, santander]
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Residencia actual | [Santander, Cantabria, España](../regiones/Cantabria_Santander.md) | `F002` |
 | Ocupación | Abogado en Santander | `F002` |
-| Pareja *(por confirmar)* | [Emma [COMPLETAR] (Tía materna)](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Pareja *(por confirmar)* | [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
 | Hijos *(filiación por confirmar)* | [Pablo [COMPLETAR]](./Pablo_Primo_Materno.md) (`P012`), [Miguel [COMPLETAR]](./Miguel_Primo_Materno.md) (`P013`) | `F002` |
 
 ## Biografía

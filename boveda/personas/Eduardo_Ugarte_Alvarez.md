@@ -35,7 +35,7 @@ tags: [genealogia, persona, ugarte, alvarez, cantabria, madrid]
 | Ocupación | `[COMPLETAR]` | — |
 | Padre | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) | `F001`, `F002` |
 | Madre | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`) | `F001`, `F002` |
-| Hermano | [Hermano de Eduardo Ugarte Álvarez [COMPLETAR]](./Hermano_Ugarte_Alvarez.md) (`P002`) | `F001` |
+| Hermano | [Juan Ugarte Álvarez](./Hermano_Ugarte_Alvarez.md) (`P002`) | `F001` |
 | Apellidos | [Ugarte](../apellidos/Ugarte.md) · [Álvarez](../apellidos/Alvarez.md) | `F001` |
 
 ## Biografía

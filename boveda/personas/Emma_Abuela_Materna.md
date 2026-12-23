@@ -1,7 +1,7 @@
 ---
 id: "P008"
 type: person
-name: "Emma [COMPLETAR] (Abuela materna)"
+name: "Emma Rodríguez Tagarro"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, cantabria, santander, castilla-y-leon, abuela-materna]
 ---
 
-# Emma [COMPLETAR] (Abuela materna)
+# Emma Rodríguez Tagarro
 
 > **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
 
@@ -33,8 +33,8 @@ tags: [genealogia, persona, cantabria, santander, castilla-y-leon, abuela-matern
 | Defunción (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | `[COMPLETAR]` *(hipótesis oral: molino cerca de Cistierna, Castilla y León)* | `F002` |
 | Ocupación | Profesora en [Santander](../regiones/Cantabria_Santander.md) (de mayor) | `F002` |
-| Pareja / Cónyuge | [Cilinio [?] [COMPLETAR] (Abuelo materno)](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
-| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma [COMPLETAR] (Tía materna)](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Pareja / Cónyuge | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
+| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
 
 ## Biografía
 

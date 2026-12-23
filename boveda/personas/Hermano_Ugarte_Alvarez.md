@@ -1,7 +1,7 @@
 ---
 id: "P002"
 type: person
-name: "Hermano de Eduardo Ugarte Álvarez [COMPLETAR]"
+name: "Juan Ugarte Álvarez"
 born: "[COMPLETAR]"
 died: null
 life_status: "living"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, ugarte, alvarez, pendiente]
 ---
 
-# Hermano de Eduardo Ugarte Álvarez [COMPLETAR]
+# Juan Ugarte Álvarez
 
 > **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
 

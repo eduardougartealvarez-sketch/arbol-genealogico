@@ -36,7 +36,7 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Prioridad**: `alta`
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
-  - `P002`: [Hermano de Eduardo Ugarte Álvarez [COMPLETAR]](personas/Hermano_Ugarte_Alvarez.md) (`living`)
+  - `P002`: [Juan Ugarte Álvarez](personas/Hermano_Ugarte_Alvarez.md) (`living`)
   - `P003`: [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](personas/Padre_Ugarte.md) (`unknown`)
   - `P004`: [Yolanda Álvarez Rodríguez Vidal](personas/Madre_Alvarez.md) (`unknown`)
 - **Pregunta**: `[COMPLETAR]` Confirmar nombre y datos básicos del hermano (`P002`), la ortografía exacta de los apellidos de Eduardo padre (`Núñezpolo Martínez Pellón`, `P003`; verificar posible separación o apellido compuesto como «Núñez Polo» / «Núñez-Polo» sin darlo por supuesto) y la composición oficial de los apellidos de Yolanda (`P004`).
@@ -52,8 +52,8 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
   - `P003`: [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](personas/Padre_Ugarte.md) (`unknown`)
-  - `P005`: [Eduardo [COMPLETAR] (Abuelo paterno)](personas/Eduardo_Abuelo_Paterno.md) (`unknown`)
-  - `P006`: [Pilar [COMPLETAR] (Abuela paterna)](personas/Pilar_Abuela_Paterna.md) (`unknown`)
+  - `P005`: [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`unknown`)
+  - `P006`: [Pilar Núñez-Polo Pellón](personas/Pilar_Abuela_Paterna.md) (`unknown`)
 - **Referencias relacionadas**: [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (**Loli** y **Mari**), [Cantabria_Santander.md](regiones/Cantabria_Santander.md) y [Madrid.md](regiones/Madrid.md).
 - **Pregunta**: `[COMPLETAR]` Completar apellidos, lugares de nacimiento y fechas de los abuelos paternos Eduardo (veterinario en Cantabria, `P005`) y Pilar (vivió de joven en Madrid con sus hermanas Loli y Mari, `P006`); confirmar si `P003` es hijo único y obtener los nombres completos de Loli y Mari.
 - **Siguiente paso**: Entrevista familiar + consulta del Registro Civil de Ampuero, Laredo o Santander y registros del Colegio de Veterinarios de Cantabria.
@@ -67,9 +67,9 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Prioridad**: `alta`
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
-  - `P007`: [Cilinio [?] [COMPLETAR] (Abuelo materno)](personas/Cilinio_Abuelo_Materno.md) (`unknown`)
-  - `P008`: [Emma [COMPLETAR] (Abuela materna)](personas/Emma_Abuela_Materna.md) (`unknown`)
-  - `P009`: [Leonisa [?] [COMPLETAR] (Bisabuela materna)](personas/Leonisa_Bisabuela_Materna.md) (`unknown`)
+  - `P007`: [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`unknown`)
+  - `P008`: [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`unknown`)
+  - `P009`: [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`unknown`)
 - **Referencias relacionadas**: [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (bisabuelo materno desconocido y ambigüedad del molino cerca de Cistierna entre `P008` y `P006`) y [Castilla_y_Leon.md](regiones/Castilla_y_Leon.md).
 - **Pregunta**: `[COMPLETAR]` Confirmar ortografía real de «Cilinio [?]» (`P007`) y «Leonisa [?]» (`P009`), apellidos de ambos y de Emma (`P008`), identificar al bisabuelo materno desconocido (cónyuge de `P009` y padre de `P007` en `FAM004`), determinar exactamente qué localidad «La Mata» en Castilla y León corresponde a `P007` y confirmar si fue `P008` (y no `P006`) quien vivió en un molino cerca de Cistierna (León).
 - **Siguiente paso**: Contrastar con familiares (por ejemplo Yolanda `P004` o Emma `P010`), revisar municipios llamados «La Mata» cercanos a Cistierna (p. ej. La Mata de Monteagudo, La Mata de la Riba, La Mata de Curueño en León) y consultar Registro Civil / Archivo Histórico Diocesano de León.
@@ -88,8 +88,8 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
   - `P003`: [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](personas/Padre_Ugarte.md) (`unknown`)
-  - `P005`: [Eduardo [COMPLETAR] (Abuelo paterno)](personas/Eduardo_Abuelo_Paterno.md) (`unknown`)
-  - `P008`: [Emma [COMPLETAR] (Abuela materna)](personas/Emma_Abuela_Materna.md) (`unknown`)
+  - `P005`: [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`unknown`)
+  - `P008`: [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`unknown`)
 - **Referencias relacionadas**: [Cantabria_Santander.md](regiones/Cantabria_Santander.md) y [archivos-espana-cantabria.md](../guias/archivos-espana-cantabria.md).
 - **Pregunta**: `[COMPLETAR]` Localizar municipios y parroquias exactas en Cantabria (Santander, Ampuero, Laredo, Limpias) para solicitar partidas literales del Registro Civil (desde 1871) y libros parroquiales anteriores en el Archivo Histórico Diocesano de Santander.
 - **Siguiente paso**: Definir línea temporal aproximada de residencia en Ampuero, Laredo, Limpias y Santander y preparar solicitudes usando [carta_borrador.md](plantillas/carta_borrador.md).
@@ -103,10 +103,10 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Prioridad**: `media`
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
-  - `P010`: [Emma [COMPLETAR] (Tía materna)](personas/Emma_Tia_Materna.md) (`living`)
-  - `P011`: [Ramón Arteaga [COMPLETAR]](personas/Ramon_Arteaga.md) (`living`)
-  - `P012`: [Pablo [COMPLETAR] (Primo materno)](personas/Pablo_Primo_Materno.md) (`unknown`)
-  - `P013`: [Miguel [COMPLETAR] (Primo materno)](personas/Miguel_Primo_Materno.md) (`unknown`)
+  - `P010`: [Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) (`living`)
+  - `P011`: [Ramón Arteaga Ranero](personas/Ramon_Arteaga.md) (`living`)
+  - `P012`: [Pablo Arteaga Álvarez](personas/Pablo_Primo_Materno.md) (`unknown`)
+  - `P013`: [Miguel Arteaga Álvarez](personas/Miguel_Primo_Materno.md) (`unknown`)
 - **Pregunta**: `[COMPLETAR]` Confirmar apellidos de Emma (`P010`), segundo apellido de Ramón Arteaga (`P011`), vínculo de pareja entre ambos y filiación/apellidos de los primos Pablo (`P012`) y Miguel (`P013`).
 - **Siguiente paso**: Confirmación directa en entrevista familiar, respetando las reglas de privacidad para personas vivas.
 - **Estado GPS orientativo**: `Unresolved` (vínculo de pareja `FAM005` y filiación de `P012`/`P013` constan explícitamente «por confirmar» en `F002`).
@@ -135,7 +135,7 @@ Lista maestra y priorizada de las **7 preguntas abiertas (`Q001`–`Q007`)** reg
 - **Estado**: `abierta`
 - **Personas (`persona_ids`)**:
   - `P004`: [Yolanda Álvarez Rodríguez Vidal](personas/Madre_Alvarez.md) (`unknown`)
-  - `P010`: [Emma [COMPLETAR] (Tía materna)](personas/Emma_Tia_Materna.md) (`living`)
+  - `P010`: [Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) (`living`)
 - **Pregunta**: `[COMPLETAR]` Confirmar si Yolanda (`P004`) y Emma (`P010`) estudiaron efectivamente en el colegio de las Mercedarias (dato oral «cree» en `F002`), en qué localidad y centro exacto se ubicaba (no asumir Santander sin confirmación) y en qué etapa aproximada (sin registrar fechas exactas de personas `living`/`unknown`).
 - **Siguiente paso**: Contrastar con entrevista familiar no sugestiva a `P004`/`P010` usando [entrevistar-familiar.md](../listas_verificacion/entrevistar-familiar.md) y documentar posibles archivos escolares/orlas si procede; criterio de refutación: confirmación directa de haber cursado estudios en otro centro.
 - **Estado GPS orientativo**: `Possible` / `Unresolved` (dato oral matizado con «cree» en `F002`, localidad sin especificar).

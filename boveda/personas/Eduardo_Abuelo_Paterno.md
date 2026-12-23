@@ -1,7 +1,7 @@
 ---
 id: "P005"
 type: person
-name: "Eduardo [COMPLETAR] (Abuelo paterno)"
+name: "Eduardo Ugarte Martínez"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, ugarte, cantabria, abuelo-paterno]
 ---
 
-# Eduardo [COMPLETAR] (Abuelo paterno)
+# Eduardo Ugarte Martínez
 
 > **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente en el expediente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
 
@@ -33,7 +33,7 @@ tags: [genealogia, persona, ugarte, cantabria, abuelo-paterno]
 | Defunción (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | `[COMPLETAR]` | — |
 | Ocupación | Veterinario en [Cantabria](../regiones/Cantabria_Santander.md) | `F002` |
-| Pareja / Cónyuge | [Pilar [COMPLETAR] (Abuela paterna)](./Pilar_Abuela_Paterna.md) (`P006`) | `F002` |
+| Pareja / Cónyuge | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`) | `F002` |
 | Hijos | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) *(confirmar si hubo más hijos)* | `F002` |
 
 ## Biografía

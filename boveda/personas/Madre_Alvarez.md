@@ -35,9 +35,9 @@ tags: [genealogia, persona, alvarez, cantabria]
 | Origen familiar | `[COMPLETAR]` | — |
 | Residencia actual | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
-| Padre | [Cilinio [?] [COMPLETAR] (Abuelo materno)](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
-| Madre | [Emma [COMPLETAR] (Abuela materna)](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
-| Hermana | [Emma [COMPLETAR] (Tía materna)](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Padre | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
+| Madre | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
+| Hermana | [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
 | Pareja / Cónyuge | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) | `F001`, `F002` |
 | Hijos | [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`), [Hermano [COMPLETAR]](./Hermano_Ugarte_Alvarez.md) (`P002`) | `F001` |
 

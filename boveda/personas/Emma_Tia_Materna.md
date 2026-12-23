@@ -1,7 +1,7 @@
 ---
 id: "P010"
 type: person
-name: "Emma [COMPLETAR] (Tía materna)"
+name: "Emma Álvarez Rodríguez"
 born: "[COMPLETAR]"
 died: null
 life_status: "living"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, alvarez, cantabria, santander]
 ---
 
-# Emma [COMPLETAR] (Tía materna)
+# Emma Álvarez Rodríguez
 
 > **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
 > **Aviso prudencial de privacidad**: esta ficha conserva la ocupación literal aportada en `F002` (`Directora de Quinta Porrúa`). Antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar el centro de trabajo actual.
@@ -32,10 +32,10 @@ tags: [genealogia, persona, alvarez, cantabria, santander]
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Residencia actual | [Santander, Cantabria, España](../regiones/Cantabria_Santander.md) | `F002` |
 | Ocupación | Directora de Quinta Porrúa | `F002` |
-| Padre | [Cilinio [?] [COMPLETAR] (Abuelo materno)](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
-| Madre | [Emma [COMPLETAR] (Abuela materna)](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
+| Padre | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
+| Madre | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
 | Hermana | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`) | `F002` |
-| Pareja *(por confirmar)* | [Ramón Arteaga [COMPLETAR]](./Ramon_Arteaga.md) (`P011`) | `F002` |
+| Pareja *(por confirmar)* | [Ramón Arteaga Ranero](./Ramon_Arteaga.md) (`P011`) | `F002` |
 | Hijos *(filiación por confirmar)* | [Pablo [COMPLETAR]](./Pablo_Primo_Materno.md) (`P012`), [Miguel [COMPLETAR]](./Miguel_Primo_Materno.md) (`P013`) | `F002` |
 
 ## Biografía

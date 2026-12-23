@@ -1,7 +1,7 @@
 ---
 id: "P009"
 type: person
-name: "Leonisa [?] [COMPLETAR] (Bisabuela materna)"
+name: "Leonisa Vidal Vidal"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, castilla-y-leon, bisabuela-materna]
 ---
 
-# Leonisa [?] [COMPLETAR] (Bisabuela materna)
+# Leonisa Vidal Vidal
 
 > **Privacidad activa (`unknown`)**: Aunque por generación (`-3`) es muy probable que haya fallecido, su estado vital no se cambia a `deceased` hasta contar con confirmación explícita o documento. No introducir fechas inventadas ni exactas sin fuente.
 > **Nombre aproximado**: Recogido en `F002` como «Leonisa o algo así»; confirmar ortografía real en fuente Nivel 1.
@@ -33,7 +33,7 @@ tags: [genealogia, persona, castilla-y-leon, bisabuela-materna]
 | Defunción (fecha) | `[COMPLETAR]` | — |
 | Defunción (lugar) | `[COMPLETAR]` | — |
 | Pareja / Cónyuge | `[COMPLETAR]` | — |
-| Hijos | [Cilinio [?] [COMPLETAR] (Abuelo materno)](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
+| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
 
 ## Biografía
 

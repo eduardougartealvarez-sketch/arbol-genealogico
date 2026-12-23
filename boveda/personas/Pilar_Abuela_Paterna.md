@@ -1,7 +1,7 @@
 ---
 id: "P006"
 type: person
-name: "Pilar [COMPLETAR] (Abuela paterna)"
+name: "Pilar Núñez-Polo Pellón"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, cantabria, madrid, abuela-paterna]
 ---
 
-# Pilar [COMPLETAR] (Abuela paterna)
+# Pilar Núñez-Polo Pellón
 
 > **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente en el expediente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
 
@@ -34,7 +34,7 @@ tags: [genealogia, persona, cantabria, madrid, abuela-paterna]
 | Lugares de residencia conocidos | [Madrid](../regiones/Madrid.md) (de joven) · [Cantabria](../regiones/Cantabria_Santander.md) | `F002` |
 | Ocupación / actividad | Ayudaba a su marido Eduardo en veterinaria `[COMPLETAR]` | `F002` |
 | Hermanas mencionadas | **Loli** y **Mari** *(pendientes de identificación completa en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002` |
-| Pareja / Cónyuge | [Eduardo [COMPLETAR] (Abuelo paterno)](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` |
+| Pareja / Cónyuge | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` |
 | Hijos | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) *(confirmar si hubo más hijos)* | `F002` |
 
 ## Biografía

@@ -38,11 +38,11 @@ Generación -1 (Progenitores y rama colateral materna)
 │         ▼  (FAM001)
 │   Generación 0 (Titular y hermano)
 │   ├── [P001] Eduardo Ugarte Álvarez (living | origen: Cantabria, Santander | residencia: Madrid)
-│   └── [P002] Hermano de Eduardo Ugarte Álvarez [COMPLETAR] (living)
+│   └── [P002] Juan Ugarte Álvarez (living)
 │
 └── Rama colateral materna (FAM005, vínculo/filiación por confirmar):
     ├── [P010] Emma [COMPLETAR] (tía materna, living | Santander | Directora de Quinta Porrúa)
-    └── [P011] Ramón Arteaga [COMPLETAR] (tío político [por confirmar], living | abogado en Santander)
+    └── [P011] Ramón Arteaga Ranero (tío político [por confirmar], living | abogado en Santander)
               │
               ▼
         Generación 0 (Primos maternos, filiación por confirmar)

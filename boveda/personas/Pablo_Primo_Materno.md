@@ -1,7 +1,7 @@
 ---
 id: "P012"
 type: person
-name: "Pablo [COMPLETAR] (Primo materno)"
+name: "Pablo Arteaga Álvarez"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, primo-materno, pendiente]
 ---
 
-# Pablo [COMPLETAR] (Primo materno)
+# Pablo Arteaga Álvarez
 
 > **Privacidad activa (`unknown`)**: Persona presumiblemente viva (generación 0), marcada como `unknown` hasta confirmación. No introducir fechas exactas de nacimiento, direcciones ni datos de contacto.
 
@@ -32,7 +32,7 @@ tags: [genealogia, persona, primo-materno, pendiente]
 | Residencia actual | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
 | Progenitores *(filiación por confirmar)* | [Emma (Tía materna)](./Emma_Tia_Materna.md) (`P010`) y [Ramón Arteaga](./Ramon_Arteaga.md) (`P011`) | `F002` |
-| Hermano *(por confirmar)* | [Miguel [COMPLETAR] (Primo materno)](./Miguel_Primo_Materno.md) (`P013`) | `F002` |
+| Hermano *(por confirmar)* | [Miguel Arteaga Álvarez](./Miguel_Primo_Materno.md) (`P013`) | `F002` |
 
 ## Biografía
 

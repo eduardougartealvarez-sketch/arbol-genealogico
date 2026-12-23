@@ -35,8 +35,8 @@ tags: [genealogia, persona, ugarte, cantabria, ampuero, laredo, limpias]
 | Origen / infancia | [Ampuero y Laredo, Cantabria](../regiones/Cantabria_Santander.md) | `F002` |
 | Residencia actual | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
-| Padre | [Eduardo [COMPLETAR] (Abuelo paterno)](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` |
-| Madre | [Pilar [COMPLETAR] (Abuela paterna)](./Pilar_Abuela_Paterna.md) (`P006`) | `F002` |
+| Padre | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` |
+| Madre | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`) | `F002` |
 | Pareja / Cónyuge | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`) | `F001`, `F002` |
 | Hijos | [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`), [Hermano [COMPLETAR]](./Hermano_Ugarte_Alvarez.md) (`P002`) | `F001` |
 

@@ -1,7 +1,7 @@
 ---
 id: "P007"
 type: person
-name: "Cilinio [?] [COMPLETAR] (Abuelo materno)"
+name: "Cilinio Álvarez Vidal"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
@@ -15,7 +15,7 @@ updated: "2026-12-23"
 tags: [genealogia, persona, alvarez, castilla-y-leon, abuelo-materno]
 ---
 
-# Cilinio [?] [COMPLETAR] (Abuelo materno)
+# Cilinio Álvarez Vidal
 
 > **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
 > **Ortografía por confirmar**: El nombre de pila fue dictado como `Cilinio [?]` en `F002`; verificar su grafía exacta en documentos civiles o parroquiales.
@@ -35,9 +35,9 @@ tags: [genealogia, persona, alvarez, castilla-y-leon, abuelo-materno]
 | Origen familiar | [La Mata, Castilla y León [localidad exacta por confirmar]](../regiones/Castilla_y_Leon.md) | `F002` |
 | Ocupación | `[COMPLETAR]` | — |
 | Padre | `[COMPLETAR]` | — |
-| Madre | [Leonisa [?] [COMPLETAR] (Bisabuela materna)](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002` |
-| Pareja / Cónyuge | [Emma [COMPLETAR] (Abuela materna)](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
-| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma [COMPLETAR] (Tía materna)](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002` |
+| Pareja / Cónyuge | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
+| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
 
 ## Biografía
 
