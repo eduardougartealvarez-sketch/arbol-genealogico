@@ -31,3 +31,9 @@
 - Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez, de Zamora, funcionario de prisiones en Madrid y Santoña
 - Padres de Cilinio (bisabuelos maternos): Salustiano Álvarez Pérez y Leonisa Vidal Vidal
 - Padres de Eduardo Ugarte Martínez (bisabuelos paternos): José Ugarte Ruiz y Alicia Martínez Céspedes
+
+## Búsqueda web 23/12/2026 (Alfred)
+- BOE 6/3/1939: Jesús Núñez Polo, Subdirector-Administrador de Prisiones, ejerció en la Colonia Penitenciaria del Dueso (Santoña), separado del servicio. BOE 27/4/1937: reintegrado al servicio activo; 30/4/1937 destinado a Prisión Provincial de Málaga.
+- Molino de Teodoro, Sorriba del Esla: Samuel Rodríguez lo pasó a su hijo Teodoro Rodríguez y Elvia Tagarro, y ellos a Emma, Teodoro y Emilio Rodríguez Tagarro, últimos propietarios hasta expropiación CHD 1994 (MOLINUM nov-dic 2011, Beatriz Rodríguez Rodríguez).
+- Quinta Porrúa: Emma Álvarez Rodríguez era jefa de estudios (colvet.es).
+- Veterinario Eduardo Ugarte: sin resultados (solo homónimo La Barraca).
