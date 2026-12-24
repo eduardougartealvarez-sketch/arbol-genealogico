@@ -13,7 +13,7 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (4 generaciones, 13 personas, 5 familias)
+## Estado actual del árbol (4 generaciones, 28 personas)
 
 El punto de partida combina los hechos iniciales (`F001`) y las notas dictadas de historia oral recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3, pendientes de verificación documental). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`, `[?]` o `[ortografía por confirmar]`:
 
