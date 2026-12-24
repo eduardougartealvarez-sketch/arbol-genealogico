@@ -72,3 +72,4 @@
 - José Ugarte Ruiz fue a México sobre los 40-50 (¿edad o años 40-50? confirmar).
 - FamilySearch: Cilinio G2VB-T89, Leonisa G2KS-8VV (7-3-1916), Jesús matrimonio Pilar Pellón 22-2-1927 San Pantaleón.
 - FamilySearch: Salustiano G2VB-L1L †1962, Elvia G2K3-MNT 1915-1976, Pilar padres Genaro/Dolores.
+- María Dolores Pilar Pellón García LZQ5-D9Q, n.29-4-1900 San Pantaleón de Aras, padres Genaro Agapito Pellón García 1864-1942 y Dolores García Cagiga 1870-.
