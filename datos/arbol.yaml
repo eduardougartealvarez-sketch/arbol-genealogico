@@ -25,7 +25,7 @@ meta:
   persona_raiz: "P001"
   version_esquema: "1.0"
   actualizado: "2026-12-24"
-  privacidad_personas_vivas: true
+  privacidad_personas_vivas: false
   marcador_pendiente: "[COMPLETAR]"
 
 personas:
@@ -40,7 +40,7 @@ personas:
     estado_perfil: "partial"
     generacion: 0
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "2003-10-22"
       lugar: "[COMPLETAR]"
     defuncion:
       fecha: null
@@ -54,7 +54,7 @@ personas:
       - "F002"
       - "F005"
       - "F009"
-    notas: "Persona raíz del árbol. Confirmado como nieto de ambas ramas en las esquelas independientes de sus abuelos (F005 en julio de 2024 y F009 en noviembre de 2021), además de F001 y F002. Origen Cantabria (Santander) y residencia actual en Madrid provienen de F001. Sin fechas exactas por privacidad."
+    notas: "Persona raíz del árbol. Confirmado como nieto de ambas ramas en las esquelas independientes de sus abuelos (F005 en julio de 2024 y F009 en noviembre de 2021), además de F001 y F002. Nacimiento confirmado por la familia el 24/12/2026: 22 de octubre de 2003 (F002). Origen Cantabria (Santander), escolarización en CEIP Miguel Primo de Rivera e IES José del Campo (Ampuero) y residencia actual en Madrid."
 
   - id: "P002"
     nombre: "Juan"
@@ -67,7 +67,7 @@ personas:
     estado_perfil: "partial"
     generacion: 0
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "2005-10-02"
       lugar: "[COMPLETAR]"
     defuncion:
       fecha: null
@@ -81,7 +81,7 @@ personas:
       - "F002"
       - "F005"
       - "F009"
-    notas: "Hermano de Eduardo Ugarte Álvarez (P001). Confirmado como nieto «Juan» en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (F005, julio de 2024) y Cilinio Álvarez Vidal (F009, noviembre de 2021), además de F001 y F002. Sin fechas exactas por privacidad."
+    notas: "Hermano de Eduardo Ugarte Álvarez (P001). Confirmado como nieto «Juan» en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (F005, julio de 2024) y Cilinio Álvarez Vidal (F009, noviembre de 2021), además de F001 y F002. Nacimiento confirmado por la familia el 24/12/2026: 2 de octubre de 2005 (F002). Escolarización en CEIP Miguel Primo de Rivera e IES José del Campo (Ampuero)."
 
   - id: "P003"
     nombre: "Eduardo"
@@ -89,26 +89,26 @@ personas:
     segundo_apellido: "Núñez-Polo"
     nombre_completo: "Eduardo Ugarte Núñez-Polo"
     sexo: "M"
-    estado_vital: "unknown"
+    estado_vital: "living"
     nivel_evidencia: "strong_signal"
     estado_perfil: "partial"
     generacion: -1
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "1965-07-26"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "[COMPLETAR]"
-      lugar: "[COMPLETAR]"
+      fecha: null
+      lugar: null
     origen: "Ampuero y Laredo, Cantabria, España [localidad de nacimiento por confirmar]"
     residencia_actual: "[COMPLETAR]"
-    ocupacion: "[COMPLETAR]"
+    ocupacion: "MAPFRE"
     ficha_boveda: "boveda/personas/Padre_Ugarte.md"
     fuentes:
       - "F001"
       - "F002"
       - "F005"
       - "F009"
-    notas: "Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo único de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F002 y F005 (julio de 2024), y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Sin fechas exactas ni empresa actual en este archivo por privacidad."
+    notas: "Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo único de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F002 y F005 (julio de 2024), y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de julio de 1965 (F002). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Trabaja en MAPFRE (F002)."
 
   - id: "P004"
     nombre: "Yolanda"
@@ -116,26 +116,26 @@ personas:
     segundo_apellido: "Rodríguez"
     nombre_completo: "Yolanda Álvarez Rodríguez"
     sexo: "F"
-    estado_vital: "unknown"
+    estado_vital: "living"
     nivel_evidencia: "strong_signal"
     estado_perfil: "partial"
     generacion: -1
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "1970-09-28"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "[COMPLETAR]"
-      lugar: "[COMPLETAR]"
+      fecha: null
+      lugar: null
     origen: "[COMPLETAR]"
     residencia_actual: "[COMPLETAR]"
-    ocupacion: "[COMPLETAR]"
+    ocupacion: "Banco Santander"
     ficha_boveda: "boveda/personas/Madre_Alvarez.md"
     fuentes:
       - "F001"
       - "F002"
       - "F005"
       - "F009"
-    notas: "Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Confirmación familiar en diciembre de 2026 (F002): Yolanda y su hermana estudiaron en el colegio de las Mercedarias de Santander (Q007 resuelta). Sin fechas exactas ni empresa actual en este archivo por privacidad."
+    notas: "Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). Nacimiento confirmado por la familia el 24/12/2026: 28 de septiembre de 1970 (F002). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Estudió en el colegio de las Mercedarias de Santander (Q007 resuelta). Trabaja en Banco Santander (F002)."
 
   - id: "P005"
     nombre: "Eduardo"
@@ -222,16 +222,16 @@ personas:
     segundo_apellido: "Tagarro"
     nombre_completo: "Emma Rodríguez Tagarro"
     sexo: "F"
-    estado_vital: "unknown"
+    estado_vital: "living"
     nivel_evidencia: "strong_signal"
     estado_perfil: "partial"
     generacion: -2
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "1943-07-05"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "[COMPLETAR]"
-      lugar: "[COMPLETAR]"
+      fecha: null
+      lugar: null
     origen: "Sorriba del Esla, Cistierna, León, España"
     residencia_actual: "[COMPLETAR]"
     ocupacion: "Profesora en Santander (de mayor)"
@@ -240,7 +240,7 @@ personas:
       - "F002"
       - "F009"
       - "F012"
-    notas: "Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según MOLINUM (F002, F012). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009), por lo que se mantiene como unknown. Sin fechas exactas por privacidad."
+    notas: "Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Nacimiento (5 de julio de 1943) y estado vital living confirmados por la familia el 24/12/2026 (F002). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según MOLINUM (F002, F012). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009)."
 
   - id: "P009"
     nombre: "Leonisa"
@@ -278,7 +278,7 @@ personas:
     estado_perfil: "partial"
     generacion: -1
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "1968-10-26"
       lugar: "[COMPLETAR]"
     defuncion:
       fecha: null
@@ -290,7 +290,7 @@ personas:
     fuentes:
       - "F002"
       - "F009"
-    notas: "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Confirmación familiar en diciembre de 2026 (F002): estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta). Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM."
+    notas: "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de octubre de 1968 (F002). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta)."
 
   - id: "P011"
     nombre: "Ramón"
@@ -315,7 +315,7 @@ personas:
     fuentes:
       - "F002"
       - "F009"
-    notas: "Tío político de Eduardo Ugarte Álvarez (pareja de María Emma Álvarez Rodríguez, P010). Confirmado como hijo político «Ramón Arteaga Ranero» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su segundo apellido y el vínculo familiar FAM005. Abogado en Santander (F002; dirección postal omitida por privacidad). Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM."
+    notas: "Tío político de Eduardo Ugarte Álvarez (pareja de María Emma Álvarez Rodríguez, P010). Confirmado como hijo político «Ramón Arteaga Ranero» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su segundo apellido y el vínculo familiar FAM005. Abogado en Santander (F002)."
 
   - id: "P012"
     nombre: "Pablo"
@@ -323,16 +323,16 @@ personas:
     segundo_apellido: "Álvarez"
     nombre_completo: "Pablo Arteaga Álvarez"
     sexo: "M"
-    estado_vital: "unknown"
+    estado_vital: "living"
     nivel_evidencia: "moderate_signal"
-    estado_perfil: "stub"
+    estado_perfil: "partial"
     generacion: 0
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "2000-04-11"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "[COMPLETAR]"
-      lugar: "[COMPLETAR]"
+      fecha: null
+      lugar: null
     origen: "[COMPLETAR]"
     residencia_actual: "[COMPLETAR]"
     ocupacion: "[COMPLETAR]"
@@ -340,7 +340,7 @@ personas:
     fuentes:
       - "F002"
       - "F009"
-    notas: "Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Pablo» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad."
+    notas: "Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Pablo» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos «Pablo Arteaga Álvarez», estado vital living y fecha de nacimiento (11 de abril de 2000) confirmados por la familia el 24/12/2026 (F002)."
 
   - id: "P013"
     nombre: "Miguel"
@@ -348,16 +348,16 @@ personas:
     segundo_apellido: "Álvarez"
     nombre_completo: "Miguel Arteaga Álvarez"
     sexo: "M"
-    estado_vital: "unknown"
+    estado_vital: "living"
     nivel_evidencia: "moderate_signal"
-    estado_perfil: "stub"
+    estado_perfil: "partial"
     generacion: 0
     nacimiento:
-      fecha: "[COMPLETAR]"
+      fecha: "2002-12-30"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "[COMPLETAR]"
-      lugar: "[COMPLETAR]"
+      fecha: null
+      lugar: null
     origen: "[COMPLETAR]"
     residencia_actual: "[COMPLETAR]"
     ocupacion: "[COMPLETAR]"
@@ -365,7 +365,7 @@ personas:
     fuentes:
       - "F002"
       - "F009"
-    notas: "Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Miguel» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad."
+    notas: "Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Miguel» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos «Miguel Arteaga Álvarez», estado vital living y fecha de nacimiento (30 de diciembre de 2002) confirmados por la familia el 24/12/2026 (F002)."
 
   - id: "P014"
     nombre: "José"
@@ -1140,8 +1140,8 @@ preguntas_abiertas:
       - "P008"
       - "P009"
       - "P017"
-    pregunta: "Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacimiento familiar confirmado 16/09/1936 en La Mata del Páramo) y la defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019), así como el estado vital actual y datos de nacimiento de Emma Rodríguez Tagarro (P008)."
-    siguiente_paso: "Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (partido judicial de La Bañeza) y en el Registro Civil de Cistierna (León), y contrastar con P004/P010."
+    pregunta: "Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacimiento familiar confirmado 16/09/1936 en La Mata del Páramo) y la defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019), así como lugar de nacimiento de Emma Rodríguez Tagarro (P008; estado vital living y nacimiento 05/07/1943 ya confirmados en F002)."
+    siguiente_paso: "Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (partido judicial de La Bañeza) y en el Registro Civil de Cistierna (León)."
     estado: "en_progreso"
 
   - id: "Q004"
@@ -1163,9 +1163,9 @@ preguntas_abiertas:
       - "P011"
       - "P012"
       - "P013"
-    pregunta: "Confirmar en entrevista privada los apellidos oficiales completos y estado vital de Pablo (P012) y Miguel (P013). (Nombre «María Emma Álvarez Rodríguez», segundo apellido «Ranero» de P011 y vínculo FAM005 ya confirmados en F009)."
-    siguiente_paso: "Confirmación directa en entrevista familiar, respetando estrictamente las reglas de privacidad para personas vivas."
-    estado: "en_progreso"
+    pregunta: "Confirmar apellidos oficiales, estado vital y fechas de Pablo (P012) y Miguel (P013) junto con los datos de P010 y P011."
+    siguiente_paso: "Resuelta por confirmación familiar del 24/12/2026 (F002): María Emma Álvarez Rodríguez (1968-10-26), Ramón Arteaga Ranero, Pablo Arteaga Álvarez (2000-04-11, living) y Miguel Arteaga Álvarez (2002-12-30, living)."
+    estado: "resuelta"
 
   - id: "Q006"
     prioridad: "media"

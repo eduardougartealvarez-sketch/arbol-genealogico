@@ -7,9 +7,9 @@ tags: [genealogia, preguntas-abiertas, investigacion, pendientes]
 
 # Preguntas abiertas de investigación
 
-Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 8 abiertas/en progreso, 1 resuelta)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
+Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en progreso, 2 resueltas)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
 
-> **Restricción vigente de privacidad**: las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 9 personas `unknown` (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`, `P024`, `P027`, `P031`) están bloqueadas para búsquedas web nominales. Solo las **18 personas `deceased` confirmadas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`) admiten búsqueda documental `online`.
+> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 9 personas `living`, 18 `deceased` y 4 `unknown`.
 
 ## Resumen ejecutivo
 
@@ -20,7 +20,7 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 8 abiertas/en 
 | `Q003` | `alta` | `en_progreso` | `P007`, `P008`, `P009`, `P017` | `Probable` / `Unresolved` (Nivel 1) | `offline` / `hybrid` |
 | `Q008` | `alta` | `en_progreso` | `P016`, `P029`, `P006`, `P020`, `P021`, `P031` | `Unresolved` (`D001`, Nivel 1 `P029`) | `hybrid` / `online` (`deceased`) |
 | `Q004` | `media` | `abierta` | `P003`, `P005`, `P006`, `P008`, `P020` | `Unresolved` | `offline` / `hybrid` |
-| `Q005` | `media` | `en_progreso` | `P010`, `P011`, `P012`, `P013` | `Probable` / `Unresolved` | `offline` |
+| `Q005` | `media` | `resuelta` | `P010`, `P011`, `P012`, `P013` | `Confirmada familiar` (`F002`, `F009`) | `offline` |
 | `Q006` | `media` | `abierta` | `P001`, `P003`, `P004` | `Unresolved` | `offline` |
 | `Q007` | `media` | `resuelta` | `P004`, `P010` | `Confirmada oral` (Mercedarias de Santander) | `offline` |
 | `Q009` | `media` | `en_progreso` | `P014`, `P015`, `P005`, `P030`, `P018`, `P019`, `P022` | `Unresolved` (`D002`, Nivel 1/2) | `online` (`deceased`) / `hybrid` |
@@ -67,9 +67,8 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 8 abiertas/en 
 
 ### Q005 — Apellidos oficiales y estado vital de `P012` y `P013`
 
-- **Estado**: `en_progreso` (nombre `María Emma Álvarez Rodríguez`, segundo apellido `Ranero` de `P011` y vínculo `FAM005` ya confirmados en `F009`).
-- **Pregunta**: Confirmar en entrevista privada los apellidos oficiales completos y estado vital de Pablo (`P012`) y Miguel (`P013`).
-- **Vía de acceso**: exclusivamente `offline`.
+- **Estado**: `resuelta` (`2026-12-24`, `F002`).
+- **Resolución**: Confirmados por la familia `P010` **María Emma Álvarez Rodríguez** (`1968-10-26`, `living`), `P011` **Ramón Arteaga Ranero** (`living`), `P012` **Pablo Arteaga Álvarez** (`2000-04-11`, `living`) y `P013` **Miguel Arteaga Álvarez** (`2002-12-30`, `living`).
 
 ### Q006 — Inventario de documentación física doméstica (`P001`, `P003`, `P004`)
 

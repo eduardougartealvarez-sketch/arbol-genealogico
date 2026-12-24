@@ -9,7 +9,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F016` (historia oral, boletines oficiales y esquelas/prensa).
 
-> **Nota de veracidad y privacidad**: 18 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 9 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
+> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 18 personas `deceased`, 9 `living` (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`) y 4 `unknown` (`P023`, `P024`, `P027`, `P031`).
 
 ## Manifiesto de fragmentos
 
@@ -52,25 +52,25 @@ Generación -2 (Abuelos y tíos abuelos)
 └── Rama materna (FAM003 -> P004, P010):
     ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
     ├── [P023–P028] Eloina, Carmina y Merinda (unknown); Antonio, Hortensia y Ángel († antes de 2019, deceased)
-    └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
+    └── [P008] Emma Rodríguez Tagarro (living, strong_signal) — n. 1943-07-05, Sorriba del Esla / Prof. Santander
 
 Generación -1 (Progenitores y rama colateral materna)
-├── [P003] Eduardo Ugarte Núñez-Polo (unknown, strong_signal) — [F002: cuatro apellidos, D003]
-├── [P004] Yolanda Álvarez Rodríguez (unknown, strong_signal)
+├── [P003] Eduardo Ugarte Núñez-Polo (living, strong_signal) — n. 1965-07-26 [F002: cuatro apellidos, D003]
+├── [P004] Yolanda Álvarez Rodríguez (living, strong_signal) — n. 1970-09-28
 │         │ (FAM001 -> P001, P002)
 │         ▼
 │   Generación 0 (Titular y hermano)
-│   ├── [P001] Eduardo Ugarte Álvarez (living, strong_signal) — raíz; Cantabria / Madrid
-│   └── [P002] Juan Ugarte Álvarez (living, strong_signal)
+│   ├── [P001] Eduardo Ugarte Álvarez (living, strong_signal) — raíz, n. 2003-10-22; Cantabria / Madrid
+│   └── [P002] Juan Ugarte Álvarez (living, strong_signal) — n. 2005-10-02
 │
 └── Rama colateral materna (FAM005 -> P012, P013):
-    ├── [P010] María Emma Álvarez Rodríguez (living, strong_signal) — Santander
+    ├── [P010] María Emma Álvarez Rodríguez (living, strong_signal) — n. 1968-10-26, Santander
     └── [P011] Ramón Arteaga Ranero (living, strong_signal) — Abogado, Santander
               │
               ▼
         Generación 0 (Primos maternos)
-        ├── [P012] Pablo Arteaga Álvarez (unknown, moderate_signal)
-        └── [P013] Miguel Arteaga Álvarez (unknown, moderate_signal)
+        ├── [P012] Pablo Arteaga Álvarez (living, moderate_signal) — n. 2000-04-11
+        └── [P013] Miguel Arteaga Álvarez (living, moderate_signal) — n. 2002-12-30
 ```
 
 ## Diagrama Mermaid (`P001`–`P031` y `FAM001`–`FAM009`)
@@ -106,12 +106,12 @@ flowchart TD
         P026["P026: Hortensia Álvarez Vidal (deceased)"]
         P027["P027: Merinda Álvarez Vidal (unknown)"]
         P028["P028: Ángel Álvarez Vidal (deceased)"]
-        P008["P008: Emma Rodríguez Tagarro (unknown)"]
+        P008["P008: Emma Rodríguez Tagarro (living)"]
     end
 
     subgraph G1["Generación -1 (Progenitores y rama colateral)"]
-        P003["P003: Eduardo Ugarte Núñez-Polo (unknown)"]
-        P004["P004: Yolanda Álvarez Rodríguez (unknown)"]
+        P003["P003: Eduardo Ugarte Núñez-Polo (living)"]
+        P004["P004: Yolanda Álvarez Rodríguez (living)"]
         P010["P010: María Emma Álvarez Rodríguez (living)"]
         P011["P011: Ramón Arteaga Ranero (living)"]
     end
@@ -119,8 +119,8 @@ flowchart TD
     subgraph G0["Generación 0 (Titular, hermano y primos)"]
         P001["P001: Eduardo Ugarte Álvarez (living · RAÍZ)"]
         P002["P002: Juan Ugarte Álvarez (living)"]
-        P012["P012: Pablo Arteaga Álvarez (unknown)"]
-        P013["P013: Miguel Arteaga Álvarez (unknown)"]
+        P012["P012: Pablo Arteaga Álvarez (living)"]
+        P013["P013: Miguel Arteaga Álvarez (living)"]
     end
 
     FAM009(("FAM009"))
@@ -212,21 +212,21 @@ flowchart TD
 - **Hortensia Álvarez Vidal** (`P026`, `deceased`, `moderate_signal`, `stub`; fallecida antes de septiembre de 2019, hermana de `P007`, `F010`) — [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md)
 - **Merinda Álvarez Vidal** (`P027`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md)
 - **Ángel Álvarez Vidal** (`P028`, `deceased`, `moderate_signal`, `stub`; fallecido antes de septiembre de 2019, hermano de `P007`, `F010`) — [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md)
-- **Emma Rodríguez Tagarro** (`P008`, `unknown`, `strong_signal`, `partial`; Sorriba del Esla; profesora en Santander de mayor) — [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)
+- **Emma Rodríguez Tagarro** (`P008`, `living`, `strong_signal`, `partial`; n. 1943-07-05, Sorriba del Esla; profesora en Santander de mayor) — [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)
 
 ### Generación -1 (Progenitores y rama colateral materna)
 
-- **Eduardo Ugarte Núñez-Polo** (`P003`, `unknown`, `strong_signal`, `partial`; cuatro apellidos familiares en `F002`, `D003`; infancia en Ampuero y Laredo, colegio de Limpias) — [Padre_Ugarte.md](personas/Padre_Ugarte.md)
-- **Yolanda Álvarez Rodríguez** (`P004`, `unknown`, `strong_signal`, `partial`; «Rodríguez Vidal» en `F002`; colegio de las Mercedarias `Q007`) — [Madre_Alvarez.md](personas/Madre_Alvarez.md)
-- **María Emma Álvarez Rodríguez** (`P010`, `living`, `strong_signal`, `partial`; Santander, Quinta Porrúa; colegio de las Mercedarias `Q007`) — [Emma_Tia_Materna.md](personas/Emma_Tia_Materna.md)
+- **Eduardo Ugarte Núñez-Polo** (`P003`, `living`, `strong_signal`, `partial`; n. 1965-07-26; cuatro apellidos familiares en `F002`, `D003`; infancia en Ampuero y Laredo, colegio de Limpias; MAPFRE) — [Padre_Ugarte.md](personas/Padre_Ugarte.md)
+- **Yolanda Álvarez Rodríguez** (`P004`, `living`, `strong_signal`, `partial`; n. 1970-09-28; «Rodríguez Vidal» en `F002`; colegio de las Mercedarias de Santander; Banco Santander) — [Madre_Alvarez.md](personas/Madre_Alvarez.md)
+- **María Emma Álvarez Rodríguez** (`P010`, `living`, `strong_signal`, `partial`; n. 1968-10-26; Santander, Quinta Porrúa; colegio de las Mercedarias de Santander) — [Emma_Tia_Materna.md](personas/Emma_Tia_Materna.md)
 - **Ramón Arteaga Ranero** (`P011`, `living`, `strong_signal`, `partial`; abogado en Santander; confirmado en `F009`) — [Ramon_Arteaga.md](personas/Ramon_Arteaga.md)
 
 ### Generación 0 (Titular, hermano y primos)
 
-- **Eduardo Ugarte Álvarez** (`P001`, `living`, `strong_signal`, `partial`; persona raíz del árbol) — [Eduardo_Ugarte_Alvarez.md](personas/Eduardo_Ugarte_Alvarez.md)
-- **Juan Ugarte Álvarez** (`P002`, `living`, `strong_signal`, `partial`; hermano de `P001`) — [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md)
-- **Pablo Arteaga Álvarez** (`P012`, `unknown`, `moderate_signal`, `stub`; primo materno, confirmado como nieto «Pablo» en `F009`) — [Pablo_Primo_Materno.md](personas/Pablo_Primo_Materno.md)
-- **Miguel Arteaga Álvarez** (`P013`, `unknown`, `moderate_signal`, `stub`; primo materno, confirmado como nieto «Miguel» en `F009`) — [Miguel_Primo_Materno.md](personas/Miguel_Primo_Materno.md)
+- **Eduardo Ugarte Álvarez** (`P001`, `living`, `strong_signal`, `partial`; n. 2003-10-22; persona raíz del árbol) — [Eduardo_Ugarte_Alvarez.md](personas/Eduardo_Ugarte_Alvarez.md)
+- **Juan Ugarte Álvarez** (`P002`, `living`, `strong_signal`, `partial`; n. 2005-10-02; hermano de `P001`) — [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md)
+- **Pablo Arteaga Álvarez** (`P012`, `living`, `moderate_signal`, `partial`; n. 2000-04-11; primo materno) — [Pablo_Primo_Materno.md](personas/Pablo_Primo_Materno.md)
+- **Miguel Arteaga Álvarez** (`P013`, `living`, `moderate_signal`, `partial`; n. 2002-12-30; primo materno) — [Miguel_Primo_Materno.md](personas/Miguel_Primo_Materno.md)
 
 ## Resumen de familias (`FAM001`–`FAM009`)
 

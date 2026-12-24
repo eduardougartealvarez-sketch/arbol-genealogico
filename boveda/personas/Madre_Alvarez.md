@@ -2,9 +2,9 @@
 id: "P004"
 type: person
 name: "Yolanda Álvarez Rodríguez"
-born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+born: "1970-09-28"
+died: null
+life_status: "living"
 family: "Álvarez"
 evidence_tier: "strong_signal"
 profile_status: "partial"
@@ -20,8 +20,6 @@ tags: [genealogia, persona, alvarez, rodriguez, cantabria]
 
 # Yolanda Álvarez Rodríguez
 
-> **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente. No introducir fechas exactas de nacimiento, direcciones ni datos de contacto hasta confirmar estado vital y documentar la fuente correspondiente.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -29,14 +27,12 @@ tags: [genealogia, persona, alvarez, rodriguez, cantabria]
 | ID en `datos/arbol.yaml` | `P004` | `F001`, `F002`, `F005`, `F009` |
 | Nombre completo | Yolanda Álvarez Rodríguez *(en `F002`: «Yolanda Álvarez Rodríguez Vidal»)* | `F002`, `F005`, `F009` |
 | Sexo | F | `F001`, `F002`, `F005`, `F009` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
-| Nacimiento (fecha) | `[COMPLETAR]` | — |
+| Estado vital | `living` *(persona viva)* | `F002` |
+| Nacimiento (fecha) | `1970-09-28` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
-| Defunción (fecha) | `[COMPLETAR]` | — |
-| Defunción (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | `[COMPLETAR]` | — |
 | Residencia actual | `[COMPLETAR]` | — |
-| Ocupación | `[COMPLETAR]` | — |
+| Ocupación | Banco Santander | `F002` |
 | Padre | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002`, `F009` |
 | Madre | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002`, `F009` |
 | Hermana | [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002`, `F009` |

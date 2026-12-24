@@ -4,8 +4,7 @@ Espacio de investigación genealógica privada para documentar la historia famil
 
 Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/arbol.yaml)), una bóveda de notas en Markdown compatible con Obsidian o cualquier editor ([boveda/_Indice.md](boveda/_Indice.md)), exportación automática a JSON y GEDCOM 5.5.1, un visor interactivo sin servidor ([visualizacion/index.html](visualizacion/index.html)) y prompts autónomos con tarjetas de revisión humana.
 
-> **AVISO DE PRIVACIDAD (LEER ANTES DE EDITAR O COMPARTIR):**
-> Este repositorio contiene información de personas vivas (`living`) o con estado vital sin confirmar (`unknown`). **Nunca registres fechas exactas de nacimiento, domicilios, teléfonos, correos electrónicos, documentos privados ni datos sensibles de personas vivas o desconocidas** en archivos que vayan a salir de tu equipo o pegarse en herramientas de IA públicas. **No hagas `git commit` ni `git push` de datos personales a repositorios remotos o públicos.** Consulta [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md) y [listas_verificacion/compartir-con-seguridad.md](listas_verificacion/compartir-con-seguridad.md).
+> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24` para publicar las fechas de nacimiento exactas confirmadas en el árbol y en GitHub Pages).
 
 ## Por dónde empezar
 
@@ -48,25 +47,25 @@ Generación -2 (Abuelos y tíos abuelos)
 └── Rama materna (FAM003 -> P004, P010):
     ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
     ├── [P023–P028] Eloina, Carmina y Merinda (unknown); Antonio, Hortensia y Ángel († antes de 2019, deceased)
-    └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
+    └── [P008] Emma Rodríguez Tagarro (living, strong_signal) — n. 1943-07-05, Sorriba del Esla / Prof. Santander
 
 Generación -1 (Progenitores y rama colateral materna)
-├── [P003] Eduardo Ugarte Núñez-Polo (unknown, strong_signal) — [D003]
-├── [P004] Yolanda Álvarez Rodríguez (unknown, strong_signal)
+├── [P003] Eduardo Ugarte Núñez-Polo (living, strong_signal) — n. 1965-07-26 [D003]
+├── [P004] Yolanda Álvarez Rodríguez (living, strong_signal) — n. 1970-09-28
 │         │ (FAM001 -> P001, P002)
 │         ▼
 │   Generación 0 (Titular y hermano)
-│   ├── [P001] Eduardo Ugarte Álvarez (living, strong_signal) — raíz; Cantabria / Madrid
-│   └── [P002] Juan Ugarte Álvarez (living, strong_signal)
+│   ├── [P001] Eduardo Ugarte Álvarez (living, strong_signal) — raíz, n. 2003-10-22; Cantabria / Madrid
+│   └── [P002] Juan Ugarte Álvarez (living, strong_signal) — n. 2005-10-02
 │
 └── Rama colateral materna (FAM005 -> P012, P013):
-    ├── [P010] María Emma Álvarez Rodríguez (living, strong_signal) — Santander
+    ├── [P010] María Emma Álvarez Rodríguez (living, strong_signal) — n. 1968-10-26, Santander
     └── [P011] Ramón Arteaga Ranero (living, strong_signal) — Abogado, Santander
               │
               ▼
         Generación 0 (Primos maternos)
-        ├── [P012] Pablo Arteaga Álvarez (unknown, moderate_signal)
-        └── [P013] Miguel Arteaga Álvarez (unknown, moderate_signal)
+        ├── [P012] Pablo Arteaga Álvarez (living, moderate_signal) — n. 2000-04-11
+        └── [P013] Miguel Arteaga Álvarez (living, moderate_signal) — n. 2002-12-30
 ```
 
 ## Estructura del repositorio

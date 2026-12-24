@@ -7,11 +7,9 @@ tags: [genealogia, linea-temporal, cronologia, metodologia]
 
 # Línea Temporal — Eduardo Ugarte Álvarez
 
-Secuencia cronológica de hitos documentados (solo para personas **`deceased`** confirmadas o hechos administrativos públicos) combinada con la cronología relativa por generaciones para personas `living` y `unknown`.
+Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas_vivas: false`, desactivada por indicación del titular el `2026-12-24`).
 
-> **Privacidad estricta**: No se incluye ninguna fecha exacta de nacimiento ni defunción de personas con `estado_vital` igual a `living` o `unknown`.
-
-## 1. Hitos fechados documentados (`deceased` y registros oficiales)
+## 1. Hitos y nacimientos fechados
 
 | Fecha | Persona(s) / ámbito | Hecho documentado | Lugar | Fuente | Nivel |
 | --- | --- | --- | --- | --- | --- |
@@ -24,13 +22,21 @@ Secuencia cronológica de hitos documentados (solo para personas **`deceased`** 
 | `1936-09-16` | [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`P007`, `deceased`) | Fecha de nacimiento confirmada por la familia el 24/12/2026 (`F002`; concuerda con estimación `1935–1936` de `F009`). | La Mata del Páramo, León | `F002`, `F009` | 3 / 2 |
 | `1937-04` *(refs.)* | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Referencias en BOE (27 y 30 de abril de 1937): reintegración al servicio y destino a Prisión Provincial de Málaga (pendiente de cotejo PDF). | Málaga | `F004` | 1 |
 | `1939-03-06` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Orden de 1 de marzo de 1939 (Vitoria) disponiendo su separación definitiva del servicio (Colonia Penitenciaria del Dueso, págs. 1301–1302). | Santoña, Cantabria | `F004` | 1 |
+| `1943-07-05` | [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`P008`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1957-06-17` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Escritura de prórroga y adquisición de participaciones de *Productos S. Arango, S.L.* (citada en sentencia BOE de 23/01/1962). | Madrid | `F007` | 1 |
 | `1962-05-01` | [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`P005`, `deceased`) | Admitido a oposiciones del Cuerpo de Veterinarios Titulares (BOE núm. 104). | España | `F008` | 1 |
+| `1965-07-26` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) (`P003`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
+| `1968-10-26` | [María Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) (`P010`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
+| `1970-09-28` | [Yolanda Álvarez Rodríguez](personas/Madre_Alvarez.md) (`P004`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1975-04` *(OCR)* | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES-0209013-U` (*Dispositivo antideslumbrante para vehículos automóviles*) junto a Tito Mazzi Lavagna. | Madrid | `F007` | 1 |
 | `1978-09-07` | [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`P005`, `deceased`) | Admitido a pruebas selectivas del Cuerpo de Veterinarios Titulares (BOE núm. 214). | España | `F008` | 1 |
 | `1980-02-12` | [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`P007`, `deceased`) | Lista provisional de excluidos (apdo. 2.1.C) en oposición a Gestión de la Hacienda Pública / Gestión Aduanera (BOE). | España | `F016` | 1 |
 | `1993-01-29` | Molino de Teodoro (`P018`, `F011`) | Resolución CHD de 11/01/1993 (BOE núm. 25): convoca a `P018` el **02/03/1993 (10:45 h)** en Cistierna para acta previa a la ocupación (proyecto aprobado `1989-04-29`, cota 920,80 m). | Sorriba del Esla, Cistierna, León | `F011` | 1 |
 | `1994` / `~2002` *(D002)* | Molino de Teodoro (`F002` vs. `F012`) | Expropiación (`1994`), litigios de reversión (`~2002`) y negativa oficial CHD (`2008-03`). | Sorriba del Esla, Cistierna, León | `F002`, `F012` | 2 / 3 |
+| `2000-04-11` | [Pablo Arteaga Álvarez](personas/Pablo_Primo_Materno.md) (`P012`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
+| `2002-12-30` | [Miguel Arteaga Álvarez](personas/Miguel_Primo_Materno.md) (`P013`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
+| `2003-10-22` | [Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
+| `2005-10-02` | [Juan Ugarte Álvarez](personas/Hermano_Ugarte_Alvarez.md) (`P002`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `2014-11-16` | [María Alicia Ugarte Martínez](personas/Maria_Alicia_Ugarte_Martinez.md) (`P030`, `deceased`) | Fallecimiento a los 90 años, viuda de Agapito Barriocanal Arriola (esquela *El Diario Montañés*, `F015`). | Ampuero, Cantabria | `F002`, `F015` | 2 |
 | `2016` / `2018-03` | [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`P009`, `deceased`) | Centenario (2016) y 102 años al frente de cinco generaciones (marzo de 2018). | La Mata del Páramo, León | `F010` | 2 |
 | `2016` | Molino de Teodoro (patrimonio fluvial) | Derribo del azud del molino por la Confederación Hidrográfica del Duero (CHD). | Sorriba del Esla, Cistierna, León | `F012` | 2 |

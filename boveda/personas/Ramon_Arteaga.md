@@ -18,9 +18,6 @@ tags: [genealogia, persona, arteaga, ranero, cantabria, santander]
 
 # Ramón Arteaga Ranero
 
-> **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
-> **Aviso prudencial de privacidad**: antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar la ocupación y ciudad actual.
-
 ## Información vital
 
 | Campo | Valor | Fuente |

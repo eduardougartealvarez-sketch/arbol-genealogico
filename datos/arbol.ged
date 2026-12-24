@@ -15,12 +15,13 @@
 2 GIVN Eduardo
 2 SURN Ugarte Álvarez
 1 SEX M
+1 BIRT
+2 DATE 22 OCT 2003
 1 RESI
 2 PLAC Madrid, España
 1 FAMC @FAM001@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: Cantabria (Santander), España
-1 NOTE Persona raíz del árbol. Confirmado como nieto de ambas ramas en las esquelas independientes de sus abuelos (F005 en julio de 2024 y F009 en noviembre de 2021), además de F001 y F002. Origen Cantabria (Santander) y residencia actual en Madrid provienen de F001. Sin fechas exactas por privacidad.
+1 NOTE Persona raíz del árbol. Confirmado como nieto de ambas ramas en las esquelas independientes de sus abuelos (F005 en julio de 2024 y F009 en noviembre de 2021), además de F001 y F002. Nacimiento confirmado por la familia el 24/12/2026: 22 de octubre de 2003 (F002). Origen Cantabria (Santander), escolarización en CEIP Miguel Primo de Rivera e IES José del Campo (Ampuero) y residencia actual en Madrid.
 1 SOUR @F001@
 1 SOUR @F002@
 1 SOUR @F005@
@@ -30,9 +31,10 @@
 2 GIVN Juan
 2 SURN Ugarte Álvarez
 1 SEX M
+1 BIRT
+2 DATE 2 OCT 2005
 1 FAMC @FAM001@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Hermano de Eduardo Ugarte Álvarez (P001). Confirmado como nieto «Juan» en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (F005, julio de 2024) y Cilinio Álvarez Vidal (F009, noviembre de 2021), además de F001 y F002. Sin fechas exactas por privacidad.
+1 NOTE Hermano de Eduardo Ugarte Álvarez (P001). Confirmado como nieto «Juan» en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (F005, julio de 2024) y Cilinio Álvarez Vidal (F009, noviembre de 2021), además de F001 y F002. Nacimiento confirmado por la familia el 24/12/2026: 2 de octubre de 2005 (F002). Escolarización en CEIP Miguel Primo de Rivera e IES José del Campo (Ampuero).
 1 SOUR @F001@
 1 SOUR @F002@
 1 SOUR @F005@
@@ -42,11 +44,13 @@
 2 GIVN Eduardo
 2 SURN Ugarte Núñez-Polo
 1 SEX M
+1 BIRT
+2 DATE 26 JUL 1965
+1 OCCU MAPFRE
 1 FAMC @FAM002@
 1 FAMS @FAM001@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: Ampuero y Laredo, Cantabria, España [localidad de nacimiento por confirmar]
-1 NOTE Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo único de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F002 y F005 (julio de 2024), y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Sin fechas exactas ni empresa actual en este archivo por privacidad.
+1 NOTE Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo único de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F002 y F005 (julio de 2024), y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de julio de 1965 (F002). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Trabaja en MAPFRE (F002).
 1 SOUR @F001@
 1 SOUR @F002@
 1 SOUR @F005@
@@ -56,10 +60,12 @@
 2 GIVN Yolanda
 2 SURN Álvarez Rodríguez
 1 SEX F
+1 BIRT
+2 DATE 28 SEP 1970
+1 OCCU Banco Santander
 1 FAMC @FAM003@
 1 FAMS @FAM001@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Confirmación familiar en diciembre de 2026 (F002): Yolanda y su hermana estudiaron en el colegio de las Mercedarias de Santander (Q007 resuelta). Sin fechas exactas ni empresa actual en este archivo por privacidad.
+1 NOTE Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). Nacimiento confirmado por la familia el 24/12/2026: 28 de septiembre de 1970 (F002). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Estudió en el colegio de las Mercedarias de Santander (Q007 resuelta). Trabaja en Banco Santander (F002).
 1 SOUR @F001@
 1 SOUR @F002@
 1 SOUR @F005@
@@ -119,12 +125,13 @@
 2 GIVN Emma
 2 SURN Rodríguez Tagarro
 1 SEX F
+1 BIRT
+2 DATE 5 JUL 1943
 1 OCCU Profesora en Santander (de mayor)
 1 FAMC @FAM008@
 1 FAMS @FAM003@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: Sorriba del Esla, Cistierna, León, España
-1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según MOLINUM (F002, F012). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009), por lo que se mantiene como unknown. Sin fechas exactas por privacidad.
+1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Nacimiento (5 de julio de 1943) y estado vital living confirmados por la familia el 24/12/2026 (F002). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según MOLINUM (F002, F012). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009).
 1 SOUR @F002@
 1 SOUR @F009@
 1 SOUR @F012@
@@ -149,13 +156,14 @@
 2 GIVN María Emma
 2 SURN Álvarez Rodríguez
 1 SEX F
+1 BIRT
+2 DATE 26 OCT 1968
 1 RESI
 2 PLAC Santander, Cantabria, España
 1 OCCU Directora / jefa de estudios de Quinta Porrúa
 1 FAMC @FAM003@
 1 FAMS @FAM005@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Confirmación familiar en diciembre de 2026 (F002): estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta). Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM.
+1 NOTE Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de octubre de 1968 (F002). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta).
 1 SOUR @F002@
 1 SOUR @F009@
 0 @P011@ INDI
@@ -167,8 +175,7 @@
 2 PLAC Santander, Cantabria, España
 1 OCCU Abogado en Santander
 1 FAMS @FAM005@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Tío político de Eduardo Ugarte Álvarez (pareja de María Emma Álvarez Rodríguez, P010). Confirmado como hijo político «Ramón Arteaga Ranero» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su segundo apellido y el vínculo familiar FAM005. Abogado en Santander (F002; dirección postal omitida por privacidad). Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM.
+1 NOTE Tío político de Eduardo Ugarte Álvarez (pareja de María Emma Álvarez Rodríguez, P010). Confirmado como hijo político «Ramón Arteaga Ranero» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su segundo apellido y el vínculo familiar FAM005. Abogado en Santander (F002).
 1 SOUR @F002@
 1 SOUR @F009@
 0 @P012@ INDI
@@ -176,9 +183,10 @@
 2 GIVN Pablo
 2 SURN Arteaga Álvarez
 1 SEX M
+1 BIRT
+2 DATE 11 APR 2000
 1 FAMC @FAM005@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Pablo» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad.
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Pablo» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos «Pablo Arteaga Álvarez», estado vital living y fecha de nacimiento (11 de abril de 2000) confirmados por la familia el 24/12/2026 (F002).
 1 SOUR @F002@
 1 SOUR @F009@
 0 @P013@ INDI
@@ -186,9 +194,10 @@
 2 GIVN Miguel
 2 SURN Arteaga Álvarez
 1 SEX M
+1 BIRT
+2 DATE 30 DEC 2002
 1 FAMC @FAM005@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Miguel» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad.
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Miguel» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos «Miguel Arteaga Álvarez», estado vital living y fecha de nacimiento (30 de diciembre de 2002) confirmados por la familia el 24/12/2026 (F002).
 1 SOUR @F002@
 1 SOUR @F009@
 0 @P014@ INDI
@@ -314,7 +323,6 @@
 2 SURN Álvarez Vidal
 1 SEX F
 1 FAMC @FAM004@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
 1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y reportajes de prensa de su madre (F010; citada con 84 años en marzo de 2018). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
 1 SOUR @F010@
@@ -324,7 +332,6 @@
 2 SURN Álvarez Vidal
 1 SEX F
 1 FAMC @FAM004@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
 1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
 1 SOUR @F010@
@@ -356,7 +363,6 @@
 2 SURN Álvarez Vidal
 1 SEX F
 1 FAMC @FAM004@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
 1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
 1 SOUR @F010@
@@ -404,7 +410,6 @@
 2 SURN Núñez-Polo Pellón
 1 SEX F
 1 FAMC @FAM007@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: (vivió de joven en Madrid)
 1 NOTE Tía abuela paterna (conocida familiarmente como «Mari»), hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029), y hermana de Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021). Vivió de joven en Madrid con sus hermanas Pilar y Loli (F002) y figura citada como «Mari» (sin cruz †) en la esquela de Pilar (F005). Nombre legal completo («María Núñez-Polo Pellón») confirmado por la familia en diciembre de 2026 (F002). Estado vital unknown; bloqueada para búsqueda web y sin fechas exactas por privacidad.
 1 SOUR @F002@

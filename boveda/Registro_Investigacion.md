@@ -9,7 +9,7 @@ tags: [genealogia, registro, investigacion, fuentes, negativos, citas]
 
 Diario cronológico de sesiones, aportes de fuentes y búsquedas (positivas, hipótesis terciarias y negativos verificados) del árbol genealógico de [Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md) (`P001`).
 
-> **Privacidad activa**: Las fechas exactas de las sesiones (`2026-12-23`, `2026-12-24`) y de fuentes de personas `deceased` corresponden exclusivamente a registros históricos y documentación de sesión. No se han realizado búsquedas web nominales de personas `living` ni se han registrado fechas exactas de personas `living` o `unknown`.
+> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24` para registrar las fechas exactas de nacimiento confirmadas por la familia: `P007` `1936-09-16`, `P008` `1943-07-05`, `P003` `1965-07-26`, `P010` `1968-10-26`, `P004` `1970-09-28`, `P012` `2000-04-11`, `P013` `2002-12-30`, `P001` `2003-10-22` y `P002` `2005-10-02`).
 
 ## 1. Entradas base registradas (sesión `2026-12-23`)
 

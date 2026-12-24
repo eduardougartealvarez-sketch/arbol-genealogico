@@ -2,7 +2,7 @@
 id: "P002"
 type: person
 name: "Juan Ugarte Álvarez"
-born: "[COMPLETAR]"
+born: "2005-10-02"
 died: null
 life_status: "living"
 family: "Ugarte Álvarez"
@@ -20,8 +20,6 @@ tags: [genealogia, persona, ugarte, alvarez, hermano]
 
 # Juan Ugarte Álvarez
 
-> **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -30,7 +28,7 @@ tags: [genealogia, persona, ugarte, alvarez, hermano]
 | Nombre completo | Juan Ugarte Álvarez | `F002`, `F005`, `F009` |
 | Sexo | M | `F001`, `F002`, `F005`, `F009` |
 | Estado vital | `living` (persona viva) | `F001` |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
+| Nacimiento (fecha) | `2005-10-02` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | `[COMPLETAR]` | — |
 | Residencia actual | `[COMPLETAR]` | — |
@@ -43,7 +41,7 @@ tags: [genealogia, persona, ugarte, alvarez, hermano]
 
 Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`).
 
-Confirmado como **Juan Ugarte Álvarez** en `F002` y como nieto **«Juan»** en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (`F005`, julio de 2024) y Cilinio Álvarez Vidal (`F009`, noviembre de 2021).
+Confirmado como **Juan Ugarte Álvarez** en `F002` (escolarización en CEIP Miguel Primo de Rivera e IES José del Campo en Ampuero) y como nieto **«Juan»** en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (`F005`, julio de 2024) y Cilinio Álvarez Vidal (`F009`, noviembre de 2021).
 
 `[COMPLETAR]`: Lugar de nacimiento y residencia general (ciudad/comunidad, sin dirección exacta ni fechas exactas por privacidad).
 

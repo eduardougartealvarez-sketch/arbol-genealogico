@@ -2,7 +2,7 @@
 id: "P010"
 type: person
 name: "María Emma Álvarez Rodríguez"
-born: "[COMPLETAR]"
+born: "1968-10-26"
 died: null
 life_status: "living"
 family: "Álvarez"
@@ -18,9 +18,6 @@ tags: [genealogia, persona, alvarez, rodriguez, cantabria, santander]
 
 # María Emma Álvarez Rodríguez
 
-> **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
-> **Aviso prudencial de privacidad**: antes de compartir externamente este repositorio o el GEDCOM, revisar y valorar generalizar el centro de trabajo actual.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -29,7 +26,7 @@ tags: [genealogia, persona, alvarez, rodriguez, cantabria, santander]
 | Nombre completo | María Emma Álvarez Rodríguez | `F002`, `F009` |
 | Sexo | F | `F002`, `F009` |
 | Estado vital | `living` (persona viva) | `F002` |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
+| Nacimiento (fecha) | `1968-10-26` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Residencia actual | [Santander, Cantabria, España](../regiones/Cantabria_Santander.md) | `F002` |
 | Ocupación | Directora / jefa de estudios de Quinta Porrúa | `F002` |

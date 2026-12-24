@@ -2,9 +2,9 @@
 id: "P008"
 type: person
 name: "Emma Rodríguez Tagarro"
-born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+born: "1943-07-05"
+died: null
+life_status: "living"
 family: "Álvarez"
 evidence_tier: "strong_signal"
 profile_status: "partial"
@@ -19,8 +19,6 @@ tags: [genealogia, persona, rodriguez, tagarro, cantabria, santander, castilla-y
 
 # Emma Rodríguez Tagarro
 
-> **Privacidad activa (`unknown`)**: Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal (`F009`, noviembre de 2021). Se mantiene como `unknown` y sin fechas exactas hasta confirmación formal.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -28,11 +26,9 @@ tags: [genealogia, persona, rodriguez, tagarro, cantabria, santander, castilla-y
 | ID en `datos/arbol.yaml` | `P008` | `F002`, `F009`, `F012` |
 | Nombre completo | Emma Rodríguez Tagarro | `F002`, `F009`, `F012` |
 | Sexo | F | `F002`, `F009` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | `F009` |
-| Nacimiento (fecha) | `[COMPLETAR]` | — |
+| Estado vital | `living` *(persona viva, confirmada por la familia el 24/12/2026)* | `F002`, `F009` |
+| Nacimiento (fecha) | `1943-07-05` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
-| Defunción (fecha) | `[COMPLETAR]` | — |
-| Defunción (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | [Sorriba del Esla, Cistierna, León](../regiones/Castilla_y_Leon.md) | `F002`, `F012` |
 | Ocupación | Profesora en [Santander](../regiones/Cantabria_Santander.md) (de mayor) | `F002` |
 | Padre | [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) | `F002`, `F012` |

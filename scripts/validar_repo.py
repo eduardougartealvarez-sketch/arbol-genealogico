@@ -608,9 +608,11 @@ def _es_texto(ruta: Path) -> bool:
 
 def comprobar_privacidad(raiz: Path, datos_yaml: dict[str, Any] | None) -> list[str]:
     errores: list[str] = []
+    meta = datos_yaml.get("meta") if isinstance(datos_yaml, dict) and isinstance(datos_yaml.get("meta"), dict) else {}
+    privacidad_activa = bool(meta.get("privacidad_personas_vivas", True))
 
     # 4a. Revisión de personas vivas / estado desconocido en datos/arbol.yaml
-    if isinstance(datos_yaml, dict):
+    if privacidad_activa and isinstance(datos_yaml, dict):
         personas = datos_yaml.get("personas")
         if isinstance(personas, list):
             for idx, persona in enumerate(personas):
@@ -641,7 +643,7 @@ def comprobar_privacidad(raiz: Path, datos_yaml: dict[str, Any] | None) -> list[
 
     # 4b. Revisión de personas vivas / estado desconocido en boveda/personas/*.md
     dir_personas = raiz / "boveda" / "personas"
-    if dir_personas.is_dir():
+    if privacidad_activa and dir_personas.is_dir():
         for ruta in sorted(dir_personas.glob("*.md")):
             errores_fm: list[str] = []
             datos_fm, _, cuerpo = _extraer_frontmatter_y_cuerpo(ruta, raiz, errores_fm)

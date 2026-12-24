@@ -57,8 +57,8 @@
 
   const VITAL_META = {
     living: {
-      label: "Persona viva · Privacidad",
-      shortLabel: "Persona viva · Privacidad",
+      label: "Persona viva",
+      shortLabel: "Persona viva",
       badgeClass: "badge-living",
       color: "#274C43"
     },
@@ -1734,9 +1734,9 @@
       buildVitalRow(
         "Nacimiento (fecha)",
         nacFecha,
-        person.estado_vital === "living"
+        person.estado_vital === "living" && !(state.data && state.data.meta && state.data.meta.privacidad_personas_vivas === false)
           ? "Por privacidad, no guardar fecha exacta de personas vivas (solo año aproximado si hace falta)."
-          : "Confirmar fecha con partida de nacimiento o bautismo."
+          : "Confirmar fecha con partida de nacimiento o documentación familiar."
       ),
       buildVitalRow("Nacimiento (lugar)", nacLugar, "Localidad, provincia y país."),
       buildVitalRow("Origen familiar", person.origen, "Región o localidad de procedencia."),
@@ -1749,11 +1749,14 @@
       vitalRows.push(buildVitalRow("Defunción (lugar)", defLugar, "Localidad y provincia de fallecimiento."));
     }
 
-    const privacyCallout = person.estado_vital === "living"
-      ? '<p class="privacy-callout"><strong>Modo privacidad:</strong> Esta persona consta como viva. Evita publicar fechas exactas de nacimiento, direcciones postales o datos de contacto.</p>'
-      : person.estado_vital === "unknown"
-        ? '<p class="privacy-callout"><strong>Estado vital sin confirmar:</strong> Mientras no se confirme fallecimiento, se aplica el mismo resguardo de privacidad que a personas vivas.</p>'
-        : "";
+    const privacyOn = !(state.data && state.data.meta && state.data.meta.privacidad_personas_vivas === false);
+    const privacyCallout = !privacyOn
+      ? ""
+      : person.estado_vital === "living"
+        ? '<p class="privacy-callout"><strong>Modo privacidad:</strong> Esta persona consta como viva. Evita publicar fechas exactas de nacimiento, direcciones postales o datos de contacto.</p>'
+        : person.estado_vital === "unknown"
+          ? '<p class="privacy-callout"><strong>Estado vital sin confirmar:</strong> Mientras no se confirme fallecimiento, se aplica el mismo resguardo de privacidad que a personas vivas.</p>'
+          : "";
 
     // 3. Relaciones familiares
     const relationsHtml = buildRelationsSectionHtml(person);
@@ -2148,8 +2151,9 @@
     dom.treeSubtitle.textContent = subtitleParts.join(" · ");
 
     if (meta.privacidad_personas_vivas === false) {
-      dom.privacyPillText.textContent = "Revisa la privacidad antes de compartir";
+      if (dom.privacyPill) dom.privacyPill.hidden = true;
     } else {
+      if (dom.privacyPill) dom.privacyPill.hidden = false;
       dom.privacyPillText.textContent = "Privacidad activa: fechas exactas de personas vivas protegidas";
     }
 

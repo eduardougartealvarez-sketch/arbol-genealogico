@@ -2,7 +2,7 @@
 id: "P001"
 type: person
 name: "Eduardo Ugarte Álvarez"
-born: "[COMPLETAR]"
+born: "2003-10-22"
 died: null
 life_status: "living"
 family: "Ugarte Álvarez"
@@ -20,8 +20,6 @@ tags: [genealogia, persona, raiz, ugarte, alvarez, cantabria, madrid]
 
 # Eduardo Ugarte Álvarez
 
-> **Privacidad activa (`living`)**: Persona viva. No introducir fecha exacta de nacimiento, dirección postal, teléfono ni correo electrónico en esta ficha ni en `datos/arbol.yaml`.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -30,7 +28,7 @@ tags: [genealogia, persona, raiz, ugarte, alvarez, cantabria, madrid]
 | Nombre completo | Eduardo Ugarte Álvarez | `F001`, `F002`, `F005`, `F009` |
 | Sexo | M | `F001`, `F002` |
 | Estado vital | `living` (persona viva) | `F001` |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
+| Nacimiento (fecha) | `2003-10-22` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | [Cantabria (Santander), España](../regiones/Cantabria_Santander.md) | `F001` |
 | Residencia actual | [Madrid, España](../regiones/Madrid.md) | `F001` |
@@ -43,7 +41,7 @@ tags: [genealogia, persona, raiz, ugarte, alvarez, cantabria, madrid]
 
 Persona raíz del árbol genealógico (`persona_raiz: "P001"` en [datos/arbol.yaml](../../datos/arbol.yaml)).
 
-Confirmado como nieto «Eduardo» en las esquelas independientes de sus abuelos paterna (`F005`, julio de 2024) y materno (`F009`, noviembre de 2021), además de los datos declarados en `F001` y `F002` (origen en Cantabria/Santander y residencia actual en Madrid).
+Confirmado como nieto «Eduardo» en las esquelas independientes de sus abuelos paterna (`F005`, julio de 2024) y materno (`F009`, noviembre de 2021), además de los datos declarados en `F001` y `F002` (origen en Cantabria/Santander, escolarización en CEIP Miguel Primo de Rivera e IES José del Campo en Ampuero, y residencia actual en Madrid).
 
 `[COMPLETAR]`: Lugar de nacimiento (ciudad/municipio) y cualquier nota biográfica general aprobada por el titular, respetando siempre las normas de privacidad para personas vivas.
 
@@ -69,6 +67,6 @@ Confirmado como nieto «Eduardo» en las esquelas independientes de sus abuelos 
 
 ## Qué completar en esta ficha
 
-1. Confirmar localidad de nacimiento (sin publicar fecha exacta mientras conste `living`).
+1. Confirmar localidad de nacimiento.
 2. Inventariar documentación física disponible en casa (Libro de Familia, certificados, fotografías antiguas) según `Q006` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md).
 3. Consultar los apellidos relacionados en [Ugarte](../apellidos/Ugarte.md) y [Álvarez](../apellidos/Alvarez.md).

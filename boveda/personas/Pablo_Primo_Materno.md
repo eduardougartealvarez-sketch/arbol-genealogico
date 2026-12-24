@@ -2,12 +2,12 @@
 id: "P012"
 type: person
 name: "Pablo Arteaga Álvarez"
-born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+born: "2000-04-11"
+died: null
+life_status: "living"
 family: "Arteaga / Álvarez"
 evidence_tier: "moderate_signal"
-profile_status: "stub"
+profile_status: "partial"
 sources:
   - "F002"
   - "F009"
@@ -18,8 +18,6 @@ tags: [genealogia, persona, arteaga, alvarez, primo-materno]
 
 # Pablo Arteaga Álvarez
 
-> **Privacidad activa (`unknown`)**: Persona presumiblemente viva (generación 0), marcada como `unknown` hasta confirmación. No introducir fechas exactas de nacimiento, direcciones ni datos de contacto.
-
 ## Información vital
 
 | Campo | Valor | Fuente |
@@ -27,8 +25,8 @@ tags: [genealogia, persona, arteaga, alvarez, primo-materno]
 | ID en `datos/arbol.yaml` | `P012` | `F002`, `F009` |
 | Nombre completo | Pablo Arteaga Álvarez `[confirmar orden oficial de apellidos]` | `F002`, `F009` |
 | Sexo | M | `F002`, `F009` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
+| Estado vital | `living` *(persona viva, confirmada el 24/12/2026)* | `F002` |
+| Nacimiento (fecha) | `2000-04-11` *(confirmada por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Residencia actual | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |

@@ -229,6 +229,7 @@ def generar_js(datos: dict[str, Any]) -> str:
 def generar_gedcom(datos: dict[str, Any]) -> str:
     """Genera un archivo GEDCOM 5.5.1 UTF-8 válido y seguro en privacidad."""
     meta = datos.get("meta") if isinstance(datos.get("meta"), dict) else {}
+    privacidad_activa = bool(meta.get("privacidad_personas_vivas", True))
     marcador = str(meta.get("marcador_pendiente") or MARCADOR_PENDIENTE)
     personas = datos.get("personas") if isinstance(datos.get("personas"), list) else []
     familias = datos.get("familias") if isinstance(datos.get("familias"), list) else []
@@ -289,7 +290,7 @@ def generar_gedcom(datos: dict[str, Any]) -> str:
             continue
         pid = str(persona["id"])
         estado_vital = str(persona.get("estado_vital") or "unknown").strip().lower()
-        protegida = estado_vital in ("living", "unknown")
+        protegida = privacidad_activa and estado_vital in ("living", "unknown")
 
         lineas.append(f"0 @{pid}@ INDI")
         nombre_ged, givn, surn = _construir_nombre_gedcom(persona, marcador)
@@ -395,7 +396,7 @@ def generar_gedcom(datos: dict[str, Any]) -> str:
                 lineas.append(f"1 CHIL @{spid}@")
 
         # Matrimonio: omitir fecha exacta si algún progenitor está protegido por privacidad
-        alguno_protegido = any(
+        alguno_protegido = privacidad_activa and any(
             str(personas_por_id[pid].get("estado_vital") or "unknown").lower() in ("living", "unknown")
             for pid in progenitores
         )
