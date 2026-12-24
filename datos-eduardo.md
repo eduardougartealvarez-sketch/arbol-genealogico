@@ -69,3 +69,4 @@
 - Eduardo y Juan: CEIP Miguel Primo de Rivera e IES José del Campo, Ampuero.
 - Confirmado: María Alicia Ugarte Martínez es hermana del abuelo Eduardo.
 - Mari = María Núñez-Polo Pellón.
+- José Ugarte Ruiz fue a México sobre los 40-50 (¿edad o años 40-50? confirmar).
