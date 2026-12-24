@@ -4,7 +4,7 @@ type: person
 name: "Teodoro Rodríguez Andrés"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
-life_status: "unknown"
+life_status: "deceased"
 family: "Rodríguez"
 evidence_tier: "strong_signal"
 profile_status: "partial"
@@ -19,7 +19,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 
 # Teodoro Rodríguez Andrés
 
-> **Privacidad activa (`unknown`)**: No se ha localizado esquela ni partida de defunción digitalizada. Se mantiene como `unknown` y sin fechas exactas de nacimiento o defunción hasta confirmación documental.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -28,7 +28,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 | ID en `datos/arbol.yaml` | `P018` | `F002`, `F011`, `F012` |
 | Nombre completo | Teodoro Rodríguez Andrés | `F002`, `F011` |
 | Sexo | M | `F002`, `F011` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| Estado vital | `deceased` *(confirmado por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |

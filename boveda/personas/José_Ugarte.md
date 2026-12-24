@@ -4,7 +4,7 @@ type: person
 name: "José Ugarte Ruiz"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
-life_status: "unknown"
+life_status: "deceased"
 family: "Ugarte"
 evidence_tier: "moderate_signal"
 profile_status: "stub"
@@ -17,7 +17,7 @@ tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 
 # José Ugarte Ruiz
 
-> **Privacidad activa (`unknown`)**: Sin documento de defunción ni esquela localizada. Se mantiene como `unknown` y sin fechas exactas de nacimiento o defunción hasta confirmación documental.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -26,7 +26,7 @@ tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 | ID en `datos/arbol.yaml` | `P014` | `F002` |
 | Nombre completo | José Ugarte Ruiz | `F002` |
 | Sexo | M | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| Estado vital | `deceased` *(confirmado por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |
@@ -34,7 +34,7 @@ tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 | Origen familiar | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
 | Cónyuge | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002` |
-| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) *(comprobar hipótesis `F013` sobre María Alicia Ugarte Martínez)* | `F002` |
+| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) | `F002`, `F013` |
 
 ## Biografía
 

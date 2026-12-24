@@ -4,7 +4,7 @@ type: person
 name: "Alicia Martínez Céspedes"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
-life_status: "unknown"
+life_status: "deceased"
 family: "Martínez"
 evidence_tier: "moderate_signal"
 profile_status: "stub"
@@ -17,7 +17,7 @@ tags: [genealogia, persona, martinez, cespedes, cantabria, bisabuela-paterna]
 
 # Alicia Martínez Céspedes
 
-> **Privacidad activa (`unknown`)**: Sin documento de defunción ni esquela localizada. Se mantiene como `unknown` y sin fechas exactas de nacimiento o defunción hasta confirmación documental.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -26,7 +26,7 @@ tags: [genealogia, persona, martinez, cespedes, cantabria, bisabuela-paterna]
 | ID en `datos/arbol.yaml` | `P015` | `F002` |
 | Nombre completo | Alicia Martínez Céspedes | `F002` |
 | Sexo | F | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| Estado vital | `deceased` *(confirmado por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |
@@ -34,7 +34,7 @@ tags: [genealogia, persona, martinez, cespedes, cantabria, bisabuela-paterna]
 | Origen familiar | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
 | Cónyuge | [José Ugarte Ruiz](./José_Ugarte.md) (`P014`) | `F002` |
-| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) *(comprobar hipótesis `F013` sobre María Alicia Ugarte Martínez)* | `F002` |
+| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) | `F002`, `F013` |
 
 ## Biografía
 

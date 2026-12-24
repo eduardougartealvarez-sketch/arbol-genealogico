@@ -9,20 +9,20 @@ tags: [genealogia, indice, boveda, ugarte, alvarez]
 
 Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincronizada con la fuente de verdad estructurada en [datos/arbol.yaml](../datos/arbol.yaml) y las notas dictadas de historia oral en [datos-eduardo.md](../datos-eduardo.md).
 
-> **Aviso de privacidad**: Las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 16 personas `unknown` (`P003`, `P004`, `P008`, `P012`–`P015`, `P018`, `P019`, `P022`–`P028`) tienen prohibidas las fechas exactas de nacimiento/defunción, domicilios, teléfonos, correos electrónicos y búsquedas web nominales. Solo las 8 personas confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) admiten fechas históricas verificadas y consulta en línea. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
+> **Aviso de privacidad**: Las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 12 personas `unknown` (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`–`P028`, `P031`) tienen prohibidas las fechas exactas de nacimiento/defunción, domicilios, teléfonos, correos electrónicos y búsquedas web nominales. Solo las 15 personas confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`) admiten fechas históricas verificadas y consulta en línea. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
 
 ## Estadísticas actuales del árbol
 
 | Indicador | Valor actual | Detalle |
 | --- | ---: | --- |
 | Generaciones | 5 | De Generación `-4` (tatarabuelos) a Generación `0` (titular, hermano y primos) |
-| Personas registradas | 28 | `P001`–`P028` (4 `living`, 8 `deceased`, 16 `unknown`) |
+| Personas registradas | 31 | `P001`–`P031` (4 `living`, 15 `deceased`, 12 `unknown`) |
 | Familias registradas | 9 | `FAM001`–`FAM009` (todas de tipo `parental`) |
 | Fuentes registradas | 13 | `F001`–`F013` (4 Nivel 1, 6 Nivel 2, 3 Nivel 3) |
 | Discrepancias formales | 3 | `D001`–`D003` (todas `abierta`) |
-| Preguntas abiertas | 9 | `Q001`–`Q009` (4 `en_progreso`, 5 `abierta`; 4 de prioridad `alta`, 5 de prioridad `media`) |
-| Calidad de evidencia (`evidence_tier`) | 14 / 14 / 0 | 14 `strong_signal`, 14 `moderate_signal`, 0 `speculative` |
-| Completitud (`profile_status`) | 0 / 16 / 12 | 0 `complete`, 16 `partial`, 12 `stub` |
+| Preguntas abiertas | 8 | `Q001`–`Q006`, `Q008`–`Q009` (`Q007` resuelta el 24/12/2026) |
+| Calidad de evidencia (`evidence_tier`) | 17 / 14 / 0 | 17 `strong_signal`, 14 `moderate_signal`, 0 `speculative` |
+| Completitud (`profile_status`) | 0 / 18 / 13 | 0 `complete`, 18 `partial`, 13 `stub` |
 
 *Nota sobre independencia de fuentes*: `F001` (`ORAL-F001`) y `F002` (`ORAL-F002`) comparten el mismo informante principal (`P001`), pero en la sesión del `2026-12-24` se han incorporado fuentes independientes de Nivel 1 y Nivel 2 (`F003`–`F012`).
 
@@ -44,7 +44,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | Archivo | Función principal |
 | --- | --- |
 | [_Indice.md](./_Indice.md) | Este índice maestro de navegación y métricas actuales |
-| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, diagrama Mermaid, manifiesto de fragmentos e índice narrativo `P001`–`P028` |
+| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, diagrama Mermaid, manifiesto de fragmentos e índice narrativo `P001`–`P031` |
 | [Registro_Investigacion.md](./Registro_Investigacion.md) | Diario cronológico de búsquedas positivas, hipótesis descartadas y negativos verificados |
 | [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 9 preguntas abiertas (`Q001`–`Q009`) |
 | [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F013` y documentos físicos pendientes |
@@ -57,18 +57,21 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 
 | ID | Gen. | Persona | Estado vital | `evidence_tier` | `profile_status` | Ficha |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `P022` | -4 | Samuel Rodríguez `[COMPLETAR]` (Tatarabuelo materno) | `unknown` | `moderate_signal` | `stub` | [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md) |
-| `P014` | -3 | José Ugarte Ruiz (Bisabuelo paterno) | `unknown` | `moderate_signal` | `stub` | [José_Ugarte.md](personas/José_Ugarte.md) |
-| `P015` | -3 | Alicia Martínez Céspedes (Bisabuela paterna) | `unknown` | `moderate_signal` | `stub` | [Alicia_Martínez.md](personas/Alicia_Martínez.md) |
+| `P022` | -4 | Samuel Rodríguez `[COMPLETAR]` (Tatarabuelo materno) | `deceased` | `moderate_signal` | `stub` | [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md) |
+| `P014` | -3 | José Ugarte Ruiz (Bisabuelo paterno) | `deceased` | `moderate_signal` | `stub` | [José_Ugarte.md](personas/José_Ugarte.md) |
+| `P015` | -3 | Alicia Martínez Céspedes (Bisabuela paterna) | `deceased` | `moderate_signal` | `stub` | [Alicia_Martínez.md](personas/Alicia_Martínez.md) |
 | `P016` | -3 | Jesús Núñez-Polo Gómez de Zamora (Bisabuelo paterno) | `deceased` | `strong_signal` | `partial` | [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md) |
+| `P029` | -3 | Pilar Pellón García (Bisabuela paterna) | `deceased` | `moderate_signal` | `partial` | [Pilar_Pellon_Garcia.md](personas/Pilar_Pellon_Garcia.md) |
 | `P017` | -3 | Salustiano Álvarez Pérez (Bisabuelo materno) | `deceased` | `strong_signal` | `partial` | [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md) |
 | `P009` | -3 | Leonisa Vidal Vidal (Bisabuela materna) | `deceased` | `strong_signal` | `partial` | [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md) |
-| `P018` | -3 | Teodoro Rodríguez Andrés (Bisabuelo materno) | `unknown` | `strong_signal` | `partial` | [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md) |
-| `P019` | -3 | Elvia Tagarro Martínez (Bisabuela materna) | `unknown` | `moderate_signal` | `partial` | [Elvia_Tagarro.md](personas/Elvia_Tagarro.md) |
+| `P018` | -3 | Teodoro Rodríguez Andrés (Bisabuelo materno) | `deceased` | `strong_signal` | `partial` | [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md) |
+| `P019` | -3 | Elvia Tagarro Martínez (Bisabuela materna) | `deceased` | `moderate_signal` | `partial` | [Elvia_Tagarro.md](personas/Elvia_Tagarro.md) |
 | `P005` | -2 | Eduardo Ugarte Martínez (Abuelo paterno) | `deceased` | `strong_signal` | `partial` | [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md) |
+| `P030` | -2 | María Alicia Ugarte Martínez (Tía abuela paterna) | `deceased` | `moderate_signal` | `partial` | [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md) |
 | `P006` | -2 | Pilar Núñez-Polo Pellón (Abuela paterna) | `deceased` | `strong_signal` | `partial` | [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md) |
 | `P020` | -2 | María Dolores Núñez-Polo Pellón («Loli», tía abuela paterna) | `deceased` | `strong_signal` | `partial` | [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md) |
 | `P021` | -2 | Alfonso Núñez-Polo Pellón (Tío abuelo paterno) | `deceased` | `strong_signal` | `stub` | [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md) |
+| `P031` | -2 | María Núñez-Polo Pellón («Mari», tía abuela paterna) | `unknown` | `strong_signal` | `stub` | [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md) |
 | `P007` | -2 | Cilinio Álvarez Vidal (Abuelo materno) | `deceased` | `strong_signal` | `partial` | [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md) |
 | `P023` | -2 | Eloina Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md) |
 | `P024` | -2 | Carmina Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md) |

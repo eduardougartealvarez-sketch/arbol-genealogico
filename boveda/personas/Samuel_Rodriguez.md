@@ -4,7 +4,7 @@ type: person
 name: "Samuel Rodríguez [COMPLETAR]"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
-life_status: "unknown"
+life_status: "deceased"
 family: "Rodríguez"
 evidence_tier: "moderate_signal"
 profile_status: "stub"
@@ -18,7 +18,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 
 # Samuel Rodríguez [COMPLETAR]
 
-> **Privacidad activa (`unknown`)**: Aunque por generación (`-4`) es seguro que ha fallecido, no se cambia a `deceased` ni se registran fechas exactas hasta localizar un documento de defunción o esquela.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -27,7 +27,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 | ID en `datos/arbol.yaml` | `P022` | `F002`, `F012` |
 | Nombre completo | Samuel Rodríguez `[COMPLETAR segundo apellido]` | `F002`, `F012` |
 | Sexo | M | `F002`, `F012` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| Estado vital | `deceased` *(confirmado por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |

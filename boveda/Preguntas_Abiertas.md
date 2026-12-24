@@ -7,23 +7,23 @@ tags: [genealogia, preguntas-abiertas, investigacion, pendientes]
 
 # Preguntas abiertas de investigación
 
-Lista maestra y priorizada de las **9 preguntas abiertas (`Q001`–`Q009`)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
+Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 8 abiertas/en progreso, 1 resuelta)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
 
-> **Restricción vigente de privacidad**: las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 16 personas `unknown` (`P003`, `P004`, `P008`, `P012`–`P015`, `P018`, `P019`, `P022`–`P028`) están bloqueadas para búsquedas web nominales. Solo las **8 personas `deceased` confirmadas** (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) admiten búsqueda documental `online`.
+> **Restricción vigente de privacidad**: las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 12 personas `unknown` (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`–`P028`, `P031`) están bloqueadas para búsquedas web nominales. Solo las **15 personas `deceased` confirmadas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`) admiten búsqueda documental `online`.
 
 ## Resumen ejecutivo
 
 | ID | Prioridad | Estado | Personas vinculadas | Estado GPS orientativo | Vía de acceso |
 |---|---|---|---|---|---|
 | `Q001` | `alta` | `en_progreso` | `P002`, `P003`, `P004` | `Probable` / `Unresolved` (`D003`) | `offline` / `hybrid` |
-| `Q002` | `alta` | `en_progreso` | `P003`, `P005`, `P006`, `P020`, `P021` | `Probable` / `Unresolved` (Mari) | `offline` / `hybrid` |
+| `Q002` | `alta` | `en_progreso` | `P003`, `P005`, `P006`, `P020`, `P021`, `P031` | `Probable` / `Unresolved` (estado vital `P031`) | `offline` / `hybrid` |
 | `Q003` | `alta` | `en_progreso` | `P007`, `P008`, `P009`, `P017` | `Probable` / `Unresolved` (Nivel 1) | `offline` / `hybrid` |
-| `Q008` | `alta` | `abierta` | `P016`, `P006`, `P020`, `P021` | `Unresolved` (`D001`, madre Pellón) | `hybrid` / `online` (`deceased`) |
+| `Q008` | `alta` | `en_progreso` | `P016`, `P029`, `P006`, `P020`, `P021`, `P031` | `Unresolved` (`D001`, Nivel 1 `P029`) | `hybrid` / `online` (`deceased`) |
 | `Q004` | `media` | `abierta` | `P003`, `P005`, `P006`, `P008`, `P020` | `Unresolved` | `offline` / `hybrid` |
 | `Q005` | `media` | `en_progreso` | `P010`, `P011`, `P012`, `P013` | `Probable` / `Unresolved` | `offline` |
 | `Q006` | `media` | `abierta` | `P001`, `P003`, `P004` | `Unresolved` | `offline` |
-| `Q007` | `media` | `abierta` | `P004`, `P010` | `Possible` / `Unresolved` | `offline` |
-| `Q009` | `media` | `abierta` | `P014`, `P015`, `P005`, `P018`, `P019`, `P022` | `Unresolved` (`D002`) | `hybrid` / `offline` |
+| `Q007` | `media` | `resuelta` | `P004`, `P010` | `Confirmada oral` (Mercedarias de Santander) | `offline` |
+| `Q009` | `media` | `en_progreso` | `P014`, `P015`, `P005`, `P030`, `P018`, `P019`, `P022` | `Unresolved` (`D002`, Nivel 1/2) | `online` (`deceased`) / `hybrid` |
 
 ---
 
@@ -78,9 +78,8 @@ Lista maestra y priorizada de las **9 preguntas abiertas (`Q001`–`Q009`)** reg
 
 ### Q007 — Colegio de las Mercedarias (`P004`, `P010`)
 
-- **Estado**: `abierta`.
-- **Pregunta**: Confirmar si Yolanda (`P004`) y María Emma (`P010`) estudiaron efectivamente en el colegio de las Mercedarias (dato oral «cree» en `F002`), en qué localidad y centro exacto se ubicaba y en qué etapa aproximada (sin fechas exactas).
-- **Vía de acceso**: exclusivamente `offline`.
+- **Estado**: `resuelta` (`2026-12-24`, `F002`).
+- **Resolución**: Confirmado por la familia que Yolanda (`P004`) y María Emma (`P010`) estudiaron en el **colegio de las Mercedarias de Santander** (sin fechas exactas por privacidad).
 
 ### Q009 — Bisabuelos sin rastro web (`P014`, `P015`) y molino de Sorriba del Esla (`P018`, `P019`, `P022`, `D002`)
 

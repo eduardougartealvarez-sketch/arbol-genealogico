@@ -102,7 +102,7 @@ window.ARBOL_DATA = {
         "F005",
         "F009"
       ],
-      "notas": "Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024) y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Sin primos carnales por rama paterna (confirmar si es hijo único)."
+      "notas": "Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo único de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F002 y F005 (julio de 2024), y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Sin fechas exactas ni empresa actual en este archivo por privacidad."
     },
     {
       "id": "P004",
@@ -133,7 +133,7 @@ window.ARBOL_DATA = {
         "F005",
         "F009"
       ],
-      "notas": "Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Dato oral (F002, «cree»): Yolanda y su hermana fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], ver Q007)."
+      "notas": "Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Confirmación familiar en diciembre de 2026 (F002): Yolanda y su hermana estudiaron en el colegio de las Mercedarias de Santander (Q007 resuelta). Sin fechas exactas ni empresa actual en este archivo por privacidad."
     },
     {
       "id": "P005",
@@ -163,7 +163,7 @@ window.ARBOL_DATA = {
         "F005",
         "F008"
       ],
-      "notas": "Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Veterinario en Cantabria (zona de Ampuero y Laredo), con ayuda de su esposa Pilar Núñez-Polo Pellón (P006). Figura en el BOE como aspirante admitido a oposiciones del Cuerpo de Veterinarios Titulares el 1 de mayo de 1962 y el 7 de septiembre de 1978 (F008). Fallecido antes del 12 de julio de 2024, fecha de defunción de su viuda Pilar Núñez-Polo Pellón (F005). Homónimo descartado por la familia: Eduardo Ugarte de La Barraca (F002). Hipótesis sin confirmar (F013): posible hermana María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años)."
+      "notas": "Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Veterinario en Cantabria (zona de Ampuero y Laredo), con ayuda de su esposa Pilar Núñez-Polo Pellón (P006). Figura en el BOE como aspirante admitido a oposiciones del Cuerpo de Veterinarios Titulares el 1 de mayo de 1962 y el 7 de septiembre de 1978 (F008). Fallecido antes del 12 de julio de 2024, fecha de defunción de su viuda Pilar Núñez-Polo Pellón (F005). Homónimo descartado por la familia: Eduardo Ugarte de La Barraca (F002). Confirmado por la familia el 24/12/2026 (F002): hermano de María Alicia Ugarte Martínez (P030, fallecida en Ampuero en noviembre de 2014 a los 90 años; pendiente de cotejo en Nivel 1/2)."
     },
     {
       "id": "P006",
@@ -193,7 +193,7 @@ window.ARBOL_DATA = {
         "F005",
         "F006"
       ],
-      "notas": "Abuela paterna de Eduardo Ugarte Álvarez (madre de P003), viuda de Eduardo Ugarte Martínez (P005). Falleció en Laredo el 12 de julio de 2024 (sin edad consignada en esquela); funeral con cenizas el 13 de julio de 2024 en la iglesia parroquial de Santa María de Ampuero e inhumación en el cementerio de Ampuero (F005). Hermanos nombrados en su esquela: Alfonso (†) (P021), Loli (†) (P020, María Dolores) y Mari (pendiente de nombre completo en Personas_Sin_Resolver.md). Vivió de joven en Madrid con sus hermanas Loli y Mari (F002). Queda descartada para P006 la duda antigua de F002 sobre el molino cerca de Cistierna, confirmada en la rama materna (P008, Sorriba del Esla). Homónima contemporánea descartada: Pilar Núñez-Polo Romero de Albacete (F013). Hipótesis materna pendiente: Pilar Pellón García (F013)."
+      "notas": "Abuela paterna de Eduardo Ugarte Álvarez (madre de P003), viuda de Eduardo Ugarte Martínez (P005). Hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029). Falleció en Laredo el 12 de julio de 2024 (sin edad consignada en esquela); funeral con cenizas el 13 de julio de 2024 en la iglesia parroquial de Santa María de Ampuero e inhumación en el cementerio de Ampuero (F005). Hermanos: Alfonso (†) (P021), Loli (†) (P020, María Dolores) y Mari (P031, María Núñez-Polo Pellón). Vivió de joven en Madrid con sus hermanas Loli y Mari (F002). Queda descartada para P006 la duda antigua de F002 sobre el molino cerca de Cistierna, confirmada en la rama materna (P008, Sorriba del Esla). Homónima contemporánea descartada: Pilar Núñez-Polo Romero de Albacete (F013)."
     },
     {
       "id": "P007",
@@ -207,7 +207,7 @@ window.ARBOL_DATA = {
       "estado_perfil": "partial",
       "generacion": -2,
       "nacimiento": {
-        "fecha": "entre 1935 y 1936",
+        "fecha": "1936-09-16",
         "lugar": "La Mata del Páramo, San Pedro Bercianos, León, España [confirmar en Nivel 1]"
       },
       "defuncion": {
@@ -223,7 +223,7 @@ window.ARBOL_DATA = {
         "F009",
         "F010"
       ],
-      "notas": "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Falleció en Santander el 5 de noviembre de 2021 a los 85 años (nacimiento estimado entre noviembre de 1935 y noviembre de 1936); funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal."
+      "notas": "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Fecha exacta de nacimiento confirmada por la familia el 24/12/2026: 16 de septiembre de 1936 (F002), concordante con la estimación previa entre 1935 y 1936 derivada de F009 (85 años al fallecer). Falleció en Santander el 5 de noviembre de 2021; funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina (P023), Carmina (P024), Antonio (P025), Hortensia (P026), Merinda (P027) y Ángel (P028)."
     },
     {
       "id": "P008",
@@ -311,7 +311,7 @@ window.ARBOL_DATA = {
         "F002",
         "F009"
       ],
-      "notas": "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Dato oral (F002, «cree»): estudió en el colegio de las Mercedarias con su hermana Yolanda (localidad exacta [COMPLETAR], ver Q007). Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM."
+      "notas": "Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Confirmación familiar en diciembre de 2026 (F002): estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta). Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM."
     },
     {
       "id": "P011",
@@ -407,7 +407,7 @@ window.ARBOL_DATA = {
       "segundo_apellido": "Ruiz",
       "nombre_completo": "José Ugarte Ruiz",
       "sexo": "M",
-      "estado_vital": "unknown",
+      "estado_vital": "deceased",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
       "generacion": -3,
@@ -420,13 +420,13 @@ window.ARBOL_DATA = {
         "lugar": "[COMPLETAR]"
       },
       "origen": "[COMPLETAR]",
-      "residencia_actual": "[COMPLETAR]",
+      "residencia_actual": null,
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/José_Ugarte.md",
       "fuentes": [
         "F002"
       ],
-      "notas": "Bisabuelo paterno, padre de Eduardo Ugarte Martínez (P005) según F002. Sin coincidencias útiles en prensa ni archivos digitales de Cantabria (resultado negativo verificado en búsqueda web; un capitán José Ugarte Ruiz del BOE/Wikipedia es homónimo no vinculado, F013). Sin fechas exactas por privacidad."
+      "notas": "Bisabuelo paterno, padre de Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030) según F002. Estado vital deceased confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Un capitán José Ugarte Ruiz del BOE/Wikipedia es homónimo no vinculado (F013)."
     },
     {
       "id": "P015",
@@ -435,7 +435,7 @@ window.ARBOL_DATA = {
       "segundo_apellido": "Céspedes",
       "nombre_completo": "Alicia Martínez Céspedes",
       "sexo": "F",
-      "estado_vital": "unknown",
+      "estado_vital": "deceased",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
       "generacion": -3,
@@ -448,13 +448,13 @@ window.ARBOL_DATA = {
         "lugar": "[COMPLETAR]"
       },
       "origen": "[COMPLETAR]",
-      "residencia_actual": "[COMPLETAR]",
+      "residencia_actual": null,
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Alicia_Martínez.md",
       "fuentes": [
         "F002"
       ],
-      "notas": "Bisabuela paterna, madre de Eduardo Ugarte Martínez (P005) según F002. Sin coincidencias útiles en prensa ni archivos digitales de Cantabria (homónima deportiva contemporánea en Murcia descartada, F013). Sin fechas exactas por privacidad."
+      "notas": "Bisabuela paterna, madre de Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030) según F002. Estado vital deceased confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Homónima deportiva contemporánea en Murcia descartada (F013)."
     },
     {
       "id": "P016",
@@ -485,7 +485,7 @@ window.ARBOL_DATA = {
         "F004",
         "F013"
       ],
-      "notas": "Bisabuelo paterno, padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y Mari. Figura en el Escalafón General del Cuerpo de Prisiones cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 9 de mayo de 1933, F003) como «Jesús Núñez Polo Gómez de Zamora», nacido el 14 de marzo de 1901, núm. 15 de su categoría en la Sección Técnica Directiva. Por Orden del Ministerio de Justicia publicada en el BOE de 6 de marzo de 1939 (F004), fue separado definitivamente del servicio tras ejercer como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña); también constan referencias en abril de 1937 (reintegración el 27/04/1937 y destino a la Prisión Provincial de Málaga el 30/04/1937, pendientes de cotejo de imagen PDF). Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido compuesto «Gómez de Zamora» (F003). Hipótesis de esposa sin confirmar (F013): Pilar Pellón García (San Pantaleón de Aras, Cantabria)."
+      "notas": "Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Figura en el Escalafón General del Cuerpo de Prisiones cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 9 de mayo de 1933, F003) como «Jesús Núñez Polo Gómez de Zamora», nacido el 14 de marzo de 1901, núm. 15 de su categoría en la Sección Técnica Directiva. Por Orden del Ministerio de Justicia publicada en el BOE de 6 de marzo de 1939 (F004), fue separado definitivamente del servicio tras ejercer como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña); también constan referencias en abril de 1937 (reintegración el 27/04/1937 y destino a la Prisión Provincial de Málaga el 30/04/1937, pendientes de cotejo directo). Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido compuesto «Gómez de Zamora» (F003). Esposa Pilar Pellón García (P029, San Pantaleón de Aras) confirmada por la familia el 24/12/2026 (F002, F013); pendiente de cotejo Nivel 1."
     },
     {
       "id": "P017",
@@ -523,7 +523,7 @@ window.ARBOL_DATA = {
       "segundo_apellido": "Andrés",
       "nombre_completo": "Teodoro Rodríguez Andrés",
       "sexo": "M",
-      "estado_vital": "unknown",
+      "estado_vital": "deceased",
       "nivel_evidencia": "strong_signal",
       "estado_perfil": "partial",
       "generacion": -3,
@@ -536,7 +536,7 @@ window.ARBOL_DATA = {
         "lugar": "[COMPLETAR]"
       },
       "origen": "Sorriba del Esla, Cistierna, León, España",
-      "residencia_actual": "[COMPLETAR]",
+      "residencia_actual": null,
       "ocupacion": "Molinero y titular del Molino de Teodoro (Sorriba del Esla)",
       "ficha_boveda": "boveda/personas/Teodoro_Rodríguez.md",
       "fuentes": [
@@ -544,7 +544,7 @@ window.ARBOL_DATA = {
         "F011",
         "F012"
       ],
-      "notas": "Bisabuelo materno, hijo de Samuel Rodríguez (P022), esposo de Elvia Tagarro Martínez (P019) y padre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro (F002, F012). Confirmado en el BOE de enero de 1993 (F011) como titular del aprovechamiento hidráulico en Sorriba del Esla (Cistierna, León) afectado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m). Ver discrepancia D002 sobre el año de expropiación. Sin esquela localizada; se mantiene como unknown y sin fechas exactas por privacidad."
+      "notas": "Bisabuelo materno, hijo de Samuel Rodríguez (P022), esposo de Elvia Tagarro Martínez (P019) y padre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Confirmado en el BOE de enero de 1993 (F011) como titular del aprovechamiento hidráulico en Sorriba del Esla (Cistierna, León) afectado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m). Ver discrepancia D002 sobre el año de expropiación."
     },
     {
       "id": "P019",
@@ -553,7 +553,7 @@ window.ARBOL_DATA = {
       "segundo_apellido": "Martínez",
       "nombre_completo": "Elvia Tagarro Martínez",
       "sexo": "F",
-      "estado_vital": "unknown",
+      "estado_vital": "deceased",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "partial",
       "generacion": -3,
@@ -566,14 +566,14 @@ window.ARBOL_DATA = {
         "lugar": "[COMPLETAR]"
       },
       "origen": "Sorriba del Esla, Cistierna, León, España [lugar de nacimiento por confirmar]",
-      "residencia_actual": "[COMPLETAR]",
+      "residencia_actual": null,
       "ocupacion": "Copropietaria del Molino de Teodoro (Sorriba del Esla)",
       "ficha_boveda": "boveda/personas/Elvia_Tagarro.md",
       "fuentes": [
         "F002",
         "F012"
       ],
-      "notas": "Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según MOLINUM (F002, F012). Sin esquela localizada en prensa digital; se mantiene como unknown y sin fechas exactas por privacidad."
+      "notas": "Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea)."
     },
     {
       "id": "P020",
@@ -641,7 +641,7 @@ window.ARBOL_DATA = {
       "segundo_apellido": "[COMPLETAR]",
       "nombre_completo": "Samuel Rodríguez [COMPLETAR]",
       "sexo": "M",
-      "estado_vital": "unknown",
+      "estado_vital": "deceased",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
       "generacion": -4,
@@ -661,7 +661,7 @@ window.ARBOL_DATA = {
         "F002",
         "F012"
       ],
-      "notas": "Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Según la referencia a MOLINUM (noviembre-diciembre de 2011, Beatriz Rodríguez Rodríguez, F002 y F012), transmitió el molino de Sorriba del Esla a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León). Se mantiene como unknown y sin fechas exactas por privacidad."
+      "notas": "Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Estado vital deceased confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Según la referencia a MOLINUM (noviembre-diciembre de 2011, Beatriz Rodríguez Rodríguez, F002 y F012), transmitió el molino de Sorriba del Esla a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León)."
     },
     {
       "id": "P023",
@@ -830,6 +830,94 @@ window.ARBOL_DATA = {
         "F010"
       ],
       "notas": "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
+    },
+    {
+      "id": "P029",
+      "nombre": "Pilar",
+      "primer_apellido": "Pellón",
+      "segundo_apellido": "García",
+      "nombre_completo": "Pilar Pellón García",
+      "sexo": "F",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "partial",
+      "generacion": -3,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "San Pantaleón de Aras, Voto, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Pilar_Pellon_Garcia.md",
+      "fuentes": [
+        "F002",
+        "F006",
+        "F013"
+      ],
+      "notas": "Bisabuela paterna, esposa de Jesús Núñez-Polo Gómez de Zamora (P016) y madre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Identidad y vínculo con San Pantaleón de Aras (Voto, Cantabria) confirmados por la familia el 24/12/2026 (F002), concordando con el registro de geneanet.org (F013) y el lugar del funeral de su hija María Dolores (F006). Estado vital deceased confirmado por la familia; pendiente de verificación documental Nivel 1 en San Pantaleón de Aras / AHD Santander (Q008)."
+    },
+    {
+      "id": "P030",
+      "nombre": "María Alicia",
+      "primer_apellido": "Ugarte",
+      "segundo_apellido": "Martínez",
+      "nombre_completo": "María Alicia Ugarte Martínez",
+      "sexo": "F",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "partial",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "entre 1923 y 1924",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "2014-11",
+        "lugar": "Ampuero, Cantabria, España"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Maria_Alicia_Ugarte_Martinez.md",
+      "fuentes": [
+        "F002",
+        "F013"
+      ],
+      "notas": "Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Confirmada por la familia el 24/12/2026 (F002). Según la referencia de esquela en El Diario Montañés (noviembre de 2014, F013), falleció en Ampuero a los 90 años (nacimiento estimado entre 1923 y 1924), viuda de Agapito Barriocanal Arriola. Pendiente de cotejar la esquela completa y partida literal (Q009)."
+    },
+    {
+      "id": "P031",
+      "nombre": "María",
+      "primer_apellido": "Núñez-Polo",
+      "segundo_apellido": "Pellón",
+      "nombre_completo": "María Núñez-Polo Pellón",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR] (vivió de joven en Madrid)",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Maria_Nunez-Polo_Pellon.md",
+      "fuentes": [
+        "F002",
+        "F005"
+      ],
+      "notas": "Tía abuela paterna (conocida familiarmente como «Mari»), hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029), y hermana de Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021). Vivió de joven en Madrid con sus hermanas Pilar y Loli (F002) y figura citada como «Mari» (sin cruz †) en la esquela de Pilar (F005). Nombre legal completo («María Núñez-Polo Pellón») confirmado por la familia en diciembre de 2026 (F002). Estado vital unknown; bloqueada para búsqueda web y sin fechas exactas por privacidad."
     }
   ],
   "familias": [
@@ -957,7 +1045,8 @@ window.ARBOL_DATA = {
         "P015"
       ],
       "hijos": [
-        "P005"
+        "P005",
+        "P030"
       ],
       "matrimonio": {
         "fecha": "[COMPLETAR]",
@@ -965,20 +1054,23 @@ window.ARBOL_DATA = {
       },
       "nivel_evidencia": "moderate_signal",
       "fuentes": [
-        "F002"
+        "F002",
+        "F013"
       ],
-      "notas": "Padres del abuelo paterno Eduardo Ugarte Martínez (P005) según F002. Comprobar hipótesis de hija María Alicia Ugarte Martínez (F013) y localizar documentación Nivel 1 (Q009)."
+      "notas": "Padres del abuelo paterno Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030, confirmada por la familia el 24/12/2026, F002/F013). Pendiente localizar documentación Nivel 1 (Q009)."
     },
     {
       "id": "FAM007",
       "tipo": "parental",
       "progenitores": [
-        "P016"
+        "P016",
+        "P029"
       ],
       "hijos": [
         "P006",
         "P020",
-        "P021"
+        "P021",
+        "P031"
       ],
       "matrimonio": {
         "fecha": "[COMPLETAR]",
@@ -989,9 +1081,10 @@ window.ARBOL_DATA = {
         "F002",
         "F005",
         "F006",
-        "F007"
+        "F007",
+        "F013"
       ],
-      "notas": "Rama Núñez-Polo Pellón. Incluye a Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021); la hermana Mari sigue pendiente de nombre completo en boveda/Personas_Sin_Resolver.md. Madre de apellido Pellón (hipótesis Pilar Pellón García, F013) pendiente de confirmación Nivel 1 (Q008)."
+      "notas": "Rama Núñez-Polo Pellón. Incluye a Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029, confirmada por la familia el 24/12/2026), y sus hijos Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Pendiente de confirmación Nivel 1 en San Pantaleón de Aras (Voto, Cantabria) (Q008)."
     },
     {
       "id": "FAM008",
@@ -1210,10 +1303,11 @@ window.ARBOL_DATA = {
         "P005",
         "P006",
         "P020",
-        "P021"
+        "P021",
+        "P031"
       ],
-      "pregunta": "Completar lugares/fechas de nacimiento de P005 y P006, fecha exacta de defunción de P005 (anterior a julio de 2024), confirmar si P003 es hijo único y averiguar el nombre legal completo y estado vital de Mari Núñez-Polo Pellón (única hermana de P006 aún sin resolver).",
-      "siguiente_paso": "Entrevista familiar + consulta del Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de P006/P020/Mari) y expediente del Colegio Oficial de Veterinarios de Cantabria.",
+      "pregunta": "Completar lugares/fechas de nacimiento de P005 y P006, fecha exacta de defunción de P005 (anterior a julio de 2024) y estado vital/residencia de María Núñez-Polo Pellón «Mari» (P031). (P003 ya confirmado como hijo único y nombre legal de P031 confirmado el 24/12/2026 en F002).",
+      "siguiente_paso": "Consulta del Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de P006/P020/P031) y expediente del Colegio Oficial de Veterinarios de Cantabria.",
       "estado": "en_progreso"
     },
     {
@@ -1225,7 +1319,7 @@ window.ARBOL_DATA = {
         "P009",
         "P017"
       ],
-      "pregunta": "Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacido entre 1935 y 1936 en La Mata del Páramo) y la defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019), así como el estado vital actual y datos de nacimiento de Emma Rodríguez Tagarro (P008). (Topónimo «La Mata del Páramo» y molino de Sorriba del Esla ya resueltos).",
+      "pregunta": "Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacimiento familiar confirmado 16/09/1936 en La Mata del Páramo) y la defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019), así como el estado vital actual y datos de nacimiento de Emma Rodríguez Tagarro (P008).",
       "siguiente_paso": "Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (partido judicial de La Bañeza) y en el Registro Civil de Cistierna (León), y contrastar con P004/P010.",
       "estado": "en_progreso"
     },
@@ -1275,22 +1369,24 @@ window.ARBOL_DATA = {
         "P004",
         "P010"
       ],
-      "pregunta": "Confirmar si Yolanda (P004) y María Emma (P010) estudiaron efectivamente en el colegio de las Mercedarias (dato oral «cree» en F002), en qué localidad y centro exacto se ubicaba (no asumir Santander sin confirmación) y en qué etapa aproximada (sin registrar fechas exactas).",
-      "siguiente_paso": "Contrastar con entrevista familiar no sugestiva a P004/P010 usando listas_verificacion/entrevistar-familiar.md; criterio de refutación: confirmación directa de haber cursado estudios en otro centro.",
-      "estado": "abierta"
+      "pregunta": "Confirmar si Yolanda (P004) y María Emma (P010) estudiaron efectivamente en el colegio de las Mercedarias y en qué localidad exacta.",
+      "siguiente_paso": "Resuelta el 24/12/2026 mediante confirmación familiar (F002): colegio de las Mercedarias de Santander (sin fechas exactas por privacidad).",
+      "estado": "resuelta"
     },
     {
       "id": "Q008",
       "prioridad": "alta",
       "persona_ids": [
         "P016",
+        "P029",
         "P006",
         "P020",
-        "P021"
+        "P021",
+        "P031"
       ],
-      "pregunta": "Confirmar la identidad de la bisabuela paterna (madre de apellido Pellón; verificar hipótesis terciaria «Pilar Pellón García» en San Pantaleón de Aras, F013), resolver D001 («Gómez de Zamora» vs. «Gómez, de Zamora») y localizar partida literal de nacimiento (1901), expediente de Prisiones en el AGA y fecha/lugar de defunción de Jesús Núñez-Polo Gómez de Zamora (P016).",
+      "pregunta": "Verificar en Nivel 1 la identidad y matrimonio de Pilar Pellón García (P029, confirmada por la familia el 24/12/2026 en San Pantaleón de Aras, F002/F013), resolver D001 («Gómez de Zamora» vs. «Gómez, de Zamora») y localizar partida literal de nacimiento (1901), expediente de Prisiones en el AGA y fecha/lugar de defunción de Jesús Núñez-Polo Gómez de Zamora (P016).",
       "siguiente_paso": "Cotejar PDF originales de Gaceta de Madrid 1933 (F003) y BOE 1937/1939 (F004); consultar expediente personal del Cuerpo de Prisiones en el AGA (Alcalá de Henares) y actas matrimoniales/bautismales en San Pantaleón de Aras (Voto, AHD Santander).",
-      "estado": "abierta"
+      "estado": "en_progreso"
     },
     {
       "id": "Q009",
@@ -1299,13 +1395,14 @@ window.ARBOL_DATA = {
         "P014",
         "P015",
         "P005",
+        "P030",
         "P018",
         "P019",
         "P022"
       ],
-      "pregunta": "Localizar fuentes Nivel 1 para los bisabuelos sin rastro web (P014 José Ugarte Ruiz y P015 Alicia Martínez Céspedes, contrastando además si María Alicia Ugarte Martínez de F013 fue hermana de P005) y para el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, cotejar texto íntegro de MOLINUM n.º 43 y resolver discrepancia D002).",
-      "siguiente_paso": "Solicitar partida literal de nacimiento de P005 (donde constarán P014 y P015) en Ampuero/Laredo; consultar Registro Civil de Cistierna, AHDL y repositorio ACEM/molinologia.es para el número 43 de MOLINUM.",
-      "estado": "abierta"
+      "pregunta": "Localizar fuentes Nivel 1 para los bisabuelos P014 (José Ugarte Ruiz) y P015 (Alicia Martínez Céspedes), verificar la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030, confirmada como hermana de P005 el 24/12/2026), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, cotejar MOLINUM n.º 43 y resolver discrepancia D002).",
+      "siguiente_paso": "Buscar esquela de P030 en El Diario Montañés y registros de P014/P015/P018/P019/P022 en línea (confirmados como deceased); solicitar partidas literales en Ampuero/Laredo y Cistierna, AHDL y repositorio ACEM/molinologia.es.",
+      "estado": "en_progreso"
     }
   ]
 };

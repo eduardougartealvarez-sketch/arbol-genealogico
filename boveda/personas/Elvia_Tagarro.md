@@ -4,7 +4,7 @@ type: person
 name: "Elvia Tagarro Martínez"
 born: "[COMPLETAR]"
 died: "[COMPLETAR]"
-life_status: "unknown"
+life_status: "deceased"
 family: "Tagarro"
 evidence_tier: "moderate_signal"
 profile_status: "partial"
@@ -18,7 +18,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 
 # Elvia Tagarro Martínez
 
-> **Privacidad activa (`unknown`)**: No se ha localizado esquela ni partida de defunción digitalizada. Se mantiene como `unknown` y sin fechas exactas de nacimiento o defunción hasta confirmación documental.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -27,7 +27,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 | ID en `datos/arbol.yaml` | `P019` | `F002`, `F012` |
 | Nombre completo | Elvia Tagarro Martínez | `F002`, `F012` |
 | Sexo | F | `F002`, `F012` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| Estado vital | `deceased` *(confirmado por la familia el 24/12/2026)* | `F002` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |

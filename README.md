@@ -13,37 +13,40 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (5 generaciones, 28 personas)
+## Estado actual del árbol (5 generaciones, 31 personas)
 
-El punto de partida combina los hechos iniciales (`F001`), las notas dictadas de historia oral recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental inicial (`F003`–`F012`, Nivel 1 y 2; ver también hipótesis terciarias en `F013`). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
+El punto de partida combina los hechos iniciales (`F001`), las notas dictadas y confirmaciones familiares recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental (`F003`–`F012`, Nivel 1 y 2; ver también `F013`). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
 
 ```text
 Generación -4 (Tatarabuelos)
-└── [P022] Samuel Rodríguez [COMPLETAR] (unknown, moderate_signal) — Molino de Sorriba del Esla
+└── [P022] Samuel Rodríguez [COMPLETAR] (deceased, moderate_signal) — Molino de Sorriba del Esla
           │ (FAM009)
           ▼
 Generación -3 (Bisabuelos)
-├── Rama paterna - Ugarte/Martínez (FAM006 -> P005):
-│   ├── [P014] José Ugarte Ruiz (unknown, moderate_signal)
-│   └── [P015] Alicia Martínez Céspedes (unknown, moderate_signal)
-├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021 + Mari):
-│   └── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
+├── Rama paterna - Ugarte/Martínez (FAM006 -> P005, P030):
+│   ├── [P014] José Ugarte Ruiz (deceased, moderate_signal)
+│   └── [P015] Alicia Martínez Céspedes (deceased, moderate_signal)
+├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021, P031):
+│   ├── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
+│   └── [P029] Pilar Pellón García (deceased, moderate_signal) — San Pantaleón de Aras
 ├── Rama materna - Álvarez/Vidal (FAM004 -> P007, P023–P028):
 │   ├── [P017] Salustiano Álvarez Pérez (deceased, strong_signal) — La Mata del Páramo
 │   └── [P009] Leonisa Vidal Vidal (deceased, strong_signal) — 1916–2019, La Mata del Páramo
 └── Rama materna - Rodríguez/Tagarro (FAM008 -> P008 + Teodoro, Emilio):
-    ├── [P018] Teodoro Rodríguez Andrés (unknown, strong_signal) — Molino de Teodoro, Sorriba
-    └── [P019] Elvia Tagarro Martínez (unknown, moderate_signal) — Molino de Teodoro, Sorriba
+    ├── [P018] Teodoro Rodríguez Andrés (deceased, strong_signal) — Molino de Teodoro, Sorriba
+    └── [P019] Elvia Tagarro Martínez (deceased, moderate_signal) — Molino de Teodoro, Sorriba
 
 Generación -2 (Abuelos y tíos abuelos)
 ├── Rama paterna (FAM002 -> P003):
 │   ├── [P005] Eduardo Ugarte Martínez (deceased, strong_signal) — Veterinario, Cantabria
+│   ├── [P030] María Alicia Ugarte Martínez (deceased, moderate_signal) — †2014 Ampuero
 │   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
 ├── Hermanos de P006 (FAM007):
 │   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
-│   └── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+│   ├── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+│   └── [P031] María Núñez-Polo Pellón «Mari» (unknown, strong_signal) — Madrid (juventud)
 └── Rama materna (FAM003 -> P004, P010):
-    ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — La Mata del Páramo / †2021 Santander
+    ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
     ├── [P023–P028] Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (unknown)
     └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
 
@@ -76,7 +79,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P028, FAM001–FAM009, F001–F013, Q001–Q009)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F013, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente
@@ -90,7 +93,7 @@ arbol-genealogico/
 │   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
 │   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Mari)
 │   ├── Estrategia_Investigacion.md     # Plan por fases para Cantabria, Castilla y León y Madrid
-│   ├── personas/                       # 28 fichas individuales (P001–P028 y futuras incorporaciones)
+│   ├── personas/                       # 31 fichas individuales (P001–P031 y futuras incorporaciones)
 │   ├── regiones/                       # Guías locales (Cantabria_Santander.md, Castilla_y_Leon.md, Madrid.md)
 │   ├── apellidos/                      # Notas por apellido (Ugarte.md, Alvarez.md)
 │   └── plantillas/                     # 8 plantillas reutilizables (persona, certificado, entrevista, etc.)

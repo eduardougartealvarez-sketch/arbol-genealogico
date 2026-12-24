@@ -38,7 +38,8 @@ tags: [genealogia, persona, ugarte, cantabria, ampuero, laredo, veterinario, abu
 | Padre | [José Ugarte Ruiz](./José_Ugarte.md) (`P014`) | `F002` |
 | Madre | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002` |
 | Pareja / Cónyuge | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`) | `F002`, `F005` |
-| Hijos | [Eduardo Ugarte Núñez-Polo](./Padre_Ugarte.md) (`P003`) *(confirmar si hubo más hijos)* | `F002`, `F005` |
+| Hermanos | [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`, confirmada por la familia el 24/12/2026) | `F002`, `F013` |
+| Hijos | [Eduardo Ugarte Núñez-Polo](./Padre_Ugarte.md) (`P003`, hijo único confirmado el 24/12/2026) | `F002`, `F005` |
 
 ## Biografía
 
@@ -50,7 +51,7 @@ Abuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
   - **BOE núm. 214, de 7 de septiembre de 1978** (Orden de 8 de agosto de 1978): incluido en la relación provisional de aspirantes admitidos a pruebas selectivas del Cuerpo de Veterinarios Titulares.
 - **Defunción**: fallecido con anterioridad al **12 de julio de 2024**, fecha en la que su esposa Pilar murió constando como viuda suya (`F005`).
 - **Homónimo descartado**: la familia confirmó en `F002` que el veterinario Eduardo Ugarte de *La Barraca* es un homónimo ajeno al árbol.
-- **Hipótesis pendiente (`F013`)**: en *El Diario Montañés* (noviembre de 2014) figura la esquela de **María Alicia Ugarte Martínez**, fallecida en Ampuero a los 90 años (viuda de Agapito Barriocanal Arriola). Coinciden localidad y apellidos (y el nombre Alicia con `P015`), pero **NO está confirmada** como hermana de `P005` (`Q009`).
+- **Hermana confirmada (`P030`, `F002`/`F013`)**: la familia confirmó el 24/12/2026 que **María Alicia Ugarte Martínez** (esquela en *El Diario Montañés*, noviembre de 2014, fallecida en Ampuero a los 90 años, viuda de Agapito Barriocanal Arriola) era hermana de `P005`. Pendiente de cotejar la esquela íntegra y la partida literal (`Q009`).
 
 ## Evaluación de evidencia (GPS orientativo)
 

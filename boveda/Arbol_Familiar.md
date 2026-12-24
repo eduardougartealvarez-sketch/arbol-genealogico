@@ -7,9 +7,9 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P028`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F013` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F013` (historia oral, boletines oficiales y esquelas/prensa).
 
-> **Nota de veracidad y privacidad**: 8 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 16 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
+> **Nota de veracidad y privacidad**: 15 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 12 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
 
 ## Manifiesto de fragmentos
 
@@ -17,37 +17,40 @@ Mientras el árbol sea compacto, todas las personas permanecen en este archivo p
 
 | Archivo | Región | Contenido |
 | --- | --- | --- |
-| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P028) |
+| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P031) |
 
-## Esquema ASCII (5 generaciones, 28 personas, 9 familias)
+## Esquema ASCII (5 generaciones, 31 personas, 9 familias)
 
 ```text
 Generación -4 (Tatarabuelos)
-└── [P022] Samuel Rodríguez [COMPLETAR] (unknown, moderate_signal) — Molino de Sorriba del Esla
+└── [P022] Samuel Rodríguez [COMPLETAR] (deceased, moderate_signal) — Molino de Sorriba del Esla
           │ (FAM009)
           ▼
 Generación -3 (Bisabuelos)
-├── Rama paterna - Ugarte/Martínez (FAM006 -> P005):
-│   ├── [P014] José Ugarte Ruiz (unknown, moderate_signal)
-│   └── [P015] Alicia Martínez Céspedes (unknown, moderate_signal)
-├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021 + Mari):
-│   └── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
+├── Rama paterna - Ugarte/Martínez (FAM006 -> P005, P030):
+│   ├── [P014] José Ugarte Ruiz (deceased, moderate_signal)
+│   └── [P015] Alicia Martínez Céspedes (deceased, moderate_signal)
+├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021, P031):
+│   ├── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
+│   └── [P029] Pilar Pellón García (deceased, moderate_signal) — San Pantaleón de Aras
 ├── Rama materna - Álvarez/Vidal (FAM004 -> P007, P023–P028):
 │   ├── [P017] Salustiano Álvarez Pérez (deceased, strong_signal) — La Mata del Páramo
 │   └── [P009] Leonisa Vidal Vidal (deceased, strong_signal) — 1916–2019, La Mata del Páramo
 └── Rama materna - Rodríguez/Tagarro (FAM008 -> P008 + Teodoro, Emilio):
-    ├── [P018] Teodoro Rodríguez Andrés (unknown, strong_signal) — Molino de Teodoro, Sorriba
-    └── [P019] Elvia Tagarro Martínez (unknown, moderate_signal) — Molino de Teodoro, Sorriba
+    ├── [P018] Teodoro Rodríguez Andrés (deceased, strong_signal) — Molino de Teodoro, Sorriba
+    └── [P019] Elvia Tagarro Martínez (deceased, moderate_signal) — Molino de Teodoro, Sorriba
 
-Generación -2 (Abuelos y tíos abuelos paternos)
+Generación -2 (Abuelos y tíos abuelos)
 ├── Rama paterna (FAM002 -> P003):
 │   ├── [P005] Eduardo Ugarte Martínez (deceased, strong_signal) — Veterinario, Cantabria
+│   ├── [P030] María Alicia Ugarte Martínez (deceased, moderate_signal) — †2014 Ampuero
 │   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
 ├── Hermanos de P006 (FAM007):
 │   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
-│   └── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+│   ├── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+│   └── [P031] María Núñez-Polo Pellón «Mari» (unknown, strong_signal) — Madrid (juventud)
 └── Rama materna (FAM003 -> P004, P010):
-    ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — La Mata del Páramo / †2021 Santander
+    ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
     ├── [P023–P028] Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (unknown, moderate_signal)
     └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
 
@@ -70,29 +73,32 @@ Generación -1 (Progenitores y rama colateral materna)
         └── [P013] Miguel Arteaga Álvarez (unknown, moderate_signal)
 ```
 
-## Diagrama Mermaid (`P001`–`P028` y `FAM001`–`FAM009`)
+## Diagrama Mermaid (`P001`–`P031` y `FAM001`–`FAM009`)
 
 ```mermaid
 flowchart TD
     subgraph G4["Generación -4 (Tatarabuelos)"]
-        P022["P022: Samuel Rodríguez (unknown)"]
+        P022["P022: Samuel Rodríguez (deceased)"]
     end
 
     subgraph G3["Generación -3 (Bisabuelos)"]
-        P014["P014: José Ugarte Ruiz (unknown)"]
-        P015["P015: Alicia Martínez Céspedes (unknown)"]
+        P014["P014: José Ugarte Ruiz (deceased)"]
+        P015["P015: Alicia Martínez Céspedes (deceased)"]
         P016["P016: Jesús Núñez-Polo Gómez de Zamora (deceased)"]
+        P029["P029: Pilar Pellón García (deceased)"]
         P017["P017: Salustiano Álvarez Pérez (deceased)"]
         P009["P009: Leonisa Vidal Vidal (deceased)"]
-        P018["P018: Teodoro Rodríguez Andrés (unknown)"]
-        P019["P019: Elvia Tagarro Martínez (unknown)"]
+        P018["P018: Teodoro Rodríguez Andrés (deceased)"]
+        P019["P019: Elvia Tagarro Martínez (deceased)"]
     end
 
     subgraph G2["Generación -2 (Abuelos y tíos abuelos)"]
         P005["P005: Eduardo Ugarte Martínez (deceased)"]
+        P030["P030: María Alicia Ugarte Martínez (deceased)"]
         P006["P006: Pilar Núñez-Polo Pellón (deceased)"]
         P020["P020: María Dolores «Loli» Núñez-Polo Pellón (deceased)"]
         P021["P021: Alfonso Núñez-Polo Pellón (deceased)"]
+        P031["P031: María «Mari» Núñez-Polo Pellón (unknown)"]
         P007["P007: Cilinio Álvarez Vidal (deceased)"]
         P023["P023: Eloina Álvarez Vidal (unknown)"]
         P024["P024: Carmina Álvarez Vidal (unknown)"]
@@ -131,11 +137,14 @@ flowchart TD
     P014 --> FAM006
     P015 --> FAM006
     FAM006 --> P005
+    FAM006 --> P030
 
     P016 --> FAM007
+    P029 --> FAM007
     FAM007 --> P006
     FAM007 --> P020
     FAM007 --> P021
+    FAM007 --> P031
 
     P017 --> FAM004
     P009 --> FAM004
@@ -175,25 +184,28 @@ flowchart TD
 
 ### Generación -4 (Tatarabuelos)
 
-- **Samuel Rodríguez `[COMPLETAR]`** (`P022`, `unknown`, `moderate_signal`, `stub`; propietario anterior del molino de Sorriba del Esla, padre de `P018`) — [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md)
+- **Samuel Rodríguez `[COMPLETAR]`** (`P022`, `deceased`, `moderate_signal`, `stub`; propietario anterior del molino de Sorriba del Esla, padre de `P018`) — [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md)
 
 ### Generación -3 (Bisabuelos)
 
-- **José Ugarte Ruiz** (`P014`, `unknown`, `moderate_signal`, `stub`; padre de `P005`) — [José_Ugarte.md](personas/José_Ugarte.md)
-- **Alicia Martínez Céspedes** (`P015`, `unknown`, `moderate_signal`, `stub`; madre de `P005`) — [Alicia_Martínez.md](personas/Alicia_Martínez.md)
+- **José Ugarte Ruiz** (`P014`, `deceased`, `moderate_signal`, `stub`; padre de `P005` y `P030`) — [José_Ugarte.md](personas/José_Ugarte.md)
+- **Alicia Martínez Céspedes** (`P015`, `deceased`, `moderate_signal`, `stub`; madre de `P005` y `P030`) — [Alicia_Martínez.md](personas/Alicia_Martínez.md)
 - **Jesús Núñez-Polo Gómez de Zamora** (`P016`, `deceased`, `strong_signal`, `partial`; n. 1901-03-14, funcionario de Prisiones en El Dueso/Santoña y Madrid, `D001`) — [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md)
+- **Pilar Pellón García** (`P029`, `deceased`, `moderate_signal`, `partial`; San Pantaleón de Aras, Voto, Cantabria; esposa de `P016`) — [Pilar_Pellon_Garcia.md](personas/Pilar_Pellon_Garcia.md)
 - **Salustiano Álvarez Pérez** (`P017`, `deceased`, `strong_signal`, `partial`; fallecido antes de 2019, esposo de `P009`, La Mata del Páramo) — [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md)
 - **Leonisa Vidal Vidal** (`P009`, `deceased`, `strong_signal`, `partial`; 1916-03-07 a 2019-09-21, 103 años, La Mata del Páramo) — [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md)
-- **Teodoro Rodríguez Andrés** (`P018`, `unknown`, `strong_signal`, `partial`; titular del Molino de Teodoro en Sorriba del Esla, BOE enero 1993, `D002`) — [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md)
-- **Elvia Tagarro Martínez** (`P019`, `unknown`, `moderate_signal`, `partial`; copropietaria del Molino de Teodoro en Sorriba del Esla) — [Elvia_Tagarro.md](personas/Elvia_Tagarro.md)
+- **Teodoro Rodríguez Andrés** (`P018`, `deceased`, `strong_signal`, `partial`; titular del Molino de Teodoro en Sorriba del Esla, BOE enero 1993, `D002`) — [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md)
+- **Elvia Tagarro Martínez** (`P019`, `deceased`, `moderate_signal`, `partial`; copropietaria del Molino de Teodoro en Sorriba del Esla) — [Elvia_Tagarro.md](personas/Elvia_Tagarro.md)
 
 ### Generación -2 (Abuelos y tíos abuelos paternos)
 
 - **Eduardo Ugarte Martínez** (`P005`, `deceased`, `strong_signal`, `partial`; fallecido antes de julio de 2024; veterinario en Cantabria, BOE 1962 y 1978) — [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md)
+- **María Alicia Ugarte Martínez** (`P030`, `deceased`, `moderate_signal`, `partial`; n. est. 1923–1924, f. nov. 2014 en Ampuero, hermana de `P005`) — [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md)
 - **Pilar Núñez-Polo Pellón** (`P006`, `deceased`, `strong_signal`, `partial`; fallecida 2024-07-12 en Laredo, funeral e inhumación en Ampuero) — [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md)
 - **María Dolores Núñez-Polo Pellón («Loli»)** (`P020`, `deceased`, `strong_signal`, `partial`; n. entre 1928 y 1929, fallecida 2023-01-18 en Santander, funeral en San Pantaleón de Aras) — [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md)
 - **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `stub`; fallecido antes de julio de 2024; documentado en Madrid, OEPM 1965 y BOE) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)
-- **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; n. entre 1935 y 1936 en La Mata del Páramo, fallecido 2021-11-05 en Santander) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
+- **María Núñez-Polo Pellón («Mari»)** (`P031`, `unknown`, `strong_signal`, `stub`; hermana de `P006`, `P020` y `P021`) — [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md)
+- **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; n. 1936-09-16 en La Mata del Páramo, fallecido 2021-11-05 en Santander) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
 - **Eloina Álvarez Vidal** (`P023`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md)
 - **Carmina Álvarez Vidal** (`P024`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md)
 - **Antonio Álvarez Vidal** (`P025`, `unknown`, `moderate_signal`, `stub`; hermano de `P007`, `F010`) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)
@@ -225,14 +237,14 @@ flowchart TD
 | `FAM003` | `parental` | `P007`, `P008` | `P004`, `P010` | `strong_signal` | Confirmada por `F009`; pendiente nacimiento/matrimonio Nivel 1 (`Q003`) |
 | `FAM004` | `parental` | `P017`, `P009` | `P007`, `P023`–`P028` | `strong_signal` | Confirmada por `F010` en La Mata del Páramo |
 | `FAM005` | `parental` | `P010`, `P011` | `P012`, `P013` | `strong_signal` | Confirmada por `F009`; apellidos oficiales de `P012`/`P013` pendientes (`Q005`) |
-| `FAM006` | `parental` | `P014`, `P015` | `P005` | `moderate_signal` | Oral `F002`; pendiente partida literal de `P005` (`Q009`) |
-| `FAM007` | `parental` | `P016` | `P006`, `P020`, `P021` | `moderate_signal` | Falta madre Pellón (hipótesis `F013`) y hermana Mari (`Q002`, `Q008`) |
+| `FAM006` | `parental` | `P014`, `P015` | `P005`, `P030` | `moderate_signal` | Confirmada por la familia (`F002`); pendiente Nivel 1 (`Q009`) |
+| `FAM007` | `parental` | `P016`, `P029` | `P006`, `P020`, `P021`, `P031` | `moderate_signal` | Confirmada por la familia (`F002`); pendiente Nivel 1 en Voto (`Q008`) |
 | `FAM008` | `parental` | `P018`, `P019` | `P008` | `moderate_signal` | Molino de Sorriba del Esla; también Teodoro y Emilio Rodríguez Tagarro (`Q009`) |
 | `FAM009` | `parental` | `P022` | `P018` | `moderate_signal` | Falta madre Andrés y cotejo de *MOLINUM* n.º 43 (`Q009`) |
 
 ## Personas mencionadas sin ficha propia
 
-Ver [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (**Mari Núñez-Polo Pellón**, hipótesis **Pilar Pellón García**, hipótesis **María Alicia Ugarte Martínez**, hermanos de `P008` y madre de `P018`).
+Ver [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (hermanos de `P008` y madre de `P018`).
 
 ## Navegación rápida
 

@@ -2,7 +2,7 @@
 id: "P007"
 type: person
 name: "Cilinio Álvarez Vidal"
-born: "entre 1935 y 1936"
+born: "1936-09-16"
 died: "2021-11-05"
 life_status: "deceased"
 family: "Álvarez"
@@ -29,7 +29,7 @@ tags: [genealogia, persona, alvarez, vidal, castilla-y-leon, leon, la-mata-del-p
 | Nombre completo | Cilinio Álvarez Vidal *(en la noticia de su madre `F010` transcrito a veces como «Cilino»)* | `F002`, `F009`, `F010` |
 | Sexo | M | `F002`, `F009`, `F010` |
 | Estado vital | `deceased` | `F009` |
-| Nacimiento (fecha) | `entre 1935 y 1936` *(calculada por 85 años al fallecer el 5 de noviembre de 2021)* | `F009` |
+| Nacimiento (fecha) | `1936-09-16` *(confirmada por la familia el 24/12/2026; concuerda con la estimación `1935–1936` de `F009`)* | `F002`, `F009` |
 | Nacimiento (lugar) | [La Mata del Páramo, San Pedro Bercianos, León](../regiones/Castilla_y_Leon.md) `[confirmar en Nivel 1]` | `F002`, `F010` |
 | Defunción (fecha) | `2021-11-05` | `F009` |
 | Defunción (lugar) | Santander, Cantabria, España | `F009` |
@@ -37,7 +37,7 @@ tags: [genealogia, persona, alvarez, vidal, castilla-y-leon, leon, la-mata-del-p
 | Ocupación | `[COMPLETAR]` | — |
 | Padre | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F002`, `F010` |
 | Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002`, `F010` |
-| Hermanos | Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal *(sin ficha propia por privacidad)* | `F010` |
+| Hermanos | [Eloina (`P023`)](./Eloina_Alvarez_Vidal.md), [Carmina (`P024`)](./Carmina_Alvarez_Vidal.md), [Antonio (`P025`)](./Antonio_Alvarez_Vidal.md), [Hortensia (`P026`)](./Hortensia_Alvarez_Vidal.md), [Merinda (`P027`)](./Merinda_Alvarez_Vidal.md) y [Ángel Álvarez Vidal (`P028`)](./Ángel_Alvarez_Vidal.md) | `F010` |
 | Pareja / Cónyuge | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002`, `F009` |
 | Hijos | [Yolanda Álvarez Rodríguez](./Madre_Alvarez.md) (`P004`), [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002`, `F009` |
 
@@ -51,7 +51,7 @@ Abuelo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, defunción, matrimonio con `P008`, paternidad de `P004`/`P010` y filiación hacia `P009`/`P017` (`F009` + `F010` + `F002`); `Unresolved` en la fecha exacta de nacimiento (`entre 1935 y 1936`, requiere partida literal).
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, defunción, matrimonio con `P008`, paternidad de `P004`/`P010` y filiación hacia `P009`/`P017` (`F009` + `F010` + `F002`); fecha de nacimiento (`1936-09-16`) confirmada por la familia (`F002`), pendiente de cotejo Nivel 1.
 - **Intervalo de nacimiento**: al fallecer el 5 de noviembre de 2021 con 85 años cumplidos, el nacimiento se sitúa entre noviembre de 1935 y noviembre de 1936.
 
 ## Fuentes documentales

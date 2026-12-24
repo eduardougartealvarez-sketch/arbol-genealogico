@@ -11,13 +11,13 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
 
 ## Punto de partida actual (`datos/arbol.yaml`)
 
-- **Personas registradas**: **28** (`P001`–`P028`), repartidas en **9 familias** (`FAM001`–`FAM009`) y **5 generaciones** (`-4` a `0`).
+- **Personas registradas**: **31** (`P001`–`P031`), repartidas en **9 familias** (`FAM001`–`FAM009`) y **5 generaciones** (`-4` a `0`).
 - **Estado vital actual**:
   - `living`: **4 personas** (`P001`, `P002`, `P010`, `P011`) — **bloqueadas** para búsqueda web.
-  - `unknown`: **16 personas** (`P003`, `P004`, `P008`, `P012`, `P013`, `P014`, `P015`, `P018`, `P019`, `P022`–`P028`) — **bloqueadas** para búsqueda web nominal hasta confirmar fallecimiento.
-  - `deceased` confirmados: **8 personas** (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) — habilitadas para verificación en archivos y en línea.
+  - `unknown`: **12 personas** (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`–`P028`, `P031`) — **bloqueadas** para búsqueda web nominal hasta confirmar fallecimiento.
+  - `deceased` confirmados: **15 personas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`) — habilitadas para verificación en archivos y en línea.
 - **Fuentes**: **13 fuentes** (`F001`–`F013`: 4 Nivel 1, 6 Nivel 2, 3 Nivel 3).
-- **Pendientes**: **9 preguntas abiertas** (`Q001`–`Q009`) y **3 discrepancias** (`D001`–`D003`).
+- **Pendientes**: **8 preguntas abiertas** (`Q001`–`Q006`, `Q008`–`Q009`; `Q007` resuelta) y **3 discrepancias** (`D001`–`D003`).
 
 ## Prioridades inmediatas por eje geográfico
 

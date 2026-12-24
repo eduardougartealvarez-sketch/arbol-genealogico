@@ -35,8 +35,8 @@ tags: [genealogia, persona, nunez-polo, prisiones, zamora, santona, madrid, bisa
 | Defunción (fecha) | `[COMPLETAR]` | — |
 | Defunción (lugar) | `[COMPLETAR]` | — |
 | Ocupación | Funcionario del Cuerpo de Prisiones (Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña) | `F002`, `F003`, `F004` |
-| Cónyuge | `[COMPLETAR]` *(apellido Pellón; hipótesis terciaria `F013`: **Pilar Pellón García**, San Pantaleón de Aras)* | `F013` |
-| Hijos | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`), [María Dolores Núñez-Polo Pellón](./Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`), [Alfonso Núñez-Polo Pellón](./Alfonso_Nunez-Polo_Pellon.md) (`P021`), **Mari** *(ver [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002`, `F005`, `F006` |
+| Cónyuge | [Pilar Pellón García](./Pilar_Pellon_Garcia.md) (`P029`, confirmada por la familia el 24/12/2026 en San Pantaleón de Aras; pendiente Nivel 1) | `F002`, `F013` |
+| Hijos | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`), [María Dolores Núñez-Polo Pellón](./Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`), [Alfonso Núñez-Polo Pellón](./Alfonso_Nunez-Polo_Pellon.md) (`P021`), [María / «Mari» (`P031`)](./Maria_Nunez-Polo_Pellon.md) | `F002`, `F005`, `F006` |
 
 ## Biografía
 
@@ -47,7 +47,7 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), pad
 - **Guerra Civil y depuración (1937–1939, `F004`)**:
   - Por Orden del Ministerio de Justicia publicada en el **BOE de 6 de marzo de 1939**, fue **separado definitivamente del servicio** como Subdirector-Administrador de Prisiones tras haber ejercido en la **Colonia Penitenciaria del Dueso** ([Santoña, Cantabria](../regiones/Cantabria_Santander.md)).
   - Existen referencias previas en el BOE de **27 de abril de 1937** (reintegrado al servicio activo) y **30 de abril de 1937** (destinado a la Prisión Provincial de Málaga), pendientes de cotejo directo sobre la imagen PDF original.
-- **Hipótesis sobre su esposa (`F013`, sin confirmar)**: una referencia terciaria en `geneanet.org` menciona un enlace matrimonial entre Jesús Núñez-Polo y **Pilar Pellón García** en la zona de San Pantaleón de Aras (Voto, Cantabria). Encaja geográficamente con el lugar del funeral de su hija María Dolores (`P020`, `F006`), pero **NO está confirmada** en Nivel 1 (`Q008`).
+- **Esposa confirmada por la familia (`P029`, pendiente Nivel 1)**: la familia confirmó el 24/12/2026 (`F002`) que su esposa fue **Pilar Pellón García** (`P029`), vinculada a San Pantaleón de Aras (Voto, Cantabria), en concordancia con `geneanet.org` (`F013`) y el lugar del funeral de su hija María Dolores (`P020`, `F006`).
 
 ## Evaluación de evidencia (GPS orientativo)
 

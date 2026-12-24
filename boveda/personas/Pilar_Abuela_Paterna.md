@@ -36,8 +36,8 @@ tags: [genealogia, persona, nunez-polo, pellon, cantabria, madrid, laredo, ampue
 | Lugares de residencia conocidos | [Madrid](../regiones/Madrid.md) (de joven) · [Ampuero y Laredo, Cantabria](../regiones/Cantabria_Santander.md) | `F002`, `F005` |
 | Ocupación / actividad | Ayudaba a su marido Eduardo en veterinaria `[COMPLETAR]` | `F002` |
 | Padre | [Jesús Núñez-Polo Gómez de Zamora](./Jesús_Núñez-Polo.md) (`P016`) | `F002`, `F005` |
-| Madre | `[COMPLETAR]` *(apellido Pellón; hipótesis terciaria `F013`: Pilar Pellón García)* | `F013` |
-| Hermanos | [María Dolores / «Loli» (`P020`)](./Maria_Dolores_Nunez-Polo_Pellon.md), [Alfonso (`P021`)](./Alfonso_Nunez-Polo_Pellon.md), **Mari** *(ver [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002`, `F005`, `F006` |
+| Madre | [Pilar Pellón García](./Pilar_Pellon_Garcia.md) (`P029`, confirmada por la familia el 24/12/2026; pendiente Nivel 1) | `F002`, `F013` |
+| Hermanos | [María Dolores / «Loli» (`P020`)](./Maria_Dolores_Nunez-Polo_Pellon.md), [Alfonso (`P021`)](./Alfonso_Nunez-Polo_Pellon.md), [María / «Mari» (`P031`)](./Maria_Nunez-Polo_Pellon.md) | `F002`, `F005`, `F006` |
 | Pareja / Cónyuge | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002`, `F005` |
 | Hijos | [Eduardo Ugarte Núñez-Polo](./Padre_Ugarte.md) (`P003`) | `F002`, `F005` |
 

@@ -50,7 +50,7 @@ Padre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) y de [Juan Ugart
 - Confirmado como hijo político **«Eduardo Ugarte Núñez-Polo»** de [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) y [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) en la esquela de Cilinio (`F009`, noviembre de 2021).
 - En la historia oral familiar (`F002`) constan sus cuatro apellidos familiares: **«Ugarte Núñez-Polo Martínez Pellón»** (ver discrepancia `D003`).
 - De pequeño vivió en **Ampuero** y **Laredo** ([Cantabria](../regiones/Cantabria_Santander.md)), asistió al **instituto de Laredo** y al **colegio de curas de Limpias**, y jugaba al **pasabolo** y al **frontón** (`F002`).
-- Eduardo señala no tener primos carnales por rama paterna; la esquela de `P006` (`F005`) cita únicamente a un hijo («Eduardo»), lo que refuerza (sin probarlo aún en Nivel 1) que pudo ser hijo único.
+- Confirmado por la familia en diciembre de 2026 (`F002`) como **hijo único** de `P005` y `P006` (coherente con la esquela `F005`, que cita únicamente a un hijo, «Eduardo»).
 
 `[COMPLETAR]`: Localidad de nacimiento, estudios superiores, trayectoria profesional y datos del matrimonio (`FAM001`).
 
