@@ -2,7 +2,7 @@
 id: "P023"
 type: person
 name: "Eloina Álvarez Vidal"
-born: "[COMPLETAR]"
+born: "entre 1933 y 1934"
 died: "[COMPLETAR]"
 life_status: "unknown"
 family: "Álvarez"
@@ -27,19 +27,20 @@ tags: [genealogia, persona, alvarez, vidal, leon]
 | Nombre completo | Eloina Álvarez Vidal | `F010` | `ESQ-2019-LEONISA` |
 | Sexo | F | `F010` | `ESQ-2019-LEONISA` |
 | Estado vital | `unknown` | — | — |
-| Nacimiento (fecha) | `[COMPLETAR]` | — | — |
+| Nacimiento (fecha) | `entre 1933 y 1934` *(84 años en marzo de 2018)* | `F010` | `ESQ-2019-LEONISA` |
 | Nacimiento (lugar) | `[COMPLETAR]` (origen familiar: [La Mata del Páramo, León](../regiones/Castilla_y_Leon.md)) | `F010` | `ESQ-2019-LEONISA` |
 | Defunción (fecha) | `[COMPLETAR]` | — | — |
 | Defunción (lugar) | `[COMPLETAR]` | — | — |
 | Padre | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F010` | `ESQ-2019-LEONISA` |
 | Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F010` | `ESQ-2019-LEONISA` |
 | Hermanos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), [Carmina](./Carmina_Alvarez_Vidal.md) (`P024`), [Antonio](./Antonio_Alvarez_Vidal.md) (`P025`), [Hortensia](./Hortensia_Alvarez_Vidal.md) (`P026`), [Merinda](./Merinda_Alvarez_Vidal.md) (`P027`), [Ángel](./Ángel_Alvarez_Vidal.md) (`P028`) | `F010` | `ESQ-2019-LEONISA` |
+| Hijos | [Maribel Francisco Álvarez](./Maribel_Francisco_Alvarez.md) (`P065`) | `F010` | `ESQ-2019-LEONISA` |
 
 ## Biografía
 
 Tía abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`), hija de [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) y [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) en la familia `FAM004`.
 
-- Documentada en la esquela y reportajes de prensa leonesa sobre su madre (`F010`, 2016–2019), donde figura mencionada con 84 años en marzo de 2018.
+- Documentada en la esquela y reportajes de prensa leonesa sobre su madre (`F010`, 2016–2019), donde figura mencionada con 84 años en marzo de 2018 (nacimiento estimado 1933–1934) junto a su hija [Maribel Francisco Álvarez](./Maribel_Francisco_Alvarez.md) (`P065`), su nieta [Camino Javares Francisco](./Camino_Javares_Francisco.md) (`P066`) y su bisnieto [Nicolás Javares](./Nicolas_Javares.md) (`P067`), formando cinco generaciones con `P009`.
 
 ## Fuentes documentales
 

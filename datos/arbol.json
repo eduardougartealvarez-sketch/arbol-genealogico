@@ -148,7 +148,7 @@
         "lugar": "[COMPLETAR]"
       },
       "defuncion": {
-        "fecha": "antes de 2024",
+        "fecha": "antes de 2014",
         "lugar": "[COMPLETAR]"
       },
       "origen": "Cantabria (vinculado a Ampuero y Laredo), España [lugar de nacimiento por confirmar]",
@@ -158,9 +158,10 @@
       "fuentes": [
         "F002",
         "F005",
-        "F008"
+        "F008",
+        "F015"
       ],
-      "notas": "Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Veterinario en Cantabria (zona de Ampuero y Laredo), con ayuda de su esposa Pilar Núñez-Polo Pellón (P006). Figura en el BOE como aspirante admitido a oposiciones del Cuerpo de Veterinarios Titulares el 1 de mayo de 1962 y el 7 de septiembre de 1978 (F008). Fallecido antes del 12 de julio de 2024, fecha de defunción de su viuda Pilar Núñez-Polo Pellón (F005). Homónimo descartado por la familia: Eduardo Ugarte de La Barraca (F002). Confirmado por la familia el 24/12/2026 (F002): hermano de María Alicia Ugarte Martínez (P030, fallecida en Ampuero en noviembre de 2014 a los 90 años; pendiente de cotejo en Nivel 1/2)."
+      "notas": "Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Veterinario en Cantabria (zona de Ampuero y Laredo), con ayuda de su esposa Pilar Núñez-Polo Pellón (P006). Figura en el BOE como aspirante admitido a oposiciones del Cuerpo de Veterinarios Titulares el 1 de mayo de 1962 y el 7 de septiembre de 1978 (F008). Fallecido antes del 16 de noviembre de 2014, fecha en que consta como «EDUARDO (†)» en la esquela de su hermana María Alicia Ugarte Martínez (F015), donde también figura su hermano Joselín (†) (José Ugarte Martínez, P032). Homónimo descartado por la familia: Eduardo Ugarte de La Barraca (F002)."
     },
     {
       "id": "P006",
@@ -605,7 +606,7 @@
         "F005",
         "F006"
       ],
-      "notas": "Tía abuela paterna (hermana de Pilar Núñez-Polo Pellón P006, conocida familiarmente como «Loli»; citada como «Loli (†)» en la esquela de Pilar de julio de 2024, F005). Vivió de joven en Madrid con sus hermanas Pilar y Mari (F002). Falleció en Santander el 18 de enero de 2023 a los 94 años, viuda de Ángel Ateca; funeral con cenizas el 19 de enero de 2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Dejó cinco hijos (Ángel, Jesús, Juan Carlos [†], Francisco Javier y Gema) según F006 (descendientes colaterales sin ficha propia todavía)."
+      "notas": "Tía abuela paterna (hermana de Pilar Núñez-Polo Pellón P006, conocida familiarmente como «Loli»; citada como «Loli (†)» en la esquela de Pilar de julio de 2024, F005). Vivió de joven en Madrid con sus hermanas Pilar y Mari (F002). Falleció en Santander el 18 de enero de 2023 a los 94 años, viuda de Ángel Ateca (P051); funeral con cenizas el 19 de enero de 2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Madre de cinco hijos: Ángel (P052), Jesús (P053), Juan Carlos (†, P054), Francisco Javier (P055) y Gema (P056) según F006 (también menciona al nieto Miguel y al bisnieto Marco, sin padres asignados aún en Personas_Sin_Resolver.md)."
     },
     {
       "id": "P021",
@@ -678,7 +679,7 @@
       "estado_perfil": "stub",
       "generacion": -2,
       "nacimiento": {
-        "fecha": "[COMPLETAR]",
+        "fecha": "entre 1933 y 1934",
         "lugar": "[COMPLETAR]"
       },
       "defuncion": {
@@ -692,7 +693,7 @@
       "fuentes": [
         "F010"
       ],
-      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y reportajes de prensa de su madre (F010; citada con 84 años en marzo de 2018). Estado vital: unknown."
+      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y reportajes de prensa de su madre (F010; citada con 84 años en marzo de 2018, nacimiento estimado 1933-1934). Madre de Maribel Francisco Álvarez (P065), protagonista del reportaje de cinco generaciones junto a P009, P066 y P067 (F010). Estado vital: unknown."
     },
     {
       "id": "P024",
@@ -889,9 +890,11 @@
       "ficha_boveda": "boveda/personas/Maria_Alicia_Ugarte_Martinez.md",
       "fuentes": [
         "F002",
-        "F015"
+        "F015",
+        "F019",
+        "F021"
       ],
-      "notas": "Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Filiación confirmada por la familia el 24/12/2026 (F002). Según esquela en El Diario Montañés (F015), falleció en Ampuero el 16 de noviembre de 2014 a los 90 años (nacimiento estimado entre noviembre de 1923 y noviembre de 1924), viuda de Agapito Barriocanal Arriola; cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años; descendientes colaterales sin ficha propia todavía)."
+      "notas": "Tía abuela paterna (conocida en Ampuero como «Aliciuca»), hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo (P005) y José/«Joselín» (P032). Filiación confirmada por la familia el 24/12/2026 (F002). Según su esquela literal íntegra (F015), falleció en Ampuero el 16 de noviembre de 2014 a los 90 años (n. est. 1923-1924), viuda de Agapito Barriocanal Arriola (P033). Madre de M.ª Alicia (†, P034), Agapito (P035), Mercedes (P036) y José Eduardo (†, P037) (F015, F019, F021)."
     },
     {
       "id": "P031",
@@ -921,6 +924,1103 @@
         "F005"
       ],
       "notas": "Tía abuela paterna (conocida familiarmente como «Mari»), hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029), y hermana de Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021). Vivió de joven en Madrid con sus hermanas Pilar y Loli (F002) y figura citada como «Mari» (sin cruz †) en la esquela de Pilar (F005). Nombre legal completo («María Núñez-Polo Pellón») confirmado por la familia en diciembre de 2026 (F002). Estado vital: unknown (sin restricciones de búsqueda ni fechas)."
+    },
+    {
+      "id": "P032",
+      "nombre": "José",
+      "primer_apellido": "Ugarte",
+      "segundo_apellido": "Martínez",
+      "nombre_completo": "José Ugarte Martínez",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "antes de 2014",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España [lugar de nacimiento por confirmar]",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Jose_Ugarte_Martinez.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Tío abuelo paterno (conocido como «Joselín»), hijo de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), hermano de Eduardo (P005) y María Alicia (P030). Citado como «JOSELÍN (†)» en la esquela de María Alicia del 16/11/2014 (F015), falleciendo antes de esa fecha."
+    },
+    {
+      "id": "P033",
+      "nombre": "Agapito",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Arriola",
+      "nombre_completo": "Agapito Barriocanal Arriola",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "antes de 2009",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "Perito mercantil; cofundador de los Encierros de Ampuero (1941) y de la Fundación Ntra. Sra. Bien Aparecida (1965)",
+      "ficha_boveda": "boveda/personas/Agapito_Barriocanal_Arriola.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F021"
+      ],
+      "notas": "Esposo de María Alicia Ugarte Martínez (P030) y padre de M.ª Alicia (P034), Agapito (P035), Mercedes (P036) y José Eduardo (P037). Fallecido antes del 21/04/2009 (consta ya como finado en la esquela de su hija M.ª Alicia, F019). Pionero de los Encierros de Ampuero (13/09/1941) y patrono fundador en 1965 de la Fundación Nuestra Señora Bien Aparecida, origen del IES José del Campo (F021)."
+    },
+    {
+      "id": "P034",
+      "nombre": "María Alicia",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Ugarte",
+      "nombre_completo": "María Alicia Barriocanal Ugarte",
+      "sexo": "F",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "2009-04-21",
+        "lugar": "Santa Cruz de Bezana, Cantabria, España"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "Maestra",
+      "ficha_boveda": "boveda/personas/Maria_Alicia_Barriocanal_Ugarte.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F020"
+      ],
+      "notas": "Prima hermana de P003; hija de Agapito Barriocanal Arriola (P033) y María Alicia Ugarte Martínez (P030). Esposa de Bernardo Argos Ortiz (P038) y madre de Bernardo (P042) y Marta (P043). Falleció el 21/04/2009 en Santa Cruz de Bezana; funeral e inhumación el 23/04/2009 en Ampuero (F019)."
+    },
+    {
+      "id": "P035",
+      "nombre": "Agapito",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Ugarte",
+      "nombre_completo": "Agapito Barriocanal Ugarte",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Agapito_Barriocanal_Ugarte.md",
+      "fuentes": [
+        "F015",
+        "F019"
+      ],
+      "notas": "Primo hermano de P003; hijo de Agapito Barriocanal Arriola (P033) y María Alicia Ugarte Martínez (P030). Esposo de Maite Gómez (P039) y padre de Álvaro (P044) y Sergio (P045) según F015."
+    },
+    {
+      "id": "P036",
+      "nombre": "Mercedes",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Ugarte",
+      "nombre_completo": "Mercedes Barriocanal Ugarte",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Mercedes_Barriocanal_Ugarte.md",
+      "fuentes": [
+        "F015",
+        "F019"
+      ],
+      "notas": "Prima hermana de P003; hija de Agapito Barriocanal Arriola (P033) y María Alicia Ugarte Martínez (P030). Esposa de Fernando Marquínez (P040) y madre de Fernando (P046) e Iciar (P047) según F015."
+    },
+    {
+      "id": "P037",
+      "nombre": "José Eduardo",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Ugarte",
+      "nombre_completo": "José Eduardo Barriocanal Ugarte",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "entre 1959 y 1960",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "2020-11-27",
+        "lugar": "Ampuero, Cantabria, España"
+      },
+      "origen": "Ampuero, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Jose_Eduardo_Barriocanal_Ugarte.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F021"
+      ],
+      "notas": "Primo hermano de P003; hijo de Agapito Barriocanal Arriola (P033) y María Alicia Ugarte Martínez (P030). Falleció en Ampuero el 27/11/2020 a los 60 años (n. est. 1959-1960). Esposo de María Carmen Sanz Fernández (P041) y padre de Eduardo (P048) y Carmen (P049). Su esquela cita también a sus hijos políticos Claudia y Sergio (sin asignar aún en Personas_Sin_Resolver.md) (F021)."
+    },
+    {
+      "id": "P038",
+      "nombre": "Bernardo",
+      "primer_apellido": "Argos",
+      "segundo_apellido": "Ortiz",
+      "nombre_completo": "Bernardo Argos Ortiz",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "entre 1949 y 1950",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "2021-05-18",
+        "lugar": "Santander, Cantabria, España"
+      },
+      "origen": "Cantabria (vinculado a Ampuero, Sancibrián y Santander), España",
+      "residencia_actual": null,
+      "ocupacion": "Maestro",
+      "ficha_boveda": "boveda/personas/Bernardo_Argos_Ortiz.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F020"
+      ],
+      "notas": "Esposo de María Alicia Barriocanal Ugarte (P034) y padre de Bernardo (P042) y Marta (P043). Falleció en Santander el 18/05/2021 a los 71 años (n. est. 1949-1950); funeral el 19/05/2021 en Ampuero. Su esquela cita a su hermana Carmen (sin ficha propia) y a su hijo político Emilio José Fernández Canales (P050) (F020)."
+    },
+    {
+      "id": "P039",
+      "nombre": "Maite",
+      "primer_apellido": "Gómez",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Maite Gómez [COMPLETAR]",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Maite_Gomez.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Esposa de Agapito Barriocanal Ugarte (P035) y madre de Álvaro (P044) y Sergio (P045); citada como hija política en la esquela de P030 (F015)."
+    },
+    {
+      "id": "P040",
+      "nombre": "Fernando",
+      "primer_apellido": "Marquínez",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Fernando Marquínez [COMPLETAR]",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Fernando_Marquinez.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Esposo de Mercedes Barriocanal Ugarte (P036) y padre de Fernando (P046) e Iciar (P047); citado como hijo político en la esquela de P030 (F015)."
+    },
+    {
+      "id": "P041",
+      "nombre": "María Carmen",
+      "primer_apellido": "Sanz",
+      "segundo_apellido": "Fernández",
+      "nombre_completo": "María Carmen Sanz Fernández",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Maria_Carmen_Sanz_Fernandez.md",
+      "fuentes": [
+        "F015",
+        "F021"
+      ],
+      "notas": "Esposa de José Eduardo Barriocanal Ugarte (P037) y madre de Eduardo (P048) y Carmen (P049). Citada como «Mª Carmen Sanz» en F015 y completa en F021."
+    },
+    {
+      "id": "P042",
+      "nombre": "Bernardo",
+      "primer_apellido": "Argos",
+      "segundo_apellido": "Barriocanal",
+      "nombre_completo": "Bernardo Argos Barriocanal",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "Cantabria, España",
+      "residencia_actual": "Santa Cruz de Bezana, Cantabria, España",
+      "ocupacion": "Ingeniero Industrial (COIIC n.º 1225), profesor en la Universidad de Cantabria",
+      "ficha_boveda": "boveda/personas/Bernardo_Argos_Barriocanal.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F020"
+      ],
+      "notas": "Primo segundo de P001; hijo de Bernardo Argos Ortiz (P038) y María Alicia Barriocanal Ugarte (P034). Ingeniero Industrial (COIIC n.º 1225), profesor en la Universidad de Cantabria y responsable de Argos Barriocanal Ingeniería S.L. (F020)."
+    },
+    {
+      "id": "P043",
+      "nombre": "Marta",
+      "primer_apellido": "Argos",
+      "segundo_apellido": "Barriocanal",
+      "nombre_completo": "Marta Argos Barriocanal",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Marta_Argos_Barriocanal.md",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F020"
+      ],
+      "notas": "Prima segunda de P001; hija de Bernardo Argos Ortiz (P038) y María Alicia Barriocanal Ugarte (P034). Esposa de Emilio José Fernández Canales (P050) según F020."
+    },
+    {
+      "id": "P044",
+      "nombre": "Álvaro",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Gómez",
+      "nombre_completo": "Álvaro Barriocanal Gómez",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Alvaro_Barriocanal_Gomez.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Primo segundo de P001; hijo de Agapito Barriocanal Ugarte (P035) y Maite Gómez (P039). Citado como nieto en la esquela de P030 (F015)."
+    },
+    {
+      "id": "P045",
+      "nombre": "Sergio",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Gómez",
+      "nombre_completo": "Sergio Barriocanal Gómez",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Sergio_Barriocanal_Gomez.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Primo segundo de P001; hijo de Agapito Barriocanal Ugarte (P035) y Maite Gómez (P039). Citado como nieto en la esquela de P030 (F015)."
+    },
+    {
+      "id": "P046",
+      "nombre": "Fernando",
+      "primer_apellido": "Marquínez",
+      "segundo_apellido": "Barriocanal",
+      "nombre_completo": "Fernando Marquínez Barriocanal",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Fernando_Marquinez_Barriocanal.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Primo segundo de P001; hijo de Fernando Marquínez (P040) y Mercedes Barriocanal Ugarte (P036). Citado como nieto en la esquela de P030 (F015)."
+    },
+    {
+      "id": "P047",
+      "nombre": "Iciar",
+      "primer_apellido": "Marquínez",
+      "segundo_apellido": "Barriocanal",
+      "nombre_completo": "Iciar Marquínez Barriocanal",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Iciar_Marquinez_Barriocanal.md",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Prima segunda de P001; hija de Fernando Marquínez (P040) y Mercedes Barriocanal Ugarte (P036). Citada como nieta en la esquela de P030 (F015). Homónima descartada: María Icíar Marquínez Beñarán (ejecutiva en Velatia)."
+    },
+    {
+      "id": "P048",
+      "nombre": "Eduardo",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Sanz",
+      "nombre_completo": "Eduardo Barriocanal Sanz",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Eduardo_Barriocanal_Sanz.md",
+      "fuentes": [
+        "F015",
+        "F021"
+      ],
+      "notas": "Primo segundo de P001; hijo de José Eduardo Barriocanal Ugarte (P037) y María Carmen Sanz Fernández (P041). Citado en F015 y F021."
+    },
+    {
+      "id": "P049",
+      "nombre": "Carmen",
+      "primer_apellido": "Barriocanal",
+      "segundo_apellido": "Sanz",
+      "nombre_completo": "Carmen Barriocanal Sanz",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ampuero, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Carmen_Barriocanal_Sanz.md",
+      "fuentes": [
+        "F015",
+        "F021"
+      ],
+      "notas": "Prima segunda de P001; hija de José Eduardo Barriocanal Ugarte (P037) y María Carmen Sanz Fernández (P041). Citada en F015 y F021."
+    },
+    {
+      "id": "P050",
+      "nombre": "Emilio José",
+      "primer_apellido": "Fernández",
+      "segundo_apellido": "Canales",
+      "nombre_completo": "Emilio José Fernández Canales",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Emilio_Jose_Fernandez_Canales.md",
+      "fuentes": [
+        "F020"
+      ],
+      "notas": "Esposo de Marta Argos Barriocanal (P043); citado como hijo político en la esquela de Bernardo Argos Ortiz (P038, 18/05/2021, F020)."
+    },
+    {
+      "id": "P051",
+      "nombre": "Ángel",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Ángel Ateca [COMPLETAR]",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "antes de 2023",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria (vinculado a Santander y San Pantaleón de Aras, Voto), España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Angel_Ateca.md",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Esposo de María Dolores «Loli» Núñez-Polo Pellón (P020) y padre de Ángel (P052), Jesús (P053), Juan Carlos (P054), Francisco Javier (P055) y Gema (P056). Fallecido antes del 18/01/2023 (viuda en F006)."
+    },
+    {
+      "id": "P052",
+      "nombre": "Ángel",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Núñez-Polo",
+      "nombre_completo": "Ángel Ateca Núñez-Polo",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Santander, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Angel_Ateca_Nunez-Polo.md",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Primo hermano de P003; hijo de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020) según F006."
+    },
+    {
+      "id": "P053",
+      "nombre": "Jesús",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Núñez-Polo",
+      "nombre_completo": "Jesús Ateca Núñez-Polo",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "Santander, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Jesus_Ateca_Nunez-Polo.md",
+      "fuentes": [
+        "F005",
+        "F006"
+      ],
+      "notas": "Primo hermano de P003; hijo de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020). Esposo de Francesca «Cesca» Comellas (P057) y padre de Laia (P061). Dejó mensaje de condolencia firmado «Jesu, Laia y Cesca» en la esquela de Pilar Núñez-Polo (F005, 12/07/2024)."
+    },
+    {
+      "id": "P054",
+      "nombre": "Juan Carlos",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Núñez-Polo",
+      "nombre_completo": "Juan Carlos Ateca Núñez-Polo",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "2019-08-31",
+        "lugar": "Santander, Cantabria, España"
+      },
+      "origen": "Santander, Cantabria, España [por confirmar]",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Juan_Carlos_Ateca_Nunez-Polo.md",
+      "fuentes": [
+        "F006",
+        "F022",
+        "F023"
+      ],
+      "notas": "Primo hermano de P003; hijo de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020). Figura en el BOE de 07/09/1977 (F022). Falleció en Santander el 31/08/2019; funeral el 02/09/2019 en los PP. Franciscanos (F022). Esposo de Pilar Cabarga (P058) y padre de Juan Carlos (P062) y Claudia (P063)."
+    },
+    {
+      "id": "P055",
+      "nombre": "Francisco Javier",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Núñez-Polo",
+      "nombre_completo": "Francisco Javier Ateca Núñez-Polo",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "Santander, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Francisco_Javier_Ateca_Nunez-Polo.md",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Primo hermano de P003; hijo de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020). Esposo de Natividad Arza (P059) según F006. Dejó condolencias en junio de 2024 en esquelasdecantabria.com."
+    },
+    {
+      "id": "P056",
+      "nombre": "Gema",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Núñez-Polo",
+      "nombre_completo": "Gema Ateca Núñez-Polo",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Santander, Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Gema_Ateca_Nunez-Polo.md",
+      "fuentes": [
+        "F006",
+        "F023"
+      ],
+      "notas": "Prima hermana de P003; hija de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020). Esposa de Pedro Arambarri (P060) y madre de Ángela Arambarri Ateca (P064) (F006, F023)."
+    },
+    {
+      "id": "P057",
+      "nombre": "Francesca",
+      "primer_apellido": "Comellas",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Francesca Comellas [COMPLETAR]",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Francesca_Comellas.md",
+      "fuentes": [
+        "F005",
+        "F006"
+      ],
+      "notas": "Conocida familiarmente como «Cesca». Esposa de Jesús Ateca Núñez-Polo (P053) y madre de Laia (P061). Citada en F006 y firmante en condolencias de F005 (12/07/2024)."
+    },
+    {
+      "id": "P058",
+      "nombre": "Pilar",
+      "primer_apellido": "Cabarga",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Pilar Cabarga [COMPLETAR]",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Pilar_Cabarga.md",
+      "fuentes": [
+        "F006",
+        "F022",
+        "F023"
+      ],
+      "notas": "Esposa de Juan Carlos Ateca Núñez-Polo (P054) y madre de Juan Carlos (P062) y Claudia (P063). Citada como hija política en F006."
+    },
+    {
+      "id": "P059",
+      "nombre": "Natividad",
+      "primer_apellido": "Arza",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Natividad Arza [COMPLETAR]",
+      "sexo": "F",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "moderate_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Natividad_Arza.md",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Esposa de Francisco Javier Ateca Núñez-Polo (P055); citada como hija política en la esquela de María Dolores Núñez-Polo Pellón (F006)."
+    },
+    {
+      "id": "P060",
+      "nombre": "Pedro",
+      "primer_apellido": "Arambarri",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Pedro Arambarri [COMPLETAR]",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Cantabria, España [por confirmar]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Pedro_Arambarri.md",
+      "fuentes": [
+        "F006",
+        "F023"
+      ],
+      "notas": "Esposo de Gema Ateca Núñez-Polo (P056) y padre de Ángela Arambarri Ateca (P064). Citado como hijo político en F006. (Nota: el trabajador social y profesor tutor de la UNED Cantabria Pedro Arambarri Escobedo es un posible candidato pendiente de confirmar sin fusionar todavía)."
+    },
+    {
+      "id": "P061",
+      "nombre": "Laia",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Comellas",
+      "nombre_completo": "Laia Ateca Comellas",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Laia_Ateca_Comellas.md",
+      "fuentes": [
+        "F005",
+        "F006"
+      ],
+      "notas": "Prima segunda de P001; hija de Jesús Ateca Núñez-Polo (P053) y Francesca Comellas (P057). Citada en F006 y firmante en condolencias de F005 (12/07/2024). Homónima descartada: Laia Ateca Font (diseñadora de producción y directora artística nacida en Andorra)."
+    },
+    {
+      "id": "P062",
+      "nombre": "Juan Carlos",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Cabarga",
+      "nombre_completo": "Juan Carlos Ateca Cabarga",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "Investigador en ingeniería biomédica y resonancia magnética (UPV / UV)",
+      "ficha_boveda": "boveda/personas/Juan_Carlos_Ateca_Cabarga.md",
+      "fuentes": [
+        "F006",
+        "F022",
+        "F023"
+      ],
+      "notas": "Primo segundo de P001; hijo de Juan Carlos Ateca Núñez-Polo (P054) y Pilar Cabarga (P058). Nieto citado en F006 y autor de publicaciones científicas en ingeniería biomédica y resonancia magnética (F023)."
+    },
+    {
+      "id": "P063",
+      "nombre": "Claudia",
+      "primer_apellido": "Ateca",
+      "segundo_apellido": "Cabarga",
+      "nombre_completo": "Claudia Ateca Cabarga",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "stub",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "[COMPLETAR]",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Claudia_Ateca_Cabarga.md",
+      "fuentes": [
+        "F006",
+        "F023"
+      ],
+      "notas": "Prima segunda de P001; hija de Juan Carlos Ateca Núñez-Polo (P054) y Pilar Cabarga (P058). Nieta citada en F006 y documentada en listado oficial de la Comunidad de Madrid en 2026 (F023)."
+    },
+    {
+      "id": "P064",
+      "nombre": "Ángela",
+      "primer_apellido": "Arambarri",
+      "segundo_apellido": "Ateca",
+      "nombre_completo": "Ángela Arambarri Ateca",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "Santander, Cantabria, España",
+      "residencia_actual": "Santander, Cantabria, España",
+      "ocupacion": "Filóloga, profesora de Lengua y Literatura (IES Augusto González de Linares) y poeta (Premio José Hierro 2018, Premio Alegría)",
+      "ficha_boveda": "boveda/personas/Angela_Arambarri_Ateca.md",
+      "fuentes": [
+        "F006",
+        "F023"
+      ],
+      "notas": "Prima segunda de P001; hija de Pedro Arambarri (P060) y Gema Ateca Núñez-Polo (P056). Nieta citada en F006. Filóloga, docente en Santander y autora de poemarios como Ritmo y demora (Premio José Hierro 2018) y El privilegio de los pájaros (Premio Alegría) (F023)."
+    },
+    {
+      "id": "P065",
+      "nombre": "Maribel",
+      "primer_apellido": "Francisco",
+      "segundo_apellido": "Álvarez",
+      "nombre_completo": "Maribel Francisco Álvarez",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -1,
+      "nacimiento": {
+        "fecha": "entre 1958 y 1959",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Maribel_Francisco_Alvarez.md",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Prima hermana de P004; hija de Eloina Álvarez Vidal (P023) y nieta de Leonisa Vidal Vidal (P009). Citada con 59 años en el reportaje de cinco generaciones del Diario de León en marzo de 2018 (n. est. 1958-1959, F010). Madre de Camino Javares Francisco (P066)."
+    },
+    {
+      "id": "P066",
+      "nombre": "Camino",
+      "primer_apellido": "Javares",
+      "segundo_apellido": "Francisco",
+      "nombre_completo": "Camino Javares Francisco",
+      "sexo": "F",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": 0,
+      "nacimiento": {
+        "fecha": "entre 1984 y 1985",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Camino_Javares_Francisco.md",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Prima segunda de P001; hija de Maribel Francisco Álvarez (P065) y bisnieta de Leonisa Vidal Vidal (P009). Citada con 33 años en el reportaje de cinco generaciones del Diario de León en marzo de 2018 (n. est. 1984-1985, F010). Madre de Nicolás Javares (P067)."
+    },
+    {
+      "id": "P067",
+      "nombre": "Nicolás",
+      "primer_apellido": "Javares",
+      "segundo_apellido": "[COMPLETAR]",
+      "nombre_completo": "Nicolás Javares [COMPLETAR]",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": 1,
+      "nacimiento": {
+        "fecha": "2018-02",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": null,
+      "ficha_boveda": "boveda/personas/Nicolas_Javares.md",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Hijo de Camino Javares Francisco (P066) y tataranieto de Leonisa Vidal Vidal (P009). Citado con un mes de edad en marzo de 2018 (n. aprox. febrero de 2018) en el reportaje de cinco generaciones del Diario de León (F010)."
+    },
+    {
+      "id": "P068",
+      "nombre": "Teodoro",
+      "primer_apellido": "Rodríguez",
+      "segundo_apellido": "Tagarro",
+      "nombre_completo": "Teodoro Rodríguez Tagarro",
+      "sexo": "M",
+      "estado_vital": "unknown",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Sorriba del Esla, Cistierna, León, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "Copropietario del Molino de Teodoro; titular del expediente hidroeléctrico de Peñacorada (BOE 1989)",
+      "ficha_boveda": "boveda/personas/Teodoro_Rodriguez_Tagarro.md",
+      "fuentes": [
+        "F002",
+        "F012",
+        "F024"
+      ],
+      "notas": "Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Emilio (P069). Copropietario del Molino de Teodoro en Sorriba del Esla (F002, F012). Consta en el BOE de 24/02/1989 (exp. CE-739, F024) en relación con el aprovechamiento hidroeléctrico de Peñacorada en el río Esla."
+    },
+    {
+      "id": "P069",
+      "nombre": "Emilio",
+      "primer_apellido": "Rodríguez",
+      "segundo_apellido": "Tagarro",
+      "nombre_completo": "Emilio Rodríguez Tagarro",
+      "sexo": "M",
+      "estado_vital": "living",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -2,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "defuncion": {
+        "fecha": null,
+        "lugar": null
+      },
+      "origen": "Sorriba del Esla, Cistierna, León, España",
+      "residencia_actual": "[COMPLETAR]",
+      "ocupacion": "Copropietario del Molino de Teodoro; impulsor de la reconstrucción de la Cruz del Molino en Sorriba del Esla (2014)",
+      "ficha_boveda": "boveda/personas/Emilio_Rodriguez_Tagarro.md",
+      "fuentes": [
+        "F002",
+        "F012"
+      ],
+      "notas": "Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Teodoro (P068). Copropietario del Molino de Teodoro y portavoz familiar en las reclamaciones ante la CHD (2008). En julio de 2014 patrocinó, diseñó y costeó la recuperación de la Cruz del Molino en Sorriba del Esla en homenaje a sus antepasados molineros (F012)."
     }
   ],
   "familias": [
@@ -1049,7 +2149,8 @@
       ],
       "hijos": [
         "P005",
-        "P030"
+        "P030",
+        "P032"
       ],
       "matrimonio": {
         "fecha": "[COMPLETAR]",
@@ -1097,7 +2198,9 @@
         "P019"
       ],
       "hijos": [
-        "P008"
+        "P008",
+        "P068",
+        "P069"
       ],
       "matrimonio": {
         "fecha": "[COMPLETAR]",
@@ -1106,9 +2209,10 @@
       "nivel_evidencia": "moderate_signal",
       "fuentes": [
         "F002",
-        "F012"
+        "F012",
+        "F024"
       ],
-      "notas": "Padres de Emma Rodríguez Tagarro (P008) y de Teodoro y Emilio Rodríguez Tagarro, propietarios del molino de Sorriba del Esla (Cistierna, León)."
+      "notas": "Padres de Emma Rodríguez Tagarro (P008), Teodoro Rodríguez Tagarro (P068) y Emilio Rodríguez Tagarro (P069), copropietarios del Molino de Teodoro en Sorriba del Esla (Cistierna, León)."
     },
     {
       "id": "FAM009",
@@ -1129,6 +2233,300 @@
         "F012"
       ],
       "notas": "Transmisión del molino de Sorriba del Esla de Samuel Rodríguez (P022) a su hijo Teodoro Rodríguez Andrés (P018). Madre de P018 (de apellido Andrés) pendiente de identificar (Q009)."
+    },
+    {
+      "id": "FAM010",
+      "tipo": "parental",
+      "progenitores": [
+        "P033",
+        "P030"
+      ],
+      "hijos": [
+        "P034",
+        "P035",
+        "P036",
+        "P037"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F021"
+      ],
+      "notas": "Matrimonio de Agapito Barriocanal Arriola (P033) y María Alicia Ugarte Martínez (P030) en Ampuero."
+    },
+    {
+      "id": "FAM011",
+      "tipo": "parental",
+      "progenitores": [
+        "P038",
+        "P034"
+      ],
+      "hijos": [
+        "P042",
+        "P043"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F015",
+        "F019",
+        "F020"
+      ],
+      "notas": "Matrimonio de Bernardo Argos Ortiz (P038) y María Alicia Barriocanal Ugarte (P034)."
+    },
+    {
+      "id": "FAM012",
+      "tipo": "parental",
+      "progenitores": [
+        "P035",
+        "P039"
+      ],
+      "hijos": [
+        "P044",
+        "P045"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "moderate_signal",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Agapito Barriocanal Ugarte (P035) y Maite Gómez (P039), padres de Álvaro (P044) y Sergio (P045)."
+    },
+    {
+      "id": "FAM013",
+      "tipo": "parental",
+      "progenitores": [
+        "P040",
+        "P036"
+      ],
+      "hijos": [
+        "P046",
+        "P047"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "moderate_signal",
+      "fuentes": [
+        "F015"
+      ],
+      "notas": "Fernando Marquínez (P040) y Mercedes Barriocanal Ugarte (P036), padres de Fernando (P046) e Iciar (P047)."
+    },
+    {
+      "id": "FAM014",
+      "tipo": "parental",
+      "progenitores": [
+        "P037",
+        "P041"
+      ],
+      "hijos": [
+        "P048",
+        "P049"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F015",
+        "F021"
+      ],
+      "notas": "José Eduardo Barriocanal Ugarte (P037) y María Carmen Sanz Fernández (P041), padres de Eduardo (P048) y Carmen (P049)."
+    },
+    {
+      "id": "FAM015",
+      "tipo": "conyugal",
+      "progenitores": [
+        "P050",
+        "P043"
+      ],
+      "hijos": [],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F020"
+      ],
+      "notas": "Matrimonio de Emilio José Fernández Canales (P050) y Marta Argos Barriocanal (P043)."
+    },
+    {
+      "id": "FAM016",
+      "tipo": "parental",
+      "progenitores": [
+        "P051",
+        "P020"
+      ],
+      "hijos": [
+        "P052",
+        "P053",
+        "P054",
+        "P055",
+        "P056"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Matrimonio de Ángel Ateca (P051) y María Dolores Núñez-Polo Pellón (P020) en Santander / San Pantaleón de Aras."
+    },
+    {
+      "id": "FAM017",
+      "tipo": "parental",
+      "progenitores": [
+        "P053",
+        "P057"
+      ],
+      "hijos": [
+        "P061"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F005",
+        "F006"
+      ],
+      "notas": "Jesús Ateca Núñez-Polo (P053) y Francesca Comellas (P057), padres de Laia (P061)."
+    },
+    {
+      "id": "FAM018",
+      "tipo": "parental",
+      "progenitores": [
+        "P054",
+        "P058"
+      ],
+      "hijos": [
+        "P062",
+        "P063"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F006",
+        "F022",
+        "F023"
+      ],
+      "notas": "Juan Carlos Ateca Núñez-Polo (P054) y Pilar Cabarga (P058), padres de Juan Carlos (P062) y Claudia (P063)."
+    },
+    {
+      "id": "FAM019",
+      "tipo": "conyugal",
+      "progenitores": [
+        "P055",
+        "P059"
+      ],
+      "hijos": [],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "moderate_signal",
+      "fuentes": [
+        "F006"
+      ],
+      "notas": "Francisco Javier Ateca Núñez-Polo (P055) y Natividad Arza (P059)."
+    },
+    {
+      "id": "FAM020",
+      "tipo": "parental",
+      "progenitores": [
+        "P060",
+        "P056"
+      ],
+      "hijos": [
+        "P064"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F006",
+        "F023"
+      ],
+      "notas": "Pedro Arambarri (P060) y Gema Ateca Núñez-Polo (P056), padres de Ángela Arambarri Ateca (P064)."
+    },
+    {
+      "id": "FAM021",
+      "tipo": "parental",
+      "progenitores": [
+        "P023"
+      ],
+      "hijos": [
+        "P065"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Línea materna de Eloina Álvarez Vidal (P023) a su hija Maribel Francisco Álvarez (P065). Cónyuge pendiente de confirmar entre los hijos políticos de F010."
+    },
+    {
+      "id": "FAM022",
+      "tipo": "parental",
+      "progenitores": [
+        "P065"
+      ],
+      "hijos": [
+        "P066"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Línea materna de Maribel Francisco Álvarez (P065) a su hija Camino Javares Francisco (P066)."
+    },
+    {
+      "id": "FAM023",
+      "tipo": "parental",
+      "progenitores": [
+        "P066"
+      ],
+      "hijos": [
+        "P067"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "strong_signal",
+      "fuentes": [
+        "F010"
+      ],
+      "notas": "Línea materna de Camino Javares Francisco (P066) a su hijo Nicolás Javares (P067), tataranieto de Leonisa Vidal Vidal (P009)."
     }
   ],
   "fuentes": [
@@ -1264,8 +2662,8 @@
       "nivel": 2,
       "tipo": "prensa_esquela",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html (El Diario Montañés)",
-      "notas": "Fallecida en Ampuero el 16/11/2014 a los 90 años (n. est. 1923–1924), viuda de Agapito Barriocanal Arriola. Cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años). Promovida desde F013; acceso HTTP directo devuelve 403 (respetado sin evadir), datos verificados por índice público."
+      "ubicacion": "http://ampuerobrera.blogspot.com/2014/11/fallecio-aliciuca.html · https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html (El Diario Montañés)",
+      "notas": "Transcripción literal íntegra cotejada en ampuerobrera.blogspot.com (16/11/2014). Fallecida en Ampuero el 16/11/2014 a los 90 años (n. est. 1923-1924), viuda de D. Agapito Barriocanal Arriola. Hijos: Mª Alicia (†), Agapito, Mercedes y José Eduardo; hijos políticos: Bernardo Argos, Maite Gómez, Fernando Marquínez y Mª Carmen Sanz; nietos: Bernardo, Marta, Álvaro, Sergio, Fernando, Iciar, Eduardo y Carmen; hermanos: Joselín (†) y Eduardo (†). Funeral el 17/11/2014 en Santa María de Ampuero."
     },
     {
       "id": "F016",
@@ -1293,6 +2691,60 @@
       "fecha_registro": "2026-12-24",
       "ubicacion": "https://coitminascylca.com/wp-content/uploads/2024/08/MEMORIA-2021-COLEGIO.pdf · https://coitminascylca.com/wp-content/uploads/2021/06/RELACION-DE-COLEGIADOS-JUNIO-2021.pdf · https://consejominas.org/contents/publicaciones/docs/revistamineriaysidelurgia/RevistaMYS_28.pdf",
       "notas": "PDFs oficiales cotejados. D. Cilinio Álvarez Vidal (P007): Ingeniero Técnico de Minas / Perito de Minas, colegiado n.º 1059, demarcación Cantabria, fecha de nacimiento 16/09/1936, alta colegial 29/03/1980, activo en junio de 2021 y baja por defunción el 05/11/2021."
+    },
+    {
+      "id": "F019",
+      "titulo": "Esquela de María Alicia Barriocanal Ugarte (21 de abril de 2009)",
+      "nivel": 2,
+      "tipo": "prensa_esquela",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "El Diario Montañés (Santa Cruz de Bezana / Ampuero)",
+      "notas": "Fallecida en Santa Cruz de Bezana el 21/04/2009. Esposo: Bernardo Argos Ortiz; hijos: Bernardo y Marta; madre: Alicia Ugarte (vda. de don Agapito Barriocanal); hermanos: Agapito, Mercedes y José Eduardo. Funeral e inhumación el 23/04/2009 en Ampuero (Tanatorio El Alisal)."
+    },
+    {
+      "id": "F020",
+      "titulo": "Esquela de Bernardo Argos Ortiz (18 de mayo de 2021) y registros profesionales de Bernardo Argos Barriocanal",
+      "nivel": 2,
+      "tipo": "prensa_y_registro",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "https://esquelasdecantabria.com/esquelas/1-esquelas/49755-don-bernardo-argos-ortiz/ (El Diario Montañés) · unican.es · iicant.com",
+      "notas": "Fallecido en Santander el 18/05/2021 a los 71 años (maestro, vdo. de D.ª María Alicia Barriocanal Ugarte). Hijos: Bernardo y Marta; hijo político: Emilio José Fernández Canales; hermana: Carmen. Funeral el 19/05/2021 en Ampuero. Registros profesionales confirman a Bernardo Argos Barriocanal (Ingeniero Industrial COIIC n.º 1225, profesor UC, Argos Barriocanal Ingeniería S.L. en Santa Cruz de Bezana)."
+    },
+    {
+      "id": "F021",
+      "titulo": "Esquela de José Eduardo Barriocanal Ugarte (27 de noviembre de 2020) y crónicas de Ampuero sobre Agapito Barriocanal Arriola",
+      "nivel": 2,
+      "tipo": "prensa_y_esquela",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "El Diario Montañés · ampuero.info · cantabria.es · interaulas.org",
+      "notas": "Fallecido en Ampuero el 27/11/2020 a los 60 años. Esposa: M.ª Carmen Sanz Fernández; hijos: Eduardo y Carmen; hijos políticos: Claudia y Sergio; funeral en Santa María de Ampuero (Tanatorio La Luz, sala 4). Crónicas locales documentan a Agapito Barriocanal Arriola (perito mercantil): cofundador de los Encierros de Ampuero (13/09/1941) y patrono fundador en 1965 de la Fundación Nuestra Señora Bien Aparecida (origen del IES José del Campo)."
+    },
+    {
+      "id": "F022",
+      "titulo": "BOE de 7 de septiembre de 1977 y esquela de Juan Carlos Ateca Núñez-Polo (31 de agosto de 2019)",
+      "nivel": 1,
+      "tipo": "boletin_y_esquela",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "https://www.boe.es/boe/dias/1977/09/07/pdfs/A20061-20071.pdf · El Diario Montañés",
+      "notas": "PDF oficial del BOE cotejado (07/09/1977): incluye a «D. Juan Carlos Ateca Núñez-Polo» (n.º 4 en lista de convocatoria ministerial). Esquela en El Diario Montañés: fallecido en Santander el 31/08/2019; funeral el 02/09/2019 en la iglesia de los PP. Franciscanos; cita esposa, hijos, hija política, madre y hermanos."
+    },
+    {
+      "id": "F023",
+      "titulo": "Registros públicos y culturales de nietos Ateca Núñez-Polo (Comunidad de Madrid, UPV/UV, FELISA)",
+      "nivel": 1,
+      "tipo": "registro_y_publicaciones",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "https://www.comunidad.madrid/docs/2026-07/rrhh-20260722-list-def-tco_gest_sist_ti-2025-excl.pdf · upv.es · uv.es · https://felisacantabria.com/noche-palabra-luz/",
+      "notas": "PDF oficial de la Comunidad de Madrid cotejado (2026): «ATECA CABARGA, CLAUDIA» (P063). Publicaciones científicas UPV/UV: «Juan Carlos Ateca Cabarga» / J.C. Ateca-Cabarga (P062, ingeniería biomédica y resonancia magnética). FELISA / prensa cultural cántabra: «Ángela Arambarri Ateca» (P064, filóloga, profesora IES Augusto González de Linares, poeta Premio José Hierro 2018 y Premio Alegría)."
+    },
+    {
+      "id": "F024",
+      "titulo": "BOE de 24 de febrero de 1989 — Teodoro Rodríguez Tagarro (Salto de Peñacorada, río Esla)",
+      "nivel": 1,
+      "tipo": "boletin_oficial",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "https://boe.es/boe/dias/1989/02/24/pdfs/A05438-05438.pdf",
+      "notas": "PDF oficial del BOE cotejado (24/02/1989): expediente CE-739 a nombre de «Teodoro Rodríguez Tagarro» (P068), relativo al aprovechamiento hidroeléctrico de Peñacorada en el río Esla (Cistierna, León). DNI omitido por prudencia."
     }
   ],
   "discrepancias": [

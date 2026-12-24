@@ -11,12 +11,12 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
 
 ## Punto de partida actual (`datos/arbol.yaml`)
 
-- **Personas registradas**: **31** (`P001`–`P031`), repartidas en **9 familias** (`FAM001`–`FAM009`) y **5 generaciones** (`-4` a `0`).
+- **Personas registradas**: **69** (`P001`–`P069`), repartidas en **23 familias** (`FAM001`–`FAM023`) y **6 generaciones** (`-4` a `+1`).
 - **Estado vital actual**:
-  - `living`: **9 personas** (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`).
-  - `unknown`: **4 personas** (`P023`, `P024`, `P027`, `P031`).
-  - `deceased` confirmados: **18 personas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`).
-- **Fuentes**: **18 fuentes** (`F001`–`F018`: 8 Nivel 1, 7 Nivel 2, 3 Nivel 3).
+  - `living`: **21 personas**.
+  - `unknown`: **23 personas**.
+  - `deceased` confirmados: **25 personas**.
+- **Fuentes**: **24 fuentes** (`F001`–`F024`: 12 Nivel 1, 9 Nivel 2, 3 Nivel 3).
 - **Pendientes**: **7 preguntas abiertas** (`Q001`–`Q004`, `Q006`, `Q008`–`Q009`; `Q005` y `Q007` resueltas) y **2 discrepancias abiertas** (`D002`, `D003`; `D001` resuelta).
 
 ## Prioridades inmediatas por eje geográfico

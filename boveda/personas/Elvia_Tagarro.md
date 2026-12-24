@@ -36,7 +36,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 | Origen / residencia conocida | [Sorriba del Esla, Cistierna, León](../regiones/Castilla_y_Leon.md) `[lugar de nacimiento por confirmar]` | `F002`, `F012` |
 | Ocupación | Copropietaria del Molino de Teodoro (Sorriba del Esla) | `F002`, `F012` |
 | Cónyuge | [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) | `F002`, `F012` |
-| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia todavía)* | `F002`, `F012` |
+| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), [Teodoro Rodríguez Tagarro](./Teodoro_Rodriguez_Tagarro.md) (`P068`) y [Emilio Rodríguez Tagarro](./Emilio_Rodriguez_Tagarro.md) (`P069`) | `F002`, `F012`, `F024` |
 
 ## Biografía
 

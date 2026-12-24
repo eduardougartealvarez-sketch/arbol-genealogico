@@ -34,7 +34,7 @@ tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 | Origen familiar | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
 | Cónyuge | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002` |
-| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) | `F002`, `F013` |
+| Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`), [José Ugarte Martínez «Joselín»](./Jose_Ugarte_Martinez.md) (`P032`) | `F002`, `F015` |
 
 ## Biografía
 

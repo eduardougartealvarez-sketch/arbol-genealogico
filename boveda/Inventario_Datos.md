@@ -7,7 +7,7 @@ tags: [genealogia, inventario, fuentes, documentos, privacidad]
 
 # Inventario de datos y fuentes
 
-Control centralizado de las **18 fuentes registradas (`F001`–`F018`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
+Control centralizado de las **24 fuentes registradas (`F001`–`F024`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
 ## 1. Fuentes registradas en `datos/arbol.yaml`
 
@@ -27,10 +27,16 @@ Control centralizado de las **18 fuentes registradas (`F001`–`F018`)** en [dat
 | `F012` | *Diario de León* (2008, 2014, 2016), CHD y ref. *MOLINUM* (nov-dic 2011) | 2 | `prensa_y_revista` | `PRENSA-DL-MOLINO` | `derivative` | `secondary` | `indirect` / `direct` | `P008`, `P018`, `P019`, `P022`; `D002` (*MOLINUM* n.º 43 verificado = oct. 2013) |
 | `F013` | Pistas terciarias e hipótesis web (24/12/2026) | 3 | `pistas_web_e_hipotesis` | `TERC-WEB-2026` | `derivative` | `indeterminable` | `lead-only` | `P029` (`geneanet.org`), `P019` (Geni 1915–1976 sin confirmar) y homónimos descartados |
 | `F014` | *Gaceta de Madrid* núm. 183 (02/07/1929), RO núm. 850 (pág. 15) | 1 | `boletin_oficial` | `OFIC-GACETA-1929-PRIS` | `original` (PDF) | `primary` | `direct` | `P016`: aprobado n.º 7 en oposición a Ayudantes del Cuerpo de Prisiones |
-| `F015` | Esquela de María Alicia Ugarte Martínez (16/11/2014, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2014-MALICIA` | `index` *(HTTP 403 directo)* | `secondary` | `direct` | `P030`: Ampuero, 90 años, viuda de Agapito Barriocanal Arriola |
+| `F015` | Esquela literal íntegra de María Alicia Ugarte Martínez (16/11/2014, *El Diario Montañés* / `ampuerobrera.blogspot.com`) | 2 | `prensa_esquela` | `ESQ-2014-MALICIA` | `transcription` *(íntegra)* | `secondary` | `direct` | `P030`, `P005` (†<2014), `P032` («Joselín» †<2014), `P033`–`P049` |
 | `F016` | BOE 12/02/1980 (Gestión Aduanera) + ref. censo COITMinas 2017 | 1 | `boletin_oficial` | `OFIC-BOE-1980-HACIENDA` | `original` (PDF BOE) | `primary` | `direct` | `P007`: Cilinio Álvarez Vidal (excluido prov. apdo. 2.1.C; DNI omitido) |
 | `F017` | BOE 02/09/1982 — Caja General de Depósitos (depósito `22/07/1960`) | 1 | `boletin_oficial` | `OFIC-BOE-1982-DEPOSITOS` | `original` (PDF BOE) | `primary` | `direct` | `P016`: obras Base Aérea de Matacán (Salamanca); vivo en julio de 1960 |
 | `F018` | COITMinas (Memoria 2021, colegiados jun. 2021) y Revista MYS n.º 28 (2002) | 1 | `registro_oficial` | `OFIC-COITMINAS-1059` | `original` (PDFs) | `primary` | `direct` | `P007`: Ingeniero Técnico de Minas n.º `1059`, n. `16/09/1936`, alta `29/03/1980`, f. `05/11/2021` |
+| `F019` | Esquela de María Alicia Barriocanal Ugarte (21/04/2009, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2009-MALICIAB` | `transcription` | `secondary` | `direct` | `P034`, `P033` (†<2009), `P038`, `P042`, `P043`, `P035`–`P037` |
+| `F020` | Esquela de Bernardo Argos Ortiz (18/05/2021) y registros COIIC/UC | 2 | `prensa_y_registro` | `ESQ-2021-BARGOS` | `transcription` | `secondary` | `direct` | `P038` (71 años, maestro), `P042` (COIIC n.º 1225), `P043`, `P050` |
+| `F021` | Esquela de José Eduardo Barriocanal Ugarte (27/11/2020) y crónicas de Ampuero | 2 | `prensa_y_esquela` | `ESQ-2020-JEBARRIOCANAL` | `transcription` | `secondary` | `direct` | `P037` (60 años), `P041`, `P048`, `P049`, `P033` (Encierros 1941 / Fundación 1965) |
+| `F022` | BOE 07/09/1977 y esquela de Juan Carlos Ateca Núñez-Polo (31/08/2019) | 1 | `boletin_y_esquela` | `OFIC-BOE-1977-ATECA` | `original` (PDF BOE) + `transcription` | `primary` | `direct` | `P054` (BOE 1977; †31/08/2019 Santander, PP. Franciscanos) |
+| `F023` | Registros públicos y culturales de nietos Ateca Núñez-Polo (Madrid, UPV/UV, FELISA) | 1 | `registro_y_publicaciones` | `OFIC-MAD-2026-ATECA` | `original` (PDF) + `secondary` | `primary` | `direct` | `P062` (UPV/UV), `P063` (Comunidad de Madrid 2026), `P064` (FELISA / Premios) |
+| `F024` | BOE 24/02/1989 — Teodoro Rodríguez Tagarro (Salto de Peñacorada, río Esla) | 1 | `boletin_oficial` | `OFIC-BOE-1989-PENACORADA` | `original` (PDF BOE) | `primary` | `direct` | `P068`: exp. `CE-739`, aprovechamiento hidroeléctrico Peñacorada (DNI omitido) |
 
 ## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 

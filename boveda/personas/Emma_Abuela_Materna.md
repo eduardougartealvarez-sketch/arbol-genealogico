@@ -33,7 +33,7 @@ tags: [genealogia, persona, rodriguez, tagarro, cantabria, santander, castilla-y
 | Ocupación | Profesora en [Santander](../regiones/Cantabria_Santander.md) (de mayor) | `F002` |
 | Padre | [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) | `F002`, `F012` |
 | Madre | [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`) | `F002`, `F012` |
-| Hermanos | Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(sin ficha propia todavía)* | `F002`, `F012` |
+| Hermanos | [Teodoro Rodríguez Tagarro](./Teodoro_Rodriguez_Tagarro.md) (`P068`) y [Emilio Rodríguez Tagarro](./Emilio_Rodriguez_Tagarro.md) (`P069`) | `F002`, `F012`, `F024` |
 | Pareja / Cónyuge | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002`, `F009` |
 | Hijos | [Yolanda Álvarez Rodríguez](./Madre_Alvarez.md) (`P004`), [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002`, `F009` |
 

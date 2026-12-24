@@ -11,6 +11,8 @@ profile_status: "partial"
 sources:
   - "F002"
   - "F015"
+  - "F019"
+  - "F021"
 created: "2026-12-24"
 updated: "2026-12-24"
 tags: [genealogia, persona, ugarte, martinez, cantabria, ampuero, tia-abuela-paterna]
@@ -34,23 +36,25 @@ tags: [genealogia, persona, ugarte, martinez, cantabria, ampuero, tia-abuela-pat
 | Defunción (lugar) | [Ampuero, Cantabria, España](../regiones/Cantabria_Santander.md) | `F015` | `ESQ-2014-MALICIA` |
 | Padre | [José Ugarte Ruiz](./José_Ugarte.md) (`P014`) | `F002`, `F015` | `ORAL-F002` |
 | Madre | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002`, `F015` | `ORAL-F002` |
-| Hermano | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` (confirmación 24/12/2026) | `ORAL-F002` |
-| Cónyuge | Agapito Barriocanal Arriola *(fallecido antes de nov. 2014)* | `F015` | `ESQ-2014-MALICIA` |
-| Hijos | Agapito, M.ª Alicia, Mercedes y José Eduardo Barriocanal Ugarte (†27/11/2020, 60 años) *(descendientes colaterales sin ficha propia todavía)* | `F015` | `ESQ-2014-MALICIA` |
+| Hermanos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [José Ugarte Martínez «Joselín»](./Jose_Ugarte_Martinez.md) (`P032`) | `F002`, `F015` | `ORAL-F002` / `ESQ-2014-MALICIA` |
+| Cónyuge | [Agapito Barriocanal Arriola](./Agapito_Barriocanal_Arriola.md) (`P033`, fallecido antes de 2009) | `F015`, `F019`, `F021` | `ESQ-2014-MALICIA` |
+| Hijos | [María Alicia](./Maria_Alicia_Barriocanal_Ugarte.md) (`P034`), [Agapito](./Agapito_Barriocanal_Ugarte.md) (`P035`), [Mercedes](./Mercedes_Barriocanal_Ugarte.md) (`P036`) y [José Eduardo](./Jose_Eduardo_Barriocanal_Ugarte.md) (`P037`) Barriocanal Ugarte | `F015`, `F019`, `F021` | `ESQ-2014-MALICIA` |
 
 ## Biografía
 
 Tía abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`), hija de [José Ugarte Ruiz](./José_Ugarte.md) (`P014`) y [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`), y hermana de [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`).
 
 - Su filiación como hermana del abuelo Eduardo (`P005`) fue confirmada por la familia el 24/12/2026 (`F002`).
-- Según su esquela en *El Diario Montañés* (`F015`), falleció en **Ampuero** el **16 de noviembre de 2014** a los 90 años, viuda de Agapito Barriocanal Arriola. Cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo Barriocanal Ugarte (fallecido posteriormente el 27 de noviembre de 2020 a los 60 años).
+- Según su esquela literal íntegra (`F015`, `ampuerobrera.blogspot.com`), falleció en **Ampuero** el **16 de noviembre de 2014** a los 90 años (conocida localmente como «Aliciuca»), viuda de [Agapito Barriocanal Arriola](./Agapito_Barriocanal_Arriola.md) (`P033`). Cita a sus cuatro hijos ([M.ª Alicia](./Maria_Alicia_Barriocanal_Ugarte.md), [Agapito](./Agapito_Barriocanal_Ugarte.md), [Mercedes](./Mercedes_Barriocanal_Ugarte.md) y [José Eduardo](./Jose_Eduardo_Barriocanal_Ugarte.md)), cuatro hijos políticos, ocho nietos y a sus hermanos [Joselín (`P032`)](./Jose_Ugarte_Martinez.md) y [Eduardo (`P005`)](./Eduardo_Abuelo_Paterno.md), ambos ya fallecidos (`†`).
 
 ## Fuentes documentales
 
 | ID | Documento | Nivel (1–3) | Originalidad / Informante | Grupo de independencia | Enlace / Ubicación |
 |---|---|---|---|---|---|
 | `F002` | Notas dictadas y confirmaciones familiares (24/12/2026) | 3 | `transcription` | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
-| `F015` | Esquela de María Alicia Ugarte Martínez (16/11/2014) | 2 | `transcription` *(índice)* | `ESQ-2014-MALICIA` | [El Diario Montañés](https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html) |
+| `F015` | Esquela literal íntegra de María Alicia Ugarte Martínez (16/11/2014) | 2 | `transcription` | `ESQ-2014-MALICIA` | [ampuerobrera.blogspot.com](http://ampuerobrera.blogspot.com/2014/11/fallecio-aliciuca.html) · [El Diario Montañés](https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html) |
+| `F019` | Esquela de María Alicia Barriocanal Ugarte (21/04/2009) | 2 | `transcription` | `ESQ-2009-MALICIAB` | *El Diario Montañés* |
+| `F021` | Esquela de José Eduardo Barriocanal Ugarte (27/11/2020) y crónicas de Ampuero | 2 | `transcription` | `ESQ-2020-JEBARRIOCANAL` | *El Diario Montañés*, `ampuero.info` |
 
 ## Discrepancias de datos
 

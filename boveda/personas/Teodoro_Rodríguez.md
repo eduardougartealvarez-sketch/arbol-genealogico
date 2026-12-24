@@ -38,7 +38,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 | Padre | [Samuel Rodríguez](./Samuel_Rodriguez.md) (`P022`) | `F002`, `F012` |
 | Madre | `[COMPLETAR]` *(posible primer apellido «Andrés»)* | — |
 | Cónyuge | [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`) | `F002`, `F012` |
-| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia todavía)* | `F002`, `F012` |
+| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), [Teodoro Rodríguez Tagarro](./Teodoro_Rodriguez_Tagarro.md) (`P068`) y [Emilio Rodríguez Tagarro](./Emilio_Rodriguez_Tagarro.md) (`P069`) | `F002`, `F012`, `F024` |
 
 ## Biografía
 
