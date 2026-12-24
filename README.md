@@ -78,7 +78,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F017, Q001–Q009)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F018, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente

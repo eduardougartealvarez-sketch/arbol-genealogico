@@ -7,7 +7,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F017` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F018` (historia oral, boletines oficiales y esquelas/prensa).
 
 > **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 18 personas `deceased`, 9 `living` (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`) y 4 `unknown` (`P023`, `P024`, `P027`, `P031`).
 
@@ -205,7 +205,7 @@ flowchart TD
 - **María Dolores Núñez-Polo Pellón («Loli»)** (`P020`, `deceased`, `strong_signal`, `partial`; n. entre 1928 y 1929, fallecida 2023-01-18 en Santander, funeral en San Pantaleón de Aras) — [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md)
 - **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `stub`; fallecido antes de enero de 2023; documentado en Madrid, *Productos S. Arango, S.L.* 1957 y OEPM 1975) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)
 - **María Núñez-Polo Pellón («Mari»)** (`P031`, `unknown`, `strong_signal`, `stub`; hermana de `P006`, `P020` y `P021`) — [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md)
-- **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; n. 1936-09-16 en La Mata del Páramo, fallecido 2021-11-05 en Santander) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
+- **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; 1936-09-16 a 2021-11-05, La Mata del Páramo / Santander; Ingeniero Técnico de Minas, COITMinas n.º 1059) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
 - **Eloina Álvarez Vidal** (`P023`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md)
 - **Carmina Álvarez Vidal** (`P024`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md)
 - **Antonio Álvarez Vidal** (`P025`, `deceased`, `moderate_signal`, `stub`; fallecido antes de septiembre de 2019, hermano de `P007`, `F010`) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)

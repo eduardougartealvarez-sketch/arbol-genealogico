@@ -7,7 +7,7 @@ tags: [genealogia, inventario, fuentes, documentos, privacidad]
 
 # Inventario de datos y fuentes
 
-Control centralizado de las **17 fuentes registradas (`F001`–`F017`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
+Control centralizado de las **18 fuentes registradas (`F001`–`F018`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
 ## 1. Fuentes registradas en `datos/arbol.yaml`
 
@@ -30,6 +30,7 @@ Control centralizado de las **17 fuentes registradas (`F001`–`F017`)** en [dat
 | `F015` | Esquela de María Alicia Ugarte Martínez (16/11/2014, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2014-MALICIA` | `index` *(HTTP 403 directo)* | `secondary` | `direct` | `P030`: Ampuero, 90 años, viuda de Agapito Barriocanal Arriola |
 | `F016` | BOE 12/02/1980 (Gestión Aduanera) + ref. censo COITMinas 2017 | 1 | `boletin_oficial` | `OFIC-BOE-1980-HACIENDA` | `original` (PDF BOE) | `primary` | `direct` | `P007`: Cilinio Álvarez Vidal (excluido prov. apdo. 2.1.C; DNI omitido) |
 | `F017` | BOE 02/09/1982 — Caja General de Depósitos (depósito `22/07/1960`) | 1 | `boletin_oficial` | `OFIC-BOE-1982-DEPOSITOS` | `original` (PDF BOE) | `primary` | `direct` | `P016`: obras Base Aérea de Matacán (Salamanca); vivo en julio de 1960 |
+| `F018` | COITMinas (Memoria 2021, colegiados jun. 2021) y Revista MYS n.º 28 (2002) | 1 | `registro_oficial` | `OFIC-COITMINAS-1059` | `original` (PDFs) | `primary` | `direct` | `P007`: Ingeniero Técnico de Minas n.º `1059`, n. `16/09/1936`, alta `29/03/1980`, f. `05/11/2021` |
 
 ## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 

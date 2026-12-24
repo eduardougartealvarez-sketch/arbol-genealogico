@@ -207,14 +207,15 @@ personas:
       lugar: "Santander, Cantabria, España"
     origen: "La Mata del Páramo, San Pedro Bercianos, León, España"
     residencia_actual: null
-    ocupacion: "[COMPLETAR]"
+    ocupacion: "Ingeniero Técnico de Minas / Perito de Minas (COITMinas n.º 1059, Cantabria)"
     ficha_boveda: "boveda/personas/Cilinio_Abuelo_Materno.md"
     fuentes:
       - "F002"
       - "F009"
       - "F010"
       - "F016"
-    notas: "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Fecha exacta de nacimiento confirmada por la familia el 24/12/2026: 16 de septiembre de 1936 (F002), concordante con la estimación previa entre 1935 y 1936 derivada de F009 (85 años al fallecer). Falleció en Santander el 5 de noviembre de 2021; funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina (P023), Carmina (P024), Antonio (P025, †), Hortensia (P026, †), Merinda (P027) y Ángel (P028, †). Consta en BOE de 12/02/1980 (F016, oposición al Cuerpo Especial de Gestión de la Hacienda Pública, Gestión Aduanera; excluido provisional apdo. 2.1.C) y referenciado por índice en el censo 2017 del COITMinas de Castilla y León y Cantabria (PDF escaneado sin OCR, pendiente de revisión visual)."
+      - "F018"
+    notas: "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Profesión confirmada por la familia el 24/12/2026 (F002) y por registro colegial oficial (F018): Ingeniero Técnico de Minas / Perito de Minas, colegiado n.º 1059 en el COITMinas de Castilla y León y Cantabria (demarcación Cantabria; alta el 29/03/1980, activo en junio de 2021). Fecha exacta de nacimiento 16 de septiembre de 1936 confirmada independientemente por F002, Memoria 2021 COITMinas y Revista Minería y Siderurgia n.º 28 (F018). Falleció en Santander el 5 de noviembre de 2021 (coinciden F009 y F018); funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina (P023), Carmina (P024), Antonio (P025, †), Hortensia (P026, †), Merinda (P027) y Ángel (P028, †). También consta en BOE de 12/02/1980 (F016, Gestión Aduanera; excluido provisional apdo. 2.1.C)."
 
   - id: "P008"
     nombre: "Emma"
@@ -1020,7 +1021,7 @@ fuentes:
     nivel: 2
     tipo: "prensa_esquela"
     fecha_registro: "2026-12-24"
-    ubicacion: "El Diario Montañés"
+    ubicacion: "https://esquelas.eldiariomontanes.es/necrologicas/don-cilinio-alvarez-vidal-176116.html (El Diario Montañés)"
     notas: "Fallecido en Santander el 05/11/2021 a los 85 años. Funeral el 08/11/2021 en la iglesia parroquial de Santiago (Santander). Cita a su esposa Emma Rodríguez Tagarro, hijas María Emma y Yolanda, hijos políticos Ramón Arteaga Ranero y Eduardo Ugarte Núñez-Polo, y nietos Pablo, Miguel, Eduardo y Juan."
 
   - id: "F010"
@@ -1086,6 +1087,14 @@ fuentes:
     fecha_registro: "2026-12-24"
     ubicacion: "https://www.boe.es/boe/dias/1982/09/02/pdfs/A23802-23811.pdf"
     notas: "PDF oficial cotejado. Relación de prescripciones de Depósitos necesarios sin interés: registra depósito de fecha 22/07/1960 (registro 225.894, entrada OCR 960.777/966.777, importe 28.547 pesetas) a nombre de «Jesús Núñez-Polo Gómez de Zamora» (P016) por «Obras Base Aérea de Matacán (Salamanca)». Confirma el apellido compuesto «Gómez de Zamora» y acota su defunción a después de julio de 1960."
+
+  - id: "F018"
+    titulo: "COITMinas de Castilla y León y Cantabria (Memoria 2021, Relación junio 2021) y Revista Minería y Siderurgia n.º 28 (2002)"
+    nivel: 1
+    tipo: "registro_oficial"
+    fecha_registro: "2026-12-24"
+    ubicacion: "https://coitminascylca.com/wp-content/uploads/2024/08/MEMORIA-2021-COLEGIO.pdf · https://coitminascylca.com/wp-content/uploads/2021/06/RELACION-DE-COLEGIADOS-JUNIO-2021.pdf · https://consejominas.org/contents/publicaciones/docs/revistamineriaysidelurgia/RevistaMYS_28.pdf"
+    notas: "PDFs oficiales cotejados. D. Cilinio Álvarez Vidal (P007): Ingeniero Técnico de Minas / Perito de Minas, colegiado n.º 1059, demarcación Cantabria, fecha de nacimiento 16/09/1936, alta colegial 29/03/1980, activo en junio de 2021 y baja por defunción el 05/11/2021."
 
 discrepancias:
   - id: "D001"
