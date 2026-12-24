@@ -664,7 +664,7 @@ window.ARBOL_DATA = {
       "notas": "Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Según la referencia a MOLINUM (noviembre-diciembre de 2011, Beatriz Rodríguez Rodríguez, F002 y F012), transmitió el molino de Sorriba del Esla a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León). Se mantiene como unknown y sin fechas exactas por privacidad."
     },
     {
-      "id": "P23",
+      "id": "P023",
       "nombre": "Eloina",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -673,7 +673,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
@@ -692,7 +692,7 @@ window.ARBOL_DATA = {
       "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
     },
     {
-      "id": "P24",
+      "id": "P024",
       "nombre": "Carmina",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -701,7 +701,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
@@ -720,7 +720,7 @@ window.ARBOL_DATA = {
       "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
     },
     {
-      "id": "P25",
+      "id": "P025",
       "nombre": "Antonio",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -729,7 +729,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
@@ -748,7 +748,7 @@ window.ARBOL_DATA = {
       "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
     },
     {
-      "id": "P26",
+      "id": "P026",
       "nombre": "Hortensia",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -757,7 +757,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
@@ -776,7 +776,7 @@ window.ARBOL_DATA = {
       "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
     },
     {
-      "id": "P27",
+      "id": "P027",
       "nombre": "Merinda",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -785,7 +785,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
@@ -804,7 +804,7 @@ window.ARBOL_DATA = {
       "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
     },
     {
-      "id": "P28",
+      "id": "P028",
       "nombre": "Ángel",
       "primer_apellido": "Álvarez",
       "segundo_apellido": "Vidal",
@@ -813,7 +813,7 @@ window.ARBOL_DATA = {
       "estado_vital": "unknown",
       "nivel_evidencia": "moderate_signal",
       "estado_perfil": "stub",
-      "generacion": 2,
+      "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
