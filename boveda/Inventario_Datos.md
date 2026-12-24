@@ -1,71 +1,50 @@
 ---
 type: data_inventory
 created: "2026-12-23"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: [genealogia, inventario, fuentes, documentos, privacidad]
 ---
 
 # Inventario de datos y fuentes
 
-Control centralizado de las fuentes incorporadas al proyecto y lista de documentación física o familiar pendiente de localizar (vinculada a `Q006` en [Preguntas_Abiertas.md](./Preguntas_Abiertas.md)).
+Control centralizado de las **13 fuentes registradas (`F001`–`F013`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
-## 1. Fuentes actuales registradas en `datos/arbol.yaml`
+## 1. Fuentes registradas en `datos/arbol.yaml`
 
-Las dos fuentes actuales se evalúan separando las tres dimensiones metodológicas de `sliday/genealogy-research` recogidas en [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md): **originalidad de la fuente**, **calidad de la información** y **tipo de evidencia**.
-
-| ID | Título y ubicación | Nivel | Tipo | Informante / `independence_group` | Originalidad de la fuente | Calidad de la información | Tipo de evidencia | Cobertura / observaciones |
+| ID | Título y ubicación | Nivel | Tipo | `independence_group` | Originalidad | Calidad de info | Tipo de evidencia | Cobertura principal |
 |---|---|---|---|---|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos ([Registro_Investigacion.md](./Registro_Investigacion.md)) | 3 | `historia_oral` | `P001` ([Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md)) · `ORAL-F001` | `derivative` *(resumen oral registrado por escrito)* | `primary` para autoidentificación y residencia actual de `P001`; `secondary` para hechos familiares de terceros | `direct` solo sobre hechos propios básicos de `P001`; `lead-only` para el resto | Aporta exclusivamente el origen declarado en Cantabria (Santander), la residencia actual en Madrid y la existencia de un hermano (`P002`, no citado en `F002`). Pendiente de verificación Nivel 1. |
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez ([datos-eduardo.md](../datos-eduardo.md)) | 3 | `historia_oral` | `P001` ([Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md)) · `ORAL-F002` *(mismo informante que `ORAL-F001`)* | `transcription` *(dictado oral puesto por escrito con notas de duda)* | `primary` solo para recuerdos directos de `P001`; `secondary` para biografía, nombres y orígenes de padres, abuelos y bisabuela | `lead-only` *(pistas de búsqueda con dudas explícitas)* | Cubre `P001`, `P003`–`P013`, `FAM001`–`FAM005`, Loli, Mari y bisabuelo materno desconocido. Contiene marcas `[ortografía por confirmar]`, `[?]`, «o algo así», «¿materna?» y «cree». **No es independiente de `F001`.** |
+| `F001` | Declaración inicial de datos conocidos ([Registro_Investigacion.md](./Registro_Investigacion.md)) | 3 | `historia_oral` | `ORAL-F001` | `derivative` | `primary` (`P001`) / `secondary` (terceros) | `direct` (`P001`) / `lead-only` | Base `P001`–`P004`, Cantabria/Madrid |
+| `F002` | Notas dictadas por Eduardo y confirmaciones ([datos-eduardo.md](../datos-eduardo.md)) | 3 | `historia_oral` | `ORAL-F002` *(mismo informante `P001`)* | `transcription` | `secondary` / `primary` (recuerdos directos) | `lead-only` | Dictado 23/12/2026, respuestas nocturnas y descarte *La Barraca* |
+| `F003` | *Gaceta de Madrid* núm. 129 (09/05/1933), Escalafón de Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-GACETA-1933-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: nacimiento 14/03/1901, «Gómez de Zamora» (`D001`) |
+| `F004` | BOE 06/03/1939 y refs. 27–30/04/1937, Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-BOE-1939-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: El Dueso (Santoña), separación 1939, ref. Málaga 1937 |
+| `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024, *El Diario Montañés* / Funeraria La Montañesa) | 2 | `prensa_esquela` | `ESQ-2024-PILAR` | `transcription` | `secondary` | `direct` | `P006`, `P005`, `P003`, `P004`, `P001`, `P002`, `P020`, `P021`, Mari |
+| `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2023-MDOLORES` | `transcription` | `secondary` | `direct` | `P020`: Santander / San Pantaleón de Aras (Voto), 94 años |
+| `F007` | OEPM (agosto 1965) y BOE (años 50–60) — Alfonso Núñez-Polo Pellón | 1 | `registro_oficial` | `OFIC-OEPM-BOE-ALFONSO` | `index` | `primary` | `direct` | `P021`: Madrid (Avda. Reina Victoria 4), *Productos S. Arango, S.L.* |
+| `F008` | BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) — Veterinarios Titulares | 1 | `boletin_oficial` | `OFIC-BOE-VET` | `index` | `primary` | `direct` | `P005`: admitido a oposiciones del Cuerpo de Veterinarios Titulares |
+| `F009` | Esquela de Cilinio Álvarez Vidal (05/11/2021, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2021-CILINIO` | `transcription` | `secondary` | `direct` | `P007`, `P008`, `P004`, `P010`–`P013`, `P003`, `P001`, `P002` |
+| `F010` | Esquela y prensa leonesa de Leonisa Vidal y Vidal (2016–2019) | 2 | `prensa_y_esquela` | `ESQ-2019-LEONISA` | `transcription` | `secondary` | `direct` | `P009`, `P017`, `P007` y 6 hermanos en La Mata del Páramo |
+| `F011` | BOE núm. 25 (29/01/1993), Sección B — Sorriba del Esla | 1 | `boletin_oficial` | `OFIC-BOE-1993-MOLINO` | `index` | `primary` | `direct` | `P018`: titularidad del aprovechamiento hidráulico (cota 920,80 m) |
+| `F012` | *Diario de León* (2008, 2016), CHD y ref. *MOLINUM* n.º 43 (2011) | 2 | `prensa_y_revista` | `PRENSA-DL-MOLINO` | `derivative` | `secondary` | `indirect` / `direct` | `P008`, `P018`, `P019`, `P022` y discrepancia `D002` |
+| `F013` | Pistas terciarias e hipótesis web (24/12/2026) | 3 | `pistas_web_e_hipotesis` | `TERC-WEB-2026` | `derivative` | `indeterminable` | `lead-only` | Pilar Pellón García (`geneanet.org`), María Alicia Ugarte (2014) y homónimos descartados |
 
-### Leyenda de las tres dimensiones evaluadas
+## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 
-| Dimensión | Valores permitidos | Pregunta que responde |
-|---|---|---|
-| **Originalidad de la fuente** | `original`, `image-of-original`, `official-extract`, `index`, `transcription`, `derivative`, `unknown` | ¿Estamos viendo el registro original, una copia oficial, un índice o un relato derivado? |
-| **Calidad de la información** | `primary`, `secondary`, `indeterminable` | ¿Quién aportó el dato y cómo pudo saberlo? (Distinguir escribiente, declarante/informante, firmante y sujeto en [Red_Testigos.md](./Red_Testigos.md)). |
-| **Tipo de evidencia** | `direct`, `indirect`, `negative`, `lead-only` | ¿Demuestra el hecho de forma directa, requiere combinar pistas, documenta una ausencia verificada o sirve solo como pista? |
+| Categoría | Documento a localizar | Personas / familias objetivo | Preguntas | Estado |
+|---|---|---|---|---|
+| **Libro de Familia** | Libro de Familia de `FAM001`, `FAM002` y `FAM003` | `P001`–`P010` | `Q001`–`Q003`, `Q006` | pendiente `[COMPLETAR]` |
+| **Certificados literales** | Nacimiento y matrimonio de `P003`, `P004`, `P005`, `P006`, `P007`, `P016` | `FAM001`–`FAM004`, `FAM006`, `FAM007` | `Q001`–`Q004`, `Q008`, `Q009` | pendiente `[COMPLETAR]` |
+| **Expediente AGA** | Expediente personal de Prisiones de `P016` (Jesús Núñez-Polo Gómez de Zamora) | `P016` | `Q008` | pendiente `[COMPLETAR]` |
+| **PDFs oficiales** | Imágenes PDF originales de `F003` (1933), `F004` (1937/1939), `F008` (1962/1978), `F011` (1993) | `P005`, `P016`, `P018` | `Q008`, `Q009` | pendiente `[COMPLETAR]` |
+| **Artículo revista** | Texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011, Beatriz Rodríguez Rodríguez, ACEM) | `P008`, `P018`, `P019`, `P022` | `Q009`, `D002` | pendiente `[COMPLETAR]` |
+| **Colegio Veterinarios** | Expediente colegial de `P005` en Cantabria | `P005` | `Q002`, `Q004`, `Q006` | pendiente `[COMPLETAR]` |
+| **Fotografías y cartas** | Álbumes familiares, orlas escolares (Laredo/Limpias/Mercedarias), títulos de magisterio (`P008`) y veterinaria (`P005`) | `P003`–`P010`, Mari | `Q002`, `Q006`, `Q007` | pendiente `[COMPLETAR]` |
 
-> Un campo en blanco en un documento **no equivale** a «desconocido» ni a una negación explícita: registrar literalmente si está vacío o cuál fue la declaración exacta.
+## 3. Reglas de privacidad para documentos y escaneos
 
-## 2. Documentos físicos y familiares pendientes de localizar (`Q006`)
-
-Lista de materiales en poder de la familia que permitirían contrastar `F001` y `F002` con fuentes de Nivel 1 o Nivel 2. Para cada documento localizado, crear una nota usando las plantillas [certificado.md](plantillas/certificado.md) o [transcripcion.md](plantillas/transcripcion.md) (y [entrevista_oral.md](plantillas/entrevista_oral.md) si un familiar explica el contexto de la foto o recuerdo).
-
-| Categoría | Documento a localizar | Personas / familias objetivo | Preguntas vinculadas | Plantilla recomendada | Estado | Ubicación física / custodio |
-|---|---|---|---|---|---|---|
-| **Libro de Familia** | Libro de Familia de los padres (`FAM001`) | `P001`, `P002`, `P003`, `P004` | `Q001`, `Q006` | [certificado.md](plantillas/certificado.md) | pendiente `[COMPLETAR]` | `[COMPLETAR: custodio familiar, sin domicilio exacto]` |
-| **Libro de Familia** | Libro de Familia de abuelos paternos (`FAM002`) y maternos (`FAM003`), si se conservan | `P003`, `P005`, `P006`, `P007`, `P008`, `P010` | `Q002`, `Q003`, `Q006` | [certificado.md](plantillas/certificado.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Certificados literales** | Partida literal de nacimiento / matrimonio de `P003` y `P004` (para comprobar `Núñezpolo Martínez Pellón` y `Rodríguez Vidal`) | `P003`, `P004` (`FAM001`) | `Q001`, `Q004`, `Q006` | [certificado.md](plantillas/certificado.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Certificados literales** | Partidas literales de nacimiento, matrimonio o defunción de los abuelos y bisabuela (identificar «La Mata», apellidos y cónyuge de `P009`) | `P005`, `P006`, `P007`, `P008`, `P009` | `Q002`, `Q003`, `Q004`, `Q006` | [certificado.md](plantillas/certificado.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Certificados literales** | Certificados o datos confirmados de `P002` y rama colateral materna (`FAM005`), **solo con consentimiento y sin publicar fechas exactas** | `P002`, `P010`, `P011`, `P012`, `P013` | `Q001`, `Q005`, `Q006` | [certificado.md](plantillas/certificado.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Fotografías antiguas** | Álbumes y fotografías con inscripciones al reverso (comprobar personas, lugares de Cantabria/Madrid/Cistierna y hermanas Loli y Mari) | `P003`–`P010`, Loli, Mari | `Q002`, `Q003`, `Q006` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Títulos profesionales** | Título de veterinaria, nombramiento o documentación colegial de `P005` (veterinario en Cantabria) | `P005` ([Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md)) | `Q002`, `Q006` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Títulos profesionales** | Título de magisterio, oposición o documentación docente de `P008` (profesora en Santander de mayor) | `P008` ([Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)) | `Q003`, `Q004`, `Q006` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Documentación escolar** | Orlas, boletines o recuerdos de instituto de Laredo / colegio de curas de Limpias (`P003`) y colegio de las Mercedarias (`P004`, `P010`; localidad `[COMPLETAR]`) | `P003`, `P004`, `P010` | `Q004`, `Q006`, `Q007` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Cartas y recordatorios** | Cartas, postales, recordatorios de primera comunión o esquelas impresas (útiles para apellidos completos, parroquias y acreditación de `deceased`) | `P003`–`P009`, Loli, Mari | `Q002`, `Q003`, `Q004`, `Q006` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-| **Otros / propiedad** | Escrituras, contratos, padrones antiguos o cartas que puedan mencionar el molino cerca de Cistierna (Castilla y León) o residencia en «La Mata» | `P006`, `P007`, `P008`, `P009` | `Q003`, `Q006` | [transcripcion.md](plantillas/transcripcion.md) | pendiente `[COMPLETAR]` | `[COMPLETAR]` |
-
-## 3. Reglas explícitas de privacidad para documentos y escaneos
-
-1. **Escaneos de personas vivas fuera del repositorio:** nunca subas ni comites en Git fotografías de DNI, pasaportes, tarjetas sanitarias, nóminas ni páginas del Libro de Familia donde aparezcan personas con `estado_vital: living` o `unknown`. Mantén esos archivos en almacenamiento local privado fuera del repositorio (los directorios `.private/` y `auditorias-privacidad/` están ignorados por Git y tampoco deben subirse).
-2. **Fuera de IA pública:** no subas escaneos, PDFs ni transcripciones con fechas exactas, domicilios o datos identificativos de personas `living` o `unknown` a modelos o servicios de IA públicos.
-3. **Sin datos sensibles en transcripciones de la bóveda:** en las notas creadas con [transcripcion.md](plantillas/transcripcion.md) o [certificado.md](plantillas/certificado.md), omite fechas exactas de nacimiento, direcciones postales, teléfonos, correos electrónicos y perfiles sociales de cualquier persona `living` o `unknown`. Usa `[COMPLETAR]` o `[omitido por privacidad]`.
-4. **Control de integridad local:** si deseas registrar un hash SHA-256 de verificación en el campo `sha256` de la plantilla, calcúlalo únicamente sobre la copia privada local del archivo.
-5. **Fotografías y metadatos:** no uses reconocimiento facial ni búsqueda inversa de imágenes con fotos de personas vivas. Ten presente la **trampa de las fechas de exportación**: la fecha de un archivo reenviado por mensajería refleja cuándo se compartió, nunca cuándo se tomó la fotografía histórica.
-6. **Copias compartibles:** antes de compartir este inventario o cualquier exportación fuera de tu equipo, revisa [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md) y sustituye los nombres de informantes o custodios vivos por códigos opacos (`Informante 1`, etc.).
-
-## 4. Plantilla para futuros documentos (`F003+`)
-
-| ID | Título / documento | Nivel | Originalidad | Calidad de info | Tipo de evidencia | `independence_group` | Ubicación / nota en bóveda | `sha256` local (si privado) |
-|---|---|---|---|---|---|---|---|---|
-| `[F003]` | `[COMPLETAR]` | `[1/2/3]` | `[COMPLETAR]` | `[primary/secondary/indeterminable]` | `[direct/indirect/negative/lead-only]` | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
+1. Nunca subas ni comites en Git escaneos de DNI, pasaportes o Libros de Familia con datos de personas `living` o `unknown`.
+2. No subas transcripciones con fechas exactas ni contactos de personas `living` o `unknown`.
+3. Antes de compartir externamente este repositorio, revisa [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
 
 ## Enlaces relacionados
 
-- Registro cronológico de investigación: [Registro_Investigacion.md](./Registro_Investigacion.md)
-- Red de testigos e informantes: [Red_Testigos.md](./Red_Testigos.md)
-- Preguntas abiertas (`Q001`–`Q007`): [Preguntas_Abiertas.md](./Preguntas_Abiertas.md)
-- Reglas de privacidad y fuentes: [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md)
-- Lista para compartir con seguridad: [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md)
-- Plantillas: [transcripcion.md](plantillas/transcripcion.md) · [certificado.md](plantillas/certificado.md) · [entrevista_oral.md](plantillas/entrevista_oral.md)
+- [Registro_Investigacion.md](./Registro_Investigacion.md) · [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) · [Red_Testigos.md](./Red_Testigos.md) · [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md)

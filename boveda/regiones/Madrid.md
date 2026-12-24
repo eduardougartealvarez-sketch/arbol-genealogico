@@ -1,50 +1,27 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: [genealogia, regiones, espana, madrid]
-evidence_tier: "moderate_signal"
+evidence_tier: "strong_signal"
 ---
 
 # Madrid
 
-Madrid aparece en el árbol familiar en dos momentos temporales distintos según las fuentes orales (`F001`, `F002`): la residencia actual de la persona raíz y la etapa juvenil de la abuela paterna.
+Madrid aparece en el árbol familiar en varias generaciones y fuentes independientes (`F001`, `F002`, `F003`, `F007`).
 
 ## Anclajes geográficos conocidos
 
-### Madrid (residencia actual)
-- **Persona vinculada**: [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`) — residencia actual declarada (`F001`).
-- **Privacidad**: Al tratarse de una persona viva, no se registran direcciones postales ni datos de contacto.
-
-### Madrid (etapa juvenil de la rama paterna)
-- **Personas vinculadas**:
-  - [Pilar (Abuela paterna)](../personas/Pilar_Abuela_Paterna.md) (`P006`) — según `F002`, vivió de joven en Madrid con sus hermanas **Loli** y **Mari** (registradas en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md) hasta confirmar nombres completos y apellidos).
-- **Barrio / distrito / fechas aproximadas**: `[COMPLETAR]`
+- **Residencia actual (`F001`)**: [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`; sin dirección exacta por privacidad).
+- **Etapa juvenil de la rama Núñez-Polo Pellón (`F002`)**: [Pilar Núñez-Polo Pellón](../personas/Pilar_Abuela_Paterna.md) (`P006`), [María Dolores Núñez-Polo Pellón](../personas/Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`) y **Mari** vivieron de jóvenes juntas en Madrid.
+- **Alfonso Núñez-Polo Pellón (`F007`, Nivel 1)**: documentado en Madrid (Avenida de Reina Victoria, n.º 4) en agosto de 1965 en la OEPM (modelo de utilidad) y en el BOE en actos societarios de *Productos S. Arango, S.L.* (años 50–60) ([Alfonso_Nunez-Polo_Pellon.md](../personas/Alfonso_Nunez-Polo_Pellon.md), `P021`).
+- **Jesús Núñez-Polo Gómez de Zamora (`F002`, `F003`)**: destino/función administrativa en Prisiones en Madrid según tradición oral (`F002`); figura en el Escalafón General del Cuerpo de Prisiones publicado en la *Gaceta de Madrid* de 1933 (`F003`).
 
 ## Archivos y registros clave en Madrid
 
-| Institución / Fondo | Cobertura temporal | Tipo de registros | Acceso y notas |
-|---|---|---|---|
-| **Registro Civil Único de Madrid** | 1871–presente | Certificados literales de nacimiento, matrimonio y defunción | Sede Electrónica del Ministerio de Justicia o cita previa. Fuente **Nivel 1**. |
-| **Archivo de Villa (Madrid)** | s. XIX–XX | Padrones históricos de habitantes del Ayuntamiento de Madrid | Valiosísimo para localizar a Pilar (`P006`) y sus hermanas Loli y Mari si se conoce una década aproximada y apellidos completos. |
-| **Archivo Histórico de Protocolos de Madrid** | s. XVI–XX | Escrituras notariales, testamentos, particiones | Consulta presencial / catálogos de la Comunidad de Madrid. |
-| **Archivo Diocesano de Madrid** | s. XVI–XX | Libros sacramentales de parroquias madrileñas | Para hechos anteriores a 1871 o actas sacramentales específicas. |
-| **Hemeroteca Digital (BNE) y Hemeroteca Municipal de Madrid** | s. XVIII–XX | Prensa histórica, esquelas, anuncios, boletines | Acceso en línea gratuito (`hemerotecadigital.bne.es`), útil como fuente **Nivel 2** (pistas a confirmar con Nivel 1; solo para `deceased` confirmados). |
-
-## Cobertura y lagunas conocidas
-
-Antes de registrar un resultado negativo en Madrid, confirmar distrito/parroquia y comprobar el estado de conservación e indexación de cada serie:
-
-| Registro / Fondo | Años | Supervivencia / lagunas | Online / Índice | Siguiente vía |
-|---|---|---|---|---|
-| Registro Civil Único de Madrid | 1871–presente | `[COMPLETAR: comprobar tomo/distrito y posibles lagunas]` | Solicitud en línea / cita previa | Solicitud literal solo tras fijar apellidos y defunción/legitimación |
-| Archivo de Villa (padrones históricos) | s. XIX–XX | `[COMPLETAR: verificar años y barrios conservados]` | Índices parciales | Consulta con década aproximada y apellidos completos de `P006` |
-| Archivo Histórico de Protocolos de Madrid | s. XVI–XX | Variable por notario/año | Catálogo parcial | Consulta presencial una vez acotada fecha y notaría |
-| Archivo Diocesano de Madrid | s. XVI–XX | `[COMPLETAR: comprobar pérdidas parroquiales históricas]` | Parcial | Confirmar parroquia exacta antes de rastrear |
-| Hemeroteca Digital (BNE) / Hemeroteca Municipal | s. XVIII–XX | Cobertura desigual por cabecera; OCR con errores | En línea (solo búsqueda de `deceased` confirmados) | Comprobar variantes ortográficas y distinguir OCR de imagen |
-
-## Preguntas abiertas en Madrid
-
-- `[COMPLETAR]` ¿Nació Pilar (`P006`) en Madrid o se trasladó allí de joven desde otra provincia?
-- `[COMPLETAR]` ¿Cuáles eran los nombres completos y apellidos de sus hermanas **Loli** y **Mari**?
-- `[COMPLETAR]` ¿En qué década y zona de Madrid vivieron juntas?
+| Institución / Fondo | Cobertura | Uso prioritario |
+|---|---|---|
+| **Registro Civil Único de Madrid** | 1871–presente | Nacimiento y defunción de `P021` y posibles nacimientos de `P006`, `P020` y Mari (`Q002`, `Q008`). |
+| **Archivo de Villa (Madrid)** | s. XIX–XX | Padrones históricos para confirmar la convivencia juvenil de `P006`, `P020` y Mari y obtener el nombre completo de Mari. |
+| **Archivo General de la Administración (AGA, Alcalá de Henares)** | s. XIX–XX | Expediente personal del Cuerpo de Prisiones de `P016` (`Q008`). |
+| **Hemeroteca Digital BNE / Hemeroteca *ABC*** | s. XVIII–XX | Búsqueda de esquelas de `P021` y `P016` (solo `deceased`). |

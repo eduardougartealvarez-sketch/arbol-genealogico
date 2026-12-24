@@ -1,7 +1,7 @@
 ---
 type: index
 created: "2026-12-23"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: [genealogia, indice, boveda, ugarte, alvarez]
 ---
 
@@ -9,31 +9,31 @@ tags: [genealogia, indice, boveda, ugarte, alvarez]
 
 Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincronizada con la fuente de verdad estructurada en [datos/arbol.yaml](../datos/arbol.yaml) y las notas dictadas de historia oral en [datos-eduardo.md](../datos-eduardo.md).
 
-> **Aviso de privacidad**: Las 13 personas registradas actualmente (`P001`–`P013`) constan como `living` o `unknown`. No busques ninguna de ellas en la web ni registres fechas exactas de nacimiento/defunción, domicilios, teléfonos o correos electrónicos. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
+> **Aviso de privacidad**: Las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 10 personas `unknown` (`P003`, `P004`, `P008`, `P012`–`P015`, `P018`, `P019`, `P022`) tienen prohibidas las fechas exactas de nacimiento/defunción, domicilios, teléfonos, correos electrónicos y búsquedas web nominales. Solo las 8 personas confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) admiten fechas históricas verificadas y consulta en línea. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
 
 ## Estadísticas actuales del árbol
 
 | Indicador | Valor actual | Detalle |
 | --- | ---: | --- |
-| Generaciones | 4 | De Generación `-3` (bisabuelos) a Generación `0` (titular, hermano y primos) |
-| Personas registradas | 13 | `P001`–`P013` (4 `living`, 9 `unknown`, 0 `deceased` confirmados) |
-| Familias registradas | 5 | `FAM001`–`FAM005` (4 de tipo `parental`, 1 de tipo `pareja` por confirmar) |
-| Fuentes registradas | 2 | `F001` y `F002` (ambas Nivel 3, historia oral; mismo informante principal `P001`) |
-| Discrepancias formales | 0 | Sin contradicciones formales entre documentos aún; dudas ortográficas y de atribución abiertas |
-| Preguntas abiertas | 7 | `Q001`–`Q007` (3 de prioridad `alta`, 4 de prioridad `media`) |
-| Calidad de evidencia (`evidence_tier`) | 0 / 4 / 9 | 0 `strong_signal`, 4 `moderate_signal` (`P001`, `P002`, `P004`, `P010`), 9 `speculative` |
-| Completitud (`profile_status`) | 0 / 4 / 9 | 0 `complete`, 4 `partial` (`P001`, `P003`, `P004`, `P010`), 9 `stub` |
+| Generaciones | 5 | De Generación `-4` (tatarabuelos) a Generación `0` (titular, hermano y primos) |
+| Personas registradas | 22 | `P001`–`P022` (4 `living`, 8 `deceased`, 10 `unknown`) |
+| Familias registradas | 9 | `FAM001`–`FAM009` (todas de tipo `parental`) |
+| Fuentes registradas | 13 | `F001`–`F013` (4 Nivel 1, 6 Nivel 2, 3 Nivel 3) |
+| Discrepancias formales | 3 | `D001`–`D003` (todas `abierta`) |
+| Preguntas abiertas | 9 | `Q001`–`Q009` (4 `en_progreso`, 5 `abierta`; 4 de prioridad `alta`, 5 de prioridad `media`) |
+| Calidad de evidencia (`evidence_tier`) | 14 / 8 / 0 | 14 `strong_signal`, 8 `moderate_signal`, 0 `speculative` |
+| Completitud (`profile_status`) | 0 / 16 / 6 | 0 `complete`, 16 `partial`, 6 `stub` |
 
-*Nota sobre independencia de fuentes*: `F001` (`ORAL-F001`) y `F002` (`ORAL-F002`) comparten el mismo informante principal (`P001`), por lo que no se suman como dos pruebas independientes entre sí.
+*Nota sobre independencia de fuentes*: `F001` (`ORAL-F001`) y `F002` (`ORAL-F002`) comparten el mismo informante principal (`P001`), pero en la sesión del `2026-12-24` se han incorporado fuentes independientes de Nivel 1 y Nivel 2 (`F003`–`F012`).
 
 ## Modelo desacoplado de evaluación (`evidence_tier` y `profile_status`)
 
 En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de datos rellenos, y **nunca se usa la clave prohibida `confidence:`**. Se mantienen dos ejes independientes junto con una equivalencia orientativa del estándar GPS (*Genealogical Proof Standard*):
 
 - **`evidence_tier` (`nivel_evidencia` en YAML)** — calidad de la evidencia:
-  - `strong_signal`: fuente primaria Nivel 1 decisiva o dos o más fuentes independientes concordantes sin contradicción. *(Orientación GPS: `Proven` solo cuando exista documentación independiente suficiente y razonamiento escrito).*
-  - `moderate_signal`: evidencia creíble pero incompleta, indirecta o de historia oral directa del titular con ambigüedad menor. *(Orientación GPS: `Unresolved` / `Probable`, pendiente de contraste Nivel 1).*
-  - `speculative`: fuente única terciaria, inferencia por apellido, ortografía aproximada o vínculo/contradicción sin resolver. *(Orientación GPS: `Possible` / `Unresolved`).*
+  - `strong_signal`: fuente primaria Nivel 1 decisiva o dos o más fuentes independientes concordantes sin contradicción.
+  - `moderate_signal`: evidencia creíble pero incompleta, indirecta o de historia oral directa del titular con ambigüedad menor.
+  - `speculative`: fuente única terciaria, inferencia por apellido, ortografía aproximada o vínculo/contradicción sin resolver.
 - **`profile_status` (`estado_perfil` en YAML)** — grado de completitud de la ficha:
   - `complete`: mayoría de hechos vitales y relaciones clave documentados.
   - `partial`: algunos hechos registrados, pero faltan datos esenciales.
@@ -44,69 +44,61 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | Archivo | Función principal |
 | --- | --- |
 | [_Indice.md](./_Indice.md) | Este índice maestro de navegación y métricas actuales |
-| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, diagrama Mermaid, manifiesto de fragmentos e índice narrativo `P001`–`P013` |
-| [Registro_Investigacion.md](./Registro_Investigacion.md) | Diario cronológico de búsquedas positivas y negativas (incluye `F001`) |
-| [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 7 preguntas abiertas (`Q001`–`Q007`) |
-| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de documentos físicos, fotografías y fuentes disponibles o pendientes |
-| [Linea_Temporal.md](./Linea_Temporal.md) | Cronología por etapas vitales sin fechas inventadas y metodología de estimación por intervalos |
+| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, diagrama Mermaid, manifiesto de fragmentos e índice narrativo `P001`–`P022` |
+| [Registro_Investigacion.md](./Registro_Investigacion.md) | Diario cronológico de búsquedas positivas, hipótesis descartadas y negativos verificados |
+| [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 9 preguntas abiertas (`Q001`–`Q009`) |
+| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F013` y documentos físicos pendientes |
+| [Linea_Temporal.md](./Linea_Temporal.md) | Cronología por etapas vitales e hitos documentados de personas `deceased` |
 | [Red_Testigos.md](./Red_Testigos.md) | Padrinos, testigos, informantes y personas clave del entorno documental |
-| [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) | Menciones sin identificar o sin ficha propia (p. ej., Loli y Mari, hermanas de `P006`; bisabuelo materno desconocido en `FAM004`) |
+| [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) | Menciones sin identificar o hipótesis sin ficha propia (Mari, Pilar Pellón García, María Alicia Ugarte, etc.) |
 | [Estrategia_Investigacion.md](./Estrategia_Investigacion.md) | Plan de investigación por fases para Cantabria, Castilla y León y Madrid |
 
 ## Fichas de personas (`boveda/personas/`)
 
 | ID | Gen. | Persona | Estado vital | `evidence_tier` | `profile_status` | Ficha |
 | --- | ---: | --- | --- | --- | --- | --- |
-| `P009` | -3 | Leonisa `[?]` `[COMPLETAR]` (Bisabuela materna) | `unknown` | `speculative` | `stub` | [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md) |
-| `P005` | -2 | Eduardo `[COMPLETAR]` (Abuelo paterno) | `unknown` | `speculative` | `stub` | [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md) |
-| `P006` | -2 | Pilar `[COMPLETAR]` (Abuela paterna) | `unknown` | `speculative` | `stub` | [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md) |
-| `P007` | -2 | Cilinio `[?]` `[COMPLETAR]` (Abuelo materno) | `unknown` | `speculative` | `stub` | [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md) |
-| `P008` | -2 | Emma `[COMPLETAR]` (Abuela materna) | `unknown` | `speculative` | `stub` | [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md) |
-| `P003` | -1 | Eduardo Ugarte Núñezpolo Martínez Pellón `[ortografía por confirmar]` | `unknown` | `speculative` | `partial` | [Padre_Ugarte.md](personas/Padre_Ugarte.md) |
-| `P004` | -1 | Yolanda Álvarez Rodríguez Vidal | `unknown` | `moderate_signal` | `partial` | [Madre_Alvarez.md](personas/Madre_Alvarez.md) |
-| `P010` | -1 | Emma `[COMPLETAR]` (Tía materna) | `living` | `moderate_signal` | `partial` | [Emma_Tia_Materna.md](personas/Emma_Tia_Materna.md) |
-| `P011` | -1 | Ramón Arteaga `[COMPLETAR]` | `living` | `speculative` | `stub` | [Ramon_Arteaga.md](personas/Ramon_Arteaga.md) |
-| `P001` | 0 | Eduardo Ugarte Álvarez (raíz) | `living` | `moderate_signal` | `partial` | [Eduardo_Ugarte_Alvarez.md](personas/Eduardo_Ugarte_Alvarez.md) |
-| `P002` | 0 | Hermano de Eduardo Ugarte Álvarez `[COMPLETAR]` | `living` | `moderate_signal` | `stub` | [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md) |
-| `P012` | 0 | Pablo `[COMPLETAR]` (Primo materno) | `unknown` | `speculative` | `stub` | [Pablo_Primo_Materno.md](personas/Pablo_Primo_Materno.md) |
-| `P013` | 0 | Miguel `[COMPLETAR]` (Primo materno) | `unknown` | `speculative` | `stub` | [Miguel_Primo_Materno.md](personas/Miguel_Primo_Materno.md) |
+| `P022` | -4 | Samuel Rodríguez `[COMPLETAR]` (Tatarabuelo materno) | `unknown` | `moderate_signal` | `stub` | [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md) |
+| `P014` | -3 | José Ugarte Ruiz (Bisabuelo paterno) | `unknown` | `moderate_signal` | `stub` | [José_Ugarte.md](personas/José_Ugarte.md) |
+| `P015` | -3 | Alicia Martínez Céspedes (Bisabuela paterna) | `unknown` | `moderate_signal` | `stub` | [Alicia_Martínez.md](personas/Alicia_Martínez.md) |
+| `P016` | -3 | Jesús Núñez-Polo Gómez de Zamora (Bisabuelo paterno) | `deceased` | `strong_signal` | `partial` | [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md) |
+| `P017` | -3 | Salustiano Álvarez Pérez (Bisabuelo materno) | `deceased` | `strong_signal` | `partial` | [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md) |
+| `P009` | -3 | Leonisa Vidal Vidal (Bisabuela materna) | `deceased` | `strong_signal` | `partial` | [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md) |
+| `P018` | -3 | Teodoro Rodríguez Andrés (Bisabuelo materno) | `unknown` | `strong_signal` | `partial` | [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md) |
+| `P019` | -3 | Elvia Tagarro Martínez (Bisabuela materna) | `unknown` | `moderate_signal` | `partial` | [Elvia_Tagarro.md](personas/Elvia_Tagarro.md) |
+| `P005` | -2 | Eduardo Ugarte Martínez (Abuelo paterno) | `deceased` | `strong_signal` | `partial` | [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md) |
+| `P006` | -2 | Pilar Núñez-Polo Pellón (Abuela paterna) | `deceased` | `strong_signal` | `partial` | [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md) |
+| `P020` | -2 | María Dolores Núñez-Polo Pellón («Loli», tía abuela paterna) | `deceased` | `strong_signal` | `partial` | [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md) |
+| `P021` | -2 | Alfonso Núñez-Polo Pellón (Tío abuelo paterno) | `deceased` | `strong_signal` | `stub` | [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md) |
+| `P007` | -2 | Cilinio Álvarez Vidal (Abuelo materno) | `deceased` | `strong_signal` | `partial` | [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md) |
+| `P008` | -2 | Emma Rodríguez Tagarro (Abuela materna) | `unknown` | `strong_signal` | `partial` | [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md) |
+| `P003` | -1 | Eduardo Ugarte Núñez-Polo (Padre) | `unknown` | `strong_signal` | `partial` | [Padre_Ugarte.md](personas/Padre_Ugarte.md) |
+| `P004` | -1 | Yolanda Álvarez Rodríguez (Madre) | `unknown` | `strong_signal` | `partial` | [Madre_Alvarez.md](personas/Madre_Alvarez.md) |
+| `P010` | -1 | María Emma Álvarez Rodríguez (Tía materna) | `living` | `strong_signal` | `partial` | [Emma_Tia_Materna.md](personas/Emma_Tia_Materna.md) |
+| `P011` | -1 | Ramón Arteaga Ranero (Tío político) | `living` | `strong_signal` | `partial` | [Ramon_Arteaga.md](personas/Ramon_Arteaga.md) |
+| `P001` | 0 | Eduardo Ugarte Álvarez (raíz) | `living` | `strong_signal` | `partial` | [Eduardo_Ugarte_Alvarez.md](personas/Eduardo_Ugarte_Alvarez.md) |
+| `P002` | 0 | Juan Ugarte Álvarez (hermano) | `living` | `strong_signal` | `partial` | [Hermano_Ugarte_Alvarez.md](personas/Hermano_Ugarte_Alvarez.md) |
+| `P012` | 0 | Pablo Arteaga Álvarez (primo materno) | `unknown` | `moderate_signal` | `stub` | [Pablo_Primo_Materno.md](personas/Pablo_Primo_Materno.md) |
+| `P013` | 0 | Miguel Arteaga Álvarez (primo materno) | `unknown` | `moderate_signal` | `stub` | [Miguel_Primo_Materno.md](personas/Miguel_Primo_Materno.md) |
 
 ## Regiones documentadas (`boveda/regiones/`)
 
-- [Cantabria_Santander.md](regiones/Cantabria_Santander.md) — Santander, Ampuero, Laredo y Limpias (eje principal conocido en `F001` y `F002`).
-- [Castilla_y_Leon.md](regiones/Castilla_y_Leon.md) — «La Mata» y entorno de Cistierna (provincia de León; hipótesis `speculative` de la rama materna en `F002`).
-- [Madrid.md](regiones/Madrid.md) — Residencia actual de `P001` (`F001`) y etapa juvenil de `P006` con sus hermanas Loli y Mari (`F002`).
+- [Cantabria_Santander.md](regiones/Cantabria_Santander.md) — Santander (parroquia de Santiago), Ampuero (Santa María), Laredo, Limpias, San Pantaleón de Aras (Voto) y Santoña (El Dueso).
+- [Castilla_y_Leon.md](regiones/Castilla_y_Leon.md) — La Mata del Páramo (San Pedro Bercianos, León), Sorriba del Esla (Cistierna, León — Molino de Teodoro) y Zamora (`D001`).
+- [Madrid.md](regiones/Madrid.md) — Residencia actual de `P001`, etapa juvenil de `P006`/`P020`/Mari, registros de `P021` (1965) y referencia de `P016` en Prisiones.
 
 ## Apellidos estudiados (`boveda/apellidos/`)
 
-- [Ugarte.md](apellidos/Ugarte.md) — Línea paterna (`P001`, `P003`; inferido en `P005`, pendiente de confirmación Nivel 1).
-- [Alvarez.md](apellidos/Alvarez.md) — Línea materna (`P001`, `P004`; pendiente de confirmación en `P007` y `P010`).
+- [Ugarte.md](apellidos/Ugarte.md) — Línea paterna (`P001`, `P002`, `P003`, `P005`, `P014`).
+- [Alvarez.md](apellidos/Alvarez.md) — Línea materna (`P001`, `P002`, `P004`, `P010`, `P007`, `P017`).
 
 ## Plantillas reutilizables (`boveda/plantillas/`)
 
-- [persona.md](plantillas/persona.md) — Nueva ficha de persona (`P014`, etc.).
-- [certificado.md](plantillas/certificado.md) — Vaciado de partidas literales del Registro Civil o sacramentales.
-- [transcripcion.md](plantillas/transcripcion.md) — Transcripción literal de documentos históricos.
-- [entrevista_oral.md](plantillas/entrevista_oral.md) — Registro estructurado de entrevistas familiares.
-- [hipotesis.md](plantillas/hipotesis.md) — Evaluación de hipótesis genealógicas y criterios de refutación.
-- [carta_borrador.md](plantillas/carta_borrador.md) — Borradores de solicitud a archivos y registros.
-- [region.md](plantillas/region.md) — Nueva ficha geográfica y tabla de cobertura/lagunas.
-- [apellido.md](plantillas/apellido.md) — Nueva nota de apellido y variantes ortográficas.
+- [persona.md](plantillas/persona.md) · [certificado.md](plantillas/certificado.md) · [transcripcion.md](plantillas/transcripcion.md) · [entrevista_oral.md](plantillas/entrevista_oral.md) · [hipotesis.md](plantillas/hipotesis.md) · [carta_borrador.md](plantillas/carta_borrador.md) · [region.md](plantillas/region.md) · [apellido.md](plantillas/apellido.md)
 
 ## Recursos y guías en la raíz del repositorio
 
 - **Entrada y reglas**: [EMPEZAR_AQUI.md](../EMPEZAR_AQUI.md) · [README.md](../README.md) · [CLAUDE.md](../CLAUDE.md)
 - **Datos y vistas**: [datos/arbol.yaml](../datos/arbol.yaml) · [datos/schema.json](../datos/schema.json) · [datos/arbol.json](../datos/arbol.json) · [datos/arbol.ged](../datos/arbol.ged) · [datos-eduardo.md](../datos-eduardo.md) · [visualizacion/index.html](../visualizacion/index.html)
-- **Guías metodológicas**:
-  - [como-investigar-y-anadir-personas.md](../guias/como-investigar-y-anadir-personas.md)
-  - [archivos-espana-cantabria.md](../guias/archivos-espana-cantabria.md)
-  - [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md)
-  - [formato-datos-y-gedcom.md](../guias/formato-datos-y-gedcom.md)
-- **Listas de verificación**:
-  - [antes-de-anadir-persona.md](../listas_verificacion/antes-de-anadir-persona.md)
-  - [entrevistar-familiar.md](../listas_verificacion/entrevistar-familiar.md)
-  - [verificar-hallazgo-ia.md](../listas_verificacion/verificar-hallazgo-ia.md)
-  - [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md)
-- **Ciclos con IA y revisión humana**:
-  - [prompts/README.md](../prompts/README.md)
-  - [tarjetas_revision/README.md](../tarjetas_revision/README.md)
+- **Guías metodológicas**: [como-investigar-y-anadir-personas.md](../guias/como-investigar-y-anadir-personas.md) · [archivos-espana-cantabria.md](../guias/archivos-espana-cantabria.md) · [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) · [formato-datos-y-gedcom.md](../guias/formato-datos-y-gedcom.md)
+- **Listas de verificación**: [antes-de-anadir-persona.md](../listas_verificacion/antes-de-anadir-persona.md) · [entrevistar-familiar.md](../listas_verificacion/entrevistar-familiar.md) · [verificar-hallazgo-ia.md](../listas_verificacion/verificar-hallazgo-ia.md) · [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md)
+- **Ciclos con IA y revisión humana**: [prompts/README.md](../prompts/README.md) · [tarjetas_revision/README.md](../tarjetas_revision/README.md)

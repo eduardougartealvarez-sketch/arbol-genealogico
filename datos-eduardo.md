@@ -46,3 +46,8 @@
 - Esquelas localizadas: Cilinio (El Diario Montañés), Leonisa Vidal Vidal (La Mata del Páramo), Pilar Núñez-Polo Pellón (esquelasdecantabria).
 - BOE 1962: Eduardo Ugarte Martínez opositor a Veterinarios Titulares.
 - Cilinio vinculado a colegios de ingenieros de minas (pista).
+
+## Respuestas 24/12/2026
+- Padre hijo único: SÍ.
+- Ramón pareja de Emma, Pablo y Miguel sus hijos: SÍ.
+- Pendiente preguntar a su padre: nombre completo de Mari y madre de Pilar (mujer de Jesús).

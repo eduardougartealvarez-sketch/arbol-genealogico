@@ -1,59 +1,47 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, regiones, espana, castilla-y-leon, leon]
-evidence_tier: "speculative"
+updated: "2026-12-24"
+tags: [genealogia, regiones, espana, castilla-y-leon, leon, zamora]
+evidence_tier: "strong_signal"
 ---
 
-# Castilla y León (La Mata y entorno de Cistierna)
+# Castilla y León (La Mata del Páramo, Sorriba del Esla y Zamora)
 
-Castilla y León es el origen geográfico atribuido por historia oral (`F002`) a la rama materna del árbol familiar, con dos referencias concretas pendientes de confirmación documental exacta: **La Mata** y un **molino cerca de Cistierna**.
+Castilla y León es el origen geográfico documentado de la rama materna del árbol familiar (provincia de **León**) y la posible procedencia oral del bisabuelo paterno `P016` (**Zamora**, pendiente de `D001`).
 
-> **Nivel de evidencia**: `speculative` (historia oral dictada `F002`, con dudas explícitas sobre la localidad exacta y sobre qué abuela vivió en el molino). No dar por confirmada ninguna localidad homónima hasta contrastarla con familia o certificados literales.
+## Anclajes geográficos confirmados (`2026-12-24`)
 
-## Anclajes geográficos en investigación (`F002`)
-
-### «La Mata», Castilla y León (localidad exacta por identificar)
+### 1. La Mata del Páramo (municipio de San Pedro Bercianos, León)
+- **Nivel de evidencia**: `strong_signal` (`F002`, `F009`, `F010`). Resuelve definitivamente la antigua duda sobre qué «La Mata» correspondía a la rama materna.
+- **Jurisdicción**: municipio de **San Pedro Bercianos**, partido judicial de **La Bañeza**, provincia de León.
 - **Personas vinculadas**:
-  - [Cilinio [?] (Abuelo materno)](../personas/Cilinio_Abuelo_Materno.md) (`P007`) — según `F002`, era originario de «La Mata, Castilla y León».
-  - [Leonisa [?] (Bisabuela materna)](../personas/Leonisa_Bisabuela_Materna.md) (`P009`) — madre de `P007`; comprobar si también era natural o vecina de la misma localidad.
-- **Candidatas toponímicas en el entorno de Cistierna / provincia de León** *(solo hipótesis de búsqueda, NO confirmación)*:
-  - **La Mata de Monteagudo** (municipio de Valderrueda, muy próximo a Cistierna, provincia de León).
-  - **La Mata de la Riba** (municipio de Vegaquemada, comarca de la Montaña Oriental / Boñar, León).
-  - **La Mata de Curueño** (municipio de Santa Colomba de Curueño, León).
-  - Otras localidades llamadas «La Mata» en otras provincias de Castilla y León si la conexión con Cistierna perteneciera a otra rama.
+  - [Cilinio Álvarez Vidal](../personas/Cilinio_Abuelo_Materno.md) (`P007`) — nacido allí entre 1935 y 1936 (`F002`, `F009`, `F010`).
+  - [Leonisa Vidal Vidal](../personas/Leonisa_Bisabuela_Materna.md) (`P009`) — nacida el 7 de marzo de 1916 y fallecida el 21 de septiembre de 2019 a los 103 años (`F010`).
+  - [Salustiano Álvarez Pérez](../personas/Salustiano_Álvarez.md) (`P017`) — esposo de `P009` y padre de `P007` y sus seis hermanos (`F002`, `F010`).
 
-### Entorno de Cistierna (provincia de León) — hipótesis del molino
-- **Persona vinculada (hipótesis)**: [Emma (Abuela materna)](../personas/Emma_Abuela_Materna.md) (`P008`).
-- **Dato oral (`F002`)**: Eduardo cree recordar que una abuela (¿materna?) vivió en un molino de Castilla y León cerca de **Cistierna** (León). Pendiente de confirmar quién vivió exactamente allí, en qué pueblo/río y en qué periodo.
+### 2. Sorriba del Esla (municipio de Cistierna, León) — Molino de Teodoro
+- **Nivel de evidencia**: `strong_signal` (`F002`, `F011`, `F012`). Resuelve definitivamente la antigua duda sobre el «molino cerca de Cistierna».
+- **Enclave**: **Molino de Teodoro** (también conocido como *Molino del Ribero*), molino harinero a orillas del río Esla documentado desde el Catastro de Ensenada. Afectado por el remanso del azud de toma del Canal Alto de los Payuelos (cota 920,80 m, BOE núm. 25 de enero de 1993, `F011`). Ver discrepancia `D002` sobre el año de expropiación (1994 vs. ~2002).
+- **Personas vinculadas**:
+  - [Samuel Rodríguez](../personas/Samuel_Rodriguez.md) (`P022`) — propietario anterior (`F002`, `F012`).
+  - [Teodoro Rodríguez Andrés](../personas/Teodoro_Rodríguez.md) (`P018`) — titular oficial en el BOE de 1993 (`F011`).
+  - [Elvia Tagarro Martínez](../personas/Elvia_Tagarro.md) (`P019`) — copropietaria (`F002`, `F012`).
+  - [Emma Rodríguez Tagarro](../personas/Emma_Abuela_Materna.md) (`P008`) — vivió en el molino y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro (`F002`, `F012`).
 
-## Archivos y registros clave en León y Castilla y León
+### 3. Zamora (referencia pendiente `D001`)
+- **Persona vinculada**: [Jesús Núñez-Polo Gómez de Zamora](../personas/Jesús_Núñez-Polo.md) (`P016`).
+- **Pendiente**: comprobar en partida literal de nacimiento (14 de marzo de 1901) y expediente del AGA si nació en Zamora o si «de Zamora» forma únicamente parte de su segundo apellido compuesto (`D001`, `Q008`).
 
-| Institución / Fondo | Cobertura temporal | Tipo de registros | Acceso y notas |
-|---|---|---|---|
-| **Registros Civiles y Juzgados de Paz (Cistierna, Valderrueda, Vegaquemada, etc.)** | 1871–presente | Certificados literales de nacimiento, matrimonio y defunción | Una vez confirmada la localidad exacta y los apellidos de `P007`/`P008`, son la fuente **Nivel 1** decisiva (los nacimientos literales suelen indicar abuelos y naturaleza). |
-| **Archivo Histórico Diocesano de León (AHDL)** | ~1550–s. XX | Libros parroquiales de bautismos, matrimonios y defunciones de la Diócesis de León (zona de Cistierna y Montaña Oriental) | Fuente esencial anterior a 1871 y complemento para localizar variantes ortográficas de nombres como `Cilinio [?]` o `Leonisa [?]`. |
-| **Archivo Histórico Provincial de León (AHPL)** | s. XVI–XX | Protocolos notariales, Catastro de Ensenada (donde también constan molinos harineros y molineros), padrones y expedientes fiscales | Presencial y consulta en Portal de Archivos de Castilla y León / PARES (`https://pares.mcu.es/`). |
-| **Archivo de la Real Chancillería de Valladolid** | s. XV–XIX | Pleitos civiles, hidalguías, expedientes judiciales de la Corona de Castilla | Disponible parcialmente en PARES (`https://pares.mcu.es/`). |
-| **FamilySearch (colecciones de León y Castilla y León)** | Variado | Índices y microfilms de registros parroquiales y civiles | Acceso gratuito (`https://www.familysearch.org/`). |
+## Archivos clave en Castilla y León
+
+| Institución / Fondo | Cobertura | Uso prioritario |
+|---|---|---|
+| **Registro Civil / Juzgado de Paz de San Pedro Bercianos** (partido de La Bañeza) | 1871–presente | Nacimiento de `P007` (1935–1936), nacimiento/defunción de `P009` (1916/2019), defunción de `P017` (`Q003`). |
+| **Registro Civil de Cistierna (León)** | 1871–presente | Actas de `P018`, `P019`, `P022` y madre de apellido Andrés (`Q009`). |
+| **Archivo Histórico Diocesano de León (AHDL)** | ~1550–s. XX | Libros parroquiales de La Mata del Páramo y Sorriba del Esla. |
+| **Archivo Histórico Provincial de León (AHPL)** | s. XVI–XX | Protocolos notariales y Catastro de Ensenada (incluyendo el molino de Sorriba del Esla). |
+| **Archivo Histórico Provincial / Registro Civil de Zamora** | 1871–presente | Comprobar nacimiento de `P016` si se confirma procedencia zamorana (`D001`). |
+| **Repositorio ACEM / `molinologia.es`** | s. XX–XXI | Consulta del texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011, `Q009`, `D002`). |
 
 Ver también [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).
-
-## Cobertura y lagunas conocidas
-
-Antes de registrar un resultado negativo en León o Castilla y León, confirmar qué parroquia y municipio corresponden a «La Mata» y verificar si los libros se conservan completos:
-
-| Registro / Fondo | Años | Supervivencia / lagunas | Online / Índice | Siguiente vía |
-|---|---|---|---|---|
-| Registros Civiles / Juzgados de Paz (zona de Cistierna y municipios candidatos) | 1871–presente | `[COMPLETAR: comprobar integridad por municipio]` | Parcial (Sede Electrónica Ministerio de Justicia / solicitud) | Solicitud literal tras desambiguar «La Mata» y apellidos |
-| Libros parroquiales (Archivo Histórico Diocesano de León, AHDL) | ~1550–s. XX (según parroquia) | `[COMPLETAR: comprobar lagunas y traslados de libros]` | Limitado / índices parciales | Confirmar parroquia exacta y consultar inventario del AHDL |
-| AHPL (protocolos, Catastro de Ensenada, padrones) | s. XVI–XX | `[COMPLETAR: verificar series conservadas de molinos y padrones]` | Índices parciales en Portal de Archivos CyL / PARES | Revisión presencial o solicitud de reproducción |
-| Real Chancillería de Valladolid | s. XV–XIX | Variable según sala/escribanía | Índices parciales en PARES | Solo para `deceased` confirmados con apellidos y lugar fijados |
-| FamilySearch (León / Castilla y León) | Variable | Depende de si la parroquia fue microfilmada/indexada | Parcial (no confundir índice con imagen) | Verificar cobertura del catálogo antes de concluir ausencia |
-
-## Preguntas abiertas en Castilla y León
-
-- `[COMPLETAR]` ¿A qué localidad exacta corresponde «La Mata» (¿La Mata de Monteagudo, La Mata de la Riba u otra)?
-- `[COMPLETAR]` ¿Fue la abuela materna Emma (`P008`) quien vivió en un molino cerca de Cistierna? ¿En qué localidad exacta estaba el molino?
-- `[COMPLETAR]` ¿Cuál era la ortografía registral real de `Cilinio [?]` (`P007`) y `Leonisa [?]` (`P009`) en los registros de la provincia de León?
