@@ -74,3 +74,4 @@
 - FamilySearch: Salustiano G2VB-L1L †1962, Elvia G2K3-MNT 1915-1976, Pilar padres Genaro/Dolores.
 - María Dolores Pilar Pellón García LZQ5-D9Q, n.29-4-1900 San Pantaleón de Aras, padres Genaro Agapito Pellón García 1864-1942 y Dolores García Cagiga 1870-.
 - Árbol Pellón FamilySearch LZQ5-D9Q: padres Genaro/Dolores, abuelos Rafael/Jacinta y Leonardo/Ruperta, bisabuelos y tatarabuelos hasta 1747 (detalle en chat 24-12).
+- Árbol Elvia FamilySearch hasta Isidoro Tagarro, detalle chat 24-12.
