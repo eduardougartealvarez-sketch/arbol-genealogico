@@ -593,6 +593,120 @@ personas:
       - "F012"
     notas: "Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Según la referencia a MOLINUM (noviembre-diciembre de 2011, Beatriz Rodríguez Rodríguez, F002 y F012), transmitió el molino de Sorriba del Esla a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León). Se mantiene como unknown y sin fechas exactas por privacidad."
 
+  - id: "P23"
+    nombre: "Eloina"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Eloina Álvarez Vidal"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Eloina_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
+  - id: "P24"
+    nombre: "Carmina"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Carmina Álvarez Vidal"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Carmina_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
+  - id: "P25"
+    nombre: "Antonio"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Antonio Álvarez Vidal"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Antonio_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
+  - id: "P26"
+    nombre: "Hortensia"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Hortensia Álvarez Vidal"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Hortensia_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
+  - id: "P27"
+    nombre: "Merinda"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Merinda Álvarez Vidal"
+    sexo: "F"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Merinda_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
+  - id: "P28"
+    nombre: "Ángel"
+    primer_apellido: "Álvarez"
+    segundo_apellido: "Vidal"
+    nombre_completo: "Ángel Álvarez Vidal"
+    sexo: "M"
+    estado_vital: "unknown"
+    nivel_evidencia: "moderate_signal"
+    estado_perfil: "stub"
+    generacion: 2
+    nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    origen: "La Mata del Páramo"
+    residencia_actual: "[COMPLETAR]"
+    ocupacion: "[COMPLETAR]"
+    ficha_boveda: "boveda/personas/Ángel_Alvarez_Vidal.md"
+    fuentes: ["F002"]
+    notas: "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+
 familias:
   - id: "FAM001"
     tipo: "parental"
