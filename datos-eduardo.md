@@ -65,3 +65,4 @@
 - Padre Eduardo 26-7-1965.
 - Pablo Arteaga Álvarez 11-4-2000.
 - Miguel Arteaga Álvarez 30-12-2002.
+- Leonisa Vidal Vidal falleció La Mata del Páramo 21-9-2019, 103 años (infoesquelas).
