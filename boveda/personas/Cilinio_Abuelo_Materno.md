@@ -2,74 +2,73 @@
 id: "P007"
 type: person
 name: "Cilinio Álvarez Vidal"
-born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+born: "entre 1935 y 1936"
+died: "2021-11-05"
+life_status: "deceased"
 family: "Álvarez"
-evidence_tier: "speculative"
-profile_status: "stub"
+evidence_tier: "strong_signal"
+profile_status: "partial"
 sources:
   - "F002"
+  - "F009"
+  - "F010"
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, persona, alvarez, castilla-y-leon, abuelo-materno]
+updated: "2026-12-24"
+tags: [genealogia, persona, alvarez, vidal, castilla-y-leon, leon, la-mata-del-paramo, santander, abuelo-materno]
 ---
 
 # Cilinio Álvarez Vidal
 
-> **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
-> **Ortografía por confirmar**: El nombre de pila fue dictado como `Cilinio [?]` en `F002`; verificar su grafía exacta en documentos civiles o parroquiales.
+> **Estado vital confirmado (`deceased`)**: Fallecido en Santander el 5 de noviembre de 2021 a los 85 años según esquela publicada en *El Diario Montañés* (`F009`).
 
 ## Información vital
 
 | Campo | Valor | Fuente |
 |---|---|---|
-| ID en `datos/arbol.yaml` | `P007` | `F002` |
-| Nombre completo | Cilinio `[?]` `[COMPLETAR apellidos]` | `F002` |
-| Sexo | M | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
-| Nacimiento (fecha) | `[COMPLETAR]` | — |
-| Nacimiento (lugar) | `[COMPLETAR]` *(origen oral: La Mata, Castilla y León)* | `F002` |
-| Defunción (fecha) | `[COMPLETAR]` | — |
-| Defunción (lugar) | `[COMPLETAR]` | — |
-| Origen familiar | [La Mata, Castilla y León [localidad exacta por confirmar]](../regiones/Castilla_y_Leon.md) | `F002` |
+| ID en `datos/arbol.yaml` | `P007` | `F002`, `F009`, `F010` |
+| Nombre completo | Cilinio Álvarez Vidal *(en la noticia de su madre `F010` transcrito a veces como «Cilino»)* | `F002`, `F009`, `F010` |
+| Sexo | M | `F002`, `F009`, `F010` |
+| Estado vital | `deceased` | `F009` |
+| Nacimiento (fecha) | `entre 1935 y 1936` *(calculada por 85 años al fallecer el 5 de noviembre de 2021)* | `F009` |
+| Nacimiento (lugar) | [La Mata del Páramo, San Pedro Bercianos, León](../regiones/Castilla_y_Leon.md) `[confirmar en Nivel 1]` | `F002`, `F010` |
+| Defunción (fecha) | `2021-11-05` | `F009` |
+| Defunción (lugar) | Santander, Cantabria, España | `F009` |
+| Origen familiar | La Mata del Páramo, San Pedro Bercianos, León, España | `F002`, `F010` |
 | Ocupación | `[COMPLETAR]` | — |
-| Padre | `[COMPLETAR]` | — |
-| Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002` |
-| Pareja / Cónyuge | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002` |
-| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Padre | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F002`, `F010` |
+| Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002`, `F010` |
+| Hermanos | Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal *(sin ficha propia por privacidad)* | `F010` |
+| Pareja / Cónyuge | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`) | `F002`, `F009` |
+| Hijos | [Yolanda Álvarez Rodríguez](./Madre_Alvarez.md) (`P004`), [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002`, `F009` |
 
 ## Biografía
 
-Abuelo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`):
+Abuelo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
-- Su nombre se recogió provisionalmente como **Cilinio `[?]`** (pendiente de confirmar ortografía exacta).
-- Por convención española probablemente llevaba el primer apellido **Álvarez** (transmitido a `P004`), pendiente de verificación documental junto con su segundo apellido.
-- Era natural u originario de **La Mata**, en [Castilla y León](../regiones/Castilla_y_Leon.md) (localidad exacta por determinar; ver candidatas cercanas a Cistierna en la ficha regional).
-- Su madre se llamaba [Leonisa `[?]`](./Leonisa_Bisabuela_Materna.md) (`P009`).
-
-`[COMPLETAR]`: Confirmar nombre exacto, apellidos, localidad exacta de «La Mata», ocupación, traslado a Cantabria y estado vital.
+- **Origen confirmado**: natural de **La Mata del Páramo** (municipio de San Pedro Bercianos, partido judicial de La Bañeza, León), hijo de [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) y [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) (`F002`, `F010`).
+- **Fallecimiento (`F009`)**: falleció en **Santander** el **5 de noviembre de 2021** a los **85 años** de edad. Capilla ardiente en el Tanatorio El Alisal (sala 4). El funeral se celebró el **8 de noviembre de 2021** en la iglesia parroquial de **Santiago** (calle Las Rederas, Santander), con sepelio en la intimidad familiar.
+- Su esquela (`F009`) cita a su esposa **Emma Rodríguez Tagarro**, sus hijas **María Emma** y **Yolanda**, sus hijos políticos **Ramón Arteaga Ranero** y **Eduardo Ugarte Núñez-Polo**, y sus nietos **Pablo, Miguel, Eduardo y Juan**.
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; nombre y topónimo por confirmar).
-- **Verificación arista por arista**: comprobar por separado `P009 -> P007`, la identidad del padre desconocido de `P007` (`FAM004`), la unión `P007 + P008` (`FAM003`) y la filiación de `P004` y `P010`.
-- **Criterio de refutación**: un certificado literal de nacimiento de `P004` o `P007` con otro nombre de pila, otro apellido o distinta localidad «La Mata» obligaría a revisar las candidatas toponímicas actuales.
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, defunción, matrimonio con `P008`, paternidad de `P004`/`P010` y filiación hacia `P009`/`P017` (`F009` + `F010` + `F002`); `Unresolved` en la fecha exacta de nacimiento (`entre 1935 y 1936`, requiere partida literal).
+- **Intervalo de nacimiento**: al fallecer el 5 de noviembre de 2021 con 85 años cumplidos, el nacimiento se sitúa entre noviembre de 1935 y noviembre de 1936.
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
-|---|---|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
+|---|---|---|---|---|
+| `F002` | Notas dictadas y respuestas familiares | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F009` | Esquela de Cilinio Álvarez Vidal (05/11/2021) | 2 (prensa/esquela) | `ESQ-2021-CILINIO` | *El Diario Montañés* |
+| `F010` | Esquela y prensa leonesa de Leonisa Vidal y Vidal (2016–2019) | 2 (prensa/esquela) | `ESQ-2019-LEONISA` | `infoesquelas.com` / `diariodeleon.es` / `eldiario.es` |
 
 ## Discrepancias de datos
 
 | Campo | Fuente A | Fuente B | Resolución |
 |---|---|---|---|
-| — | Ninguna discrepancia formal; pendiente confirmar nombre `Cilinio [?]` y localidad `La Mata` | — | Ver `Q003` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md) |
+| — | Variante ortográfica menor «Cilino» en transcripción de prensa `F010` frente a «Cilinio» en esquela propia `F009` y familia `F002` | — | Prevalece «Cilinio»; confirmar en partida literal (`Q003`). |
 
 ## Qué completar en esta ficha
 
-1. Confirmar el nombre exacto de pila y ambos apellidos mediante entrevista con `P004`/`P010` o certificado literal de nacimiento de `P004`.
-2. Identificar qué municipio/pedanía exacta corresponde a **La Mata** en Castilla y León (ver [Castilla_y_Leon.md](../regiones/Castilla_y_Leon.md)).
-3. Confirmar el nombre del padre de `P007` (cónyuge de `P009` Leonisa `[?]`) para completar `FAM004`.
+1. Solicitar la partida literal de nacimiento en el **Registro Civil / Juzgado de Paz de San Pedro Bercianos** (partido judicial de La Bañeza, León) para fijar fecha exacta (`Q003`).
+2. Confirmar su ocupación y la fecha/lugar de matrimonio con `P008`.

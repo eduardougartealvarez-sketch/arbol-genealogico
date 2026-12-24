@@ -3,7 +3,7 @@
 2 NAME Autoresearch Genealogia ES
 2 VERS 1.0
 1 DEST ANY
-1 DATE 23 DEC 2026
+1 DATE 24 DEC 2026
 1 FILE arbol.ged
 1 GEDC
 2 VERS 5.5.1
@@ -20,129 +20,176 @@
 1 FAMC @FAM001@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: Cantabria (Santander), España
-1 NOTE Persona raíz del árbol. Nombre confirmado en F001 y F002; origen Cantabria (Santander) y residencia actual en Madrid provienen exclusivamente de F001 (no de datos-eduardo.md). Fuente oral compartida (ORAL-F001/ORAL-F002).
+1 NOTE Persona raíz del árbol. Confirmado como nieto de ambas ramas en las esquelas independientes de sus abuelos (F005 en julio de 2024 y F009 en noviembre de 2021), además de F001 y F002. Origen Cantabria (Santander) y residencia actual en Madrid provienen de F001. Sin fechas exactas por privacidad.
 1 SOUR @F001@
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F009@
 0 @P002@ INDI
-1 NAME Juan Ugarte Álvarez //
+1 NAME Juan /Ugarte Álvarez/
+2 GIVN Juan
+2 SURN Ugarte Álvarez
 1 SEX M
 1 FAMC @FAM001@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Hermano de Eduardo Ugarte Álvarez. Su existencia proviene exclusivamente de F001 (no mencionado en datos-eduardo.md / F002). Nombre, apellidos confirmados y datos básicos pendientes de [COMPLETAR].
+1 NOTE Hermano de Eduardo Ugarte Álvarez (P001). Confirmado como nieto «Juan» en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (F005, julio de 2024) y Cilinio Álvarez Vidal (F009, noviembre de 2021), además de F001 y F002. Sin fechas exactas por privacidad.
 1 SOUR @F001@
+1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F009@
 0 @P003@ INDI
-1 NAME Eduardo /Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]/
+1 NAME Eduardo /Ugarte Núñez-Polo/
 2 GIVN Eduardo
-2 SURN Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]
+2 SURN Ugarte Núñez-Polo
 1 SEX M
 1 FAMC @FAM002@
 1 FAMS @FAM001@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
 1 NOTE Origen: Ampuero y Laredo, Cantabria, España [localidad de nacimiento por confirmar]
-1 NOTE Padre de Eduardo Ugarte Álvarez. Según dictado oral (F002), la secuencia 'Núñezpolo Martínez Pellón' tiene ortografía por confirmar. De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo (juego tradicional cántabro) y al frontón. Sin primos carnales por rama paterna (confirmar si es hijo único).
+1 NOTE Padre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmado como hijo de Eduardo Ugarte Martínez (P005) y Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024) y como hijo político «Eduardo Ugarte Núñez-Polo» de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021). En F002 constan sus cuatro apellidos familiares («Ugarte Núñez-Polo Martínez Pellón»; ver discrepancia D003). De pequeño vivió en Ampuero y Laredo (Cantabria), asistió al instituto en Laredo y al colegio de curas de Limpias (Cantabria), y jugaba al pasabolo y al frontón. Sin primos carnales por rama paterna (confirmar si es hijo único).
 1 SOUR @F001@
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F009@
 0 @P004@ INDI
-1 NAME Yolanda /Álvarez Rodríguez Vidal/
+1 NAME Yolanda /Álvarez Rodríguez/
 2 GIVN Yolanda
-2 SURN Álvarez Rodríguez Vidal
+2 SURN Álvarez Rodríguez
 1 SEX F
 1 FAMC @FAM003@
 1 FAMS @FAM001@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Madre de Eduardo Ugarte Álvarez. Según dictado oral (F002), nombre completo Yolanda Álvarez Rodríguez Vidal (confirmar en documentación oficial si 'Rodríguez Vidal' es segundo apellido compuesto o apellidos combinados). Hermana de Emma (P010). Dato oral (F002, 'cree'): Yolanda y su hermana Emma fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad).
+1 NOTE Madre de Eduardo Ugarte Álvarez (P001) y Juan (P002). Confirmada como hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008) en F009 (noviembre de 2021) y como hija política «Yolanda Álvarez Rodríguez» de Pilar Núñez-Polo Pellón (P006) en F005 (julio de 2024). En F002 fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal». Hermana de María Emma Álvarez Rodríguez (P010). Dato oral (F002, «cree»): Yolanda y su hermana fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], ver Q007).
 1 SOUR @F001@
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F009@
 0 @P005@ INDI
-1 NAME Eduardo //
+1 NAME Eduardo /Ugarte Martínez/
 2 GIVN Eduardo
+2 SURN Ugarte Martínez
 1 SEX M
-1 OCCU Veterinario en Cantabria
+1 DEAT
+2 DATE BEF 2024
+1 OCCU Veterinario (Cuerpo de Veterinarios Titulares, Cantabria)
 1 FAMC @FAM006@
 1 FAMS @FAM002@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Por convención española probablemente llevaba el apellido Ugarte, pendiente de confirmación documental. Según dictado oral (F002), era veterinario en Cantabria y su esposa Pilar (P006) le ayudaba.
+1 NOTE Origen: Cantabria (vinculado a Ampuero y Laredo), España [lugar de nacimiento por confirmar]
+1 NOTE Abuelo paterno de Eduardo Ugarte Álvarez (padre de P003). Veterinario en Cantabria (zona de Ampuero y Laredo), con ayuda de su esposa Pilar Núñez-Polo Pellón (P006). Figura en el BOE como aspirante admitido a oposiciones del Cuerpo de Veterinarios Titulares el 1 de mayo de 1962 y el 7 de septiembre de 1978 (F008). Fallecido antes del 12 de julio de 2024, fecha de defunción de su viuda Pilar Núñez-Polo Pellón (F005). Homónimo descartado por la familia: Eduardo Ugarte de La Barraca (F002). Hipótesis sin confirmar (F013): posible hermana María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años).
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F008@
 0 @P006@ INDI
-1 NAME Pilar //
+1 NAME Pilar /Núñez-Polo Pellón/
 2 GIVN Pilar
+2 SURN Núñez-Polo Pellón
 1 SEX F
+1 DEAT
+2 DATE 12 JUL 2024
+2 PLAC Laredo, Cantabria, España
 1 OCCU Ayudaba a su marido Eduardo en veterinaria
 1 FAMC @FAM007@
 1 FAMS @FAM002@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Abuela paterna de Eduardo Ugarte Álvarez (madre de P003). Apellidos pendientes de confirmar. Según dictado oral (F002), ayudaba a su marido Eduardo (P005) en veterinaria en Cantabria, y de joven vivió en Madrid con sus hermanas Loli y Mari (anotadas en boveda/Personas_Sin_Resolver.md hasta confirmar nombres completos y apellidos). Hipótesis por descartar: en F002 el recuerdo del molino cerca de Cistierna aparece con duda ('¿materna?'); atribuido de forma tentativa a P008, no se descarta del todo la rama paterna hasta confirmación.
+1 NOTE Origen: (vivió de joven en Madrid; vinculada a Ampuero y Laredo, Cantabria)
+1 NOTE Abuela paterna de Eduardo Ugarte Álvarez (madre de P003), viuda de Eduardo Ugarte Martínez (P005). Falleció en Laredo el 12 de julio de 2024 (sin edad consignada en esquela); funeral con cenizas el 13 de julio de 2024 en la iglesia parroquial de Santa María de Ampuero e inhumación en el cementerio de Ampuero (F005). Hermanos nombrados en su esquela: Alfonso (†) (P021), Loli (†) (P020, María Dolores) y Mari (pendiente de nombre completo en Personas_Sin_Resolver.md). Vivió de joven en Madrid con sus hermanas Loli y Mari (F002). Queda descartada para P006 la duda antigua de F002 sobre el molino cerca de Cistierna, confirmada en la rama materna (P008, Sorriba del Esla). Homónima contemporánea descartada: Pilar Núñez-Polo Romero de Albacete (F013). Hipótesis materna pendiente: Pilar Pellón García (F013).
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F006@
 0 @P007@ INDI
-1 NAME Cilinio [?] //
-2 GIVN Cilinio [?]
+1 NAME Cilinio /Álvarez Vidal/
+2 GIVN Cilinio
+2 SURN Álvarez Vidal
 1 SEX M
+1 BIRT
+2 DATE BET 1935 AND 1936
+2 PLAC La Mata del Páramo, San Pedro Bercianos, León, España [confirmar en Nivel 1]
+1 DEAT
+2 DATE 5 NOV 2021
+2 PLAC Santander, Cantabria, España
 1 FAMC @FAM004@
+1 FAMS @FAM003@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España
+1 NOTE Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Falleció en Santander el 5 de noviembre de 2021 a los 85 años (nacimiento estimado entre noviembre de 1935 y noviembre de 1936); funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal.
+1 SOUR @F002@
+1 SOUR @F009@
+1 SOUR @F010@
+0 @P008@ INDI
+1 NAME Emma /Rodríguez Tagarro/
+2 GIVN Emma
+2 SURN Rodríguez Tagarro
+1 SEX F
+1 OCCU Profesora en Santander (de mayor)
 1 FAMC @FAM008@
 1 FAMS @FAM003@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata, Castilla y León, España [localidad exacta por confirmar]
-1 NOTE Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Nombre dictado como 'Cilinio [?]' (ortografía pendiente de confirmar). Por convención española probablemente llevaba el apellido Álvarez, pendiente de confirmación documental. Según F002, era originario de 'La Mata' en Castilla y León (localidad exacta por determinar) y su madre era Leonisa [?] (P009).
+1 NOTE Origen: Sorriba del Esla, Cistierna, León, España
+1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según MOLINUM (F002, F012). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009), por lo que se mantiene como unknown. Sin fechas exactas por privacidad.
 1 SOUR @F002@
-0 @P008@ INDI
-1 NAME Emma //
-2 GIVN Emma
-1 SEX F
-1 OCCU Profesora en Santander (de mayor)
-1 FAMC @FAM009@
-1 FAMS @FAM003@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Apellidos pendientes de confirmar. Según dictado oral (F002), fue profesora en Santander de mayor. Hipótesis por confirmar: Eduardo cree que una abuela (posiblemente la materna) vivió en un molino de Castilla y León cerca de Cistierna.
-1 SOUR @F002@
+1 SOUR @F009@
+1 SOUR @F012@
 0 @P009@ INDI
-1 NAME Leonisa [?] //
-2 GIVN Leonisa [?]
+1 NAME Leonisa /Vidal Vidal/
+2 GIVN Leonisa
+2 SURN Vidal Vidal
 1 SEX F
+1 BIRT
+2 DATE 7 MAR 1916
+2 PLAC La Mata del Páramo, San Pedro Bercianos, León, España
+1 DEAT
+2 DATE 21 SEP 2019
+2 PLAC La Mata del Páramo, San Pedro Bercianos, León, España
 1 FAMS @FAM004@
-1 FAMS @FAM008@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno P007 Cilinio [?]). Según dictado oral (F002), se llamaba 'Leonisa o algo así' (nombre exacto y apellidos pendientes de confirmar). Cónyuge pendiente de [COMPLETAR].
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España
+1 NOTE Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno Cilinio Álvarez Vidal, P007). Natural y vecina de La Mata del Páramo (San Pedro Bercianos, León). Nació el 7 de marzo de 1916 y falleció el 21 de septiembre de 2019 a los 103 años; viuda de Salustiano Álvarez Pérez (P017). La prensa leonesa cubrió su centenario en 2016 y sus 102 años en marzo de 2018 al frente de cinco generaciones (F010). Madre de Cilinio (P007) y de Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (F010).
 1 SOUR @F002@
+1 SOUR @F010@
 0 @P010@ INDI
-1 NAME Emma //
-2 GIVN Emma
+1 NAME María Emma /Álvarez Rodríguez/
+2 GIVN María Emma
+2 SURN Álvarez Rodríguez
 1 SEX F
 1 RESI
 2 PLAC Santander, Cantabria, España
-1 OCCU Directora de Quinta Porrúa
+1 OCCU Directora / jefa de estudios de Quinta Porrúa
 1 FAMC @FAM003@
 1 FAMS @FAM005@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Vive en Santander y es directora de Quinta Porrúa según F002. Apellidos pendientes de confirmar. Dato oral (F002, 'cree'): Emma y su hermana Yolanda (P004) fueron al colegio de las Mercedarias (localidad exacta [COMPLETAR], sin asumir ciudad). Relación de pareja con Ramón Arteaga (P011) y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM.
+1 NOTE Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Dato oral (F002, «cree»): estudió en el colegio de las Mercedarias con su hermana Yolanda (localidad exacta [COMPLETAR], ver Q007). Aviso de privacidad: revisar/generalizar el centro de trabajo actual antes de compartir externamente este repositorio o el GEDCOM.
 1 SOUR @F002@
+1 SOUR @F009@
 0 @P011@ INDI
-1 NAME Ramón /Arteaga/
+1 NAME Ramón /Arteaga Ranero/
 2 GIVN Ramón
-2 SURN Arteaga
+2 SURN Arteaga Ranero
 1 SEX M
 1 RESI
 2 PLAC Santander, Cantabria, España
 1 OCCU Abogado en Santander
 1 FAMS @FAM005@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Tío político de Eduardo Ugarte Álvarez (pareja de Emma, P010, vínculo por confirmar según F002). Abogado en Santander. Segundo apellido y filiación de Pablo (P012) y Miguel (P013) pendientes de confirmación. Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM.
+1 NOTE Tío político de Eduardo Ugarte Álvarez (pareja de María Emma Álvarez Rodríguez, P010). Confirmado como hijo político «Ramón Arteaga Ranero» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su segundo apellido y el vínculo familiar FAM005. Abogado en Santander (F002; dirección postal omitida por privacidad). Aviso de privacidad: revisar/generalizar ocupación y ciudad actual antes de compartir externamente este repositorio o el GEDCOM.
 1 SOUR @F002@
+1 SOUR @F009@
 0 @P012@ INDI
-1 NAME Pablo //
+1 NAME Pablo /Arteaga Álvarez/
 2 GIVN Pablo
+2 SURN Arteaga Álvarez
 1 SEX M
 1 FAMC @FAM005@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar.
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Pablo» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad.
 1 SOUR @F002@
+1 SOUR @F009@
 0 @P013@ INDI
-1 NAME Miguel //
+1 NAME Miguel /Arteaga Álvarez/
 2 GIVN Miguel
+2 SURN Arteaga Álvarez
 1 SEX M
 1 FAMC @FAM005@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Primo materno de Eduardo Ugarte Álvarez. Según F002, hijo de Emma (P010) y Ramón Arteaga (P011); filiación, apellidos y estado vital pendientes de confirmar.
+1 NOTE Primo materno de Eduardo Ugarte Álvarez. Citado como nieto «Miguel» en la esquela de Cilinio Álvarez Vidal (F009, noviembre de 2021), corroborando su pertenencia a la rama materna junto con F002. Apellidos oficiales y estado vital pendientes de confirmar en entrevista familiar (Q005). Sin fechas exactas por privacidad.
 1 SOUR @F002@
+1 SOUR @F009@
 0 @P014@ INDI
 1 NAME José /Ugarte Ruiz/
 2 GIVN José
@@ -150,7 +197,7 @@
 1 SEX M
 1 FAMS @FAM006@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuelo paterno, padre de Eduardo Ugarte Martínez.
+1 NOTE Bisabuelo paterno, padre de Eduardo Ugarte Martínez (P005) según F002. Sin coincidencias útiles en prensa ni archivos digitales de Cantabria (resultado negativo verificado en búsqueda web; un capitán José Ugarte Ruiz del BOE/Wikipedia es homónimo no vinculado, F013). Sin fechas exactas por privacidad.
 1 SOUR @F002@
 0 @P015@ INDI
 1 NAME Alicia /Martínez Céspedes/
@@ -159,106 +206,222 @@
 1 SEX F
 1 FAMS @FAM006@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuela paterna, madre de Eduardo Ugarte Martínez.
+1 NOTE Bisabuela paterna, madre de Eduardo Ugarte Martínez (P005) según F002. Sin coincidencias útiles en prensa ni archivos digitales de Cantabria (homónima deportiva contemporánea en Murcia descartada, F013). Sin fechas exactas por privacidad.
 1 SOUR @F002@
 0 @P016@ INDI
-1 NAME Jesús /Núñez-Polo Gómez/
+1 NAME Jesús /Núñez-Polo Gómez de Zamora/
 2 GIVN Jesús
-2 SURN Núñez-Polo Gómez
+2 SURN Núñez-Polo Gómez de Zamora
 1 SEX M
+1 BIRT
+2 DATE 14 MAR 1901
+2 PLAC (tradición oral: Zamora; comprobar discrepancia D001)
+1 DEAT Y
+1 OCCU Funcionario del Cuerpo de Prisiones (Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña)
 1 FAMS @FAM007@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuelo paterno, de Zamora, funcionario de prisiones en Madrid y Santoña. BOE: Subdirector-Administrador en el Dueso, separado 1939.
+1 NOTE Origen: Zamora [por confirmar; ver discrepancia D001]
+1 NOTE Bisabuelo paterno, padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y Mari. Figura en el Escalafón General del Cuerpo de Prisiones cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 9 de mayo de 1933, F003) como «Jesús Núñez Polo Gómez de Zamora», nacido el 14 de marzo de 1901, núm. 15 de su categoría en la Sección Técnica Directiva. Por Orden del Ministerio de Justicia publicada en el BOE de 6 de marzo de 1939 (F004), fue separado definitivamente del servicio tras ejercer como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña); también constan referencias en abril de 1937 (reintegración el 27/04/1937 y destino a la Prisión Provincial de Málaga el 30/04/1937, pendientes de cotejo de imagen PDF). Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido compuesto «Gómez de Zamora» (F003). Hipótesis de esposa sin confirmar (F013): Pilar Pellón García (San Pantaleón de Aras, Cantabria).
 1 SOUR @F002@
+1 SOUR @F003@
+1 SOUR @F004@
+1 SOUR @F013@
 0 @P017@ INDI
 1 NAME Salustiano /Álvarez Pérez/
 2 GIVN Salustiano
 2 SURN Álvarez Pérez
 1 SEX M
-1 FAMS @FAM008@
-1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuelo materno, padre de Cilinio Álvarez Vidal.
+1 DEAT
+2 DATE BEF 2019
+1 FAMS @FAM004@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Bisabuelo materno, esposo de Leonisa Vidal Vidal (P009) y padre de Cilinio Álvarez Vidal (P007) y sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel). Fallecido antes de septiembre de 2019, cuando Leonisa consta como su viuda en la esquela (F010). Sin rastro adicional en prensa digital ni BOP de León.
 1 SOUR @F002@
+1 SOUR @F010@
 0 @P018@ INDI
 1 NAME Teodoro /Rodríguez Andrés/
 2 GIVN Teodoro
 2 SURN Rodríguez Andrés
 1 SEX M
-1 FAMS @FAM009@
+1 OCCU Molinero y titular del Molino de Teodoro (Sorriba del Esla)
+1 FAMC @FAM009@
+1 FAMS @FAM008@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuelo materno, padre de Emma Rodríguez Tagarro, dueño del molino de Sorriba del Esla.
+1 NOTE Origen: Sorriba del Esla, Cistierna, León, España
+1 NOTE Bisabuelo materno, hijo de Samuel Rodríguez (P022), esposo de Elvia Tagarro Martínez (P019) y padre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro (F002, F012). Confirmado en el BOE de enero de 1993 (F011) como titular del aprovechamiento hidráulico en Sorriba del Esla (Cistierna, León) afectado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m). Ver discrepancia D002 sobre el año de expropiación. Sin esquela localizada; se mantiene como unknown y sin fechas exactas por privacidad.
 1 SOUR @F002@
+1 SOUR @F011@
+1 SOUR @F012@
 0 @P019@ INDI
 1 NAME Elvia /Tagarro Martínez/
 2 GIVN Elvia
 2 SURN Tagarro Martínez
 1 SEX F
+1 OCCU Copropietaria del Molino de Teodoro (Sorriba del Esla)
+1 FAMS @FAM008@
+1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
+1 NOTE Origen: Sorriba del Esla, Cistierna, León, España [lugar de nacimiento por confirmar]
+1 NOTE Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según MOLINUM (F002, F012). Sin esquela localizada en prensa digital; se mantiene como unknown y sin fechas exactas por privacidad.
+1 SOUR @F002@
+1 SOUR @F012@
+0 @P020@ INDI
+1 NAME María Dolores /Núñez-Polo Pellón/
+2 GIVN María Dolores
+2 SURN Núñez-Polo Pellón
+1 SEX F
+1 BIRT
+2 DATE BET 1928 AND 1929
+1 DEAT
+2 DATE 18 JAN 2023
+2 PLAC Santander, Cantabria, España
+1 FAMC @FAM007@
+1 NOTE Origen: (vivió de joven en Madrid; vinculada a San Pantaleón de Aras y Santander, Cantabria)
+1 NOTE Tía abuela paterna (hermana de Pilar Núñez-Polo Pellón P006, conocida familiarmente como «Loli»; citada como «Loli (†)» en la esquela de Pilar de julio de 2024, F005). Vivió de joven en Madrid con sus hermanas Pilar y Mari (F002). Falleció en Santander el 18 de enero de 2023 a los 94 años, viuda de Ángel Ateca; funeral con cenizas el 19 de enero de 2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Dejó cinco hijos (Ángel, Jesús, Juan Carlos [†], Francisco Javier y Gema) según F006 (no se crean fichas de descendientes colaterales vivos por privacidad).
+1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F006@
+0 @P021@ INDI
+1 NAME Alfonso /Núñez-Polo Pellón/
+2 GIVN Alfonso
+2 SURN Núñez-Polo Pellón
+1 SEX M
+1 DEAT
+2 DATE BEF 2024
+1 FAMC @FAM007@
+1 NOTE Origen: (documentado en Madrid en 1965)
+1 NOTE Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y Mari). Citado como «Alfonso (†)» en la esquela de Pilar Núñez-Polo Pellón del 12 de julio de 2024 (F005). Documentado en Madrid (Avenida de Reina Victoria, n.º 4) en la OEPM en agosto de 1965 (modelo de utilidad de cordón perfeccionado para zapatos) y en el BOE en actos societarios de Productos S. Arango, S.L. en los años 50–60 (F007).
+1 SOUR @F005@
+1 SOUR @F007@
+0 @P022@ INDI
+1 NAME Samuel /Rodríguez/
+2 GIVN Samuel
+2 SURN Rodríguez
+1 SEX M
+1 OCCU Molinero / propietario anterior del Molino de Teodoro (Sorriba del Esla)
 1 FAMS @FAM009@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Bisabuela materna, madre de Emma Rodríguez Tagarro, dueña del molino de Sorriba del Esla.
+1 NOTE Origen: Sorriba del Esla, Cistierna, León, España
+1 NOTE Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Según la referencia a MOLINUM (noviembre-diciembre de 2011, Beatriz Rodríguez Rodríguez, F002 y F012), transmitió el molino de Sorriba del Esla a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León). Se mantiene como unknown y sin fechas exactas por privacidad.
 1 SOUR @F002@
+1 SOUR @F012@
 0 @FAM001@ FAM
 1 HUSB @P003@
 1 WIFE @P004@
 1 CHIL @P001@
 1 CHIL @P002@
-1 NOTE Núcleo familiar de origen de Eduardo Ugarte Álvarez y su hermano. Fecha y lugar de matrimonio, nombre de P002 y ortografía exacta de apellidos de P003 pendientes de confirmación.
+1 NOTE Núcleo familiar de origen de Eduardo Ugarte Álvarez (P001) y Juan Ugarte Álvarez (P002), corroborado por las esquelas independientes F005 y F009. Fecha y lugar de matrimonio y forma registral exacta de los apellidos de P003 pendientes de confirmación documental (D003, Q001).
 1 SOUR @F001@
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F009@
 0 @FAM002@ FAM
 1 HUSB @P005@
 1 WIFE @P006@
 1 CHIL @P003@
-1 NOTE Núcleo familiar de los abuelos paternos (Eduardo y Pilar). Confirmar apellidos completos, si P003 es hijo único (Eduardo indica no tener primos carnales paternos) y lugares/fechas.
+1 NOTE Núcleo familiar de los abuelos paternos (Eduardo Ugarte Martínez y Pilar Núñez-Polo Pellón), confirmado en la esquela de P006 (F005). Confirmar si P003 es hijo único y fecha/lugar de matrimonio (Q002).
 1 SOUR @F002@
+1 SOUR @F005@
 0 @FAM003@ FAM
 1 HUSB @P007@
 1 WIFE @P008@
 1 CHIL @P004@
 1 CHIL @P010@
-1 NOTE Núcleo familiar de los abuelos maternos (Cilinio [?] y Emma), progenitores de Yolanda (P004) y Emma (P010). Confirmar si hubo otros hijos, apellidos y orígenes en Castilla y León / Cantabria.
+1 NOTE Núcleo familiar de los abuelos maternos (Cilinio Álvarez Vidal y Emma Rodríguez Tagarro), progenitores de Yolanda (P004) y María Emma (P010), confirmado en la esquela de P007 (F009).
 1 SOUR @F002@
+1 SOUR @F009@
 0 @FAM004@ FAM
+1 HUSB @P017@
 1 WIFE @P009@
 1 CHIL @P007@
-1 NOTE Vínculo bisabuela materna Leonisa [?] (P009) -> abuelo materno Cilinio [?] (P007). Bisabuelo materno desconocido: cónyuge de P009 y padre de P007 pendiente de identificar y registrar como nueva persona ([COMPLETAR]).
+1 NOTE Padres de Cilinio Álvarez Vidal (P007) y de sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal) en La Mata del Páramo, San Pedro Bercianos, León (F010).
 1 SOUR @F002@
+1 SOUR @F010@
 0 @FAM005@ FAM
 1 HUSB @P011@
 1 WIFE @P010@
 1 CHIL @P012@
 1 CHIL @P013@
-1 NOTE Rama colateral materna (Emma P010 y Ramón Arteaga P011, con Pablo P012 y Miguel P013). Tanto el vínculo de pareja como la filiación exacta constan 'por confirmar' en F002.
+1 NOTE Rama colateral materna (María Emma Álvarez Rodríguez P010 y Ramón Arteaga Ranero P011, con sus hijos Pablo P012 y Miguel P013). Vínculo confirmado en la esquela de Cilinio Álvarez Vidal (F009), que cita a Ramón Arteaga Ranero como hijo político y a Pablo y Miguel como nietos.
 1 SOUR @F002@
+1 SOUR @F009@
 0 @FAM006@ FAM
 1 HUSB @P014@
 1 WIFE @P015@
 1 CHIL @P005@
-1 NOTE Padres del abuelo paterno.
+1 NOTE Padres del abuelo paterno Eduardo Ugarte Martínez (P005) según F002. Comprobar hipótesis de hija María Alicia Ugarte Martínez (F013) y localizar documentación Nivel 1 (Q009).
 1 SOUR @F002@
 0 @FAM007@ FAM
 1 HUSB @P016@
 1 CHIL @P006@
-1 NOTE Padre de la abuela paterna Pilar.
+1 CHIL @P020@
+1 CHIL @P021@
+1 NOTE Rama Núñez-Polo Pellón. Incluye a Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021); la hermana Mari sigue pendiente de nombre completo en boveda/Personas_Sin_Resolver.md. Madre de apellido Pellón (hipótesis Pilar Pellón García, F013) pendiente de confirmación Nivel 1 (Q008).
 1 SOUR @F002@
+1 SOUR @F005@
+1 SOUR @F006@
+1 SOUR @F007@
 0 @FAM008@ FAM
-1 HUSB @P017@
-1 WIFE @P009@
-1 CHIL @P007@
-1 NOTE Padres del abuelo materno Cilinio.
-1 SOUR @F002@
-0 @FAM009@ FAM
 1 HUSB @P018@
 1 WIFE @P019@
 1 CHIL @P008@
-1 NOTE Padres de la abuela materna Emma, molino de Sorriba del Esla.
+1 NOTE Padres de Emma Rodríguez Tagarro (P008) y de Teodoro y Emilio Rodríguez Tagarro, propietarios del molino de Sorriba del Esla (Cistierna, León).
 1 SOUR @F002@
+1 SOUR @F012@
+0 @FAM009@ FAM
+1 HUSB @P022@
+1 CHIL @P018@
+1 NOTE Transmisión del molino de Sorriba del Esla de Samuel Rodríguez (P022) a su hijo Teodoro Rodríguez Andrés (P018). Madre de P018 (de apellido Andrés) pendiente de identificar (Q009).
+1 SOUR @F002@
+1 SOUR @F012@
 0 @F001@ SOUR
 1 TITL Declaración inicial de datos conocidos
 1 NOTE Nivel 3 | Tipo: historia_oral | Ubicación: boveda/Registro_Investigacion.md
-1 NOTE Hechos iniciales de partida (Eduardo Ugarte Álvarez, Cantabria/Santander, residencia Madrid, un hermano). Pendiente de verificar con documentación oficial.
+1 NOTE Hechos iniciales de partida (Eduardo Ugarte Álvarez, Cantabria/Santander, residencia Madrid, un hermano). Grupo de independencia ORAL-F001.
 0 @F002@ SOUR
-1 TITL Notas dictadas por Eduardo Ugarte Álvarez (historia oral)
+1 TITL Notas dictadas por Eduardo Ugarte Álvarez y confirmaciones (23/12/2026)
 1 NOTE Nivel 3 | Tipo: historia_oral | Ubicación: datos-eduardo.md
-1 NOTE Notas tomadas al dictado con advertencia explícita de verificar ortografía, nombres aproximados ('Cilinio [?]', 'Leonisa o algo así'), apellidos compuestos ('Núñezpolo Martínez Pellón') y vínculos/localidades pendientes de confirmar.
+1 NOTE Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades) y confirmación de Eduardo descartando el homónimo veterinario de La Barraca. Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero).
+0 @F003@ SOUR
+1 TITL Gaceta de Madrid núm. 129, 9 de mayo de 1933 — Escalafón del Cuerpo de Prisiones
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (Gaceta de Madrid, núm. 129, Anexo Único)
+1 NOTE Escalafón General de funcionarios del Cuerpo de Prisiones cerrado a 1 de marzo de 1933. Registra a «Jesús Núñez Polo Gómez de Zamora» (P016), nacido el 14/03/1901, núm. 15 de su categoría en la Sección Técnica Directiva. Cotejar imagen PDF original para confirmar columnas completas de ingreso y destino.
+0 @F004@ SOUR
+1 TITL BOE (6 de marzo de 1939; referencias de 27 y 30 de abril de 1937) — Cuerpo de Prisiones
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (Boletín Oficial del Estado, 1937 y 1939)
+1 NOTE Orden del Ministerio de Justicia publicada el 06/03/1939 disponiendo la separación definitiva del servicio de «Jesús Núñez Polo» (Subdirector-Administrador en la Colonia Penitenciaria del Dueso, Santoña). Referencias complementarias en abril de 1937 (27/04/1937 y 30/04/1937, Prisión Provincial de Málaga) pendientes de cotejo literal en PDF.
+0 @F005@ SOUR
+1 TITL Esquela de Pilar Núñez-Polo Pellón (12 de julio de 2024)
+1 NOTE Nivel 2 | Tipo: prensa_esquela | Ubicación: El Diario Montañés / Funeraria La Montañesa / Esquelas de Cantabria
+1 NOTE Fallecida en Laredo el 12/07/2024 (sin edad consignada), viuda de Eduardo Ugarte Martínez (veterinario). Funeral con cenizas el 13/07/2024 en Santa María de Ampuero e inhumación en Ampuero. Cita a su hijo Eduardo, hija política Yolanda Álvarez Rodríguez, nietos Eduardo y Juan, y hermanos Alfonso (†), Loli (†) y Mari.
+0 @F006@ SOUR
+1 TITL Esquela de María Dolores Núñez-Polo Pellón (18 de enero de 2023)
+1 NOTE Nivel 2 | Tipo: prensa_esquela | Ubicación: El Diario Montañés / Esquelas de Cantabria
+1 NOTE Fallecida en Santander el 18/01/2023 a los 94 años, viuda de Ángel Ateca. Funeral con cenizas el 19/01/2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Cita a sus hijos Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema.
+0 @F007@ SOUR
+1 TITL OEPM (1965) y BOE (años 50–60) — Alfonso Núñez-Polo Pellón
+1 NOTE Nivel 1 | Tipo: registro_oficial | Ubicación: oepm.es y boe.es
+1 NOTE Modelo de Utilidad solicitado en agosto de 1965 en la OEPM (cordón perfeccionado para zapatos), domiciliado en Madrid (Avda. de Reina Victoria, n.º 4). Menciones societarias en el BOE a Productos S. Arango, S.L. (años 50–60).
+0 @F008@ SOUR
+1 TITL BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) — Veterinarios Titulares
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (BOE núm. 104 de 01/05/1962 y BOE núm. 214 de 07/09/1978)
+1 NOTE Resolución D.G. Sanidad 25/04/1962 (BOE 01/05/1962) y Orden 08/08/1978 (BOE 07/09/1978): incluyen a Eduardo Ugarte Martínez como aspirante admitido a pruebas del Cuerpo de Veterinarios Titulares.
+0 @F009@ SOUR
+1 TITL Esquela de Cilinio Álvarez Vidal (5 de noviembre de 2021)
+1 NOTE Nivel 2 | Tipo: prensa_esquela | Ubicación: El Diario Montañés
+1 NOTE Fallecido en Santander el 05/11/2021 a los 85 años. Funeral el 08/11/2021 en la iglesia parroquial de Santiago (Santander). Cita a su esposa Emma Rodríguez Tagarro, hijas María Emma y Yolanda, hijos políticos Ramón Arteaga Ranero y Eduardo Ugarte Núñez-Polo, y nietos Pablo, Miguel, Eduardo y Juan.
+0 @F010@ SOUR
+1 TITL Esquela y prensa leonesa sobre Leonisa Vidal y Vidal (2016–2019)
+1 NOTE Nivel 2 | Tipo: prensa_y_esquela | Ubicación: Infoesquelas (21/09/2019), iLeon/eldiario.es (marzo 2016), Diario de León (marzo 2018)
+1 NOTE Natural y vecina de La Mata del Páramo (San Pedro Bercianos, León), nacida el 07/03/1916 y fallecida el 21/09/2019 a los 103 años; viuda de Salustiano Álvarez Pérez. Hijos documentados: Eloina, Cilinio, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal. Cobertura del centenario (2016) y cinco generaciones (2018).
+0 @F011@ SOUR
+1 TITL BOE núm. 25, de 29 de enero de 1993 — Aprovechamiento hidráulico en Sorriba del Esla
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (BOE núm. 25, 29/01/1993, Sección B)
+1 NOTE Anuncio oficial señalando la inutilización del aprovechamiento hidráulico en el río Esla (Sorriba del Esla, Cistierna, León), titularidad de Teodoro Rodríguez Andrés (P018), por pérdida de salto ante el azud de toma del Canal Alto de los Payuelos (cota 920,80 m).
+0 @F012@ SOUR
+1 TITL Diario de León (2008, 2016), CHD y referencia a revista MOLINUM (nov-dic 2011)
+1 NOTE Nivel 2 | Tipo: prensa_y_revista | Ubicación: diariodeleon.es, chduero.es y MOLINUM n.º 43 (ACEM, citada en datos-eduardo.md)
+1 NOTE Reportaje «El molino de Teodoro se muere» (Diario de León, 2008; menciona expropiación hacia 2002) y derribo del azud en 2016; inventario CHD («Azud del Molino de Teodoro»). La referencia a MOLINUM n.º 43 (nov-dic 2011, Beatriz Rodríguez Rodríguez) procede de datos-eduardo.md; texto íntegro pendiente de consulta directa.
+0 @F013@ SOUR
+1 TITL Pistas terciarias e hipótesis web sin confirmar (24/12/2026)
+1 NOTE Nivel 3 | Tipo: pistas_web_e_hipotesis | Ubicación: geneanet.org, El Diario Montañés (noviembre 2014), índices web
+1 NOTE Solo pistas no verificadas y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (pendiente de Nivel 1); (2) esquela de María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años, viuda de Agapito Barriocanal Arriola; posible hermana de P005 sin probar); (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete).
 0 TRLR

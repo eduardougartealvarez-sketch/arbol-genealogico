@@ -28,7 +28,7 @@
 - Abuela materna: Emma Rodríguez Tagarro, vivió en un molino de Sorriba del Esla
 - Padres de Emma (bisabuelos maternos): Teodoro Rodríguez Andrés y Elvia Tagarro Martínez; el molino era de ellos
 - Apellidos padre: Núñez-Polo Martínez Pellón [confirmado]
-- Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez, de Zamora, funcionario de prisiones en Madrid y Santoña
+- Bisabuelo por parte de padre: Jesús Núñez-Polo Gómez de Zamora, funcionario de prisiones en Madrid y Santoña
 - Padres de Cilinio (bisabuelos maternos): Salustiano Álvarez Pérez y Leonisa Vidal Vidal
 - Padres de Eduardo Ugarte Martínez (bisabuelos paternos): José Ugarte Ruiz y Alicia Martínez Céspedes
 
@@ -40,3 +40,9 @@
 - Ramón Arteaga Ranero, abogado en Santander (despacho Isabel II 23), asesoría jurídica Colegio de Enfermería de Cantabria.
 - Cilinio/Salustiano y José/Alicia: sin resultados web útiles.
 - Eduardo confirma: todo verdad menos lo de La Barraca (homónimo).
+
+## Hallazgos Antigravity Opus 24/12/2026 (verificar)
+- Loli = María Dolores Núñez-Polo Pellón, viuda de Ángel Ateca, fallecida Santander 18/01/2023, 94 años.
+- Esquelas localizadas: Cilinio (El Diario Montañés), Leonisa Vidal Vidal (La Mata del Páramo), Pilar Núñez-Polo Pellón (esquelasdecantabria).
+- BOE 1962: Eduardo Ugarte Martínez opositor a Veterinarios Titulares.
+- Cilinio vinculado a colegios de ingenieros de minas (pista).

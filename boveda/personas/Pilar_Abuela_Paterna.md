@@ -3,71 +3,75 @@ id: "P006"
 type: person
 name: "Pilar Núñez-Polo Pellón"
 born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+died: "2024-07-12"
+life_status: "deceased"
 family: "Ugarte"
-evidence_tier: "speculative"
-profile_status: "stub"
+evidence_tier: "strong_signal"
+profile_status: "partial"
 sources:
   - "F002"
+  - "F005"
+  - "F006"
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, persona, cantabria, madrid, abuela-paterna]
+updated: "2026-12-24"
+tags: [genealogia, persona, nunez-polo, pellon, cantabria, madrid, laredo, ampuero, abuela-paterna]
 ---
 
 # Pilar Núñez-Polo Pellón
 
-> **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente en el expediente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
+> **Estado vital confirmado (`deceased`)**: Fallecida en Laredo el 12 de julio de 2024 según esquela publicada en *El Diario Montañés* (`F005`).
 
 ## Información vital
 
 | Campo | Valor | Fuente |
 |---|---|---|
-| ID en `datos/arbol.yaml` | `P006` | `F002` |
-| Nombre completo | Pilar `[COMPLETAR apellidos]` | `F002` |
-| Sexo | F | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
-| Nacimiento (fecha) | `[COMPLETAR]` | — |
+| ID en `datos/arbol.yaml` | `P006` | `F002`, `F005`, `F006` |
+| Nombre completo | Pilar Núñez-Polo Pellón | `F002`, `F005` |
+| Sexo | F | `F002`, `F005` |
+| Estado vital | `deceased` | `F005` |
+| Nacimiento (fecha) | `[COMPLETAR]` *(no consignada edad en la esquela)* | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
-| Defunción (fecha) | `[COMPLETAR]` | — |
-| Defunción (lugar) | `[COMPLETAR]` | — |
-| Lugares de residencia conocidos | [Madrid](../regiones/Madrid.md) (de joven) · [Cantabria](../regiones/Cantabria_Santander.md) | `F002` |
+| Defunción (fecha) | `2024-07-12` | `F005` |
+| Defunción (lugar) | Laredo, Cantabria, España | `F005` |
+| Lugares de residencia conocidos | [Madrid](../regiones/Madrid.md) (de joven) · [Ampuero y Laredo, Cantabria](../regiones/Cantabria_Santander.md) | `F002`, `F005` |
 | Ocupación / actividad | Ayudaba a su marido Eduardo en veterinaria `[COMPLETAR]` | `F002` |
-| Hermanas mencionadas | **Loli** y **Mari** *(pendientes de identificación completa en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002` |
-| Pareja / Cónyuge | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` |
-| Hijos | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) *(confirmar si hubo más hijos)* | `F002` |
+| Padre | [Jesús Núñez-Polo Gómez de Zamora](./Jesús_Núñez-Polo.md) (`P016`) | `F002`, `F005` |
+| Madre | `[COMPLETAR]` *(apellido Pellón; hipótesis terciaria `F013`: Pilar Pellón García)* | `F013` |
+| Hermanos | [María Dolores / «Loli» (`P020`)](./Maria_Dolores_Nunez-Polo_Pellon.md), [Alfonso (`P021`)](./Alfonso_Nunez-Polo_Pellon.md), **Mari** *(ver [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002`, `F005`, `F006` |
+| Pareja / Cónyuge | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002`, `F005` |
+| Hijos | [Eduardo Ugarte Núñez-Polo](./Padre_Ugarte.md) (`P003`) | `F002`, `F005` |
 
 ## Biografía
 
-Abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`):
+Abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
-- Se llamaba **Pilar** (apellidos pendientes de confirmar; comprobar si su primer apellido corresponde a la secuencia `Núñezpolo Martínez Pellón [ortografía por confirmar]` transmitida a `P003`).
-- Ayudaba a su marido [Eduardo](./Eduardo_Abuelo_Paterno.md) (`P005`) en su actividad como veterinario en Cantabria.
-- De joven vivió en [Madrid](../regiones/Madrid.md) con sus hermanas **Loli** y **Mari**.
-- **Hipótesis pendiente por descartar (`F002`)**: en el dictado, el recuerdo de que una abuela vivió en un molino de Castilla y León cerca de Cistierna aparece con duda (`¿materna?`). Aunque se ha anotado de forma tentativa en [Emma (Abuela materna)](./Emma_Abuela_Materna.md) (`P008`), no se descarta la rama paterna (`P006`) hasta confirmación familiar o documental (ver `Q003`).
-
-`[COMPLETAR]`: Apellidos completos de soltera, localidad de nacimiento, nombres completos de sus hermanas Loli y Mari, y padres (bisabuelos paternos).
+- Ayudaba a su marido [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) en su labor como veterinario en Cantabria (`F002`).
+- De joven vivió en [Madrid](../regiones/Madrid.md) con sus hermanas **Loli** (`P020`, María Dolores) y **Mari** (`F002`).
+- **Fallecimiento (`F005`)**: falleció en **Laredo** el **12 de julio de 2024** (sin edad indicada en la esquela), viuda de Eduardo Ugarte Martínez. Capilla ardiente en el Tanatorio La Luz de Laredo (sala 3). El funeral con cenizas se celebró el **13 de julio de 2024** en la iglesia parroquial de **Santa María de Ampuero**, con posterior inhumación en el cementerio de Ampuero.
+- Su esquela (`F005`) menciona expresamente a su hijo Eduardo, su hija política Yolanda Álvarez Rodríguez, sus nietos Eduardo y Juan, y sus hermanos **Alfonso (†)**, **Loli (†)** y **Mari**.
+- **Duda del molino descartada para `P006`**: la antigua duda de `F002` («¿materna?») sobre el molino cerca de Cistierna ha quedado resuelta a favor de la rama materna ([Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md), `P008`, Molino de Teodoro en Sorriba del Esla).
+- **Homónima descartada (`F013`)**: la ventrílocua contemporánea Pilar Núñez-Polo Romero (Albacete) no tiene ninguna relación con esta familia.
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; apellidos pendientes).
-- **Verificación arista por arista**: confirmar por separado su maternidad respecto a `P003`, su vínculo con `P005` (`FAM002`) y su parentesco con Loli y Mari (sin asumir mismos padres hasta verificar).
-- **Criterio de refutación**: el certificado literal de nacimiento de `P003` descartaría la relación de sus apellidos con `Núñezpolo Martínez Pellón` si constan otros apellidos maternos; confirmación familiar sobre el molino descartaría `P006` si correspondió a `P008`.
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, defunción, matrimonio con `P005`, maternidad de `P003` y hermandad con `P020`/`P021`/Mari (`F005` + `F006` + `F002`); `Unresolved` en lugar y fecha de nacimiento y nombre completo de su madre (`Q008`).
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
-|---|---|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
+|---|---|---|---|---|
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024) | 2 (prensa/esquela) | `ESQ-2024-PILAR` | *El Diario Montañés* / Funeraria La Montañesa / Esquelas de Cantabria |
+| `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023) | 2 (prensa/esquela) | `ESQ-2023-MDOLORES` | *El Diario Montañés* / Esquelas de Cantabria |
 
 ## Discrepancias de datos
 
 | Campo | Fuente A | Fuente B | Resolución |
 |---|---|---|---|
-| — | Ninguna discrepancia registrada por el momento | — | — |
+| — | Ninguna discrepancia registrada | — | — |
 
 ## Qué completar en esta ficha
 
-1. Confirmar ambos apellidos de soltera (clave para aclarar `Núñezpolo Martínez Pellón` en `P003`).
-2. Confirmar los nombres completos y apellidos de sus hermanas **Loli** y **Mari** (registradas provisionalmente en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md)) para incorporarlas como personas en el árbol cuando proceda.
-3. Confirmar estado vital, lugar de nacimiento y etapa en Madrid (ver `Q002` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md) y [Madrid.md](../regiones/Madrid.md)).
+1. Confirmar fecha y lugar exactos de nacimiento (¿Madrid o Cantabria?).
+2. Confirmar el nombre completo de la madre de apellido Pellón (`Q008`, hipótesis terciaria `Pilar Pellón García`, `F013`).
+3. Confirmar el nombre legal completo y estado vital de su hermana **Mari** en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md) (`Q002`).

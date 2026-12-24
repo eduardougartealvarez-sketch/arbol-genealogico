@@ -6,66 +6,68 @@ born: "[COMPLETAR]"
 died: "[COMPLETAR]"
 life_status: "unknown"
 family: "Álvarez"
-evidence_tier: "speculative"
-profile_status: "stub"
+evidence_tier: "strong_signal"
+profile_status: "partial"
 sources:
   - "F002"
+  - "F009"
+  - "F012"
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, persona, cantabria, santander, castilla-y-leon, abuela-materna]
+updated: "2026-12-24"
+tags: [genealogia, persona, rodriguez, tagarro, cantabria, santander, castilla-y-leon, leon, sorriba-del-esla, abuela-materna]
 ---
 
 # Emma Rodríguez Tagarro
 
-> **Privacidad activa (`unknown`)**: Estado vital no confirmado formalmente. No incluir fechas exactas hasta confirmar `life_status: deceased` y contar con fuente verificada.
+> **Privacidad activa (`unknown`)**: Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal (`F009`, noviembre de 2021). Se mantiene como `unknown` y sin fechas exactas hasta confirmación formal.
 
 ## Información vital
 
 | Campo | Valor | Fuente |
 |---|---|---|
-| ID en `datos/arbol.yaml` | `P008` | `F002` |
-| Nombre completo | Emma `[COMPLETAR apellidos]` | `F002` |
-| Sexo | F | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
+| ID en `datos/arbol.yaml` | `P008` | `F002`, `F009`, `F012` |
+| Nombre completo | Emma Rodríguez Tagarro | `F002`, `F009`, `F012` |
+| Sexo | F | `F002`, `F009` |
+| Estado vital | `unknown` (`[COMPLETAR]`) | `F009` |
 | Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |
 | Defunción (lugar) | `[COMPLETAR]` | — |
-| Origen familiar | `[COMPLETAR]` *(hipótesis oral: molino cerca de Cistierna, Castilla y León)* | `F002` |
+| Origen familiar | [Sorriba del Esla, Cistierna, León](../regiones/Castilla_y_Leon.md) | `F002`, `F012` |
 | Ocupación | Profesora en [Santander](../regiones/Cantabria_Santander.md) (de mayor) | `F002` |
-| Pareja / Cónyuge | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
-| Hijos | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`), [Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002` |
+| Padre | [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) | `F002`, `F012` |
+| Madre | [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`) | `F002`, `F012` |
+| Hermanos | Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(sin ficha propia por privacidad)* | `F002`, `F012` |
+| Pareja / Cónyuge | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002`, `F009` |
+| Hijos | [Yolanda Álvarez Rodríguez](./Madre_Alvarez.md) (`P004`), [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`) | `F002`, `F009` |
 
 ## Biografía
 
-Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Según las notas dictadas (`F002`):
+Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
-- Se llamaba **Emma** (apellidos pendientes de confirmar; comprobar si su primer apellido o apellidos compuestos coinciden con `Rodríguez Vidal`, presentes en el nombre completo de su hija `P004`).
-- Fue **profesora en Santander** de mayor.
-- **Hipótesis pendiente de confirmación**: Eduardo cree recordar que una abuela (posiblemente la materna) vivió en un **molino en Castilla y León cerca de Cistierna** ([Castilla_y_Leon.md](../regiones/Castilla_y_Leon.md)).
-
-`[COMPLETAR]`: Apellidos completos de soltera, localidad exacta de nacimiento, verificación de la historia del molino cerca de Cistierna, y centro donde ejerció como profesora en Santander.
+- **Molino de Teodoro (Sorriba del Esla, Cistierna, León)**: hija de [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) y [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`). Con esta confirmación queda resuelta la antigua duda de `F002` («¿materna?»): vivió en el molino de Sorriba del Esla y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según la referencia a *MOLINUM* (noviembre-diciembre de 2011, `F002`, `F012`).
+- **Etapa en Cantabria**: fue **profesora en Santander** de mayor (`F002`).
+- **Esquela de su esposo (`F009`)**: citada como esposa supérstite en la esquela de Cilinio Álvarez Vidal (noviembre de 2021).
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; apellidos y episodio del molino sin confirmar).
-- **Verificación arista por arista**: confirmar por separado su maternidad respecto a `P004` y `P010`, su unión con `P007` (`FAM003`) y la atribución del molino cerca de Cistierna (sin descartar `P006`).
-- **Criterio de refutación**: entrevista directa con `P004`/`P010` que atribuya el molino a la rama paterna (`P006`) o a otra generación refutaría esta hipótesis en `P008`.
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, matrimonio con `P007` y maternidad de `P004`/`P010` (`F009` + `F002`); `Probable` en la vinculación con el molino de Sorriba del Esla (`F002` + `F012`, pendiente de cotejo directo del número 43 de *MOLINUM*).
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
-|---|---|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
+|---|---|---|---|---|
+| `F002` | Notas dictadas y respuestas familiares | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F009` | Esquela de Cilinio Álvarez Vidal (noviembre de 2021) | 2 (prensa/esquela) | `ESQ-2021-CILINIO` | *El Diario Montañés* |
+| `F012` | *Diario de León* (2008, 2016) y ref. *MOLINUM* n.º 43 (2011) | 2 (prensa/revista) | `PRENSA-DL-MOLINO` | `diariodeleon.es` / `molinologia.es` |
 
 ## Discrepancias de datos
 
 | Campo | Fuente A | Fuente B | Resolución |
 |---|---|---|---|
-| — | Ninguna discrepancia formal; pendiente confirmar atribución de la vivienda en el molino cerca de Cistierna | — | Ver `Q003` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md) |
+| — | Ninguna discrepancia directa; ver `D002` sobre el año de expropiación del molino en [Teodoro_Rodríguez.md](./Teodoro_Rodríguez.md) | — | — |
 
 ## Qué completar en esta ficha
 
-1. Confirmar ambos apellidos de soltera (ver relación con `Rodríguez Vidal` en `P004`).
-2. Confirmar si fue efectivamente Emma (`P008`) quien vivió en un molino cerca de Cistierna y anotar el nombre exacto del pueblo.
-3. Confirmar centro educativo o cuerpo docente en Santander y su estado vital.
+1. Confirmar estado vital actual, lugar de nacimiento y centro donde ejerció como profesora en Santander (`Q003`, `Q004`).
+2. Cotejar el texto íntegro de *MOLINUM* n.º 43 (`Q009`).

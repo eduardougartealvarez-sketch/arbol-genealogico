@@ -2,66 +2,64 @@
 id: "P009"
 type: person
 name: "Leonisa Vidal Vidal"
-born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+born: "1916-03-07"
+died: "2019-09-21"
+life_status: "deceased"
 family: "Álvarez"
-evidence_tier: "speculative"
-profile_status: "stub"
+evidence_tier: "strong_signal"
+profile_status: "partial"
 sources:
   - "F002"
+  - "F010"
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, persona, castilla-y-leon, bisabuela-materna]
+updated: "2026-12-24"
+tags: [genealogia, persona, vidal, castilla-y-leon, leon, la-mata-del-paramo, bisabuela-materna]
 ---
 
 # Leonisa Vidal Vidal
 
-> **Privacidad activa (`unknown`)**: Aunque por generación (`-3`) es muy probable que haya fallecido, su estado vital no se cambia a `deceased` hasta contar con confirmación explícita o documento. No introducir fechas inventadas ni exactas sin fuente.
-> **Nombre aproximado**: Recogido en `F002` como «Leonisa o algo así»; confirmar ortografía real en fuente Nivel 1.
+> **Estado vital confirmado (`deceased`)**: Fallecida en La Mata del Páramo (León) el 21 de septiembre de 2019 a los 103 años (`F010`).
 
 ## Información vital
 
 | Campo | Valor | Fuente |
 |---|---|---|
-| ID en `datos/arbol.yaml` | `P009` | `F002` |
-| Nombre completo | Leonisa `[?]` `[COMPLETAR apellidos]` | `F002` |
-| Sexo | F | `F002` |
-| Estado vital | `unknown` (`[COMPLETAR]`) | — |
-| Nacimiento (fecha) | `[COMPLETAR]` | — |
-| Nacimiento (lugar) | `[COMPLETAR]` *(comprobar conexión con La Mata, Castilla y León)* | — |
-| Defunción (fecha) | `[COMPLETAR]` | — |
-| Defunción (lugar) | `[COMPLETAR]` | — |
-| Pareja / Cónyuge | `[COMPLETAR]` | — |
-| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) | `F002` |
+| ID en `datos/arbol.yaml` | `P009` | `F002`, `F010` |
+| Nombre completo | Leonisa Vidal Vidal *(también citada como «Leonisa Vidal y Vidal»)* | `F002`, `F010` |
+| Sexo | F | `F002`, `F010` |
+| Estado vital | `deceased` | `F010` |
+| Nacimiento (fecha) | `1916-03-07` | `F010` |
+| Nacimiento (lugar) | [La Mata del Páramo, San Pedro Bercianos, León](../regiones/Castilla_y_Leon.md) | `F010` |
+| Defunción (fecha) | `2019-09-21` | `F010` |
+| Defunción (lugar) | La Mata del Páramo, San Pedro Bercianos, León, España | `F010` |
+| Pareja / Cónyuge | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F002`, `F010` |
+| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal *(hermanos sin ficha propia por privacidad)* | `F002`, `F010` |
 
 ## Biografía
 
-Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (madre del abuelo materno `P007`, Cilinio `[?]`). Es actualmente el antepasado registrado en la generación más antigua del árbol (`generacion: -3`).
+Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esposa de [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) y madre del abuelo materno [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`).
 
-Según las notas dictadas (`F002`), se llamaba «Leonisa o algo así». No constan todavía apellidos, fechas, cónyuge ni lugar exacto de nacimiento, aunque su hijo `P007` era originario de «La Mata» en [Castilla y León](../regiones/Castilla_y_Leon.md).
-
-`[COMPLETAR]`: Confirmar nombre exacto (p. ej. Leonisa, Leonisia, Dionisia u otra variante según registro), apellidos, identidad del **bisabuelo materno desconocido** (cónyuge de `P009` y padre de `P007` en `FAM004`) y fechas vitales.
+- **Origen y longevidad (`F010`)**: natural y vecina de **La Mata del Páramo** (municipio de San Pedro Bercianos, partido judicial de La Bañeza, León). Nació el **7 de marzo de 1916**.
+- **Prensa leonesa (`F010`)**: *iLeon* (*eldiario.es*) cubrió su centenario el 7 de marzo de 2016 (misa y comida familiar en La Mata del Páramo). En marzo de 2018, *Diario de León* destacó sus **102 años** al frente de **cinco generaciones** vivas (fotografía con su hija Eloina Álvarez de 84 años, su nieta Maribel Francisco de 59, su biznieta Camino Javares de 33 y su tataranieto Nicolás de un mes).
+- **Fallecimiento (`F010`)**: murió en La Mata del Páramo el **21 de septiembre de 2019**, a los **103 años** de edad, viuda de Salustiano Álvarez Pérez (`P017`). Servicios funerarios: Tanatorio Sucesores de Espiña.
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: speculative` ni `profile_status: stub`)*: `Possible` / `Unresolved` (fuente única oral Nivel 3; nombre aproximado «Leonisa o algo así»).
-- **Verificación arista por arista**: el vínculo `P009 -> P007` requiere confirmación literal (nacimiento o matrimonio de `P007`); el progenitor paterno de `P007` (cónyuge de `P009`) permanece expresamente vacío (`[COMPLETAR]`) en `FAM004`.
-- **Criterio de refutación**: el acta literal de nacimiento de `P007` refutaría la grafía o la identidad si figura otra madre.
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, fechas vitales, localidad y maternidad de `P007` (`F010` prensa + esquela concordantes con `F002`); `Unresolved` respecto a sus propios padres (apellidos Vidal y Vidal, sin confundir parentesco por coincidencia de apellido).
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
-|---|---|---|---|---|---|
-| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
+|---|---|---|---|---|
+| `F002` | Notas dictadas y respuestas familiares | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F010` | Esquela (`infoesquelas.com`, 21/09/2019) y prensa leonesa (`eldiario.es` 2016, `diariodeleon.es` 2018) | 2 (prensa/esquela) | `ESQ-2019-LEONISA` | `infoesquelas.com` / `eldiario.es` / `diariodeleon.es` |
 
 ## Discrepancias de datos
 
 | Campo | Fuente A | Fuente B | Resolución |
 |---|---|---|---|
-| — | Ninguna discrepancia formal; pendiente verificar nombre aproximado `Leonisa [?]` | — | Ver `Q003` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md) |
+| — | Ninguna discrepancia registrada | — | — |
 
 ## Qué completar en esta ficha
 
-1. Obtener el certificado literal de nacimiento o matrimonio de `P007` (una vez confirmada la localidad exacta de «La Mata» en Castilla y León): ese documento indicará el nombre exacto y ambos apellidos de `P009` y de su cónyuge.
-2. Registrar al cónyuge de `P009` como nueva persona (`P014` o siguiente ID libre) y completar `FAM004` en `datos/arbol.yaml`.
+1. Solicitar la partida literal de nacimiento (7 de marzo de 1916) o defunción (21 de septiembre de 2019) en el Registro Civil / Juzgado de Paz de **San Pedro Bercianos** (partido judicial de La Bañeza, León) para obtener los nombres de sus padres (tatarabuelos de apellidos Vidal y Vidal).

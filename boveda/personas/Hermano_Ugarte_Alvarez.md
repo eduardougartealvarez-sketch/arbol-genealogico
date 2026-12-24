@@ -6,13 +6,16 @@ born: "[COMPLETAR]"
 died: null
 life_status: "living"
 family: "Ugarte Álvarez"
-evidence_tier: "moderate_signal"
-profile_status: "stub"
+evidence_tier: "strong_signal"
+profile_status: "partial"
 sources:
   - "F001"
+  - "F002"
+  - "F005"
+  - "F009"
 created: "2026-12-23"
-updated: "2026-12-23"
-tags: [genealogia, persona, ugarte, alvarez, pendiente]
+updated: "2026-12-24"
+tags: [genealogia, persona, ugarte, alvarez, hermano]
 ---
 
 # Juan Ugarte Álvarez
@@ -23,36 +26,39 @@ tags: [genealogia, persona, ugarte, alvarez, pendiente]
 
 | Campo | Valor | Fuente |
 |---|---|---|
-| ID en `datos/arbol.yaml` | `P002` | `F001` |
-| Nombre completo | `[COMPLETAR]` (hermano de `P001`) | `F001` |
-| Sexo | M | `F001` |
+| ID en `datos/arbol.yaml` | `P002` | `F001`, `F002`, `F005`, `F009` |
+| Nombre completo | Juan Ugarte Álvarez | `F002`, `F005`, `F009` |
+| Sexo | M | `F001`, `F002`, `F005`, `F009` |
 | Estado vital | `living` (persona viva) | `F001` |
 | Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Origen familiar | `[COMPLETAR]` | — |
 | Residencia actual | `[COMPLETAR]` | — |
 | Ocupación | `[COMPLETAR]` | — |
-| Padre | [Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar]](./Padre_Ugarte.md) (`P003`) | `F001`, `F002` |
-| Madre | [Yolanda Álvarez Rodríguez Vidal](./Madre_Alvarez.md) (`P004`) | `F001`, `F002` |
-| Hermano | [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`) | `F001` |
+| Padre | [Eduardo Ugarte Núñez-Polo](./Padre_Ugarte.md) (`P003`) | `F001`, `F002`, `F005`, `F009` |
+| Madre | [Yolanda Álvarez Rodríguez](./Madre_Alvarez.md) (`P004`) | `F001`, `F002`, `F005`, `F009` |
+| Hermano | [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`) | `F001`, `F002`, `F005`, `F009` |
 
 ## Biografía
 
-Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Su existencia proviene exclusivamente de `F001` (no mencionado en [datos-eduardo.md](../../datos-eduardo.md) / `F002`).
+Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`).
 
-`[COMPLETAR]`: Nombre de pila, confirmación de apellidos y cualquier nota general que corresponda (respetando la privacidad y consentimiento de persona viva).
+Confirmado como **Juan Ugarte Álvarez** en `F002` y como nieto **«Juan»** en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (`F005`, julio de 2024) y Cilinio Álvarez Vidal (`F009`, noviembre de 2021).
+
+`[COMPLETAR]`: Lugar de nacimiento y residencia general (ciudad/comunidad, sin dirección exacta ni fechas exactas por privacidad).
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: stub`)*: `Unresolved` (mención única de historia oral Nivel 3, sin nombre ni documento).
-- **Verificación arista por arista**: la filiación respecto a `P003` y `P004` se asume provisionalmente dentro de `FAM001`, pero debe confirmarse por separado (padre y madre) en el Libro de Familia; no asumir mismos apellidos completos sin verificar.
-- **Criterio de refutación**: confirmación familiar o Libro de Familia que muestre distinta filiación (p. ej. medio hermano) obligaría a ajustar `FAM001`.
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Probable` en identidad y filiación dentro de `FAM001` (`F001`/`F002` + `F005` + `F009`); pendiente de confirmación Nivel 1 en Libro de Familia (`Q001`).
 
 ## Fuentes documentales
 
-| ID | Documento | Nivel (1–3) | Informante | Grupo de independencia | Ubicación |
-|---|---|---|---|---|---|
-| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | Eduardo Ugarte Álvarez (`P001`) | `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| ID | Documento | Nivel (1–3) | Informante / Grupo | Ubicación |
+|---|---|---|---|---|
+| `F001` | Declaración inicial de datos conocidos | 3 (historia oral) | `P001` · `ORAL-F001` | [Registro_Investigacion.md](../Registro_Investigacion.md) |
+| `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | `P001` · `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F005` | Esquela de Pilar Núñez-Polo Pellón (julio de 2024) | 2 (prensa/esquela) | `ESQ-2024-PILAR` | *El Diario Montañés* / Funeraria La Montañesa |
+| `F009` | Esquela de Cilinio Álvarez Vidal (noviembre de 2021) | 2 (prensa/esquela) | `ESQ-2021-CILINIO` | *El Diario Montañés* |
 
 ## Discrepancias de datos
 
@@ -62,6 +68,5 @@ Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Su existencia
 
 ## Qué completar en esta ficha
 
-1. Sustituir `[COMPLETAR]` por su nombre de pila y confirmar sus apellidos en `datos/arbol.yaml` y en el frontmatter de esta ficha (solo con su consentimiento si el archivo se va a compartir).
-2. Confirmar origen y residencia general (ciudad/comunidad, sin dirección exacta).
-3. Consultar la pregunta abierta `Q001` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md).
+1. Confirmar origen y residencia general (solo con su consentimiento si el archivo se va a compartir).
+2. Revisar `Q001` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md).
