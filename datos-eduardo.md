@@ -59,3 +59,4 @@
 - Tía: María Emma Álvarez Rodríguez; primos Pablo y Miguel Arteaga Álvarez.
 - Mercedarias Santander confirmado.
 - Hipótesis bisabuela Pilar Pellón García correcta (según Eduardo).
+- MOLINUM confirma cadena Samuel → Teodoro/Elvia → Emma/Teodoro/Emilio, expropiación 1994.
