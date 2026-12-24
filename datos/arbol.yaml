@@ -213,7 +213,8 @@ personas:
       - "F002"
       - "F009"
       - "F010"
-    notas: "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Fecha exacta de nacimiento confirmada por la familia el 24/12/2026: 16 de septiembre de 1936 (F002), concordante con la estimación previa entre 1935 y 1936 derivada de F009 (85 años al fallecer). Falleció en Santander el 5 de noviembre de 2021; funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina (P023), Carmina (P024), Antonio (P025), Hortensia (P026), Merinda (P027) y Ángel (P028)."
+      - "F016"
+    notas: "Abuelo materno de Eduardo Ugarte Álvarez (padre de P004 y P010). Originario de La Mata del Páramo (San Pedro Bercianos, León), hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009). Fecha exacta de nacimiento confirmada por la familia el 24/12/2026: 16 de septiembre de 1936 (F002), concordante con la estimación previa entre 1935 y 1936 derivada de F009 (85 años al fallecer). Falleció en Santander el 5 de noviembre de 2021; funeral el 8 de noviembre de 2021 en la iglesia parroquial de Santiago de Santander (F009). La esquela de su madre (F010) cita a seis hermanos suyos: Eloina (P023), Carmina (P024), Antonio (P025, †), Hortensia (P026, †), Merinda (P027) y Ángel (P028, †). Consta en BOE de 12/02/1980 (F016, oposición al Cuerpo Especial de Gestión de la Hacienda Pública, Gestión Aduanera; excluido provisional apdo. 2.1.C) y referenciado por índice en el censo 2017 del COITMinas de Castilla y León y Cantabria (PDF escaneado sin OCR, pendiente de revisión visual)."
 
   - id: "P008"
     nombre: "Emma"
@@ -639,18 +640,18 @@ personas:
     segundo_apellido: "Vidal"
     nombre_completo: "Antonio Álvarez Vidal"
     sexo: "M"
-    estado_vital: "unknown"
+    estado_vital: "deceased"
     nivel_evidencia: "moderate_signal"
     estado_perfil: "stub"
     generacion: -2
     nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
-    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "antes de 2019", lugar: "[COMPLETAR]"}
     origen: "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]"
-    residencia_actual: "[COMPLETAR]"
+    residencia_actual: null
     ocupacion: "[COMPLETAR]"
     ficha_boveda: "boveda/personas/Antonio_Alvarez_Vidal.md"
     fuentes: ["F010"]
-    notas: "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
+    notas: "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Consta con cruz (†) en la esquela de su madre del 21 de septiembre de 2019 (F010), confirmando su fallecimiento anterior a esa fecha."
 
   - id: "P026"
     nombre: "Hortensia"
@@ -658,18 +659,18 @@ personas:
     segundo_apellido: "Vidal"
     nombre_completo: "Hortensia Álvarez Vidal"
     sexo: "F"
-    estado_vital: "unknown"
+    estado_vital: "deceased"
     nivel_evidencia: "moderate_signal"
     estado_perfil: "stub"
     generacion: -2
     nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
-    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "antes de 2019", lugar: "[COMPLETAR]"}
     origen: "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]"
-    residencia_actual: "[COMPLETAR]"
+    residencia_actual: null
     ocupacion: "[COMPLETAR]"
     ficha_boveda: "boveda/personas/Hortensia_Alvarez_Vidal.md"
     fuentes: ["F010"]
-    notas: "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
+    notas: "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Consta con cruz (†) en la esquela de su madre del 21 de septiembre de 2019 (F010), confirmando su fallecimiento anterior a esa fecha."
 
   - id: "P027"
     nombre: "Merinda"
@@ -696,18 +697,18 @@ personas:
     segundo_apellido: "Vidal"
     nombre_completo: "Ángel Álvarez Vidal"
     sexo: "M"
-    estado_vital: "unknown"
+    estado_vital: "deceased"
     nivel_evidencia: "moderate_signal"
     estado_perfil: "stub"
     generacion: -2
     nacimiento: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
-    defuncion: {fecha: "[COMPLETAR]", lugar: "[COMPLETAR]"}
+    defuncion: {fecha: "antes de 2019", lugar: "[COMPLETAR]"}
     origen: "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]"
-    residencia_actual: "[COMPLETAR]"
+    residencia_actual: null
     ocupacion: "[COMPLETAR]"
     ficha_boveda: "boveda/personas/Ángel_Alvarez_Vidal.md"
     fuentes: ["F010"]
-    notas: "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
+    notas: "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Consta con cruz (†) en la esquela de su madre del 21 de septiembre de 2019 (F010), confirmando su fallecimiento anterior a esa fecha."
 
   - id: "P029"
     nombre: "Pilar"
@@ -1025,8 +1026,8 @@ fuentes:
     nivel: 2
     tipo: "prensa_y_esquela"
     fecha_registro: "2026-12-24"
-    ubicacion: "Infoesquelas (21/09/2019), iLeon/eldiario.es (marzo 2016), Diario de León (marzo 2018)"
-    notas: "Natural y vecina de La Mata del Páramo (San Pedro Bercianos, León), nacida el 07/03/1916 y fallecida el 21/09/2019 a los 103 años; viuda de Salustiano Álvarez Pérez. Hijos documentados: Eloina, Cilinio, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal. Cobertura del centenario (2016) y cinco generaciones (2018)."
+    ubicacion: "https://www.infoesquelas.com/leon/esquelas/villarejo-de-orbigo/dona-leonisa-vidal-vidal/53992 · https://ileon.eldiario.es/actualidad/cumpleanos-centenario-leonesa-leonisa-vidal-mata-paramo_1_9415802.html · https://www.diariodeleon.es/leon/provincia/180310/677530/cinco-generaciones-feliz-celebracion.html"
+    notas: "Esquela íntegra verificada. Natural y vecina de La Mata del Páramo (municipio confirmado: San Pedro Bercianos, León), nacida el 07/03/1916 y fallecida el 21/09/2019 a los 103 años; funeral el 23/09/2019 en la Iglesia Parroquial de La Mata del Páramo; viuda de Salustiano Álvarez Pérez. Hijos documentados: Eloina, Cilinio (transcrito «Cilino»), Carmina, Antonio (†), Hortensia (†), Merinda y Ángel (†) Álvarez Vidal. Hijos políticos: Honorio, Emma, Ricardo, Lino (†) y Antonio. Cobertura del centenario (2016) y cinco generaciones (marzo 2018)."
 
   - id: "F011"
     titulo: "BOE núm. 25, de 29 de enero de 1993 — Aprovechamiento hidráulico en Sorriba del Esla"
@@ -1067,6 +1068,14 @@ fuentes:
     fecha_registro: "2026-12-24"
     ubicacion: "https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html (El Diario Montañés)"
     notas: "Fallecida en Ampuero el 16/11/2014 a los 90 años (n. est. 1923–1924), viuda de Agapito Barriocanal Arriola. Cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años). Promovida desde F013; acceso HTTP directo devuelve 403 (respetado sin evadir), datos verificados por índice público."
+
+  - id: "F016"
+    titulo: "BOE de 12 de febrero de 1980 — Gestión de la Hacienda Pública (Cilinio Álvarez Vidal)"
+    nivel: 1
+    tipo: "boletin_oficial"
+    fecha_registro: "2026-12-24"
+    ubicacion: "https://www.boe.es/boe/dias/1980/02/12/pdfs/A03345-03360.pdf"
+    notas: "PDF oficial cotejado. Resolución de la Subsecretaría de Hacienda (oposición al Cuerpo Especial de Gestión de la Hacienda Pública, especialidad de Gestión Aduanera, convocada por Orden de 09/07/1979): «Alvarez Vidal, Cilinio» (P007) figura en la lista provisional de excluidos por apartado 2.1.C (no se transcribe DNI por prudencia). Además existe referencia indexada a su nombre en el censo 2017 del COITMinas de Castilla y León y Cantabria (https://coitminascylca.com/wp-content/uploads/2017/04/CENSO-ELECCIONES-2017.pdf, PDF escaneado sin OCR, pendiente de revisión visual)."
 
 discrepancias:
   - id: "D001"

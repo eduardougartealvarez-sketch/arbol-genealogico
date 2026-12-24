@@ -9,16 +9,16 @@ tags: [genealogia, indice, boveda, ugarte, alvarez]
 
 Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincronizada con la fuente de verdad estructurada en [datos/arbol.yaml](../datos/arbol.yaml) y las notas dictadas de historia oral en [datos-eduardo.md](../datos-eduardo.md).
 
-> **Aviso de privacidad**: Las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 12 personas `unknown` (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`–`P028`, `P031`) tienen prohibidas las fechas exactas de nacimiento/defunción, domicilios, teléfonos, correos electrónicos y búsquedas web nominales. Solo las 15 personas confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`) admiten fechas históricas verificadas y consulta en línea. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
+> **Aviso de privacidad**: Las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 9 personas `unknown` (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`, `P024`, `P027`, `P031`) tienen prohibidas las fechas exactas de nacimiento/defunción, domicilios, teléfonos, correos electrónicos y búsquedas web nominales. Solo las 18 personas confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`) admiten fechas históricas verificadas y consulta en línea. Consulta [privacidad-y-fuentes.md](../guias/privacidad-y-fuentes.md) y [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
 
 ## Estadísticas actuales del árbol
 
 | Indicador | Valor actual | Detalle |
 | --- | ---: | --- |
 | Generaciones | 5 | De Generación `-4` (tatarabuelos) a Generación `0` (titular, hermano y primos) |
-| Personas registradas | 31 | `P001`–`P031` (4 `living`, 15 `deceased`, 12 `unknown`) |
+| Personas registradas | 31 | `P001`–`P031` (4 `living`, 18 `deceased`, 9 `unknown`) |
 | Familias registradas | 9 | `FAM001`–`FAM009` (todas de tipo `parental`) |
-| Fuentes registradas | 15 | `F001`–`F015` (5 Nivel 1, 7 Nivel 2, 3 Nivel 3) |
+| Fuentes registradas | 16 | `F001`–`F016` (6 Nivel 1, 7 Nivel 2, 3 Nivel 3) |
 | Discrepancias formales | 3 | `D001`–`D003` (todas `abierta`) |
 | Preguntas abiertas | 8 | `Q001`–`Q006`, `Q008`–`Q009` (`Q007` resuelta el 24/12/2026) |
 | Calidad de evidencia (`evidence_tier`) | 18 / 13 / 0 | 18 `strong_signal`, 13 `moderate_signal`, 0 `speculative` |
@@ -75,10 +75,10 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | `P007` | -2 | Cilinio Álvarez Vidal (Abuelo materno) | `deceased` | `strong_signal` | `partial` | [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md) |
 | `P023` | -2 | Eloina Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md) |
 | `P024` | -2 | Carmina Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md) |
-| `P025` | -2 | Antonio Álvarez Vidal (Tío abuelo materno) | `unknown` | `moderate_signal` | `stub` | [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md) |
-| `P026` | -2 | Hortensia Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md) |
+| `P025` | -2 | Antonio Álvarez Vidal (Tío abuelo materno) | `deceased` | `moderate_signal` | `stub` | [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md) |
+| `P026` | -2 | Hortensia Álvarez Vidal (Tía abuela materna) | `deceased` | `moderate_signal` | `stub` | [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md) |
 | `P027` | -2 | Merinda Álvarez Vidal (Tía abuela materna) | `unknown` | `moderate_signal` | `stub` | [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md) |
-| `P028` | -2 | Ángel Álvarez Vidal (Tío abuelo materno) | `unknown` | `moderate_signal` | `stub` | [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md) |
+| `P028` | -2 | Ángel Álvarez Vidal (Tío abuelo materno) | `deceased` | `moderate_signal` | `stub` | [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md) |
 | `P008` | -2 | Emma Rodríguez Tagarro (Abuela materna) | `unknown` | `strong_signal` | `partial` | [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md) |
 | `P003` | -1 | Eduardo Ugarte Núñez-Polo (Padre) | `unknown` | `strong_signal` | `partial` | [Padre_Ugarte.md](personas/Padre_Ugarte.md) |
 | `P004` | -1 | Yolanda Álvarez Rodríguez (Madre) | `unknown` | `strong_signal` | `partial` | [Madre_Alvarez.md](personas/Madre_Alvarez.md) |

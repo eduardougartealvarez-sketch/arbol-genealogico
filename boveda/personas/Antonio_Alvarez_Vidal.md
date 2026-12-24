@@ -3,8 +3,8 @@ id: "P025"
 type: person
 name: "Antonio Álvarez Vidal"
 born: "[COMPLETAR]"
-died: "[COMPLETAR]"
-life_status: "unknown"
+died: "antes de 2019"
+life_status: "deceased"
 family: "Álvarez"
 evidence_tier: "moderate_signal"
 profile_status: "stub"
@@ -17,7 +17,7 @@ tags: [genealogia, persona, alvarez, vidal, leon]
 
 # Antonio Álvarez Vidal
 
-> **Privacidad activa (`unknown`)**: Estado vital sin confirmar. No incluir fechas exactas de nacimiento/defunción, domicilios, teléfonos ni correos electrónicos en esta ficha, ni realizar búsquedas web nominales.
+> **Estado vital confirmado (`deceased`)**: Consta con cruz `†` en la esquela de su madre Leonisa Vidal Vidal del 21 de septiembre de 2019 (`F010`), lo que acredita su fallecimiento anterior a esa fecha.
 
 ## Información vital
 
@@ -26,10 +26,10 @@ tags: [genealogia, persona, alvarez, vidal, leon]
 | ID en `datos/arbol.yaml` | `P025` | `F010` | `ESQ-2019-LEONISA` |
 | Nombre completo | Antonio Álvarez Vidal | `F010` | `ESQ-2019-LEONISA` |
 | Sexo | M | `F010` | `ESQ-2019-LEONISA` |
-| Estado vital | `unknown` | — | — |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — | — |
+| Estado vital | `deceased` *(† antes del 21 de septiembre de 2019)* | `F010` | `ESQ-2019-LEONISA` |
+| Nacimiento (fecha) | `[COMPLETAR]` | — | — |
 | Nacimiento (lugar) | `[COMPLETAR]` (origen familiar: [La Mata del Páramo, León](../regiones/Castilla_y_Leon.md)) | `F010` | `ESQ-2019-LEONISA` |
-| Defunción (fecha) | `[COMPLETAR]` | — | — |
+| Defunción (fecha) | `antes de 2019` *(anterior al 21 de septiembre de 2019)* | `F010` | `ESQ-2019-LEONISA` |
 | Defunción (lugar) | `[COMPLETAR]` | — | — |
 | Padre | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F010` | `ESQ-2019-LEONISA` |
 | Madre | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F010` | `ESQ-2019-LEONISA` |

@@ -7,9 +7,9 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F015` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F016` (historia oral, boletines oficiales y esquelas/prensa).
 
-> **Nota de veracidad y privacidad**: 15 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 12 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
+> **Nota de veracidad y privacidad**: 18 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 9 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
 
 ## Manifiesto de fragmentos
 
@@ -51,7 +51,7 @@ Generación -2 (Abuelos y tíos abuelos)
 │   └── [P031] María Núñez-Polo Pellón «Mari» (unknown, strong_signal) — Madrid (juventud)
 └── Rama materna (FAM003 -> P004, P010):
     ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
-    ├── [P023–P028] Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (unknown, moderate_signal)
+    ├── [P023–P028] Eloina, Carmina y Merinda (unknown); Antonio, Hortensia y Ángel († antes de 2019, deceased)
     └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
 
 Generación -1 (Progenitores y rama colateral materna)
@@ -102,10 +102,10 @@ flowchart TD
         P007["P007: Cilinio Álvarez Vidal (deceased)"]
         P023["P023: Eloina Álvarez Vidal (unknown)"]
         P024["P024: Carmina Álvarez Vidal (unknown)"]
-        P025["P025: Antonio Álvarez Vidal (unknown)"]
-        P026["P026: Hortensia Álvarez Vidal (unknown)"]
+        P025["P025: Antonio Álvarez Vidal (deceased)"]
+        P026["P026: Hortensia Álvarez Vidal (deceased)"]
         P027["P027: Merinda Álvarez Vidal (unknown)"]
-        P028["P028: Ángel Álvarez Vidal (unknown)"]
+        P028["P028: Ángel Álvarez Vidal (deceased)"]
         P008["P008: Emma Rodríguez Tagarro (unknown)"]
     end
 
@@ -208,10 +208,10 @@ flowchart TD
 - **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; n. 1936-09-16 en La Mata del Páramo, fallecido 2021-11-05 en Santander) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
 - **Eloina Álvarez Vidal** (`P023`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md)
 - **Carmina Álvarez Vidal** (`P024`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md)
-- **Antonio Álvarez Vidal** (`P025`, `unknown`, `moderate_signal`, `stub`; hermano de `P007`, `F010`) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)
-- **Hortensia Álvarez Vidal** (`P026`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md)
+- **Antonio Álvarez Vidal** (`P025`, `deceased`, `moderate_signal`, `stub`; fallecido antes de septiembre de 2019, hermano de `P007`, `F010`) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)
+- **Hortensia Álvarez Vidal** (`P026`, `deceased`, `moderate_signal`, `stub`; fallecida antes de septiembre de 2019, hermana de `P007`, `F010`) — [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md)
 - **Merinda Álvarez Vidal** (`P027`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md)
-- **Ángel Álvarez Vidal** (`P028`, `unknown`, `moderate_signal`, `stub`; hermano de `P007`, `F010`) — [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md)
+- **Ángel Álvarez Vidal** (`P028`, `deceased`, `moderate_signal`, `stub`; fallecido antes de septiembre de 2019, hermano de `P007`, `F010`) — [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md)
 - **Emma Rodríguez Tagarro** (`P008`, `unknown`, `strong_signal`, `partial`; Sorriba del Esla; profesora en Santander de mayor) — [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)
 
 ### Generación -1 (Progenitores y rama colateral materna)
