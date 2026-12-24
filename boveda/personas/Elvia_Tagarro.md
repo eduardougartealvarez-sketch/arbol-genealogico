@@ -11,6 +11,7 @@ profile_status: "partial"
 sources:
   - "F002"
   - "F012"
+  - "F013"
 created: "2026-12-23"
 updated: "2026-12-24"
 tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, molino, bisabuela-materna]
@@ -42,7 +43,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esposa de [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) y madre de [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`).
 
 - Según las notas familiares y la referencia a *MOLINUM* (noviembre-diciembre de 2011, `F002`, `F012`), recibió junto con su marido Teodoro Rodríguez Andrés el molino de **Sorriba del Esla** (Cistierna, León) procedente de Samuel Rodríguez (`P022`), y lo transmitieron después a sus hijos Emma (`P008`), Teodoro y Emilio Rodríguez Tagarro.
-- No se han localizado esquelas ni registros públicos adicionales con su nombre completo indexados en la web abierta (`F012`, resultado negativo en prensa digital leonesa).
+- **Pista terciaria sin confirmar (`F013`, Nivel 3)**: un perfil en `geni.com` (acceso bloqueado por Incapsula, respetado sin evadir) le atribuye las fechas **1915–1976**. No se incorporan a los campos vitales hasta verificarlas en el Registro Civil de Cistierna o Archivo Histórico Diocesano de León.
 
 ## Evaluación de evidencia (GPS orientativo)
 
@@ -54,7 +55,8 @@ Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 | ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
 |---|---|---|---|---|
 | `F002` | Notas dictadas y apuntes previos en `datos-eduardo.md` | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
-| `F012` | Referencia a *MOLINUM* n.º 43 (noviembre-diciembre de 2011) y prensa leonesa | 2 (prensa/revista) | `REV-MOLINUM-2011` | `molinologia.es` / `diariodeleon.es` |
+| `F012` | Referencia a *MOLINUM* (nov-dic 2011) y prensa leonesa | 2 (prensa/revista) | `PRENSA-DL-MOLINO` | [Diario de León](https://www.diariodeleon.es/leon/provincia/80302/26824/molino-teodoro-muere.html) · [molinologia.es](https://molinologia.es/s/acem/item/60) |
+| `F013` | Perfil de usuario en `geni.com` (1915–1976, sin confirmar) | 3 (pista web) | `TERC-GENI-2026` | [Geni.com](https://www.geni.com/people/Elvia-Tagarro-Mart%C3%ADnez/6000000180327318536) *(bloqueado por Incapsula)* |
 
 ## Discrepancias de datos
 

@@ -262,9 +262,10 @@
 1 OCCU Copropietaria del Molino de Teodoro (Sorriba del Esla)
 1 FAMS @FAM008@
 1 NOTE Origen: Sorriba del Esla, Cistierna, León, España [lugar de nacimiento por confirmar]
-1 NOTE Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea).
+1 NOTE Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según referencia a MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; pendientes de verificación en Registro Civil de Cistierna / AHDL antes de pasarlas a campos vitales.
 1 SOUR @F002@
 1 SOUR @F012@
+1 SOUR @F013@
 0 @P020@ INDI
 1 NAME María Dolores /Núñez-Polo Pellón/
 2 GIVN María Dolores
@@ -530,16 +531,16 @@
 1 NOTE Esquela íntegra verificada. Natural y vecina de La Mata del Páramo (municipio confirmado: San Pedro Bercianos, León), nacida el 07/03/1916 y fallecida el 21/09/2019 a los 103 años; funeral el 23/09/2019 en la Iglesia Parroquial de La Mata del Páramo; viuda de Salustiano Álvarez Pérez. Hijos documentados: Eloina, Cilinio (transcrito «Cilino»), Carmina, Antonio (†), Hortensia (†), Merinda y Ángel (†) Álvarez Vidal. Hijos políticos: Honorio, Emma, Ricardo, Lino (†) y Antonio. Cobertura del centenario (2016) y cinco generaciones (marzo 2018).
 0 @F011@ SOUR
 1 TITL BOE núm. 25, de 29 de enero de 1993 — Aprovechamiento hidráulico en Sorriba del Esla
-1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (BOE núm. 25, 29/01/1993, Sección B)
-1 NOTE Anuncio oficial señalando la inutilización del aprovechamiento hidráulico en el río Esla (Sorriba del Esla, Cistierna, León), titularidad de Teodoro Rodríguez Andrés (P018), por pérdida de salto ante el azud de toma del Canal Alto de los Payuelos (cota 920,80 m).
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: https://www.boe.es/boe/dias/1993/01/29/pdfs/B01404-01409.pdf
+1 NOTE PDF oficial cotejado. Resolución de 11/01/1993 de la Confederación Hidrográfica del Duero (José María de la Guía Cruz, ref. 688-E): convoca a D. Teodoro Rodríguez Andrés (P018) en el Ayuntamiento de Cistierna el 2 de marzo de 1993 (10:45 h) para el levantamiento del acta previa a la ocupación del aprovechamiento hidráulico en Sorriba del Esla, inutilizado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m). Cita RD 502/1986 y aprobación definitiva del proyecto el 29/04/1989.
 0 @F012@ SOUR
-1 TITL Diario de León (2008, 2016), CHD y referencia a revista MOLINUM (nov-dic 2011)
-1 NOTE Nivel 2 | Tipo: prensa_y_revista | Ubicación: diariodeleon.es, chduero.es y MOLINUM n.º 43 (ACEM, citada en datos-eduardo.md)
-1 NOTE Reportaje «El molino de Teodoro se muere» (Diario de León, 2008; menciona expropiación hacia 2002) y derribo del azud en 2016; inventario CHD («Azud del Molino de Teodoro»). La referencia a MOLINUM n.º 43 (nov-dic 2011, Beatriz Rodríguez Rodríguez) procede de datos-eduardo.md; texto íntegro pendiente de consulta directa.
+1 TITL Diario de León (2008, 2014, 2016), CHD y referencia a revista MOLINUM (nov-dic 2011)
+1 NOTE Nivel 2 | Tipo: prensa_y_revista | Ubicación: https://www.diariodeleon.es/leon/provincia/80302/26824/molino-teodoro-muere.html · https://www.diariodeleon.es/leon/provincia/40814/442442/cruz-molino-vuelve-lugar-gracias-particular.html · https://molinologia.es/s/acem/item/60
+1 NOTE Reportaje «El molino de Teodoro se muere» (Diario de León, marzo 2008: negativa de reversión por la CHD) y referencias a expropiación (1994), pleitos de reversión (~2002) y derribo del azud (2016). Corrección verificada en molinologia.es: MOLINUM n.º 43 (item/60) es de octubre de 2013 y NO contiene el artículo de Sorriba del Esla; el número exacto de nov-dic 2011 de Beatriz Rodríguez Rodríguez sigue pendiente de localizar.
 0 @F013@ SOUR
 1 TITL Pistas terciarias e hipótesis web sin confirmar (24/12/2026)
-1 NOTE Nivel 3 | Tipo: pistas_web_e_hipotesis | Ubicación: geneanet.org, El Diario Montañés (noviembre 2014), índices web
-1 NOTE Solo pistas no verificadas y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (confirmada por la familia, pendiente de Nivel 1); (2) esquela de María Alicia Ugarte Martínez (fallecida en Ampuero el 16/11/2014 a los 90 años, viuda de Agapito Barriocanal Arriola; confirmada por la familia como hermana de P005); (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete).
+1 NOTE Nivel 3 | Tipo: pistas_web_e_hipotesis | Ubicación: geneanet.org, geni.com, índices web
+1 NOTE Solo pistas no verificadas en Nivel 1 y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (confirmada por la familia como P029, pendiente de Nivel 1); (2) perfil en geni.com (https://www.geni.com/people/Elvia-Tagarro-Mart%C3%ADnez/6000000180327318536; bloqueado por Incapsula, respetado sin evadir) que atribuye las fechas 1915–1976 a Elvia Tagarro Martínez (P019), pendiente de cotejo Nivel 1; (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete). (La esquela de María Alicia Ugarte Martínez se promovió a F015).
 0 @F014@ SOUR
 1 TITL Gaceta de Madrid núm. 183, 2 de julio de 1929 — Real Orden núm. 850 (Prisiones)
 1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: https://www.boe.es/gazeta/dias/1929/07/02/pdfs/GMD-1929-183.pdf (pág. 15)

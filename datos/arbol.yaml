@@ -517,7 +517,8 @@ personas:
     fuentes:
       - "F002"
       - "F012"
-    notas: "Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea)."
+      - "F013"
+    notas: "Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según referencia a MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; pendientes de verificación en Registro Civil de Cistierna / AHDL antes de pasarlas a campos vitales."
 
   - id: "P020"
     nombre: "María Dolores"
@@ -1034,24 +1035,24 @@ fuentes:
     nivel: 1
     tipo: "boletin_oficial"
     fecha_registro: "2026-12-24"
-    ubicacion: "boe.es (BOE núm. 25, 29/01/1993, Sección B)"
-    notas: "Anuncio oficial señalando la inutilización del aprovechamiento hidráulico en el río Esla (Sorriba del Esla, Cistierna, León), titularidad de Teodoro Rodríguez Andrés (P018), por pérdida de salto ante el azud de toma del Canal Alto de los Payuelos (cota 920,80 m)."
+    ubicacion: "https://www.boe.es/boe/dias/1993/01/29/pdfs/B01404-01409.pdf"
+    notas: "PDF oficial cotejado. Resolución de 11/01/1993 de la Confederación Hidrográfica del Duero (José María de la Guía Cruz, ref. 688-E): convoca a D. Teodoro Rodríguez Andrés (P018) en el Ayuntamiento de Cistierna el 2 de marzo de 1993 (10:45 h) para el levantamiento del acta previa a la ocupación del aprovechamiento hidráulico en Sorriba del Esla, inutilizado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m). Cita RD 502/1986 y aprobación definitiva del proyecto el 29/04/1989."
 
   - id: "F012"
-    titulo: "Diario de León (2008, 2016), CHD y referencia a revista MOLINUM (nov-dic 2011)"
+    titulo: "Diario de León (2008, 2014, 2016), CHD y referencia a revista MOLINUM (nov-dic 2011)"
     nivel: 2
     tipo: "prensa_y_revista"
     fecha_registro: "2026-12-24"
-    ubicacion: "diariodeleon.es, chduero.es y MOLINUM n.º 43 (ACEM, citada en datos-eduardo.md)"
-    notas: "Reportaje «El molino de Teodoro se muere» (Diario de León, 2008; menciona expropiación hacia 2002) y derribo del azud en 2016; inventario CHD («Azud del Molino de Teodoro»). La referencia a MOLINUM n.º 43 (nov-dic 2011, Beatriz Rodríguez Rodríguez) procede de datos-eduardo.md; texto íntegro pendiente de consulta directa."
+    ubicacion: "https://www.diariodeleon.es/leon/provincia/80302/26824/molino-teodoro-muere.html · https://www.diariodeleon.es/leon/provincia/40814/442442/cruz-molino-vuelve-lugar-gracias-particular.html · https://molinologia.es/s/acem/item/60"
+    notas: "Reportaje «El molino de Teodoro se muere» (Diario de León, marzo 2008: negativa de reversión por la CHD) y referencias a expropiación (1994), pleitos de reversión (~2002) y derribo del azud (2016). Corrección verificada en molinologia.es: MOLINUM n.º 43 (item/60) es de octubre de 2013 y NO contiene el artículo de Sorriba del Esla; el número exacto de nov-dic 2011 de Beatriz Rodríguez Rodríguez sigue pendiente de localizar."
 
   - id: "F013"
     titulo: "Pistas terciarias e hipótesis web sin confirmar (24/12/2026)"
     nivel: 3
     tipo: "pistas_web_e_hipotesis"
     fecha_registro: "2026-12-24"
-    ubicacion: "geneanet.org, El Diario Montañés (noviembre 2014), índices web"
-    notas: "Solo pistas no verificadas y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (confirmada por la familia, pendiente de Nivel 1); (2) esquela de María Alicia Ugarte Martínez (fallecida en Ampuero el 16/11/2014 a los 90 años, viuda de Agapito Barriocanal Arriola; confirmada por la familia como hermana de P005); (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete)."
+    ubicacion: "geneanet.org, geni.com, índices web"
+    notas: "Solo pistas no verificadas en Nivel 1 y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (confirmada por la familia como P029, pendiente de Nivel 1); (2) perfil en geni.com (https://www.geni.com/people/Elvia-Tagarro-Mart%C3%ADnez/6000000180327318536; bloqueado por Incapsula, respetado sin evadir) que atribuye las fechas 1915–1976 a Elvia Tagarro Martínez (P019), pendiente de cotejo Nivel 1; (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete). (La esquela de María Alicia Ugarte Martínez se promovió a F015)."
 
   - id: "F014"
     titulo: "Gaceta de Madrid núm. 183, 2 de julio de 1929 — Real Orden núm. 850 (Prisiones)"
@@ -1092,10 +1093,10 @@ discrepancias:
     persona_id: "P018"
     campo: "año_expropiacion_molino"
     fuente_a: "F002"
-    valor_a: "1994 (según referencia a MOLINUM nov-dic 2011 en datos-eduardo.md)"
+    valor_a: "1994 (expropiación forzosa tras convocatoria de acta previa en BOE 29/01/1993 para 02/03/1993, F011)"
     fuente_b: "F012"
-    valor_b: "Hacia 2002 (según reportaje Diario de León 2008; tras anuncio de afección en BOE de enero de 1993, F011)"
-    resolucion: "Pendiente de revisar el texto íntegro de MOLINUM n.º 43 y el expediente de expropiación de la Confederación Hidrográfica del Duero (CHD) para distinguir entre inicio de afección (1993/1994) y acta de expropiación u ocupación (¿2002?)."
+    valor_b: "Hacia 2002 (reclamaciones/pleitos de reversión recogidos en prensa; negativa oficial de reversión en marzo de 2008)"
+    resolucion: "Cotejado F011 (BOE 1993): aclara que la convocatoria oficial de acta previa fue el 02/03/1993 (tras proyecto aprobado el 29/04/1989). La secuencia probable es: 1993 acta previa -> 1994 expropiación -> ~2002 litigios de reversión -> 2008 denegación CHD. Queda pendiente localizar el número exacto de MOLINUM de nov-dic 2011 (verificado que el n.º 43 es de octubre de 2013 y no incluye este artículo) y el expediente de la CHD."
     estado: "abierta"
 
   - id: "D003"
