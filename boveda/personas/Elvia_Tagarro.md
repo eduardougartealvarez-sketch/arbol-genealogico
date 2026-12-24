@@ -44,10 +44,11 @@ Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 
 - Según las notas familiares y la referencia a *MOLINUM* (noviembre-diciembre de 2011, `F002`, `F012`), recibió junto con su marido Teodoro Rodríguez Andrés el molino de **Sorriba del Esla** (Cistierna, León) procedente de Samuel Rodríguez (`P022`), y lo transmitieron después a sus hijos Emma (`P008`), Teodoro y Emilio Rodríguez Tagarro.
 - **Pista terciaria sin confirmar (`F013`, Nivel 3)**: un perfil en `geni.com` (acceso bloqueado por Incapsula, respetado sin evadir) le atribuye las fechas **1915–1976**. No se incorporan a los campos vitales hasta verificarlas en el Registro Civil de Cistierna o Archivo Histórico Diocesano de León.
+- **Descendencia e informante prioritaria (`Q009` / `D002`)**: el 24/12/2026 la familia confirmó (`F002`) que **Beatriz Rodríguez Rodríguez** (autora del artículo de *MOLINUM* n.º 29, noviembre-diciembre de 2011) es su **nieta** (prima carnal de `P004`, hija de Teodoro o Emilio Rodríguez Tagarro; padre exacto `[COMPLETAR]`).
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (confirmada en `F002` y referenciada en `F012`, pero aún sin documento Nivel 1 ni texto íntegro de *MOLINUM* n.º 43).
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (confirmada en `F002` y referenciada en `F012`, pero aún sin documento Nivel 1 ni texto íntegro de *MOLINUM* n.º 29).
 - **Verificación arista por arista**: confirmar su filiación materna respecto a `P008`, matrimonio con `P018` y padres (apellidos Tagarro y Martínez) en el Registro Civil de Cistierna o Archivo Histórico Diocesano de León.
 
 ## Fuentes documentales
@@ -66,5 +67,5 @@ Bisabuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 
 ## Qué completar en esta ficha
 
-1. Cotejar el texto íntegro de *MOLINUM* n.º 43 (`Q009`).
+1. Obtener el texto íntegro del artículo de su nieta Beatriz Rodríguez Rodríguez en *MOLINUM* n.º 29 (noviembre-diciembre de 2011) y contrastar fechas vitales y `D002` (`Q009`).
 2. Localizar actas literales en el Registro Civil de Cistierna y el Archivo Histórico Diocesano de León para obtener fechas vitales, localidad de nacimiento y nombres de sus padres.

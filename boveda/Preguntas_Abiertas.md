@@ -82,9 +82,10 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 
 ### Q009 — Bisabuelos sin rastro web (`P014`, `P015`) y molino de Sorriba del Esla (`P018`, `P019`, `P022`, `D002`)
 
-- **Estado**: `abierta` · **Prioridad**: `media`.
-- **Pregunta**: Localizar fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), contrastando si María Alicia Ugarte Martínez (`F013`) fue hermana de `P005`; y documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), cotejar el texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011) y resolver discrepancia `D002` (1994 vs. ~2002).
-- **Siguiente paso**: Solicitar partida literal de nacimiento de `P005` en Ampuero/Laredo; consultar Registro Civil de Cistierna, AHDL y repositorio ACEM/`molinologia.es` para *MOLINUM* n.º 43.
+- **Estado**: `en_progreso` · **Prioridad**: `media`.
+- **Actualización `2026-12-24`**: la familia confirmó que **Beatriz Rodríguez Rodríguez** (autora del artículo de *MOLINUM* sobre el molino) es **prima carnal de `P004`** (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro, padre exacto `[COMPLETAR]`), convirtiéndola en la informante familiar prioritaria. Además, se verificó en `molinosacem.com` que el número de **noviembre-diciembre de 2011** corresponde a ***MOLINUM* n.º 29** (aunque el enlace de la web de ACEM apunta por error al PDF del n.º 30 y el n.º 43 es de octubre de 2013).
+- **Pregunta**: Localizar fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), y documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), confirmar cuál de los dos tíos (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz, obtener el texto íntegro de *MOLINUM* n.º 29 y resolver la discrepancia `D002` (1994 vs. ~2002).
+- **Siguiente paso**: Entrevistar a Beatriz Rodríguez Rodríguez (`offline`, [Red_Testigos.md](./Red_Testigos.md)); solicitar partidas literales en Ampuero/Laredo, Registro Civil de Cistierna y AHDL; pedir copia de *MOLINUM* n.º 29 a ACEM si la familia no la conserva.
 
 ## Enlaces relacionados
 

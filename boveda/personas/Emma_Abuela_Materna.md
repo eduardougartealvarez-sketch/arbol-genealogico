@@ -41,13 +41,13 @@ tags: [genealogia, persona, rodriguez, tagarro, cantabria, santander, castilla-y
 
 Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
-- **Molino de Teodoro (Sorriba del Esla, Cistierna, León)**: hija de [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) y [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`). Con esta confirmación queda resuelta la antigua duda de `F002` («¿materna?»): vivió en el molino de Sorriba del Esla y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según la referencia a *MOLINUM* (noviembre-diciembre de 2011, `F002`, `F012`).
+- **Molino de Teodoro (Sorriba del Esla, Cistierna, León)**: hija de [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) y [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`). Con esta confirmación queda resuelta la antigua duda de `F002` («¿materna?»): vivió en el molino de Sorriba del Esla y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según la referencia a *MOLINUM* (noviembre-diciembre de 2011, n.º 29, `F002`, `F012`). Su **sobrina** Beatriz Rodríguez Rodríguez (autora de ese artículo) fue confirmada por la familia el 24/12/2026 como prima carnal de `P004`, hija de Teodoro o Emilio Rodríguez Tagarro (padre exacto `[COMPLETAR]`).
 - **Etapa en Cantabria**: fue **profesora en Santander** de mayor (`F002`).
 - **Esquela de su esposo (`F009`)**: citada como esposa supérstite en la esquela de Cilinio Álvarez Vidal (noviembre de 2021).
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, matrimonio con `P007` y maternidad de `P004`/`P010` (`F009` + `F002`); `Probable` en la vinculación con el molino de Sorriba del Esla (`F002` + `F012`, pendiente de cotejo directo del número 43 de *MOLINUM*).
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: strong_signal` ni `profile_status: partial`)*: `Proven` en identidad, matrimonio con `P007` y maternidad de `P004`/`P010` (`F009` + `F002`); `Probable` en la vinculación con el molino de Sorriba del Esla (`F002` + `F012`, pendiente de cotejo directo del número 29 de *MOLINUM*).
 
 ## Fuentes documentales
 
@@ -55,7 +55,7 @@ Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 |---|---|---|---|---|
 | `F002` | Notas dictadas y respuestas familiares | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 | `F009` | Esquela de Cilinio Álvarez Vidal (noviembre de 2021) | 2 (prensa/esquela) | `ESQ-2021-CILINIO` | *El Diario Montañés* |
-| `F012` | *Diario de León* (2008, 2016) y ref. *MOLINUM* n.º 43 (2011) | 2 (prensa/revista) | `PRENSA-DL-MOLINO` | `diariodeleon.es` / `molinologia.es` |
+| `F012` | *Diario de León* (2008, 2016) y ref. *MOLINUM* n.º 29 (nov-dic 2011) | 2 (prensa/revista) | `PRENSA-DL-MOLINO` | `diariodeleon.es` / `molinosacem.com` |
 
 ## Discrepancias de datos
 
@@ -66,4 +66,4 @@ Abuela materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 ## Qué completar en esta ficha
 
 1. Confirmar estado vital actual, lugar de nacimiento y centro donde ejerció como profesora en Santander (`Q003`, `Q004`).
-2. Cotejar el texto íntegro de *MOLINUM* n.º 43 (`Q009`).
+2. Confirmar qué hermano de `P008` (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz Rodríguez Rodríguez y cotejar el texto íntegro de *MOLINUM* n.º 29 (`Q009`).
