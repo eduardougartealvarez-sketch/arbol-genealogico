@@ -43,7 +43,7 @@ Generación -2 (Abuelos y tíos abuelos)
 │   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
 ├── Hermanos de P006 (FAM007):
 │   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
-│   ├── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+│   ├── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2023
 │   └── [P031] María Núñez-Polo Pellón «Mari» (unknown, strong_signal) — Madrid (juventud)
 └── Rama materna (FAM003 -> P004, P010):
     ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — 1936–2021, La Mata / Santander
@@ -79,7 +79,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F013, Q001–Q009)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F014, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente

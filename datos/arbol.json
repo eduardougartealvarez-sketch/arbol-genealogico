@@ -480,9 +480,10 @@
         "F002",
         "F003",
         "F004",
-        "F013"
+        "F013",
+        "F014"
       ],
-      "notas": "Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Figura en el Escalafón General del Cuerpo de Prisiones cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 9 de mayo de 1933, F003) como «Jesús Núñez Polo Gómez de Zamora», nacido el 14 de marzo de 1901, núm. 15 de su categoría en la Sección Técnica Directiva. Por Orden del Ministerio de Justicia publicada en el BOE de 6 de marzo de 1939 (F004), fue separado definitivamente del servicio tras ejercer como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña); también constan referencias en abril de 1937 (reintegración el 27/04/1937 y destino a la Prisión Provincial de Málaga el 30/04/1937, pendientes de cotejo directo). Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido compuesto «Gómez de Zamora» (F003). Esposa Pilar Pellón García (P029, San Pantaleón de Aras) confirmada por la familia el 24/12/2026 (F002, F013); pendiente de cotejo Nivel 1."
+      "notas": "Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Ingresó en el Cuerpo de Aspirantes a Ayudantes del Cuerpo de Prisiones con el n.º 7 (Real Orden núm. 850 de 22/06/1929, Gaceta de Madrid núm. 183 de 02/07/1929, pág. 15, F014). En el Escalafón General cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 09/05/1933, F003) figura como «Jesús Núñez Polo Gómez de Zamora», nacido el 14/03/1901 y destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid). Por Orden del Ministerio de Justicia de 01/03/1939 (Vitoria, Tomás Domínguez Arévalo; BOE de 06/03/1939, págs. 1301–1302, F004), fue separado definitivamente del servicio como Subdirector-Administrador de Prisiones tras su gestión en la Colonia Penitenciaria del Dueso (Santoña), al amparo del art. 440, apdo. XI, y art. 441 del Reglamento de Prisiones. Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido «Gómez de Zamora» (F003). Esposa Pilar Pellón García (P029, San Pantaleón de Aras) confirmada por la familia (F002, F013); pendiente de cotejo Nivel 1."
     },
     {
       "id": "P017",
@@ -618,18 +619,19 @@
         "lugar": "[COMPLETAR]"
       },
       "defuncion": {
-        "fecha": "antes de 2024",
+        "fecha": "antes de 2023",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "[COMPLETAR] (documentado en Madrid en 1965)",
+      "origen": "[COMPLETAR] (documentado en Madrid en 1957–1975)",
       "residencia_actual": null,
-      "ocupacion": "[COMPLETAR]",
+      "ocupacion": "Socio / administrador en Productos S. Arango, S.L. (Madrid)",
       "ficha_boveda": "boveda/personas/Alfonso_Nunez-Polo_Pellon.md",
       "fuentes": [
         "F005",
+        "F006",
         "F007"
       ],
-      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y Mari). Citado como «Alfonso (†)» en la esquela de Pilar Núñez-Polo Pellón del 12 de julio de 2024 (F005). Documentado en Madrid (Avenida de Reina Victoria, n.º 4) en la OEPM en agosto de 1965 (modelo de utilidad de cordón perfeccionado para zapatos) y en el BOE en actos societarios de Productos S. Arango, S.L. en los años 50–60 (F007)."
+      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y María/Mari P031). Citado como «Alfonso (†)» tanto en la esquela de María Dolores (18/01/2023, F006) como en la de Pilar (12/07/2024, F005), por lo que falleció antes del 18 de enero de 2023. Documentado en Madrid (Avda. de Reina Victoria, n.º 4) en el Modelo de Utilidad OEPM ES-0209013-U junto a Tito Mazzi Lavagna («Dispositivo antideslumbrante para vehículos automóviles», 1975) y en sentencia del BOE de 23/01/1962 relativa a Productos S. Arango, S.L. (escritura de 17/06/1957, adquisición de participaciones de Lucía Casarrubios Pérez) (F007)."
     },
     {
       "id": "P022",
@@ -1150,17 +1152,17 @@
       "nivel": 1,
       "tipo": "boletin_oficial",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "boe.es (Gaceta de Madrid, núm. 129, Anexo Único)",
-      "notas": "Escalafón General de funcionarios del Cuerpo de Prisiones cerrado a 1 de marzo de 1933. Registra a «Jesús Núñez Polo Gómez de Zamora» (P016), nacido el 14/03/1901, núm. 15 de su categoría en la Sección Técnica Directiva. Cotejar imagen PDF original para confirmar columnas completas de ingreso y destino."
+      "ubicacion": "https://www.boe.es/gazeta/dias/1933/05/09/pdfs/C00209-00240.pdf",
+      "notas": "PDF oficial cotejado. Escalafón General de funcionarios del Cuerpo de Prisiones cerrado a 1 de marzo de 1933. Registra a «Jesús Núñez Polo Gómez de Zamora» (P016), nacido el 14/03/1901, núm. 15 de su categoría en la Sección Técnica Directiva, destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid)."
     },
     {
       "id": "F004",
-      "titulo": "BOE (6 de marzo de 1939; referencias de 27 y 30 de abril de 1937) — Cuerpo de Prisiones",
+      "titulo": "BOE (6 de marzo de 1939; sumario 31 de marzo de 1939; refs. abril 1937) — Cuerpo de Prisiones",
       "nivel": 1,
       "tipo": "boletin_oficial",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "boe.es (Boletín Oficial del Estado, 1937 y 1939)",
-      "notas": "Orden del Ministerio de Justicia publicada el 06/03/1939 disponiendo la separación definitiva del servicio de «Jesús Núñez Polo» (Subdirector-Administrador en la Colonia Penitenciaria del Dueso, Santoña). Referencias complementarias en abril de 1937 (27/04/1937 y 30/04/1937, Prisión Provincial de Málaga) pendientes de cotejo literal en PDF."
+      "ubicacion": "https://www.boe.es/gazeta/dias/1939/03/06/pdfs/BOE-1939-65.pdf (págs. 1301–1302) y https://www.boe.es/gazeta/dias/1939/03/31/pdfs/I01837-01866.pdf",
+      "notas": "PDF oficial cotejado. Orden de 1 de marzo de 1939 (Vitoria, Tomás Domínguez Arévalo, Ministerio de Justicia) disponiendo la separación definitiva del servicio de D. Jesús Núñez Polo (Subdirector-Administrador en la Colonia Penitenciaria del Dueso, Santoña) al amparo del apartado XI del art. 440 y art. 441 del Reglamento de Prisiones vigente. Referencias de abril de 1937 (27 y 30/04/1937, Málaga) mencionadas en F002 siguen pendientes de localizar su PDF exacto."
     },
     {
       "id": "F005",
@@ -1168,7 +1170,7 @@
       "nivel": 2,
       "tipo": "prensa_esquela",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "El Diario Montañés / Funeraria La Montañesa / Esquelas de Cantabria",
+      "ubicacion": "https://esquelasdecantabria.com/index.php/esquelas/1-esquelas/72288-dona-pilar-nunez-polo-pellon (El Diario Montañés / Funeraria La Montañesa)",
       "notas": "Fallecida en Laredo el 12/07/2024 (sin edad consignada), viuda de Eduardo Ugarte Martínez (veterinario). Funeral con cenizas el 13/07/2024 en Santa María de Ampuero e inhumación en Ampuero. Cita a su hijo Eduardo, hija política Yolanda Álvarez Rodríguez, nietos Eduardo y Juan, y hermanos Alfonso (†), Loli (†) y Mari."
     },
     {
@@ -1177,17 +1179,17 @@
       "nivel": 2,
       "tipo": "prensa_esquela",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "El Diario Montañés / Esquelas de Cantabria",
-      "notas": "Fallecida en Santander el 18/01/2023 a los 94 años, viuda de Ángel Ateca. Funeral con cenizas el 19/01/2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Cita a sus hijos Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema."
+      "ubicacion": "https://esquelasdecantabria.com/esquelas/1-esquelas/61469-dona-maria-dolores-nunez-polo-pellon/ (El Diario Montañés)",
+      "notas": "Fallecida en Santander el 18/01/2023 a los 94 años, viuda de Ángel Ateca. Funeral con cenizas el 19/01/2023 en la iglesia parroquial de San Pantaleón de Aras (Voto, Cantabria). Cita a sus hijos Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema, y confirma a su hermano Alfonso (†) como ya fallecido antes de enero de 2023."
     },
     {
       "id": "F007",
-      "titulo": "OEPM (1965) y BOE (años 50–60) — Alfonso Núñez-Polo Pellón",
+      "titulo": "OEPM (ES-0209013-U, 1975) y BOE (23/01/1962) — Alfonso Núñez-Polo Pellón",
       "nivel": 1,
       "tipo": "registro_oficial",
       "fecha_registro": "2026-12-24",
-      "ubicacion": "oepm.es y boe.es",
-      "notas": "Modelo de Utilidad solicitado en agosto de 1965 en la OEPM (cordón perfeccionado para zapatos), domiciliado en Madrid (Avda. de Reina Victoria, n.º 4). Menciones societarias en el BOE a Productos S. Arango, S.L. (años 50–60)."
+      "ubicacion": "http://www.oepm.es/pdf/ES/0000/000/00/20/90/ES-0209013_U.pdf y https://www.boe.es/boe/dias/1962/01/23/pdfs/A01080-01094.pdf",
+      "notas": "PDFs oficiales cotejados (se corrige la nota previa de «cordón de zapatos / 1965»). Modelo de Utilidad n.º 209013 solicitado por D. Alfonso Núñez-Polo Pellón (Madrid, Reina Victoria, 4) y D. Tito Mazzi Lavagna (Lope de Rueda, 34) por un «Dispositivo antideslumbrante para vehículos automóviles» (abril de 1975 en OCR). Sentencia del BOE de 23/01/1962 sobre arrendamientos urbanos de Productos S. Arango, S.L. (Cea Bermúdez, Madrid, laboratorio químico-farmacéutico/veterinario constituido el 23/03/1946): refleja escritura de 17/06/1957 por la que D. Alfonso Núñez-Polo Pellón adquirió las acciones y derechos de D.ª Lucía Casarrubios Pérez."
     },
     {
       "id": "F008",
@@ -1241,7 +1243,16 @@
       "tipo": "pistas_web_e_hipotesis",
       "fecha_registro": "2026-12-24",
       "ubicacion": "geneanet.org, El Diario Montañés (noviembre 2014), índices web",
-      "notas": "Solo pistas no verificadas y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (pendiente de Nivel 1); (2) esquela de María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años, viuda de Agapito Barriocanal Arriola; posible hermana de P005 sin probar); (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete)."
+      "notas": "Solo pistas no verificadas y homónimos descartados: (1) referencia en geneanet.org a matrimonio Jesús Núñez-Polo y Pilar Pellón García en San Pantaleón de Aras (confirmada por la familia, pendiente de Nivel 1); (2) esquela de María Alicia Ugarte Martínez (fallecida en Ampuero el 16/11/2014 a los 90 años, viuda de Agapito Barriocanal Arriola; confirmada por la familia como hermana de P005); (3) homónimos descartados o no vinculados: capitán José Ugarte Ruiz (BOE/Wikipedia), Alicia Martínez Céspedes (deportista en Murcia) y Pilar Núñez-Polo Romero (Albacete)."
+    },
+    {
+      "id": "F014",
+      "titulo": "Gaceta de Madrid núm. 183, 2 de julio de 1929 — Real Orden núm. 850 (Prisiones)",
+      "nivel": 1,
+      "tipo": "boletin_oficial",
+      "fecha_registro": "2026-12-24",
+      "ubicacion": "https://www.boe.es/gazeta/dias/1929/07/02/pdfs/GMD-1929-183.pdf (pág. 15)",
+      "notas": "PDF oficial cotejado. Real Orden núm. 850 de 22 de junio de 1929 aprobando la propuesta del Tribunal de oposiciones a plazas de aspirantes a Ayudantes del Cuerpo de Prisiones (convocadas por RO de 4 de febrero de 1929). D. Jesús Núñez Polo (P016) figura aprobado con el n.º 7."
     }
   ],
   "discrepancias": [

@@ -7,7 +7,7 @@ tags: [genealogia, inventario, fuentes, documentos, privacidad]
 
 # Inventario de datos y fuentes
 
-Control centralizado de las **13 fuentes registradas (`F001`–`F013`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
+Control centralizado de las **14 fuentes registradas (`F001`–`F014`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
 ## 1. Fuentes registradas en `datos/arbol.yaml`
 
@@ -19,13 +19,14 @@ Control centralizado de las **13 fuentes registradas (`F001`–`F013`)** en [dat
 | `F004` | BOE 06/03/1939 y refs. 27–30/04/1937, Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-BOE-1939-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: El Dueso (Santoña), separación 1939, ref. Málaga 1937 |
 | `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024, *El Diario Montañés* / Funeraria La Montañesa) | 2 | `prensa_esquela` | `ESQ-2024-PILAR` | `transcription` | `secondary` | `direct` | `P006`, `P005`, `P003`, `P004`, `P001`, `P002`, `P020`, `P021`, Mari |
 | `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2023-MDOLORES` | `transcription` | `secondary` | `direct` | `P020`: Santander / San Pantaleón de Aras (Voto), 94 años |
-| `F007` | OEPM (agosto 1965) y BOE (años 50–60) — Alfonso Núñez-Polo Pellón | 1 | `registro_oficial` | `OFIC-OEPM-BOE-ALFONSO` | `index` | `primary` | `direct` | `P021`: Madrid (Avda. Reina Victoria 4), *Productos S. Arango, S.L.* |
+| `F007` | OEPM (`ES-0209013-U`, 1975) y BOE (`23/01/1962`) — Alfonso Núñez-Polo Pellón | 1 | `registro_oficial` | `OFIC-OEPM-BOE-ALFONSO` | `original` (PDFs) | `primary` | `direct` | `P021`: Madrid (Reina Victoria 4), *Dispositivo antideslumbrante*, *Productos S. Arango, S.L.* (1957) |
 | `F008` | BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) — Veterinarios Titulares | 1 | `boletin_oficial` | `OFIC-BOE-VET` | `index` | `primary` | `direct` | `P005`: admitido a oposiciones del Cuerpo de Veterinarios Titulares |
 | `F009` | Esquela de Cilinio Álvarez Vidal (05/11/2021, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2021-CILINIO` | `transcription` | `secondary` | `direct` | `P007`, `P008`, `P004`, `P010`–`P013`, `P003`, `P001`, `P002` |
 | `F010` | Esquela y prensa leonesa de Leonisa Vidal y Vidal (2016–2019) | 2 | `prensa_y_esquela` | `ESQ-2019-LEONISA` | `transcription` | `secondary` | `direct` | `P009`, `P017`, `P007` y 6 hermanos en La Mata del Páramo |
 | `F011` | BOE núm. 25 (29/01/1993), Sección B — Sorriba del Esla | 1 | `boletin_oficial` | `OFIC-BOE-1993-MOLINO` | `index` | `primary` | `direct` | `P018`: titularidad del aprovechamiento hidráulico (cota 920,80 m) |
 | `F012` | *Diario de León* (2008, 2016), CHD y ref. *MOLINUM* n.º 43 (2011) | 2 | `prensa_y_revista` | `PRENSA-DL-MOLINO` | `derivative` | `secondary` | `indirect` / `direct` | `P008`, `P018`, `P019`, `P022` y discrepancia `D002` |
-| `F013` | Pistas terciarias e hipótesis web (24/12/2026) | 3 | `pistas_web_e_hipotesis` | `TERC-WEB-2026` | `derivative` | `indeterminable` | `lead-only` | Pilar Pellón García (`geneanet.org`), María Alicia Ugarte (2014) y homónimos descartados |
+| `F013` | Pistas terciarias e hipótesis web (24/12/2026) | 3 | `pistas_web_e_hipotesis` | `TERC-WEB-2026` | `derivative` | `indeterminable` | `lead-only` | Pilar Pellón García (`P029`), María Alicia Ugarte (`P030`, 16/11/2014) y homónimos descartados |
+| `F014` | *Gaceta de Madrid* núm. 183 (02/07/1929), RO núm. 850 (pág. 15) | 1 | `boletin_oficial` | `OFIC-GACETA-1929-PRIS` | `original` (PDF) | `primary` | `direct` | `P016`: aprobado n.º 7 en oposición a Ayudantes del Cuerpo de Prisiones |
 
 ## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 

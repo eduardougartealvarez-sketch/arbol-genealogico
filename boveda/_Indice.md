@@ -18,7 +18,7 @@ Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincroniz
 | Generaciones | 5 | De Generación `-4` (tatarabuelos) a Generación `0` (titular, hermano y primos) |
 | Personas registradas | 31 | `P001`–`P031` (4 `living`, 15 `deceased`, 12 `unknown`) |
 | Familias registradas | 9 | `FAM001`–`FAM009` (todas de tipo `parental`) |
-| Fuentes registradas | 13 | `F001`–`F013` (4 Nivel 1, 6 Nivel 2, 3 Nivel 3) |
+| Fuentes registradas | 14 | `F001`–`F014` (5 Nivel 1, 6 Nivel 2, 3 Nivel 3) |
 | Discrepancias formales | 3 | `D001`–`D003` (todas `abierta`) |
 | Preguntas abiertas | 8 | `Q001`–`Q006`, `Q008`–`Q009` (`Q007` resuelta el 24/12/2026) |
 | Calidad de evidencia (`evidence_tier`) | 17 / 14 / 0 | 17 `strong_signal`, 14 `moderate_signal`, 0 `speculative` |

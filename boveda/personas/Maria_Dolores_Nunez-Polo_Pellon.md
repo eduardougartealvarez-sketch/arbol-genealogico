@@ -34,8 +34,8 @@ tags: [genealogia, persona, nunez-polo, pellon, cantabria, madrid, santander, vo
 | Defunción (fecha) | `2023-01-18` | `F006` |
 | Defunción (lugar) | Santander, Cantabria, España | `F006` |
 | Padre | [Jesús Núñez-Polo Gómez de Zamora](./Jesús_Núñez-Polo.md) (`P016`) | `F002`, `F005`, `F006` |
-| Madre | `[COMPLETAR]` *(apellido Pellón; hipótesis terciaria `F013`: Pilar Pellón García)* | — |
-| Hermanos | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`), [Alfonso Núñez-Polo Pellón](./Alfonso_Nunez-Polo_Pellon.md) (`P021`), **Mari** *(ver [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md))* | `F002`, `F005` |
+| Madre | [Pilar Pellón García](./Pilar_Pellon_Garcia.md) (`P029`, confirmada por la familia; pendiente Nivel 1) | `F002`, `F013` |
+| Hermanos | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`), [Alfonso Núñez-Polo Pellón](./Alfonso_Nunez-Polo_Pellon.md) (`P021`), [María / «Mari» (`P031`)](./Maria_Nunez-Polo_Pellon.md) | `F002`, `F005`, `F006` |
 | Cónyuge | Ángel Ateca (fallecido antes de enero de 2023) | `F006` |
 | Hijos | Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema *(sin ficha propia por privacidad)* | `F006` |
 
@@ -60,7 +60,7 @@ Tía abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), h
 |---|---|---|---|---|
 | `F002` | Notas dictadas por Eduardo Ugarte Álvarez | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 | `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024) | 2 (prensa/esquela) | `ESQ-2024-PILAR` | *El Diario Montañés* / Funeraria La Montañesa |
-| `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023) | 2 (prensa/esquela) | `ESQ-2023-MDOLORES` | *El Diario Montañés* / Esquelas de Cantabria |
+| `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023) | 2 (prensa/esquela) | `ESQ-2023-MDOLORES` | [Esquelas de Cantabria](https://esquelasdecantabria.com/esquelas/1-esquelas/61469-dona-maria-dolores-nunez-polo-pellon/) |
 
 ## Discrepancias de datos
 
