@@ -70,3 +70,4 @@
 - Confirmado: María Alicia Ugarte Martínez es hermana del abuelo Eduardo.
 - Mari = María Núñez-Polo Pellón.
 - José Ugarte Ruiz fue a México sobre los 40-50 (¿edad o años 40-50? confirmar).
+- FamilySearch: Cilinio G2VB-T89, Leonisa G2KS-8VV (7-3-1916), Jesús matrimonio Pilar Pellón 22-2-1927 San Pantaleón.
