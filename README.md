@@ -60,7 +60,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P013, FAM001–FAM005, F001–F002, Q001–Q006)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P028, FAM001–FAM005, F001–F002, Q001–Q006)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente
@@ -74,7 +74,7 @@ arbol-genealogico/
 │   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
 │   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Loli y Mari)
 │   ├── Estrategia_Investigacion.md     # Plan por fases para Cantabria, Castilla y León y Madrid
-│   ├── personas/                       # 13 fichas individuales (P001–P013 y futuras incorporaciones)
+│   ├── personas/                       # 28 fichas individuales (P001–P028 y futuras incorporaciones)
 │   ├── regiones/                       # Guías locales (Cantabria_Santander.md, Castilla_y_Leon.md, Madrid.md)
 │   ├── apellidos/                      # Notas por apellido (Ugarte.md, Alvarez.md)
 │   └── plantillas/                     # 8 plantillas reutilizables (persona, certificado, entrevista, etc.)
