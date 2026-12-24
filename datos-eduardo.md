@@ -63,3 +63,4 @@
 - Cilinio 16-9-1936, Emma abuela 5-7-1943, tía Emma 26-10-1968, Eduardo 22-10-2003, Juan 2-10-2005.
 - Madre Yolanda 28-9-1970.
 - Padre Eduardo 26-7-1965.
+- Pablo Arteaga Álvarez 11-4-2000.
