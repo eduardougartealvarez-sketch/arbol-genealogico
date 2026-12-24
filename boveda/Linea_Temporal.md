@@ -13,7 +13,7 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 
 | Fecha | Persona(s) / ámbito | Hecho documentado | Lugar | Fuente | Nivel |
 | --- | --- | --- | --- | --- | --- |
-| `1901-03-14` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Nacimiento registrado en el Escalafón General del Cuerpo de Prisiones de 1933 (`D001`). | `[COMPLETAR]` (tradición: Zamora) | `F003` | 1 |
+| `1901-03-14` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Nacimiento registrado en el Escalafón General del Cuerpo de Prisiones de 1933 (`D001` resuelta: «Gómez de Zamora» es apellido compuesto). | `[COMPLETAR]` | `F003` | 1 |
 | `1916-03-07` | [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`P009`, `deceased`) | Nacimiento de Leonisa Vidal y Vidal. | La Mata del Páramo, San Pedro Bercianos, León | `F010` | 2 |
 | `1923–1924` *(est.)* | [María Alicia Ugarte Martínez](personas/Maria_Alicia_Ugarte_Martinez.md) (`P030`, `deceased`) | Intervalo estimado de nacimiento (90 años al fallecer en noviembre de 2014). | `[COMPLETAR]` | `F013` | 3 |
 | `1928–1929` *(est.)* | [María Dolores Núñez-Polo Pellón](personas/Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`, `deceased`) | Intervalo estimado de nacimiento (94 años al fallecer en enero de 2023). | `[COMPLETAR]` | `F006` | 2 |
@@ -24,6 +24,7 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `1939-03-06` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Orden de 1 de marzo de 1939 (Vitoria) disponiendo su separación definitiva del servicio (Colonia Penitenciaria del Dueso, págs. 1301–1302). | Santoña, Cantabria | `F004` | 1 |
 | `1943-07-05` | [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`P008`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1957-06-17` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Escritura de prórroga y adquisición de participaciones de *Productos S. Arango, S.L.* (citada en sentencia BOE de 23/01/1962). | Madrid | `F007` | 1 |
+| `1960-07-22` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Depósito de `28.547` pesetas en la Caja General de Depósitos por «Obras Base Aérea de Matacán (Salamanca)» (publicado en BOE `1982-09-02`). | Salamanca | `F017` | 1 |
 | `1962-05-01` | [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`P005`, `deceased`) | Admitido a oposiciones del Cuerpo de Veterinarios Titulares (BOE núm. 104). | España | `F008` | 1 |
 | `1965-07-26` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) (`P003`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1968-10-26` | [María Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) (`P010`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |

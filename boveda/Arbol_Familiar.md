@@ -7,7 +7,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F016` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F017` (historia oral, boletines oficiales y esquelas/prensa).
 
 > **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 18 personas `deceased`, 9 `living` (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`) y 4 `unknown` (`P023`, `P024`, `P027`, `P031`).
 
@@ -190,7 +190,7 @@ flowchart TD
 
 - **José Ugarte Ruiz** (`P014`, `deceased`, `moderate_signal`, `stub`; padre de `P005` y `P030`) — [José_Ugarte.md](personas/José_Ugarte.md)
 - **Alicia Martínez Céspedes** (`P015`, `deceased`, `moderate_signal`, `stub`; madre de `P005` y `P030`) — [Alicia_Martínez.md](personas/Alicia_Martínez.md)
-- **Jesús Núñez-Polo Gómez de Zamora** (`P016`, `deceased`, `strong_signal`, `partial`; n. 1901-03-14, funcionario de Prisiones en El Dueso/Santoña y Madrid, `D001`) — [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md)
+- **Jesús Núñez-Polo Gómez de Zamora** (`P016`, `deceased`, `strong_signal`, `partial`; n. 1901-03-14, f. después de 1960, funcionario de Prisiones en Alcalá y El Dueso/Santoña; depósito en Matacán 1960; `D001` resuelta) — [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md)
 - **Pilar Pellón García** (`P029`, `deceased`, `moderate_signal`, `partial`; San Pantaleón de Aras, Voto, Cantabria; esposa de `P016`) — [Pilar_Pellon_Garcia.md](personas/Pilar_Pellon_Garcia.md)
 - **Salustiano Álvarez Pérez** (`P017`, `deceased`, `strong_signal`, `partial`; fallecido antes de 2019, esposo de `P009`, La Mata del Páramo) — [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md)
 - **Leonisa Vidal Vidal** (`P009`, `deceased`, `strong_signal`, `partial`; 1916-03-07 a 2019-09-21, 103 años, La Mata del Páramo) — [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md)

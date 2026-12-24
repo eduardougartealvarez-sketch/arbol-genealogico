@@ -18,7 +18,7 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 | `Q001` | `alta` | `en_progreso` | `P002`, `P003`, `P004` | `Probable` / `Unresolved` (`D003`) | `offline` / `hybrid` |
 | `Q002` | `alta` | `en_progreso` | `P003`, `P005`, `P006`, `P020`, `P021`, `P031` | `Probable` / `Unresolved` (estado vital `P031`) | `offline` / `hybrid` |
 | `Q003` | `alta` | `en_progreso` | `P007`, `P008`, `P009`, `P017` | `Probable` / `Unresolved` (Nivel 1) | `offline` / `hybrid` |
-| `Q008` | `alta` | `en_progreso` | `P016`, `P029`, `P006`, `P020`, `P021`, `P031` | `Unresolved` (`D001`, Nivel 1 `P029`) | `hybrid` / `online` (`deceased`) |
+| `Q008` | `alta` | `en_progreso` | `P016`, `P029`, `P006`, `P020`, `P021`, `P031` | `Unresolved` (Nivel 1 `P029`, nac./def. `P016`; `D001` resuelta) | `hybrid` / `online` (`deceased`) |
 | `Q004` | `media` | `abierta` | `P003`, `P005`, `P006`, `P008`, `P020` | `Unresolved` | `offline` / `hybrid` |
 | `Q005` | `media` | `resuelta` | `P010`, `P011`, `P012`, `P013` | `Confirmada familiar` (`F002`, `F009`) | `offline` |
 | `Q006` | `media` | `abierta` | `P001`, `P003`, `P004` | `Unresolved` | `offline` |
@@ -48,12 +48,12 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 - **Pregunta**: Confirmar en Nivel 1 la partida de nacimiento y matrimonio de `P007` Cilinio Álvarez Vidal (nacido entre 1935 y 1936 en La Mata del Páramo) y la defunción de `P017` (anterior a septiembre de 2019), así como el estado vital actual y datos de nacimiento de `P008` Emma Rodríguez Tagarro.
 - **Siguiente paso**: Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (La Bañeza) y en el Registro Civil de Cistierna (León), y contrastar con `P004`/`P010`.
 
-### Q008 — Bisabuela Pellón (`F013`), discrepancia `D001` y expediente de `P016`
+### Q008 — Bisabuela Pellón (`P029`) y expediente de `P016`
 
-- **Estado**: `abierta` · **Prioridad**: `alta`.
-- **Personas**: `P016`, `P006`, `P020`, `P021`.
-- **Pregunta**: Confirmar la identidad de la bisabuela paterna (madre de apellido Pellón; verificar hipótesis terciaria **«Pilar Pellón García»** en San Pantaleón de Aras, `F013`), resolver `D001` («Gómez de Zamora» en `F003` vs. «Gómez, de Zamora» en `F002`) y localizar partida literal de nacimiento (1901-03-14), expediente de Prisiones en el AGA y fecha/lugar de defunción de Jesús Núñez-Polo Gómez de Zamora (`P016`).
-- **Siguiente paso**: Cotejar PDF originales de *Gaceta de Madrid* 1933 (`F003`) y BOE 1937/1939 (`F004`); solicitar expediente personal en el Archivo General de la Administración (AGA, Alcalá de Henares) y actas parroquiales en San Pantaleón de Aras (Voto, AHD Santander).
+- **Estado**: `en_progreso` · **Prioridad**: `alta`.
+- **Resuelto el `2026-12-24`**: discrepancia `D001` (la familia confirmó que «Gómez de Zamora» es únicamente el segundo apellido compuesto de `P016`) y cota de defunción `después de 1960` (`F017`, depósito `22/07/1960` por obras en la Base Aérea de Matacán, Salamanca).
+- **Pregunta**: Verificar en Nivel 1 la identidad y matrimonio de Pilar Pellón García (`P029`) y localizar el lugar exacto de nacimiento (`1901-03-14`), padres (gen `-4`), expediente de Prisiones en el AGA y fecha/lugar de defunción de Jesús Núñez-Polo Gómez de Zamora (`P016`).
+- **Siguiente paso**: Solicitar expediente personal en el Archivo General de la Administración (AGA, Alcalá de Henares), consultar el depósito de 1960 en Salamanca (`F017`) y actas parroquiales en San Pantaleón de Aras (Voto, AHD Santander).
 
 ---
 

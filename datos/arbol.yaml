@@ -427,13 +427,13 @@ personas:
     generacion: -3
     nacimiento:
       fecha: "1901-03-14"
-      lugar: "[COMPLETAR] (tradición oral: Zamora; comprobar discrepancia D001)"
-    defuncion:
-      fecha: "[COMPLETAR]"
       lugar: "[COMPLETAR]"
-    origen: "Zamora [por confirmar; ver discrepancia D001]"
+    defuncion:
+      fecha: "después de 1960"
+      lugar: "[COMPLETAR]"
+    origen: "[COMPLETAR]"
     residencia_actual: null
-    ocupacion: "Funcionario del Cuerpo de Prisiones (Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña)"
+    ocupacion: "Funcionario del Cuerpo de Prisiones (Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña); depósito en 1960 por obras en Base Aérea de Matacán"
     ficha_boveda: "boveda/personas/Jesús_Núñez-Polo.md"
     fuentes:
       - "F002"
@@ -441,7 +441,8 @@ personas:
       - "F004"
       - "F013"
       - "F014"
-    notas: "Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Ingresó en el Cuerpo de Aspirantes a Ayudantes del Cuerpo de Prisiones con el n.º 7 (Real Orden núm. 850 de 22/06/1929, Gaceta de Madrid núm. 183 de 02/07/1929, pág. 15, F014). En el Escalafón General cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 09/05/1933, F003) figura como «Jesús Núñez Polo Gómez de Zamora», nacido el 14/03/1901 y destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid). Por Orden del Ministerio de Justicia de 01/03/1939 (Vitoria, Tomás Domínguez Arévalo; BOE de 06/03/1939, págs. 1301–1302, F004), fue separado definitivamente del servicio como Subdirector-Administrador de Prisiones tras su gestión en la Colonia Penitenciaria del Dueso (Santoña), al amparo del art. 440, apdo. XI, y art. 441 del Reglamento de Prisiones. Discrepancia D001: «Gómez, de Zamora» (F002) frente a segundo apellido «Gómez de Zamora» (F003). Esposa Pilar Pellón García (P029, San Pantaleón de Aras) confirmada por la familia (F002, F013); pendiente de cotejo Nivel 1."
+      - "F017"
+    notas: "Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Discrepancia D001 resuelta el 24/12/2026: la familia confirmó que «Gómez de Zamora» es únicamente su segundo apellido compuesto (no procedencia de Zamora), en consonancia con F003 y F017. Ingresó en el Cuerpo de Aspirantes a Ayudantes del Cuerpo de Prisiones con el n.º 7 (RO núm. 850 de 22/06/1929, Gaceta de Madrid núm. 183 de 02/07/1929, F014). En el Escalafón General cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 09/05/1933, F003) figura nacido el 14/03/1901 y destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid). Por Orden de 01/03/1939 (Vitoria, Tomás Domínguez Arévalo; BOE de 06/03/1939, págs. 1301–1302, F004), fue separado definitivamente del servicio como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña). En 1960 (depósito de 22/07/1960 publicado en BOE de 02/09/1982, F017) consta como titular de un depósito de 28.547 pesetas por «Obras Base Aérea de Matacán (Salamanca)», lo que acota su defunción a después de julio de 1960."
 
   - id: "P017"
     nombre: "Salustiano"
@@ -1078,6 +1079,14 @@ fuentes:
     ubicacion: "https://www.boe.es/boe/dias/1980/02/12/pdfs/A03345-03360.pdf"
     notas: "PDF oficial cotejado. Resolución de la Subsecretaría de Hacienda (oposición al Cuerpo Especial de Gestión de la Hacienda Pública, especialidad de Gestión Aduanera, convocada por Orden de 09/07/1979): «Alvarez Vidal, Cilinio» (P007) figura en la lista provisional de excluidos por apartado 2.1.C (no se transcribe DNI por prudencia). Además existe referencia indexada a su nombre en el censo 2017 del COITMinas de Castilla y León y Cantabria (https://coitminascylca.com/wp-content/uploads/2017/04/CENSO-ELECCIONES-2017.pdf, PDF escaneado sin OCR, pendiente de revisión visual)."
 
+  - id: "F017"
+    titulo: "BOE de 2 de septiembre de 1982 — Caja General de Depósitos (depósito de 22/07/1960)"
+    nivel: 1
+    tipo: "boletin_oficial"
+    fecha_registro: "2026-12-24"
+    ubicacion: "https://www.boe.es/boe/dias/1982/09/02/pdfs/A23802-23811.pdf"
+    notas: "PDF oficial cotejado. Relación de prescripciones de Depósitos necesarios sin interés: registra depósito de fecha 22/07/1960 (registro 225.894, entrada OCR 960.777/966.777, importe 28.547 pesetas) a nombre de «Jesús Núñez-Polo Gómez de Zamora» (P016) por «Obras Base Aérea de Matacán (Salamanca)». Confirma el apellido compuesto «Gómez de Zamora» y acota su defunción a después de julio de 1960."
+
 discrepancias:
   - id: "D001"
     persona_id: "P016"
@@ -1085,9 +1094,9 @@ discrepancias:
     fuente_a: "F002"
     valor_a: "Gómez, natural de Zamora"
     fuente_b: "F003"
-    valor_b: "Gómez de Zamora (segundo apellido compuesto en Escalafón de Prisiones 1933)"
-    resolucion: "Pendiente de contrastar con la partida literal de nacimiento (14/03/1901) y el expediente personal de Prisiones en el AGA para determinar si «de Zamora» forma parte del segundo apellido compuesto o si refleja además procedencia zamorana."
-    estado: "abierta"
+    valor_b: "Gómez de Zamora (segundo apellido compuesto en Escalafón de Prisiones 1933 y BOE 1982 F017)"
+    resolucion: "Resuelta el 24/12/2026: la familia confirmó que «Gómez de Zamora» es únicamente su segundo apellido compuesto, descartando la lectura previa «de Zamora» como lugar de nacimiento. Queda pendiente localizar su lugar exacto de nacimiento en la partida literal (14/03/1901) o expediente del AGA."
+    estado: "resuelta"
 
   - id: "D002"
     persona_id: "P018"
@@ -1195,8 +1204,8 @@ preguntas_abiertas:
       - "P020"
       - "P021"
       - "P031"
-    pregunta: "Verificar en Nivel 1 la identidad y matrimonio de Pilar Pellón García (P029, confirmada por la familia el 24/12/2026 en San Pantaleón de Aras, F002/F013), resolver D001 («Gómez de Zamora» vs. «Gómez, de Zamora») y localizar partida literal de nacimiento (1901), expediente de Prisiones en el AGA y fecha/lugar de defunción de Jesús Núñez-Polo Gómez de Zamora (P016)."
-    siguiente_paso: "Cotejar PDF originales de Gaceta de Madrid 1933 (F003) y BOE 1937/1939 (F004); consultar expediente personal del Cuerpo de Prisiones en el AGA (Alcalá de Henares) y actas matrimoniales/bautismales en San Pantaleón de Aras (Voto, AHD Santander)."
+    pregunta: "Verificar en Nivel 1 la identidad y matrimonio de Pilar Pellón García (P029, confirmada por la familia el 24/12/2026 en San Pantaleón de Aras, F002/F013) y localizar lugar exacto de nacimiento (14/03/1901), padres (gen -4), expediente de Prisiones en el AGA y fecha/lugar de defunción (después de julio de 1960, F017) de Jesús Núñez-Polo Gómez de Zamora (P016). (D001 ya resuelta: «Gómez de Zamora» es solo su segundo apellido compuesto)."
+    siguiente_paso: "Consultar expediente personal del Cuerpo de Prisiones en el AGA (Alcalá de Henares), expediente del depósito de 1960 por obras en Matacán (Salamanca) y actas matrimoniales/bautismales en San Pantaleón de Aras (Voto, AHD Santander)."
     estado: "en_progreso"
 
   - id: "Q009"

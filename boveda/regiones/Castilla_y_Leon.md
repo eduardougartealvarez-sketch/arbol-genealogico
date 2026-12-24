@@ -6,9 +6,9 @@ tags: [genealogia, regiones, espana, castilla-y-leon, leon, zamora]
 evidence_tier: "strong_signal"
 ---
 
-# Castilla y León (La Mata del Páramo, Sorriba del Esla y Zamora)
+# Castilla y León (La Mata del Páramo y Sorriba del Esla)
 
-Castilla y León es el origen geográfico documentado de la rama materna del árbol familiar (provincia de **León**) y la posible procedencia oral del bisabuelo paterno `P016` (**Zamora**, pendiente de `D001`).
+Castilla y León es el origen geográfico documentado de la rama materna del árbol familiar (provincia de **León**). *(La antigua referencia a Zamora en `P016` quedó descartada el 24/12/2026 al resolverse `D001`: «Gómez de Zamora» es únicamente su segundo apellido compuesto).*
 
 ## Anclajes geográficos confirmados (`2026-12-24`)
 
@@ -29,9 +29,9 @@ Castilla y León es el origen geográfico documentado de la rama materna del ár
   - [Elvia Tagarro Martínez](../personas/Elvia_Tagarro.md) (`P019`) — copropietaria (`F002`, `F012`).
   - [Emma Rodríguez Tagarro](../personas/Emma_Abuela_Materna.md) (`P008`) — vivió en el molino y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro (`F002`, `F012`).
 
-### 3. Zamora (referencia pendiente `D001`)
+### 3. Zamora (`D001` resuelta)
 - **Persona vinculada**: [Jesús Núñez-Polo Gómez de Zamora](../personas/Jesús_Núñez-Polo.md) (`P016`).
-- **Pendiente**: comprobar en partida literal de nacimiento (14 de marzo de 1901) y expediente del AGA si nació en Zamora o si «de Zamora» forma únicamente parte de su segundo apellido compuesto (`D001`, `Q008`).
+- **Resolución (24/12/2026)**: la familia confirmó que «Gómez de Zamora» es únicamente su segundo apellido compuesto (no procedencia de la provincia de Zamora), en consonancia con `F003` y `F017`. Su lugar exacto de nacimiento (`1901-03-14`) sigue `[COMPLETAR]`.
 
 ## Archivos clave en Castilla y León
 
@@ -41,7 +41,7 @@ Castilla y León es el origen geográfico documentado de la rama materna del ár
 | **Registro Civil de Cistierna (León)** | 1871–presente | Actas de `P018`, `P019`, `P022` y madre de apellido Andrés (`Q009`). |
 | **Archivo Histórico Diocesano de León (AHDL)** | ~1550–s. XX | Libros parroquiales de La Mata del Páramo y Sorriba del Esla. |
 | **Archivo Histórico Provincial de León (AHPL)** | s. XVI–XX | Protocolos notariales y Catastro de Ensenada (incluyendo el molino de Sorriba del Esla). |
-| **Archivo Histórico Provincial / Registro Civil de Zamora** | 1871–presente | Comprobar nacimiento de `P016` si se confirma procedencia zamorana (`D001`). |
+| **Archivo Histórico Provincial / Registro Civil de Salamanca** | s. XX | Comprobar el expediente administrativo del depósito de 1960 por obras en la Base Aérea de Matacán (`F017`, `P016`). |
 | **Repositorio ACEM / `molinologia.es`** | s. XX–XXI | Consulta del texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011, `Q009`, `D002`). |
 
 Ver también [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).

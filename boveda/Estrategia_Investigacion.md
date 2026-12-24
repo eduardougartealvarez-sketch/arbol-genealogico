@@ -16,8 +16,8 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
   - `living`: **9 personas** (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`).
   - `unknown`: **4 personas** (`P023`, `P024`, `P027`, `P031`).
   - `deceased` confirmados: **18 personas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P025`, `P026`, `P028`, `P029`, `P030`).
-- **Fuentes**: **16 fuentes** (`F001`–`F016`: 6 Nivel 1, 7 Nivel 2, 3 Nivel 3).
-- **Pendientes**: **7 preguntas abiertas** (`Q001`–`Q004`, `Q006`, `Q008`–`Q009`; `Q005` y `Q007` resueltas) y **3 discrepancias** (`D001`–`D003`).
+- **Fuentes**: **17 fuentes** (`F001`–`F017`: 7 Nivel 1, 7 Nivel 2, 3 Nivel 3).
+- **Pendientes**: **7 preguntas abiertas** (`Q001`–`Q004`, `Q006`, `Q008`–`Q009`; `Q005` y `Q007` resueltas) y **2 discrepancias abiertas** (`D002`, `D003`; `D001` resuelta).
 
 ## Prioridades inmediatas por eje geográfico
 
@@ -35,8 +35,8 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
 
 ### 3. Castilla y León (`offline`/`hybrid`, `Q003`, `Q009`)
 - **La Mata del Páramo / San Pedro Bercianos (partido judicial de La Bañeza, León)**: partidas literales de nacimiento de `P007` (1935–1936), nacimiento/defunción de `P009` (1916 / 2019) y defunción de `P017`.
-- **Sorriba del Esla / Cistierna (León) y AHDL**: actas de `P018`, `P019` y `P022` (identificar madre de `P018` de apellido Andrés) y consulta de *MOLINUM* n.º 43 (`molinologia.es`) para resolver `D002` (1994 vs. ~2002).
-- **Zamora**: cotejar posible vínculo natal con `P016` (`D001`).
+- **Sorriba del Esla / Cistierna (León) y AHDL**: actas de `P018`, `P019` y `P022` (identificar madre de `P018` de apellido Andrés) y localizar el número exacto de *MOLINUM* de nov–dic 2011 (`D002`).
+- **Salamanca (Base Aérea de Matacán / archivo administrativo)**: cotejar el expediente del depósito de julio de 1960 de `P016` (`F017`). *(La antigua línea sobre Zamora quedó descartada al resolverse `D001`).*
 
 ### 4. Madrid y archivos estatales (`hybrid`/`online` solo para `deceased`, `Q008`, `Q002`)
 - **Archivo General de la Administración (AGA, Alcalá de Henares)**: expediente personal del Cuerpo de Prisiones de `P016` Jesús Núñez-Polo Gómez de Zamora.
