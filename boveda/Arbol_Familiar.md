@@ -9,7 +9,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F018` (historia oral, boletines oficiales y esquelas/prensa).
 
-> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 18 personas `deceased`, 9 `living` (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`) y 4 `unknown` (`P023`, `P024`, `P027`, `P031`).
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan 18 personas `deceased`, 9 `living` (`P001`, `P002`, `P003`, `P004`, `P008`, `P010`, `P011`, `P012`, `P013`) y 4 `unknown` (`P023`, `P024`, `P027`, `P031`).
 
 ## Manifiesto de fragmentos
 

@@ -42,7 +42,7 @@ Tía materna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), hermana 
 
 - Confirmada como **«María Emma»**, hija de [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) y [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), en la esquela de Cilinio (`F009`, noviembre de 2021).
 - Reside en **Santander** y ejerce en **Quinta Porrúa** (directora según dictado oral; jefa de estudios según referencia a `colvet.es` en `F002`).
-- **Educación (confirmación familiar, diciembre de 2026, `F002`)**: estudió en el **colegio de las Mercedarias de Santander** junto con su hermana Yolanda (`Q007` resuelta; sin fechas exactas por privacidad).
+- **Educación (confirmación familiar, diciembre de 2026, `F002`)**: estudió en el **colegio de las Mercedarias de Santander** junto con su hermana Yolanda (`Q007` resuelta).
 
 ## Evaluación de evidencia (GPS orientativo)
 

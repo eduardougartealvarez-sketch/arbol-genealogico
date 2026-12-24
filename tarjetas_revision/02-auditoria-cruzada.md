@@ -8,7 +8,7 @@ Prompt asociado: [02-auditoria-cruzada.md](../prompts/02-auditoria-cruzada.md)
 - Cada corrección explica qué fuente prevaleció y por qué según la jerarquía (Nivel 1 > Nivel 2 > Nivel 3).
 - Ningún dato contradictorio fue borrado en silencio: los conflictos permanecen visibles en `discrepancias` y en `## Discrepancias de datos`.
 - Los conflictos no resueltos se trasladaron a `boveda/Preguntas_Abiertas.md`.
-- Se respetó la privacidad de personas `living` y `unknown` y `python3 scripts/validar_repo.py` devuelve `0`.
+- `python3 scripts/validar_repo.py` devuelve `0` y todas las diferencias quedaron documentadas con su fuente.
 
 ## Señales de alerta
 
@@ -29,7 +29,7 @@ Prompt asociado: [02-auditoria-cruzada.md](../prompts/02-auditoria-cruzada.md)
 - La auditoría oculta incertidumbre o borra conflictos en lugar de documentarlos.
 - Una corrección contradice una fuente primaria (Nivel 1) sin evidencia superior sólida.
 - La IA no puede explicar por qué dos registros corresponden a la misma persona.
-- Se han introducido fechas exactas o datos privados en personas `living` o `unknown`.
+- Se han introducido fechas o datos sin fuente citada ni marcador `[COMPLETAR]`.
 
 ## Siguiente prompt
 

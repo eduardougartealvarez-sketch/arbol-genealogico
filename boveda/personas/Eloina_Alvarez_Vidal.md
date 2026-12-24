@@ -17,7 +17,7 @@ tags: [genealogia, persona, alvarez, vidal, leon]
 
 # Eloina Álvarez Vidal
 
-> **Privacidad activa (`unknown`)**: Estado vital sin confirmar. No incluir fechas exactas de nacimiento/defunción, domicilios, teléfonos ni correos electrónicos en esta ficha, ni realizar búsquedas web nominales.
+> **Estado vital (`unknown`)**: Estado vital sin confirmar. Pendiente de verificación documental o confirmación familiar (sin restricciones de búsqueda ni de registro de fechas).
 
 ## Información vital
 
@@ -27,7 +27,7 @@ tags: [genealogia, persona, alvarez, vidal, leon]
 | Nombre completo | Eloina Álvarez Vidal | `F010` | `ESQ-2019-LEONISA` |
 | Sexo | F | `F010` | `ESQ-2019-LEONISA` |
 | Estado vital | `unknown` | — | — |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — | — |
+| Nacimiento (fecha) | `[COMPLETAR]` | — | — |
 | Nacimiento (lugar) | `[COMPLETAR]` (origen familiar: [La Mata del Páramo, León](../regiones/Castilla_y_Leon.md)) | `F010` | `ESQ-2019-LEONISA` |
 | Defunción (fecha) | `[COMPLETAR]` | — | — |
 | Defunción (lugar) | `[COMPLETAR]` | — | — |

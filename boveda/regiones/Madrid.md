@@ -12,7 +12,7 @@ Madrid aparece en el árbol familiar en varias generaciones y fuentes independie
 
 ## Anclajes geográficos conocidos
 
-- **Residencia actual (`F001`)**: [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`; sin dirección exacta por privacidad).
+- **Residencia actual (`F001`)**: [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`).
 - **Etapa juvenil de la rama Núñez-Polo Pellón (`F002`)**: [Pilar Núñez-Polo Pellón](../personas/Pilar_Abuela_Paterna.md) (`P006`), [María Dolores Núñez-Polo Pellón](../personas/Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`) y **Mari** vivieron de jóvenes juntas en Madrid.
 - **Alfonso Núñez-Polo Pellón (`F007`, Nivel 1)**: documentado en Madrid (Avenida de Reina Victoria, n.º 4) en agosto de 1965 en la OEPM (modelo de utilidad) y en el BOE en actos societarios de *Productos S. Arango, S.L.* (años 50–60) ([Alfonso_Nunez-Polo_Pellon.md](../personas/Alfonso_Nunez-Polo_Pellon.md), `P021`).
 - **Jesús Núñez-Polo Gómez de Zamora (`F002`, `F003`)**: destino/función administrativa en Prisiones en Madrid según tradición oral (`F002`); figura en el Escalafón General del Cuerpo de Prisiones publicado en la *Gaceta de Madrid* de 1933 (`F003`).
@@ -24,4 +24,4 @@ Madrid aparece en el árbol familiar en varias generaciones y fuentes independie
 | **Registro Civil Único de Madrid** | 1871–presente | Nacimiento y defunción de `P021` y posibles nacimientos de `P006`, `P020` y Mari (`Q002`, `Q008`). |
 | **Archivo de Villa (Madrid)** | s. XIX–XX | Padrones históricos para confirmar la convivencia juvenil de `P006`, `P020` y Mari y obtener el nombre completo de Mari. |
 | **Archivo General de la Administración (AGA, Alcalá de Henares)** | s. XIX–XX | Expediente personal del Cuerpo de Prisiones de `P016` (`Q008`). |
-| **Hemeroteca Digital BNE / Hemeroteca *ABC*** | s. XVIII–XX | Búsqueda de esquelas de `P021` y `P016` (solo `deceased`). |
+| **Hemeroteca Digital BNE / Hemeroteca *ABC*** | s. XVIII–XX | Búsqueda de esquelas y referencias de `P021`, `P016` y cualquier familiar vinculado a Madrid. |

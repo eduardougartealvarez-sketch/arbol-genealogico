@@ -10,11 +10,11 @@ Antes de entrevistar a un familiar, repasa [listas_verificacion/entrevistar-fami
 
 ### Cuestionario inicial listo para rellenar
 
-Copia esta tabla en una nota de entrevista o rellénala poco a poco. Recuerda: para personas **vivas (`living`)** o sin fallecimiento confirmado (`unknown`), **no pongas fechas exactas de nacimiento ni domicilios** en los archivos del repositorio.
+Copia esta tabla en una nota de entrevista o rellénala poco a poco. Con `privacidad_personas_vivas: false`, puedes registrar fechas exactas y datos verificados para cualquier estado vital (`living`, `unknown` o `deceased`).
 
-| ID | Familiar actual | Qué confirmar (nombre, 2 apellidos y ortografía) | Estado vital (`living` / `deceased` / `unknown`) | Municipio y provincia exactos | Año aproximado (o fecha exacta solo si `deceased`) | Documentos en casa (Libro de Familia, certificados, fotos) |
+| ID | Familiar actual | Qué confirmar (nombre, 2 apellidos y ortografía) | Estado vital (`living` / `deceased` / `unknown`) | Municipio y provincia exactos | Fecha exacta o aproximada | Documentos en casa (Libro de Familia, certificados, fotos) |
 |---|---|---|---|---|---|---|
-| `P002` | Hermano | `[COMPLETAR]` nombre y apellidos | `living` | `[COMPLETAR]` | `[COMPLETAR]` (no fecha exacta) | `[COMPLETAR]` |
+| `P002` | Hermano | `[COMPLETAR]` nombre y apellidos | `living` | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
 | `P003` | Padre (`Eduardo Ugarte...`) | Confirmar ortografía `Núñezpolo Martínez Pellón` y si es hijo único | `[COMPLETAR]` | Ampuero / Laredo / `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
 | `P004` | Madre (`Yolanda Álvarez...`) | Confirmar `Rodríguez Vidal` (apellido compuesto o combinados) | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
 | `P005` | Abuelo paterno (`Eduardo`) | Confirmar dos apellidos completos (`Ugarte [COMPLETAR]`) | `[COMPLETAR]` | Cantabria (`[COMPLETAR]`) | `[COMPLETAR]` | Título veterinaria / `[COMPLETAR]` |
@@ -22,7 +22,7 @@ Copia esta tabla en una nota de entrevista o rellénala poco a poco. Recuerda: p
 | `P007` | Abuelo materno (`Cilinio [?]`) | Confirmar nombre real y dos apellidos + qué `La Mata` en Castilla y León | `[COMPLETAR]` | `La Mata` (`[COMPLETAR]`) | `[COMPLETAR]` | `[COMPLETAR]` |
 | `P008` | Abuela materna (`Emma`) | Confirmar dos apellidos + si vivió en molino cerca de Cistierna | `[COMPLETAR]` | `[COMPLETAR]` / Santander | `[COMPLETAR]` | Título magisterio / `[COMPLETAR]` |
 | `P009` | Bisabuela materna (`Leonisa [?]`) | Confirmar nombre real, dos apellidos y nombre de su cónyuge | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
-| `P010`–`P013` | Rama colateral materna (`Emma`, `Ramón Arteaga`, `Pablo`, `Miguel`) | Confirmar apellidos, vínculo de pareja y filiación | `living` / `[COMPLETAR]` | Santander / `[COMPLETAR]` | `[COMPLETAR]` (no fecha exacta) | `[COMPLETAR]` |
+| `P010`–`P013` | Rama colateral materna (`Emma`, `Ramón Arteaga`, `Pablo`, `Miguel`) | Confirmar apellidos, vínculo de pareja y filiación | `living` / `[COMPLETAR]` | Santander / `[COMPLETAR]` | `[COMPLETAR]` | `[COMPLETAR]` |
 
 ### Preguntas clave que desbloquean generaciones en España
 
@@ -83,13 +83,13 @@ En el bloque `personas:` de [datos/arbol.yaml](../datos/arbol.yaml), añade un b
 
 Si la persona se conecta con otra ya existente, crea o actualiza el bloque correspondiente dentro de `familias:` (por ejemplo añadiendo el cónyuge a `FAM004` o creando `FAM006`).
 
-**Regla de privacidad obligatoria:** si `estado_vital` es `living` o `unknown`, `nacimiento.fecha` nunca puede contener una fecha exacta (`AAAA-MM-DD`, `DD/MM/AAAA` ni `DD mes AAAA`). Déjalo en `[COMPLETAR]`. Si `estado_vital` es `living`, deja `defuncion.fecha: null` y `defuncion.lugar: null`.
+**Política de datos:** con `privacidad_personas_vivas: false`, puedes registrar fechas exactas confirmadas en `nacimiento.fecha` para cualquier estado vital (`living`, `unknown` o `deceased`). Todo dato desconocido permanece como `[COMPLETAR]`. Si `estado_vital` es `living`, deja `defuncion.fecha: null` y `defuncion.lugar: null`.
 
 ### Paso 3: Crear la ficha en `boveda/personas/`
 
 1. Copia la plantilla [boveda/plantillas/persona.md](../boveda/plantillas/persona.md) a `boveda/personas/` con el nombre exacto que pusiste en `ficha_boveda` (sin espacios ni tildes, usando guiones bajos, por ejemplo `boveda/personas/Nombre_Apellidos.md`).
 2. Rellena el frontmatter YAML asegurando que `id`, `name`, `life_status`, `evidence_tier`, `profile_status` y `sources` coinciden con [datos/arbol.yaml](../datos/arbol.yaml).
-3. Completa la tabla de información vital, la biografía (dejando `[COMPLETAR]` donde falte información y evitando fechas exactas en el cuerpo si es `living` o `unknown`), la tabla de fuentes documentales y la tabla de discrepancias.
+3. Completa la tabla de información vital, la biografía (dejando `[COMPLETAR]` donde falte información), la tabla de fuentes documentales y la tabla de discrepancias.
 4. Enlaza la ficha desde [boveda/_Indice.md](../boveda/_Indice.md) y usa wikilinks (`[[Padre_Ugarte]]`, `[[Cilinio_Abuelo_Materno]]`) para conectarla con sus familiares.
 
 ### Paso 4: Actualizar `boveda/Arbol_Familiar.md`
@@ -111,7 +111,7 @@ python3 scripts/generar_vistas.py
 
 ### Paso 6: Validar todo el repositorio
 
-Ejecuta los validadores y comprueba que no haya errores de esquema, sincronización, enlaces ni privacidad:
+Ejecuta los validadores y comprueba que no haya errores de esquema, sincronización ni enlaces:
 
 ```bash
 python3 scripts/validar_repo.py
@@ -186,12 +186,12 @@ En genealogía es muy frecuente encontrar contradicciones: el dictado oral recue
 4. Formula una **prueba refutadora**: identifica qué registro independiente y qué campo concreto (por ejemplo, padres en la partida literal de matrimonio o lugar de naturaleza) confirmaría una versión y descartaría la otra.
 5. Si la contradicción sigue sin resolverse con un documento primario, añade o actualiza una entrada en [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md) y mantén el `nivel_evidencia` conservador (`moderate_signal` o `speculative`).
 
-## 5. Usar los prompts y tarjetas de revisión con seguridad
+## 5. Usar los prompts y tarjetas de revisión con rigor
 
-Cuando quieras auditar tu bóveda actual o investigar antepasados **fallecidos (`deceased`)** documentados, utiliza los prompts de [prompts/README.md](../prompts/README.md):
+Cuando quieras auditar tu bóveda actual o investigar a cualquier persona del árbol (`living`, `unknown` o `deceased`), utiliza los prompts de [prompts/README.md](../prompts/README.md):
 
 1. **Empieza siempre auditando, no expandiendo:** ejecuta [02 Auditoría cruzada](../prompts/02-auditoria-cruzada.md) y [03 Auditoría de fuentes](../prompts/03-auditoria-fuentes.md) antes de [01 Expansión del árbol](../prompts/01-expansion-arbol.md).
-2. **Rellena `## Datos a completar`** antes de lanzar el prompt y verifica que ninguna persona `living` ni `unknown` aparezca como objetivo de búsqueda web.
+2. **Rellena `## Datos a completar`** antes de lanzar el prompt; todos los estados vitales están habilitados para búsqueda documental y web.
 3. **Revisa cada resultado con su tarjeta:** abre la tarjeta correspondiente en [tarjetas_revision/README.md](../tarjetas_revision/README.md) y comprueba los criterios con [listas_verificacion/verificar-hallazgo-ia.md](../listas_verificacion/verificar-hallazgo-ia.md).
 4. **Valida después de aceptar cambios:** vuelve a ejecutar `python3 scripts/generar_vistas.py` y `python3 scripts/validar_repo.py`.
 

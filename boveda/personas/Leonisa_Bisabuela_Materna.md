@@ -33,7 +33,7 @@ tags: [genealogia, persona, vidal, castilla-y-leon, leon, la-mata-del-paramo, bi
 | Defunción (fecha) | `2019-09-21` | `F010` |
 | Defunción (lugar) | La Mata del Páramo, San Pedro Bercianos, León, España | `F010` |
 | Pareja / Cónyuge | [Salustiano Álvarez Pérez](./Salustiano_Álvarez.md) (`P017`) | `F002`, `F010` |
-| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal *(hermanos sin ficha propia por privacidad)* | `F002`, `F010` |
+| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), [Eloina](./Eloina_Alvarez_Vidal.md) (`P023`), [Carmina](./Carmina_Alvarez_Vidal.md) (`P024`), [Antonio](./Antonio_Alvarez_Vidal.md) (`P025`), [Hortensia](./Hortensia_Alvarez_Vidal.md) (`P026`), [Merinda](./Merinda_Alvarez_Vidal.md) (`P027`) y [Ángel](./Ángel_Alvarez_Vidal.md) (`P028`) Álvarez Vidal | `F002`, `F010` |
 
 ## Biografía
 

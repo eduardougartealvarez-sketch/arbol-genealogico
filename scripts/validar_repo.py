@@ -11,9 +11,9 @@ Adapta a Python 3 (stdlib + PyYAML) las comprobaciones de ``validate-repo``,
      ``visualizacion/datos_arbol.js``) usando la misma lógica de ``generar_vistas.py --check``.
   3. Bóveda (``boveda/``): 9 archivos núcleo, frontmatter YAML válido, claves
      obligatorias de persona y rechazo de la clave heredada ``confidence:``.
-  4. Auditoría estricta de privacidad: bloqueo de fechas exactas, correos y
-     teléfonos en personas ``living``/``unknown`` (YAML y ``boveda/personas/*.md``),
-     más escaneo opcional contra ``.private/denylist.txt``.
+  4. Auditoría de privacidad (opcional / denylist): solo aplica bloqueo de
+     fechas si ``meta.privacidad_personas_vivas`` es ``true``; si es ``false``,
+     únicamente escanea contra ``.private/denylist.txt`` cuando existe.
   5. Prompts y tarjetas de revisión: orden de secciones, 7 campos obligatorios y
      emparejamiento 1:1 con las 5 secciones exigidas en ``tarjetas_revision/``.
   6. Enlaces Markdown internos: verifica que los enlaces relativos apunten a
@@ -566,7 +566,7 @@ def comprobar_boveda(raiz: Path) -> list[str]:
 
 
 # ---------------------------------------------------------------------------
-# 4. Auditoría estricta de privacidad
+# 4. Auditoría de privacidad (opcional / denylist)
 # ---------------------------------------------------------------------------
 def _archivos_texto_repo(raiz: Path) -> list[Path]:
     """Obtiene los archivos de texto rastreados por git o, si no hay git, los del árbol."""
@@ -814,7 +814,7 @@ def ejecutar_validacion(raiz: Path) -> int:
         ("1. YAML y esquema", errores_yaml),
         ("2. Sincronización de vistas generadas", comprobar_vistas_generadas(raiz)),
         ("3. Bóveda (boveda/)", comprobar_boveda(raiz)),
-        ("4. Auditoría estricta de privacidad", comprobar_privacidad(raiz, datos_yaml)),
+        ("4. Auditoría de privacidad (opcional / denylist)", comprobar_privacidad(raiz, datos_yaml)),
         ("5. Prompts y tarjetas de revisión", comprobar_prompts_y_tarjetas(raiz)),
         ("6. Enlaces Markdown internos", comprobar_enlaces_markdown(raiz)),
     ]
@@ -840,7 +840,7 @@ def ejecutar_validacion(raiz: Path) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Valida el repositorio genealógico (esquema, vistas, bóveda, privacidad, prompts y enlaces)."
+        description="Valida el repositorio genealógico (esquema, vistas, bóveda, denylist opcional, prompts y enlaces)."
     )
     parser.add_argument(
         "--raiz",

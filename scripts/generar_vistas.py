@@ -4,7 +4,7 @@ generar_vistas.py — Genera de forma determinista las vistas derivadas de ``dat
 
 Salidas generadas (UTF-8, saltos de línea LF):
   1. ``datos/arbol.json``            — espejo JSON exacto de ``datos/arbol.yaml``
-  2. ``datos/arbol.ged``             — exportación GEDCOM 5.5.1 UTF-8 respetando privacidad
+  2. ``datos/arbol.ged``             — exportación GEDCOM 5.5.1 UTF-8 (completa si ``privacidad_personas_vivas: false``)
   3. ``visualizacion/datos_arbol.js`` — ``window.ARBOL_DATA = <json>;`` para uso offline (file://)
 
 Modo de verificación:
@@ -227,7 +227,7 @@ def generar_js(datos: dict[str, Any]) -> str:
 
 
 def generar_gedcom(datos: dict[str, Any]) -> str:
-    """Genera un archivo GEDCOM 5.5.1 UTF-8 válido y seguro en privacidad."""
+    """Genera un archivo GEDCOM 5.5.1 UTF-8 válido (completo cuando privacidad_personas_vivas es false)."""
     meta = datos.get("meta") if isinstance(datos.get("meta"), dict) else {}
     privacidad_activa = bool(meta.get("privacidad_personas_vivas", True))
     marcador = str(meta.get("marcador_pendiente") or MARCADOR_PENDIENTE)

@@ -37,7 +37,7 @@ tags: [genealogia, persona, nunez-polo, pellon, cantabria, madrid, santander, vo
 | Madre | [Pilar Pellón García](./Pilar_Pellon_Garcia.md) (`P029`, confirmada por la familia; pendiente Nivel 1) | `F002`, `F013` |
 | Hermanos | [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`), [Alfonso Núñez-Polo Pellón](./Alfonso_Nunez-Polo_Pellon.md) (`P021`), [María / «Mari» (`P031`)](./Maria_Nunez-Polo_Pellon.md) | `F002`, `F005`, `F006` |
 | Cónyuge | Ángel Ateca (fallecido antes de enero de 2023) | `F006` |
-| Hijos | Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema *(sin ficha propia por privacidad)* | `F006` |
+| Hijos | Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema *(descendientes colaterales sin ficha propia todavía)* | `F006` |
 
 ## Biografía
 
@@ -46,7 +46,7 @@ Tía abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), h
 - De joven vivió en [Madrid](../regiones/Madrid.md) junto con sus hermanas Pilar (`P006`) y **Mari** (`F002`).
 - Falleció en Santander el **18 de enero de 2023** a los **94 años** de edad, viuda de don Ángel Ateca (`F006`).
 - Su capilla ardiente estuvo en el Tanatorio El Alisal (Santander) y el funeral con cenizas tuvo lugar el **19 de enero de 2023** en la iglesia parroquial de **San Pantaleón de Aras** (Voto, Cantabria), dato que refuerza el vínculo familiar de la rama Pellón con esa localidad (`F006`, `F013`).
-- En su esquela (`F006`) figuran cinco hijos: Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema. No se crean fichas individuales para descendientes colaterales presumiblemente vivos por respeto a la privacidad.
+- En su esquela (`F006`) figuran cinco hijos: Ángel, Jesús, Juan Carlos (†), Francisco Javier y Gema (descendientes colaterales sin ficha individual todavía).
 
 ## Evaluación de evidencia (GPS orientativo)
 

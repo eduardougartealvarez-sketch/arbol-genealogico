@@ -19,7 +19,7 @@ sha256: "[COMPLETAR: hash SHA-256 solo de copia local privada]"
 
 # Certificado de [COMPLETAR: tipo]: [COMPLETAR: Persona]
 
-> **Privacidad**: Si el certificado corresponde a una persona viva (`living`), NO subas el escaneo ni publiques fechas exactas en la bóveda compartida.
+> **Rigor documental**: Transcribe literalmente los campos verificados del certificado (aplica a `living`, `unknown` o `deceased`) e indica si el documento está en copia local o citado por referencia.
 
 ## Datos del certificado
 

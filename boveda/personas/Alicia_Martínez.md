@@ -17,7 +17,7 @@ tags: [genealogia, persona, martinez, cespedes, cantabria, bisabuela-paterna]
 
 # Alicia Martínez Céspedes
 
-> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Pendiente de acta literal de defunción.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026. Pendiente de acta literal de defunción.
 
 ## Información vital
 

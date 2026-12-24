@@ -22,10 +22,10 @@ Usa esta lista antes de aceptar cualquier dato, parentesco o fuente sugerida por
 - [ ] ¿Podría corresponder el registro a otra persona distinta con el mismo nombre y apellidos (homónimo), o mezclar dos personas cuya edad estimada difiere en más de 10 años?
 - [ ] ¿Se han distinguido los datos leídos literalmente de las inferencias y los cálculos de edad (sin promediar rangos)?
 
-## Comprobación de privacidad
+## Comprobación de política de búsqueda
 
-- [ ] ¿Se aseguró la IA de NO realizar búsquedas web sobre personas `living` o `unknown`?
-- [ ] ¿Están ausentes fechas exactas de nacimiento, domicilios y contactos de personas `living` o `unknown`?
+- [ ] La búsqueda web y documental está habilitada para todos los estados vitales (`living`, `unknown` y `deceased`), siempre respaldada por fuentes verificables.
+- [ ] ¿Se han respetado los bloqueos técnicos externos (HTTP 403, CAPTCHAs, muros de pago) sin intentar evadirlos?
 
 ## Decisión final
 

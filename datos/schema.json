@@ -97,7 +97,7 @@
       "properties": {
         "fecha": {
           "type": ["string", "null"],
-          "description": "Fecha documentada, '[COMPLETAR]' o null. Para personas con estado_vital 'living' o 'unknown' NUNCA debe contener una fecha exacta."
+          "description": "Fecha documentada, '[COMPLETAR]' o null."
         },
         "lugar": {
           "type": ["string", "null"],

@@ -20,7 +20,7 @@ Usa esta lista antes de incorporar un nuevo familiar o antepasado a [datos/arbol
 - [ ] No trates un índice sin imagen, una historia oral sin contrastar ni un pie de foto como prueba definitiva de Nivel 1.
 - [ ] No cuentes copias, índices y árboles derivados del mismo documento como pruebas independientes (comparten un solo `independence_group`).
 - [ ] No promedies edades contradictorias ni conviertas un rango estimado en una fecha exacta de nacimiento.
-- [ ] No añadas ninguna persona `living` o `unknown` sin comprobar las reglas de privacidad (sin fechas exactas de nacimiento, domicilios ni contactos).
+- [ ] Registra con precisión el `estado_vital` (`living`, `deceased` o `unknown`) según la evidencia disponible (no hay restricciones de búsqueda ni de fechas por estado vital).
 
 ## Después de añadir la persona
 

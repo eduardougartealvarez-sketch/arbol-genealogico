@@ -43,7 +43,7 @@ Hermano de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`).
 
 Confirmado como **Juan Ugarte Álvarez** en `F002` (escolarización en CEIP Miguel Primo de Rivera e IES José del Campo en Ampuero) y como nieto **«Juan»** en las esquelas independientes de sus abuelos Pilar Núñez-Polo Pellón (`F005`, julio de 2024) y Cilinio Álvarez Vidal (`F009`, noviembre de 2021).
 
-`[COMPLETAR]`: Lugar de nacimiento y residencia general (ciudad/comunidad, sin dirección exacta ni fechas exactas por privacidad).
+`[COMPLETAR]`: Lugar de nacimiento y residencia general (ciudad/comunidad).
 
 ## Evaluación de evidencia (GPS orientativo)
 

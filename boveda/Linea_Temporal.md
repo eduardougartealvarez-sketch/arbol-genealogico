@@ -7,7 +7,7 @@ tags: [genealogia, linea-temporal, cronologia, metodologia]
 
 # Línea Temporal — Eduardo Ugarte Álvarez
 
-Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas_vivas: false`, desactivada por indicación del titular el `2026-12-24`).
+Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas_vivas: false` — sin restricciones de búsqueda ni de registro de fechas para `living`, `unknown` ni `deceased`).
 
 ## 1. Hitos y nacimientos fechados
 
@@ -57,7 +57,7 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `-2` | [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`P008`) | Vivió en el molino de Sorriba del Esla; profesora en Santander de mayor. | Sorriba del Esla / Santander | `F002`, `F012` |
 | `-1` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) (`P003`) | Infancia en Ampuero y Laredo; instituto en Laredo y colegio de curas de Limpias; pasabolo y frontón. | Cantabria | `F002` |
 | `-1` | [Yolanda](personas/Madre_Alvarez.md) (`P004`), [María Emma](personas/Emma_Tia_Materna.md) (`P010`) | Hipótesis oral («cree»): colegio de las Mercedarias (`Q007`). | `[COMPLETAR]` | `F002` |
-| `0` | [Eduardo](personas/Eduardo_Ugarte_Alvarez.md) (`P001`), [Juan](personas/Hermano_Ugarte_Alvarez.md) (`P002`), [Pablo](personas/Pablo_Primo_Materno.md) (`P012`), [Miguel](personas/Miguel_Primo_Materno.md) (`P013`) | Generación actual; sin fechas exactas por privacidad. | Santander / Madrid | `F001`, `F002`, `F005`, `F009` |
+| `0` | [Eduardo](personas/Eduardo_Ugarte_Alvarez.md) (`P001`), [Juan](personas/Hermano_Ugarte_Alvarez.md) (`P002`), [Pablo](personas/Pablo_Primo_Materno.md) (`P012`), [Miguel](personas/Miguel_Primo_Materno.md) (`P013`) | Generación actual (fechas exactas de nacimiento confirmadas en la tabla superior). | Santander / Madrid | `F001`, `F002`, `F005`, `F009` |
 
 ## Navegación rápida
 

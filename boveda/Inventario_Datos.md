@@ -44,11 +44,10 @@ Control centralizado de las **18 fuentes registradas (`F001`–`F018`)** en [dat
 | **Colegio Veterinarios** | Expediente colegial de `P005` en Cantabria | `P005` | `Q002`, `Q004`, `Q006` | pendiente `[COMPLETAR]` |
 | **Fotografías y cartas** | Álbumes familiares, orlas escolares (Laredo/Limpias/Mercedarias), títulos de magisterio (`P008`) y veterinaria (`P005`) | `P003`–`P010`, Mari | `Q002`, `Q006`, `Q007` | pendiente `[COMPLETAR]` |
 
-## 3. Reglas de privacidad para documentos y escaneos
+## 3. Política de registro para documentos y escaneos
 
-1. Nunca subas ni comites en Git escaneos de DNI, pasaportes o Libros de Familia con datos de personas `living` o `unknown`.
-2. No subas transcripciones con fechas exactas ni contactos de personas `living` o `unknown`.
-3. Antes de compartir externamente este repositorio, revisa [compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
+1. Con `privacidad_personas_vivas: false`, puedes registrar datos, transcripciones y fechas exactas verificadas tanto de personas fallecidas (`deceased`) como vivas (`living`) o de estado desconocido (`unknown`).
+2. Mantén `.private/` y `auditorias-privacidad/` fuera de Git si guardas copias locales temporales o un archivo opcional `denylist.txt`.
 
 ## Enlaces relacionados
 

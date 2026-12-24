@@ -9,7 +9,7 @@ tags: [genealogia, indice, boveda, ugarte, alvarez]
 
 Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincronizada con la fuente de verdad estructurada en [datos/arbol.yaml](../datos/arbol.yaml) y las notas dictadas de historia oral en [datos-eduardo.md](../datos-eduardo.md).
 
-> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24` para mostrar todas las fechas exactas confirmadas en el árbol y en GitHub Pages).
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`).
 
 ## Estadísticas actuales del árbol
 

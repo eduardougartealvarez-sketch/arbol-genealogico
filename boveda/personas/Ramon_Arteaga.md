@@ -26,7 +26,7 @@ tags: [genealogia, persona, arteaga, ranero, cantabria, santander]
 | Nombre completo | Ramón Arteaga Ranero | `F002`, `F009` |
 | Sexo | M | `F002`, `F009` |
 | Estado vital | `living` (persona viva) | `F002` |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — |
+| Nacimiento (fecha) | `[COMPLETAR]` | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Residencia actual | [Santander, Cantabria, España](../regiones/Cantabria_Santander.md) | `F002` |
 | Ocupación | Abogado en Santander | `F002` |
@@ -38,7 +38,7 @@ tags: [genealogia, persona, arteaga, ranero, cantabria, santander]
 Tío político de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esposo/pareja de la tía materna [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`).
 
 - Confirmado como hijo político **«Ramón Arteaga Ranero»** en la esquela de [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`F009`, noviembre de 2021), corroborando tanto su segundo apellido (**Ranero**) como el vínculo familiar `FAM005`.
-- Ejerce como **abogado en Santander** (`F002`; la dirección de despacho no se almacena en la bóveda por privacidad).
+- Ejerce como **abogado en Santander** (`F002`).
 
 ## Evaluación de evidencia (GPS orientativo)
 
@@ -59,4 +59,4 @@ Tío político de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esposo
 
 ## Qué completar en esta ficha
 
-1. Confirmar apellidos oficiales de `P012` y `P013` en entrevista familiar (`Q005`), manteniendo estrictamente la privacidad para personas vivas.
+1. Confirmar datos pendientes en fuentes documentales o entrevista familiar (`Q005` ya resuelta).

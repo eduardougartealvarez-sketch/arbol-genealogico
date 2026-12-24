@@ -59,4 +59,4 @@ Primo materno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md). Citado 
 ## Qué completar en esta ficha
 
 1. Confirmar apellidos oficiales y estado vital en entrevista familiar (`Q005` en [Preguntas_Abiertas.md](../Preguntas_Abiertas.md)).
-2. Respetar la privacidad de personas vivas (sin fechas exactas ni contactos).
+2. Completar lugar de nacimiento y estudios/ocupación si se confirman con fuente.

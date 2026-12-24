@@ -40,14 +40,14 @@ Nunca mezcles calidad de evidencia con cantidad de datos rellenos, y nunca uses 
   - `partial`: algunos hechos documentados, faltan datos importantes.
   - `stub`: solo existe un nombre, un hueco `[COMPLETAR]` o una pista mínima.
 
-## Reglas estrictas de privacidad
+## Política de investigación y búsqueda (sin restricciones por estado vital)
 
-1. **Prohibido buscar personas vivas o desconocidas en la web:** toda búsqueda autónoma debe omitir a cualquier persona con `estado_vital` / `life_status` igual a `living` o `unknown`. Si una persona no tiene fecha de defunción confirmada ni marca explícita `deceased`, trátala como `unknown` y no la busques en internet.
-2. **Prohibido almacenar fechas exactas ni contactos de personas `living` o `unknown`:**
-   - No escribas fechas exactas (`AAAA-MM-DD`, `DD/MM/AAAA` ni `DD mes AAAA`) en `nacimiento.fecha`, `born` ni en el cuerpo Markdown de fichas de personas `living` o `unknown` (solo `created`/`updated` del frontmatter pueden llevar la fecha del sistema).
-   - No guardes domicilios exactos, teléfonos, correos electrónicos, centros de trabajo/estudio actuales ni datos médicos o legales sensibles.
-3. **Privacidad en exportaciones:** `datos/arbol.ged` debe omitir fechas exactas de nacimiento y marcar protección de privacidad para personas `living` y `unknown`.
-4. **Control de Git:** no ejecutes `git commit` ni `git push` de datos personales a ningún remoto salvo instrucción explícita y previa auditoría de privacidad. No comprometas `.private/` ni `auditorias-privacidad/`.
+Por decisión explícita del titular (`meta.privacidad_personas_vivas: false` en `datos/arbol.yaml`), este repositorio **no aplica restricciones de búsqueda ni de registro de fechas por estado vital**:
+
+1. **Búsqueda abierta para cualquier estado vital:** está permitida la investigación documental y web tanto para personas fallecidas (`deceased`) como para personas vivas (`living`) o sin fallecimiento confirmado (`unknown`), manteniendo siempre el rigor genealógico (cita de fuentes, verificación de homónimos y respeto a bloqueos técnicos externos como HTTP 403 o CAPTCHAs).
+2. **Registro completo de fechas y datos verificados:** se pueden almacenar fechas exactas (`AAAA-MM-DD`, `DD/MM/AAAA`, etc.) y datos confirmados en `datos/arbol.yaml` y en las fichas `boveda/personas/*.md` para `living`, `unknown` y `deceased`. Todo dato no verificado permanece como `[COMPLETAR]`.
+3. **Exportación completa:** con `privacidad_personas_vivas: false`, `datos/arbol.ged`, `datos/arbol.json` y `visualizacion/datos_arbol.js` exportan todos los datos y fechas confirmadas sin ocultaciones.
+4. **Control de Git:** no comprometas `.private/` ni `auditorias-privacidad/` (ignorados en `.gitignore`). Los términos locales de `.private/denylist.txt` se comprueban únicamente si ese archivo existe en disco.
 
 ## Convenciones españolas de nombres y apellidos
 
@@ -60,7 +60,7 @@ Nunca mezcles calidad de evidencia con cantidad de datos rellenos, y nunca uses 
 
 - `datos/arbol.yaml` y `datos/schema.json`: datos estructurados canónicos y esquema.
 - `boveda/`: 9 archivos centrales (`_Indice.md`, `Arbol_Familiar.md`, `Registro_Investigacion.md`, `Preguntas_Abiertas.md`, `Inventario_Datos.md`, `Linea_Temporal.md`, `Red_Testigos.md`, `Personas_Sin_Resolver.md`, `Estrategia_Investigacion.md`), más `personas/`, `regiones/`, `apellidos/` y `plantillas/`.
-- `prompts/`: todo prompt numerado (`01` a `05`) debe incluir `## Datos a completar` ANTES de `## Configuración Autoresearch`, y los 7 campos en negrita (`**Objetivo**`, `**Métrica**`, `**Dirección**`, `**Verificación**`, `**Salvaguarda**`, `**Iteraciones**`, `**Protocolo**`), más la regla explícita de omitir `living` y `unknown`.
+- `prompts/`: todo prompt numerado (`01` a `05`) debe incluir `## Datos a completar` ANTES de `## Configuración Autoresearch`, y los 7 campos en negrita (`**Objetivo**`, `**Métrica**`, `**Dirección**`, `**Verificación**`, `**Salvaguarda**`, `**Iteraciones**`, `**Protocolo**`).
 - `tarjetas_revision/`: debe existir una tarjeta 1:1 por cada prompt numerado con las 5 secciones obligatorias (`## Buen resultado`, `## Señales de alerta`, `## Verificar manualmente`, `## Rechazar el resultado cuando`, `## Siguiente prompt`).
 
 ## Flujo obligatorio tras cualquier cambio

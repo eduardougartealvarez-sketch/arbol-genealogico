@@ -36,7 +36,7 @@ tags: [genealogia, persona, ugarte, martinez, cantabria, ampuero, tia-abuela-pat
 | Madre | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002`, `F015` | `ORAL-F002` |
 | Hermano | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) | `F002` (confirmación 24/12/2026) | `ORAL-F002` |
 | Cónyuge | Agapito Barriocanal Arriola *(fallecido antes de nov. 2014)* | `F015` | `ESQ-2014-MALICIA` |
-| Hijos | Agapito, M.ª Alicia, Mercedes y José Eduardo Barriocanal Ugarte (†27/11/2020, 60 años) *(sin ficha propia por privacidad)* | `F015` | `ESQ-2014-MALICIA` |
+| Hijos | Agapito, M.ª Alicia, Mercedes y José Eduardo Barriocanal Ugarte (†27/11/2020, 60 años) *(descendientes colaterales sin ficha propia todavía)* | `F015` | `ESQ-2014-MALICIA` |
 
 ## Biografía
 

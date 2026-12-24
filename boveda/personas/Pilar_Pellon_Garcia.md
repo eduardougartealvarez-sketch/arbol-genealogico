@@ -19,7 +19,7 @@ tags: [genealogia, persona, pellon, garcia, cantabria, voto, san-pantaleon-de-ar
 
 # Pilar Pellón García
 
-> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Pendiente de localización de acta literal de defunción.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026. Pendiente de localización de acta literal de defunción.
 
 ## Información vital
 

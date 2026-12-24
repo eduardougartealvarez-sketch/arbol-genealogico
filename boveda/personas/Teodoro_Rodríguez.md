@@ -19,7 +19,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 
 # Teodoro Rodríguez Andrés
 
-> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Pendiente de acta literal de defunción.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026. Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -38,7 +38,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 | Padre | [Samuel Rodríguez](./Samuel_Rodriguez.md) (`P022`) | `F002`, `F012` |
 | Madre | `[COMPLETAR]` *(posible primer apellido «Andrés»)* | — |
 | Cónyuge | [Elvia Tagarro Martínez](./Elvia_Tagarro.md) (`P019`) | `F002`, `F012` |
-| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia por privacidad)* | `F002`, `F012` |
+| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia todavía)* | `F002`, `F012` |
 
 ## Biografía
 

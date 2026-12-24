@@ -43,7 +43,7 @@ Persona raíz del árbol genealógico (`persona_raiz: "P001"` en [datos/arbol.ya
 
 Confirmado como nieto «Eduardo» en las esquelas independientes de sus abuelos paterna (`F005`, julio de 2024) y materno (`F009`, noviembre de 2021), además de los datos declarados en `F001` y `F002` (origen en Cantabria/Santander, escolarización en CEIP Miguel Primo de Rivera e IES José del Campo en Ampuero, y residencia actual en Madrid).
 
-`[COMPLETAR]`: Lugar de nacimiento (ciudad/municipio) y cualquier nota biográfica general aprobada por el titular, respetando siempre las normas de privacidad para personas vivas.
+`[COMPLETAR]`: Lugar de nacimiento (ciudad/municipio) y cualquier nota biográfica general aprobada por el titular.
 
 ## Evaluación de evidencia (GPS orientativo)
 

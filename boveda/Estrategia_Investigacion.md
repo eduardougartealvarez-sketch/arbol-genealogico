@@ -38,7 +38,7 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
 - **Sorriba del Esla / Cistierna (León) y AHDL**: actas de `P018`, `P019` y `P022` (identificar madre de `P018` de apellido Andrés) y localizar el número exacto de *MOLINUM* de nov–dic 2011 (`D002`).
 - **Salamanca (Base Aérea de Matacán / archivo administrativo)**: cotejar el expediente del depósito de julio de 1960 de `P016` (`F017`). *(La antigua línea sobre Zamora quedó descartada al resolverse `D001`).*
 
-### 4. Madrid y archivos estatales (`hybrid`/`online` solo para `deceased`, `Q008`, `Q002`)
+### 4. Madrid y archivos estatales (`hybrid`/`online`, `Q008`, `Q002`)
 - **Archivo General de la Administración (AGA, Alcalá de Henares)**: expediente personal del Cuerpo de Prisiones de `P016` Jesús Núñez-Polo Gómez de Zamora.
 - **BOE / *Gaceta de Madrid***: cotejar imágenes PDF originales de `F003` (1933), `F004` (1937/1939), `F008` (1962/1978) y `F011` (1993).
 - **Registro Civil Único de Madrid / Archivo de Villa**: nacimiento/defunción de `P021` (Alfonso Núñez-Polo Pellón) y padrón histórico juvenil de `P006`, `P020` y Mari.

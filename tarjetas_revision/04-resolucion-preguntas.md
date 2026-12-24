@@ -5,7 +5,7 @@ Prompt asociado: [04-resolucion-preguntas.md](../prompts/04-resolucion-preguntas
 ## Buen resultado
 
 - Cada pregunta analizada recibe un estado honesto: `resuelta`, `parcial` o `abierta` con plan concreto de siguiente paso.
-- Las preguntas que afectan a personas `living` o `unknown` se canalizan exclusivamente hacia entrevistas familiares o documentos domésticos, sin búsquedas web.
+- Las preguntas usan el canal más adecuado (`online`, `hybrid` u `offline`) para cualquier estado vital (`living`, `unknown` o `deceased`).
 - Se registran tanto las fuentes que aportan evidencia como las búsquedas negativas en `boveda/Registro_Investigacion.md`.
 - Cuando falta evidencia, el informe explica con precisión qué documento concreto desbloquearía la duda (por ejemplo: partida literal en un municipio concreto o verificación ortográfica con un familiar).
 - Los niveles de evidencia se mantienen conservadores y cualquier dato propagado está sincronizado entre `datos/arbol.yaml` y `boveda/`.
@@ -29,7 +29,7 @@ Prompt asociado: [04-resolucion-preguntas.md](../prompts/04-resolucion-preguntas
 - La respuesta carece de respaldo documental suficiente para el estado asignado.
 - La fuente citada no menciona realmente a la persona o familia objetivo.
 - El resultado responde a una pregunta distinta o ignora la duda principal.
-- Se ha vulnerado la prohibición de buscar en internet a personas `living` o `unknown`.
+- Se ha inventado una respuesta sin respaldo documental ni confirmación familiar.
 
 ## Siguiente prompt
 

@@ -46,7 +46,7 @@ Madre de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) y de [Juan Ugart
 - Confirmada como hija de [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`) y [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), y hermana de [María Emma Álvarez Rodríguez](./Emma_Tia_Materna.md) (`P010`), en la esquela de Cilinio (`F009`, noviembre de 2021).
 - Confirmada como hija política **«Yolanda Álvarez Rodríguez»** de [Pilar Núñez-Polo Pellón](./Pilar_Abuela_Paterna.md) (`P006`) en la esquela de Pilar (`F005`, julio de 2024).
 - En la historia oral (`F002`) fue dictada añadiendo el segundo apellido paterno como «Yolanda Álvarez Rodríguez Vidal» (pendiente de comprobar en el Libro de Familia o certificado literal si consta oficialmente como compuesto o como uso familiar).
-- **Educación (confirmación familiar, diciembre de 2026, `F002`)**: Yolanda y su hermana María Emma estudiaron en el **colegio de las Mercedarias de Santander** (`Q007` resuelta; sin fechas exactas por privacidad).
+- **Educación (confirmación familiar, diciembre de 2026, `F002`)**: Yolanda y su hermana María Emma estudiaron en el **colegio de las Mercedarias de Santander** (`Q007` resuelta).
 
 ## Evaluación de evidencia (GPS orientativo)
 

@@ -5,7 +5,7 @@ Usa esta lista cuando recojas recuerdos, nombres y pistas familiares en conversa
 ## Antes de la entrevista
 
 - [ ] Pide permiso explícito para tomar notas o grabar la conversación.
-- [ ] Explica para qué se usará la información (investigación familiar privada, sin publicar datos de personas vivas).
+- [ ] Explica para qué se usará la información (investigación familiar del árbol genealógico).
 - [ ] Aclara con naturalidad que los recuerdos son pistas valiosísimas que luego contrastarás con documentos oficiales.
 - [ ] Prepara fotos antiguas, nombres ya anotados o preguntas concretas de [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md) para ayudar a refrescar la memoria.
 - [ ] Mantén tus hipótesis de trabajo (pueblo, fecha o grafía sospechada) **fuera** de las preguntas iniciales para no inducir la respuesta.
@@ -30,4 +30,4 @@ Usa esta lista cuando recojas recuerdos, nombres y pistas familiares en conversa
 - [ ] Anota la sesión en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md).
 - [ ] Convierte cada pista incierta (ortografías, pueblos homónimos, vínculos dudosos) en una entrada concreta en [boveda/Preguntas_Abiertas.md](../boveda/Preguntas_Abiertas.md).
 - [ ] No marques datos recogidos solo de memoria oral como `strong_signal`; mantenlos en `moderate_signal` (si son hechos directos muy cercanos) o `speculative` hasta verificarlos con documentos primarios o secundarios.
-- [ ] Protege la privacidad: no guardes fechas exactas de nacimiento, domicilios ni teléfonos de personas `living` o `unknown` en el repositorio.
+- [ ] Registra las fechas y datos aportados citando `F00X` como fuente oral Nivel 3 (pendiente de contraste documental cuando corresponda).

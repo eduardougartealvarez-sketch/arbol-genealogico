@@ -9,7 +9,7 @@ tags: [genealogia, testigos, informantes, fan-club, privacidad]
 
 Seguimiento de informantes orales, posibles entrevistados familiares y entorno asociado documentado en fuentes (`F001`–`F018`).
 
-> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). No se realizan búsquedas web nominales sobre personas vivas o con estado vital `unknown` sin confirmación expresa.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`).
 
 ## 1. Informante oral actual
 
@@ -21,7 +21,7 @@ Seguimiento de informantes orales, posibles entrevistados familiares y entorno a
 
 | ID | Persona | Estado vital | Vínculo | Qué podría confirmar (`Q###`) |
 |---|---|---|---|---|
-| — *(sin ID aún)* | **Beatriz Rodríguez Rodríguez** *(prioritaria rama Sorriba del Esla)* | `unknown` *(presuntamente viva; sin búsqueda web)* | Prima carnal de `P004` (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro — padre exacto `[COMPLETAR]`) | **`Q009` y `D002`**: autora del artículo de *MOLINUM* (nov-dic 2011, n.º 29) sobre el Molino de Teodoro; informante familiar prioritaria para obtener el texto íntegro, aclarar la cronología `1993`–`1994`–`2002`–`2008`, identificar a la madre de `P018` (`[COMPLETAR] Andrés`), datos de `P022` (gen `-4`) y confirmar quién es su padre (Teodoro vs. Emilio Rodríguez Tagarro). |
+| — *(sin ID aún)* | **Beatriz Rodríguez Rodríguez** *(prioritaria rama Sorriba del Esla)* | `unknown` | Prima carnal de `P004` (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro — padre exacto `[COMPLETAR]`) | **`Q009` y `D002`**: autora del artículo de *MOLINUM* (nov-dic 2011, n.º 29) sobre el Molino de Teodoro; informante familiar prioritaria para obtener el texto íntegro, aclarar la cronología `1993`–`1994`–`2002`–`2008`, identificar a la madre de `P018` (`[COMPLETAR] Andrés`), datos de `P022` (gen `-4`) y confirmar quién es su padre (Teodoro vs. Emilio Rodríguez Tagarro). |
 | `P002` | [Juan Ugarte Álvarez](personas/Hermano_Ugarte_Alvarez.md) | `living` | Hermano (`FAM001`) | `Q001`, `Q006` (documentos domésticos). |
 | `P003` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) | `living` | Padre (`FAM001`) | `Q001` (`D003`), `Q002` (estado vital de `P031` Mari, nac. `P005`/`P006`), `Q004`, `Q006`, `Q008` (`P029`). |
 | `P004` | [Yolanda Álvarez Rodríguez](personas/Madre_Alvarez.md) | `living` | Madre (`FAM001`) | `Q001`, `Q003` (`P007`, `P008`, `P009`, `P017`), `Q005`, `Q006`, `Q009` (molino de Sorriba y contacto de su prima carnal Beatriz). |

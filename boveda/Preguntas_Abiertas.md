@@ -9,7 +9,7 @@ tags: [genealogia, preguntas-abiertas, investigacion, pendientes]
 
 Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en progreso, 2 resueltas)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
 
-> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24`). Constan 9 personas `living`, 18 `deceased` y 4 `unknown`.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan 9 personas `living`, 18 `deceased` y 4 `unknown`.
 
 ## Resumen ejecutivo
 
@@ -78,7 +78,7 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 ### Q007 — Colegio de las Mercedarias (`P004`, `P010`)
 
 - **Estado**: `resuelta` (`2026-12-24`, `F002`).
-- **Resolución**: Confirmado por la familia que Yolanda (`P004`) y María Emma (`P010`) estudiaron en el **colegio de las Mercedarias de Santander** (sin fechas exactas por privacidad).
+- **Resolución**: Confirmado por la familia que Yolanda (`P004`) y María Emma (`P010`) estudiaron en el **colegio de las Mercedarias de Santander**.
 
 ### Q009 — Bisabuelos sin rastro web (`P014`, `P015`) y molino de Sorriba del Esla (`P018`, `P019`, `P022`, `D002`)
 

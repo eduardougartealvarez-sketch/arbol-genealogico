@@ -4,7 +4,7 @@ Espacio de investigación genealógica privada para documentar la historia famil
 
 Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/arbol.yaml)), una bóveda de notas en Markdown compatible con Obsidian o cualquier editor ([boveda/_Indice.md](boveda/_Indice.md)), exportación automática a JSON y GEDCOM 5.5.1, un visor interactivo sin servidor ([visualizacion/index.html](visualizacion/index.html)) y prompts autónomos con tarjetas de revisión humana.
 
-> **Estado de privacidad**: `privacidad_personas_vivas: false` (desactivada por indicación del titular el `2026-12-24` para publicar las fechas de nacimiento exactas confirmadas en el árbol y en GitHub Pages).
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` (actualizado por indicación del titular el `2026-12-24`). No existen restricciones de búsqueda (web ni archivo) ni de publicación de fechas o datos verificados para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`).
 
 ## Por dónde empezar
 
@@ -73,15 +73,15 @@ Generación -1 (Progenitores y rama colateral materna)
 ```text
 arbol-genealogico/
 ├── .gitignore                          # Excluye .obsidian/, .private/, auditorias-privacidad/, caché Python y logs
-├── README.md                           # Este documento: visión general, comandos y reglas de privacidad
+├── README.md                           # Este documento: visión general, comandos y política de investigación
 ├── EMPEZAR_AQUI.md                     # Guía de entrada rápida según tu punto de partida
-├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
+├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y política abierta)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
 │   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F018, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
-│   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente
+│   └── arbol.ged                       # Exportación GEDCOM 5.5.1 completa generada automáticamente
 ├── boveda/                             # Bóveda Markdown (compatible con Obsidian o editor de texto)
 │   ├── _Indice.md                      # Índice maestro de la bóveda
 │   ├── Arbol_Familiar.md               # Árbol ASCII, diagrama Mermaid, índice de fragmentos y narrativa
@@ -106,7 +106,7 @@ arbol-genealogico/
 ├── listas_verificacion/                # 4 listas prácticas para trabajar sin errores
 ├── scripts/                            # Herramientas Python 3 (stdlib + PyYAML)
 │   ├── generar_vistas.py               # Sincroniza YAML -> arbol.json, arbol.ged y datos_arbol.js
-│   ├── validar_repo.py                 # Valida esquema, sincronización, enlaces, prompts y privacidad
+│   ├── validar_repo.py                 # Valida esquema, sincronización, enlaces, prompts y denylist opcional
 │   ├── manifiesto_fragmentos.py        # Lee la tabla de fragmentos de boveda/Arbol_Familiar.md
 │   └── localizador_arbol.py            # Indexa y verifica personas listadas en boveda/Arbol_Familiar*.md
 └── visualizacion/                      # Visor interactivo del árbol en navegador (sin dependencias externas)
@@ -118,7 +118,7 @@ arbol-genealogico/
 
 ## Inicio rápido y comandos habituales
 
-El flujo diario consiste en editar la fuente de verdad y la bóveda, regenerar las vistas derivadas y validar que no haya errores ni fugas de privacidad.
+El flujo diario consiste en editar la fuente de verdad y la bóveda, regenerar las vistas derivadas y validar que no haya errores de esquema, sincronización ni enlaces.
 
 1. **Editar los datos del árbol y las fichas:**
    - Modifica [datos/arbol.yaml](datos/arbol.yaml) para completar campos `[COMPLETAR]`, confirmar ortografías o añadir nuevas personas (`P014`, etc.).
@@ -129,7 +129,7 @@ El flujo diario consiste en editar la fuente de verdad y la bóveda, regenerar l
 python3 scripts/generar_vistas.py
 ```
 
-3. **Validar todo el repositorio** (esquema YAML/JSON, integridad referencial, sincronización, frontmatter, prompts, tarjetas, enlaces internos y auditoría estricta de privacidad):
+3. **Validar todo el repositorio** (esquema YAML/JSON, integridad referencial, sincronización, frontmatter, prompts, tarjetas, enlaces internos y denylist opcional):
 
 ```bash
 python3 scripts/validar_repo.py
@@ -165,7 +165,7 @@ python3 -m http.server 8000
 - Entrada guiada: [EMPEZAR_AQUI.md](EMPEZAR_AQUI.md)
 - Manual práctico paso a paso: [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md)
 - Archivos en España, Cantabria, Castilla y León y Madrid: [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md)
-- Privacidad, fuentes y niveles de evidencia: [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md)
+- Política de búsqueda abierta, fuentes y niveles de evidencia: [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md)
 - Formato YAML, JSON, bóveda y GEDCOM 5.5.1: [guias/formato-datos-y-gedcom.md](guias/formato-datos-y-gedcom.md)
 - Reglas para asistentes de IA: [CLAUDE.md](CLAUDE.md)
 - Bóveda de investigación: [boveda/_Indice.md](boveda/_Indice.md)

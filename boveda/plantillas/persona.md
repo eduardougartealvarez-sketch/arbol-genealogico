@@ -17,7 +17,7 @@ tags: [genealogia, persona, plantilla]
 
 # [COMPLETAR: Nombre Completo]
 
-> **Regla de privacidad**: Si `life_status` es `living` o `unknown`, NO escribas fechas exactas de nacimiento (`YYYY-MM-DD`, `DD/MM/YYYY`), direcciones postales, teléfonos ni correos electrónicos en esta ficha. Usa `[COMPLETAR]` o mantén los datos sensibles fuera de la bóveda compartida.
+> **Rigor documental**: Con `privacidad_personas_vivas: false`, puedes incluir fechas y datos confirmados para cualquier estado vital (`living`, `unknown` o `deceased`). Todo dato sin confirmar debe permanecer como `[COMPLETAR]` y toda afirmación debe citar su fuente.
 
 ## Información vital
 

@@ -5,17 +5,17 @@ Prompt asociado: [01-expansion-arbol.md](../prompts/01-expansion-arbol.md)
 ## Buen resultado
 
 - Solo se añadieron o propusieron relaciones respaldadas por fuentes concretas y verificables.
-- Las personas con `estado_vital` igual a `living` o `unknown` fueron omitidas de toda búsqueda web.
+- Cada candidato investigado (de cualquier `estado_vital`: `living`, `unknown` o `deceased`) tiene su fuente citada y nivel asignado.
 - Las pistas débiles o de fuente única terciaria se registraron en `boveda/Preguntas_Abiertas.md` y quedaron como `speculative` en lugar de incorporarse como hechos probados.
 - Cada parentesco aceptado encaja en nombre y dos apellidos, cronología biológica y geografía (Cantabria, Castilla y León, Madrid u otro lugar documentado).
 - Las búsquedas sin coincidencias quedaron registradas como resultados negativos en `boveda/Registro_Investigacion.md`.
-- El informe desglosa los candidatos en fuertes, moderados, especulativos, rechazados y bloqueados por privacidad.
+- El informe desglosa los candidatos en fuertes, moderados, especulativos y rechazados.
 
 ## Señales de alerta
 
 - Se propone un nuevo antepasado apoyándose únicamente en un árbol de usuarios (Geni, Ancestry, MyHeritage, FamilySearch colaborativo).
 - Una coincidencia de nombre o apellido común (`Ugarte`, `Álvarez`) se presenta como prueba sin respaldo de fechas, padres ni municipio.
-- Se buscó en internet información sobre una persona `living` o `unknown`.
+- No se han respetado bloqueos técnicos externos (HTTP 403, CAPTCHAs o muros de pago).
 - El árbol creció en número de nodos pero la calidad de las fuentes no mejoró.
 - Aparecen fechas, municipios o segundos apellidos sin explicar de qué documento provienen.
 
@@ -31,7 +31,7 @@ Prompt asociado: [01-expansion-arbol.md](../prompts/01-expansion-arbol.md)
 - Falta la fuente o la fuente citada no respalda la relación propuesta.
 - El único soporte es un árbol en línea sin documentos primarios ni secundarios independientes.
 - Existe un homónimo plausible en la misma época y provincia que no ha sido descartado.
-- Se ha vulnerado la regla de privacidad sobre una persona `living` o `unknown`.
+- Se ha inventado información o se han eludido bloqueos técnicos externos.
 - El parentesco se infiere únicamente por compartir apellido.
 
 ## Siguiente prompt

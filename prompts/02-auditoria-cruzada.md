@@ -22,7 +22,7 @@ Tarjeta de revisión obligatoria tras la ejecución: [tarjetas_revision/02-audit
 **Verificación**: Contar filas con estado `PENDIENTE` o `CONFLICTO` en `[ARCHIVO_AUDITORIA]` y verificar código de salida `0` en `python3 scripts/validar_repo.py` y `python3 scripts/localizador_arbol.py --boveda boveda --check`.
 
 **Salvaguarda**:
-- **Regla estricta de privacidad:** esta auditoría trabaja exclusivamente con archivos locales del repositorio; cualquier búsqueda externa autónoma DEBE omitir por completo a personas con `estado_vital` / `life_status` igual a `living` o `unknown`. No introduzcas nunca fechas exactas de nacimiento ni datos de contacto en personas `living` o `unknown`.
+- **Política de búsqueda abierta:** esta auditoría trabaja principalmente con archivos locales del repositorio; si realiza comprobaciones externas, puede consultar fuentes de cualquier persona (`living`, `unknown` o `deceased`) respetando bloqueos técnicos externos (HTTP 403, CAPTCHAs) y la obligación de citar fuentes.
 - Cuando dos fuentes se contradigan, aplica la jerarquía estricta: Nivel 1 (primaria: certificados literales, Libro de Familia, partidas parroquiales) > Nivel 2 (secundaria: prensa, índices) > Nivel 3 (terciaria: historia oral, árboles de usuarios).
 - Nunca sobrescribas una contradicción en silencio: conserva ambas versiones en `discrepancias` de `datos/arbol.yaml` y en la sección `## Discrepancias de datos` de la ficha de la persona.
 - Nunca alteres una transcripción de fuente primaria para que "encaje" con el árbol: si discrepan, el error suele estar en el árbol.
@@ -37,7 +37,7 @@ Tarjeta de revisión obligatoria tras la ejecución: [tarjetas_revision/02-audit
 3. **Detectar zonas de alto riesgo:**
    - Diferencias entre el orden o grafía de los dos apellidos españoles (`Álvarez` / `Alvarez`, partículas `de`, etc.).
    - Desajustes entre `estado_vital` en YAML y `life_status` en Markdown.
-   - Fechas exactas introducidas accidentalmente en personas `living` o `unknown`.
+   - Fechas incompatibles entre `datos/arbol.yaml` y las fichas Markdown o sin fuente citada.
    - Municipios genéricos (`Santander` provincia frente a `Santander` capital) o cambios históricos de denominación.
 4. **Registrar cada discrepancia:** anota persona, campo, valor en `datos/arbol.yaml`, valor en `boveda/`, fuente prevalente, justificación y estado (`RESUELTA` o `PENDIENTE`).
 5. **Aplicar correcciones documentadas:** corrige el archivo erróneo cuando una fuente de mayor jerarquía lo justifique, manteniendo el rastro en `## Discrepancias de datos` y en `discrepancias` de `datos/arbol.yaml`. Si no hay fuente decisiva, deja el conflicto abierto en `boveda/Preguntas_Abiertas.md`.

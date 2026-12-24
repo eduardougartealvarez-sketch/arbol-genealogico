@@ -29,7 +29,7 @@ Metadatos globales del proyecto:
 - `persona_raiz`: ID de la persona raíz (`P001`).
 - `version_esquema`: versión del modelo (`"1.0"`).
 - `actualizado`: fecha de última actualización (`AAAA-MM-DD`).
-- `privacidad_personas_vivas`: siempre `true`.
+- `privacidad_personas_vivas`: `false` en este repositorio (modo abierto sin restricciones de búsqueda ni de fechas para personas vivas, desconocidas o fallecidas; cambiar a `true` solo si se desea activar ocultación).
 - `marcador_pendiente`: cadena literal `"[COMPLETAR]"`.
 
 ### 2. `personas`
@@ -41,7 +41,7 @@ Lista de nodos individuales. Campos principales:
 - `nivel_evidencia`: `strong_signal`, `moderate_signal` o `speculative`.
 - `estado_perfil`: `complete`, `partial` o `stub`.
 - `generacion`: entero relativo a la persona raíz (`0` = Eduardo y hermanos, `-1` = padres, `-2` = abuelos, `+1` = hijos).
-- `nacimiento`: objeto `{fecha, lugar}`. Si `estado_vital` es `living` o `unknown`, `fecha` no puede ser una fecha exacta.
+- `nacimiento`: objeto `{fecha, lugar}`. Puede contener fecha exacta o aproximada con fuente citada, o `[COMPLETAR]`.
 - `defuncion`: objeto `{fecha, lugar}`. Para `living` debe ser `null`; para `unknown` suele ser `[COMPLETAR]`.
 - `origen`, `residencia_actual`, `ocupacion`.
 - `ficha_boveda`: ruta relativa exacta a la ficha en `boveda/personas/...` (el validador comprueba que el archivo exista).
@@ -95,9 +95,10 @@ El archivo [datos/arbol.ged](../datos/arbol.ged) se genera en UTF-8 con la sigui
 - Registros `0 @F001@ SOUR` para las fuentes.
 - Cierre obligatorio `0 TRLR`.
 
-### Protección de privacidad en GEDCOM
+### Exportación de datos y fechas en GEDCOM
 
-- Para personas con `estado_vital` igual a `living` o `unknown`, el generador **omite cualquier fecha exacta de nacimiento** e inserta una nota de protección de privacidad.
+- Con `privacidad_personas_vivas: false`, el generador exporta **todas las fechas y datos confirmados** para personas `living`, `unknown` y `deceased`.
+- Si alguna vez se cambia `privacidad_personas_vivas: true`, el generador volverá a omitir fechas exactas de nacimiento para `living` y `unknown` e insertará una nota de protección.
 - Los marcadores `[COMPLETAR]` se omiten limpiamente de etiquetas `DATE` y `PLAC` para que el archivo GEDCOM sea siempre válido al importarlo.
 - Si vas a compartir un `.ged` fuera de tu equipo, ejecuta además el protocolo de revisión de [prompts/05-completitud-gedcom.md](../prompts/05-completitud-gedcom.md) y la lista [listas_verificacion/compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md), incluyendo un barrido manual de líneas `CONC`/`CONT`, notas y títulos de fuentes.
 

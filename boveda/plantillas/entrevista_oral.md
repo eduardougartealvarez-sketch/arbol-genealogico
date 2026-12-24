@@ -16,7 +16,7 @@ independence_group: "[COMPLETAR: p. ej. ORAL-F003]"
 # Entrevista oral: [COMPLETAR: Informante]
 
 > **Nivel de fuente**: La historia oral es **Nivel 3 (terciaria)**. Es un punto de partida valiosísimo para localizar documentos primarios, pero cada dato (fechas, ortografía exacta de apellidos, localidades) debe confirmarse después con fuentes de Nivel 1 o 2.
-> **Privacidad**: No incluyas fechas exactas de nacimiento ni datos de contacto de personas vivas.
+> **Rigor documental**: Registra los datos y fechas aportados literalmente como pista Nivel 3, pendientes de contraste con fuentes de Nivel 1 o 2.
 
 ## Contexto de la entrevista
 

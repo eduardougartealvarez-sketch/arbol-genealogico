@@ -18,7 +18,7 @@ tags: [genealogia, persona, nunez-polo, pellon, madrid, cantabria, tia-abuela-pa
 
 # María Núñez-Polo Pellón
 
-> **Privacidad activa (`unknown`)**: Sin confirmación de fallecimiento (aparece sin cruz `†` en la esquela de su hermana Pilar en 2024, `F005`). No incluir fechas exactas de nacimiento/defunción, domicilios, teléfonos ni correos electrónicos en esta ficha, ni realizar búsquedas web nominales.
+> **Estado vital (`unknown`)**: Sin confirmación de fallecimiento (aparece sin cruz `†` en la esquela de su hermana Pilar en 2024, `F005`). Pendiente de verificación documental o confirmación familiar (sin restricciones de búsqueda ni de registro de fechas).
 
 ## Información vital
 
@@ -28,7 +28,7 @@ tags: [genealogia, persona, nunez-polo, pellon, madrid, cantabria, tia-abuela-pa
 | Nombre completo | María Núñez-Polo Pellón *(conocida familiarmente como «Mari»)* | `F002` (confirmación familiar), `F005` | `ORAL-F002` / `ESQ-2024-PILAR` |
 | Sexo | F | `F002`, `F005` | `ORAL-F002` / `ESQ-2024-PILAR` |
 | Estado vital | `unknown` | — | — |
-| Nacimiento (fecha) | `[COMPLETAR]` *(no incluir fecha exacta por privacidad)* | — | — |
+| Nacimiento (fecha) | `[COMPLETAR]` | — | — |
 | Nacimiento (lugar) | `[COMPLETAR]` | — | — |
 | Defunción (fecha) | `[COMPLETAR]` | — | — |
 | Defunción (lugar) | `[COMPLETAR]` | — | — |

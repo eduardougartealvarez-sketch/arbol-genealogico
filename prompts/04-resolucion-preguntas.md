@@ -21,7 +21,7 @@ Tarjeta de revisión obligatoria tras la ejecución: [tarjetas_revision/04-resol
 **Verificación**: Contar preguntas en estado `abierta`, `parcial` y `resuelta` en `datos/arbol.yaml` y `[RUTA_BOVEDA]/Preguntas_Abiertas.md`, y confirmar que `python3 scripts/validar_repo.py` devuelve código `0`.
 
 **Salvaguarda**:
-- **Regla estricta de privacidad:** toda búsqueda web autónoma DEBE omitir por completo cualquier pregunta que apunte a personas con `estado_vital` / `life_status` igual a `living` o `unknown`. Para esas preguntas, NO busques en internet: prepara preguntas concretas de entrevista familiar o solicitudes de documentación doméstica (Libro de Familia) y marca claramente que requieren acción humana privada.
+- **Política de búsqueda abierta:** con `privacidad_personas_vivas: false`, no existen restricciones de búsqueda web ni de archivo para personas `living`, `unknown` o `deceased`. Elige en cada caso la vía más útil (`online`, `hybrid` u `offline`) y respeta los bloqueos técnicos externos (HTTP 403, CAPTCHAs).
 - No marques una pregunta como `resuelta` a menos que la evidencia alcance `strong_signal` (fuente primaria de Nivel 1 sin contradicciones o dos fuentes independientes concordantes).
 - Usa `parcial` cuando hayas avanzado con pistas creíbles pero falte el documento decisivo.
 - No sobrescribas una pregunta ya `resuelta` salvo que aparezca nueva evidencia primaria contradictoria (en cuyo caso documenta también la discrepancia).
@@ -32,12 +32,11 @@ Tarjeta de revisión obligatoria tras la ejecución: [tarjetas_revision/04-resol
 **Protocolo**:
 
 1. **Leer todas las preguntas abiertas:** analiza `[RUTA_BOVEDA]/Preguntas_Abiertas.md` y el bloque `preguntas_abiertas` de `datos/arbol.yaml`. Verifica sincronización entre ambos archivos.
-2. **Filtrar por privacidad y priorizar:**
-   - Separa preguntas que afectan a personas `living` o `unknown` (canal **solo privado/humano**: entrevista familiar, Libro de Familia, documentos en casa) de preguntas sobre antepasados `deceased` (canal **investigación documental/archivo**).
-   - Ordena por prioridad (`alta` > `media` > `baja`) y factibilidad inmediata.
+2. **Priorizar preguntas:**
+   - Ordena por prioridad (`alta` > `media` > `baja`) y factibilidad inmediata, identificando qué canal (`online`, `hybrid` u `offline`) aporta la mejor evidencia para cada pregunta independientemente de si la persona es `living`, `unknown` o `deceased`.
 3. **Ejecutar cada pregunta según su canal:**
-   - **Canal privado (`living` / `unknown`):** no hagas búsquedas web. Refina el `siguiente_paso` con preguntas precisas para la familia o documentos concretos que revisar en casa, usando `listas_verificacion/entrevistar-familiar.md`.
-   - **Canal documental (`deceased`):** consulta las fuentes pertinentes descritas en `guias/archivos-espana-cantabria.md` (PARES, Hemeroteca Digital BNE, Prensa Histórica, catálogos de archivos de Cantabria y Madrid) y contrasta cada hallazgo.
+   - **Canal familiar / doméstico (`offline`):** refina el `siguiente_paso` con preguntas precisas para la familia o documentos concretos que revisar en casa, usando `listas_verificacion/entrevistar-familiar.md`.
+   - **Canal documental / web (`online` / `hybrid`):** consulta las fuentes pertinentes descritas en `guias/archivos-espana-cantabria.md` (PARES, Hemeroteca Digital BNE, Prensa Histórica, boletines oficiales, prensa y catálogos de archivos de Cantabria, Castilla y León y Madrid) y contrasta cada hallazgo.
 4. **Actualizar estado y propagar cambios:**
    - `resuelta`: añade fecha, respuesta breve y fuente exacta.
    - `parcial`: indica qué se aclaró y qué documento falta para cerrar la pregunta.

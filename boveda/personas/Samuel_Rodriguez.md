@@ -18,7 +18,7 @@ tags: [genealogia, persona, rodriguez, castilla-y-leon, leon, sorriba-del-esla, 
 
 # Samuel Rodríguez [COMPLETAR]
 
-> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitado para investigación documental en línea). Pendiente de acta literal de defunción.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026. Pendiente de acta literal de defunción.
 
 ## Información vital
 

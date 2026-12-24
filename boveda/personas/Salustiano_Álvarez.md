@@ -34,7 +34,7 @@ tags: [genealogia, persona, alvarez, castilla-y-leon, leon, la-mata-del-paramo, 
 | Defunción (lugar) | `[COMPLETAR]` | — |
 | Origen / residencia conocida | [La Mata del Páramo, San Pedro Bercianos, León](../regiones/Castilla_y_Leon.md) | `F010` |
 | Cónyuge | [Leonisa Vidal Vidal](./Leonisa_Bisabuela_Materna.md) (`P009`) | `F002`, `F010` |
-| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal *(hermanos sin ficha propia por privacidad)* | `F002`, `F010` |
+| Hijos | [Cilinio Álvarez Vidal](./Cilinio_Abuelo_Materno.md) (`P007`), [Eloina](./Eloina_Alvarez_Vidal.md) (`P023`), [Carmina](./Carmina_Alvarez_Vidal.md) (`P024`), [Antonio](./Antonio_Alvarez_Vidal.md) (`P025`), [Hortensia](./Hortensia_Alvarez_Vidal.md) (`P026`), [Merinda](./Merinda_Alvarez_Vidal.md) (`P027`) y [Ángel](./Ángel_Alvarez_Vidal.md) (`P028`) Álvarez Vidal | `F002`, `F010` |
 
 ## Biografía
 

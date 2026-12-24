@@ -19,7 +19,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 
 # Elvia Tagarro Martínez
 
-> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026 (habilitada para investigación documental en línea). Pendiente de acta literal de defunción.
+> **Estado vital confirmado (`deceased`)**: Fallecimiento confirmado por la familia el 24/12/2026. Pendiente de acta literal de defunción.
 
 ## Información vital
 
@@ -36,7 +36,7 @@ tags: [genealogia, persona, tagarro, castilla-y-leon, leon, sorriba-del-esla, mo
 | Origen / residencia conocida | [Sorriba del Esla, Cistierna, León](../regiones/Castilla_y_Leon.md) `[lugar de nacimiento por confirmar]` | `F002`, `F012` |
 | Ocupación | Copropietaria del Molino de Teodoro (Sorriba del Esla) | `F002`, `F012` |
 | Cónyuge | [Teodoro Rodríguez Andrés](./Teodoro_Rodríguez.md) (`P018`) | `F002`, `F012` |
-| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia por privacidad)* | `F002`, `F012` |
+| Hijos | [Emma Rodríguez Tagarro](./Emma_Abuela_Materna.md) (`P008`), Teodoro Rodríguez Tagarro y Emilio Rodríguez Tagarro *(hermanos sin ficha propia todavía)* | `F002`, `F012` |
 
 ## Biografía
 

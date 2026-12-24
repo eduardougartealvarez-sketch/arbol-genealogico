@@ -4,11 +4,11 @@ Prompt asociado: [03-auditoria-fuentes.md](../prompts/03-auditoria-fuentes.md)
 
 ## Buen resultado
 
-- Todas las personas con fuentes insuficientes quedan listadas con claridad (`VALIDADA`, `NECESITA_CORROBORACION`, `SIN_FUENTE`, `OMITIDA_PRIVACIDAD`).
+- Todas las personas con fuentes insuficientes quedan listadas con claridad (`VALIDADA`, `NECESITA_CORROBORACION`, `SIN_FUENTE`).
 - Se distingue correctamente entre fuentes primarias (Nivel 1), secundarias (Nivel 2) y terciarias (Nivel 3, como historia oral `F001` y `F002`).
 - Los campos `nivel_evidencia` (`evidence_tier`) y `estado_perfil` (`profile_status`) reflejan con honestidad el respaldo real sin inflarlo.
 - Las carencias de fuentes se traducen en tareas concretas (por ejemplo: entrevista familiar, Libro de Familia o partida literal en un Registro Civil específico).
-- Ninguna persona `living` o `unknown` fue buscada en internet.
+- Las búsquedas de corroboración (realizadas para cualquier estado vital si procede) respetan bloqueos técnicos externos.
 
 ## Señales de alerta
 
@@ -29,7 +29,7 @@ Prompt asociado: [03-auditoria-fuentes.md](../prompts/03-auditoria-fuentes.md)
 - Las citas son genéricas o no permiten volver a localizar el documento original.
 - Se clasifica una fuente terciaria o secundaria como fuente primaria de Nivel 1.
 - La auditoría eleva afirmaciones `speculative` a `strong_signal` sin aportar evidencia nueva.
-- Se realizaron búsquedas web sobre personas `living` o `unknown`.
+- Se han incluido fuentes inaccesibles o inventadas sin haber verificado su contenido.
 
 ## Siguiente prompt
 

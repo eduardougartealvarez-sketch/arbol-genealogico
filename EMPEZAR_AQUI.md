@@ -6,17 +6,16 @@ El repositorio ya recoge 13 personas iniciales (`P001`–`P013`, en 4 generacion
 
 No necesitas conocer todo el repositorio antes de empezar. Elige la situación que mejor describe lo que tienes hoy sobre la mesa, sigue esa ruta y detente en los puntos de verificación.
 
-## Reglas de privacidad antes de empezar
+## Reglas básicas antes de empezar
 
-Antes de escribir datos o usar cualquier herramienta de IA, ten presentes estas cinco reglas:
+Por indicación del titular (`privacidad_personas_vivas: false`), **no existen restricciones de búsqueda web ni de registro de fechas exactas** para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Antes de escribir datos o usar cualquier herramienta de IA, ten presentes estas reglas de rigor:
 
-- **No pegues datos privados de personas vivas en herramientas de IA públicas:** nunca introduzcas fechas exactas de nacimiento, domicilios, teléfonos, correos electrónicos ni documentos escaneados de personas vivas o cuyo fallecimiento no esté confirmado.
-- **Marca el estado vital correctamente:** usa `living` para personas vivas, `unknown` si no sabes con seguridad si siguen vivas, y `deceased` únicamente cuando tengas certeza del fallecimiento.
-- **Rellena `[COMPLETAR]` con seguridad:** para personas `living` o `unknown`, deja la fecha de nacimiento como `[COMPLETAR]` (nunca una fecha exacta `AAAA-MM-DD`, `DD/MM/AAAA` ni `DD mes AAAA`). En el cuerpo de las fichas `boveda/personas/*.md` de personas `living` o `unknown` evita también escribir fechas exactas de entrevistas; refiere simplemente a `F002` o al mes/año.
+- **Marca el estado vital correctamente:** usa `living` para personas vivas, `unknown` si no sabes con seguridad si siguen vivas, y `deceased` cuando tengas certeza del fallecimiento. Todos los estados vitales admiten búsqueda documental o web y registro de datos verificados.
+- **Rellena `[COMPLETAR]` con fuentes:** añade fechas exactas (`AAAA-MM-DD`, `DD/MM/AAAA`, etc.), lugares y datos confirmados citando siempre la fuente (`F001`, `F002`, etc.). Si un dato aún no está verificado, déjalo como `[COMPLETAR]`.
 - **Toda pista de IA o de memoria oral es provisional:** las notas dictadas de `F002` son Nivel 3 (`historia_oral`). Mantén cada dato en `moderate_signal` o `speculative` hasta que un documento independiente lo confirme.
 - **Registra las búsquedas sin resultados:** anotar en [boveda/Registro_Investigacion.md](boveda/Registro_Investigacion.md) lo que buscaste y no encontraste ahorra horas en el futuro.
 
-Para el detalle completo de estas reglas, lee [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md).
+Para el detalle completo de estas reglas y la jerarquía de fuentes, lee [guias/privacidad-y-fuentes.md](guias/privacidad-y-fuentes.md).
 
 ## Elige tu punto de partida
 
@@ -36,8 +35,8 @@ Es el camino más rápido para despejar las seis preguntas prioritarias (`Q001`�
 
 El Libro de Familia español y las partidas literales del Registro Civil son fuentes primarias (Nivel 1) que resuelven ortografías de apellidos, fechas y municipios de golpe.
 
-1. Registra qué documentos posees en [boveda/Inventario_Datos.md](boveda/Inventario_Datos.md) (sin subir escaneos de personas vivas a repositorios ni a IA pública).
-2. Transcribe los datos relevantes de familiares **fallecidos (`deceased`)** usando [boveda/plantillas/certificado.md](boveda/plantillas/certificado.md). Para familiares **vivos (`living`)** o `unknown`, anota solo nombres y parentescos necesarios, omitiendo fechas exactas de nacimiento y domicilios.
+1. Registra qué documentos posees en [boveda/Inventario_Datos.md](boveda/Inventario_Datos.md).
+2. Transcribe los datos relevantes de cualquier familiar (`living`, `unknown` o `deceased`) usando [boveda/plantillas/certificado.md](boveda/plantillas/certificado.md).
 3. Añade las fuentes en el bloque `fuentes` de [datos/arbol.yaml](datos/arbol.yaml) con `nivel: 1` (`F003`, `F004`, ...).
 4. Si encuentras un dato que contradice lo dictado en `F002`, no sobrescribas en silencio: registra ambas versiones en `discrepancias` y en la sección `Discrepancias de datos` de la ficha.
 5. Para solicitar partidas literales en **Cantabria** (Santander, Ampuero, Laredo, Limpias), **Castilla y León** (Cistierna, La Mata / León) o **Madrid**, sigue [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md) y las fichas regionales ([Cantabria_Santander.md](boveda/regiones/Cantabria_Santander.md), [Castilla_y_Leon.md](boveda/regiones/Castilla_y_Leon.md), [Madrid.md](boveda/regiones/Madrid.md)).
@@ -58,7 +57,7 @@ Los prompts de [prompts/](prompts/README.md) permiten trabajar con Claude Code u
    python3 scripts/generar_vistas.py
    python3 scripts/validar_repo.py
    ```
-2. **Verifica antes de expandir:** empieza por [prompts/02-auditoria-cruzada.md](prompts/02-auditoria-cruzada.md) y [prompts/03-auditoria-fuentes.md](prompts/03-auditoria-fuentes.md). Hoy todas las personas `P001`–`P013` están marcadas como `living` o `unknown`, así que **ningún prompt puede buscarlas en internet** todavía; solo ejecuta búsquedas web de expansión ([prompts/01-expansion-arbol.md](prompts/01-expansion-arbol.md)) sobre antepasados que ya hayas confirmado como `deceased`.
+2. **Verifica antes de expandir:** empieza por [prompts/02-auditoria-cruzada.md](prompts/02-auditoria-cruzada.md) y [prompts/03-auditoria-fuentes.md](prompts/03-auditoria-fuentes.md). Con `privacidad_personas_vivas: false`, puedes ejecutar búsquedas web y de archivo con cualquiera de los prompts sobre personas `living`, `unknown` o `deceased`, citando siempre cada fuente.
 3. Al terminar cada prompt, revisa obligatoriamente su tarjeta compañera en [tarjetas_revision/](tarjetas_revision/README.md) y aplica [listas_verificacion/verificar-hallazgo-ia.md](listas_verificacion/verificar-hallazgo-ia.md) antes de aceptar cambios.
 
 ### 5. Quiero ver el árbol o compartir una exportación segura
@@ -70,17 +69,17 @@ Los prompts de [prompts/](prompts/README.md) permiten trabajar con Claude Code u
 2. Abre [visualizacion/index.html](visualizacion/index.html) en tu navegador (funciona directamente desde disco o con `python3 -m http.server 8000`).
 3. Antes de compartir [datos/arbol.ged](datos/arbol.ged), capturas o notas fuera de tu equipo, revisa [listas_verificacion/compartir-con-seguridad.md](listas_verificacion/compartir-con-seguridad.md) y ejecuta `python3 scripts/validar_repo.py`.
 
-## Cómo rellenar los huecos `[COMPLETAR]` con seguridad
+## Cómo rellenar los huecos `[COMPLETAR]` con rigor
 
-En este repositorio, `[COMPLETAR]`, `[?]` y `[por confirmar]` marcan de forma explícita cualquier dato aún no verificado. Sigue estas pautas al sustituirlos:
+En este repositorio, `[COMPLETAR]`, `[?]` y `[por confirmar]` marcan de forma explícita cualquier dato aún no verificado. Sigue estas pautas al sustituirlos (iguales para `living`, `unknown` y `deceased`):
 
-| Campo | Si la persona es `living` o `unknown` | Si la persona es `deceased` |
-|---|---|---|
-| Nombre y dos apellidos | Rellenar cuando lo confirmes (sin borrar dudas hasta comprobar documento) | Rellenar nombre y dos apellidos exactos según documento |
-| Fecha de nacimiento | **Mantener `[COMPLETAR]`** (nunca fecha exacta `AAAA-MM-DD` ni `DD/MM/AAAA`) | Fecha exacta o aproximada (`c. 1920`) con fuente citada |
-| Lugar de nacimiento | Solo provincia/municipio general si procede o `[COMPLETAR]` | Municipio, provincia y país exactos con fuente citada |
-| Fecha y lugar de defunción | `null` para `living`; `[COMPLETAR]` para `unknown` | Fecha y lugar exactos con certificado o partida |
-| Nivel de evidencia | `moderate_signal` (dato directo conocido) o `speculative` (dictado con duda o inferido) | `strong_signal` si hay fuente primaria o 2 fuentes independientes |
+| Campo | Pauta |
+|---|---|
+| Nombre y dos apellidos | Rellenar cuando lo confirmes (sin borrar dudas hasta comprobar documento) |
+| Fecha de nacimiento | Fecha exacta (`AAAA-MM-DD`) o aproximada (`c. 1920`) con fuente citada, o `[COMPLETAR]` si no consta |
+| Lugar de nacimiento | Municipio, provincia y país con fuente citada, o `[COMPLETAR]` |
+| Fecha y lugar de defunción | `null` para `living`; `[COMPLETAR]` para `unknown`; fecha y lugar exactos con fuente para `deceased` |
+| Nivel de evidencia | `strong_signal` (fuente primaria o 2 independientes), `moderate_signal` (oral/parcial) o `speculative` |
 
 Después de cualquier edición en `datos/arbol.yaml` o `boveda/`, ejecuta siempre:
 

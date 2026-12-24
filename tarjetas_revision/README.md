@@ -2,7 +2,7 @@
 
 Cada prompt numerado de [prompts/](../prompts/README.md) tiene aquí una tarjeta compañera con el mismo nombre. **Nunca aceptes la salida de un prompt de IA sin pasar antes por su tarjeta de revisión.**
 
-La IA acelera la búsqueda y el contraste de archivos, pero el criterio genealógico y la protección de privacidad son responsabilidad humana.
+La IA acelera la búsqueda y el contraste de archivos, pero el criterio genealógico y la verificación de fuentes son responsabilidad humana.
 
 ## Cómo usar una tarjeta
 

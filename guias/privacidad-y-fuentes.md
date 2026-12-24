@@ -1,37 +1,27 @@
-# Privacidad, jerarquía de fuentes y niveles de evidencia
+# Política de búsqueda abierta, jerarquía de fuentes y niveles de evidencia
 
-Esta guía reúne las tres reglas metodológicas que garantizan que el árbol genealógico de **Eduardo Ugarte Álvarez** sea **seguro para las personas vivas** y **fiable desde el punto de vista histórico**.
+Esta guía reúne las tres reglas metodológicas que garantizan que el árbol genealógico de **Eduardo Ugarte Álvarez** sea **abierto en la investigación** (sin restricciones por estado vital) y **fiable desde el punto de vista histórico**.
 
-## 1. Modo Privacidad (personas `living` y `unknown`)
+## 1. Política de búsqueda abierta y estado vital
 
-La genealogía combina historia pública de antepasados fallecidos con datos personales sensibles de familiares vivos. En este repositorio la privacidad se aplica por defecto y se comprueba automáticamente con `python3 scripts/validar_repo.py`.
+Por decisión explícita del titular (`meta.privacidad_personas_vivas: false` en `datos/arbol.yaml`), este repositorio **no impone restricciones de búsqueda ni de registro de fechas o datos** por estado vital.
 
-### Estados vitales permitidos
+### Estados vitales como metadatos factuales
 
-Toda persona debe declarar explícitamente su `estado_vital` (en `datos/arbol.yaml`) y `life_status` (en `boveda/personas/*.md`):
+Toda persona declara su `estado_vital` (en `datos/arbol.yaml`) y `life_status` (en `boveda/personas/*.md`) únicamente como dato genealógico:
 
 - `living`: persona viva confirmada.
-- `unknown`: persona cuyo fallecimiento no está confirmado. **Se protege con las mismas restricciones estrictas que `living`.**
-- `deceased`: persona cuyo fallecimiento consta con certeza. Solo estas personas son aptas para búsquedas web autónomas y exportación completa.
+- `unknown`: persona cuyo fallecimiento no está confirmado.
+- `deceased`: persona cuyo fallecimiento consta con certeza.
 
-### Qué NO guardar ni pegar nunca para `living` o `unknown`
+Las búsquedas documentales, web y las exportaciones están habilitadas para **los tres estados vitales** (`living`, `unknown` y `deceased`), manteniendo siempre las normas de veracidad (cero invenciones, cita de fuentes y respeto a bloqueos técnicos externos como HTTP 403 o CAPTCHAs).
 
-- Fechas exactas de nacimiento (`AAAA-MM-DD`, `DD/MM/AAAA` ni `DD mes AAAA`) en `datos/arbol.yaml`, en fichas `boveda/personas/*.md` ni en prompts enviados a IA. Usa `[COMPLETAR]`.
-- Domicilios concretos, teléfonos, correos electrónicos, perfiles sociales, centros de estudio o puestos de trabajo actuales.
-- Escaneos de DNI, pasaportes, tarjetas sanitarias o páginas del Libro de Familia donde aparezcan personas vivas.
-- Información médica, legal, financiera, de adopción o conflictos familiares sin consentimiento explícito.
+### Registro de datos y exportaciones
 
-### Reglas de privacidad para IA y exportaciones
-
-- **Búsquedas autónomas:** todo prompt en [prompts/](../prompts/README.md) prohíbe expresamente buscar en internet a personas `living` o `unknown`.
-- **Exportación GEDCOM:** `scripts/generar_vistas.py` omite fechas exactas de nacimiento y añade una nota de protección para personas `living` y `unknown`. Antes de compartir cualquier archivo fuera de tu equipo, revisa [listas_verificacion/compartir-con-seguridad.md](../listas_verificacion/compartir-con-seguridad.md).
-- **Lista local de términos prohibidos (`.private/denylist.txt`):** puedes crear un archivo local (ignorado por `.gitignore`) en `.private/denylist.txt` con un término sensible por línea (por ejemplo un domicilio, teléfono o correo que nunca deba aparecer). Cuando existe, `python3 scripts/validar_repo.py` escanea el repositorio para detectar cualquier fuga accidental. **Nunca subas `.private/` a Git.**
-
-```text
-# Ejemplo local (NO subir a Git): .private/denylist.txt
-calle-ejemplo-privada
-correo-privado@ejemplo.test
-```
+- **Fechas y datos verificados:** se pueden almacenar fechas exactas (`AAAA-MM-DD`, `DD/MM/AAAA`, etc.) y datos confirmados para cualquier persona (`living`, `unknown` o `deceased`). Todo dato desconocido permanece como `[COMPLETAR]`.
+- **Búsquedas autónomas:** los prompts de [prompts/](../prompts/README.md) pueden investigar en web y archivos tanto a personas fallecidas como vivas o de estado vital desconocido.
+- **Exportación GEDCOM:** con `privacidad_personas_vivas: false`, `scripts/generar_vistas.py` exporta todos los datos y fechas confirmadas sin ocultaciones.
+- **Lista local opcional (`.private/denylist.txt`):** si en algún momento creas un archivo local (ignorado por `.gitignore`) en `.private/denylist.txt`, `python3 scripts/validar_repo.py` comprobará automáticamente esos términos; si no existe, no bloquea ningún dato. **Nunca subas `.private/` a Git.**
 
 ## 2. Jerarquía de fuentes (niveles 1 a 3)
 
@@ -109,7 +99,7 @@ El estado `Disproven` (refutado) de GPS se documenta explícitamente en la secci
 
 | Valor | Significado | Cuándo asignarlo |
 |---|---|---|
-| `complete` | Completo | La mayoría de los datos vitales (respetando privacidad) y las relaciones clave están documentados. |
+| `complete` | Completo | La mayoría de los datos vitales y las relaciones clave están documentados. |
 | `partial` | Parcial | Existen varios datos documentados, pero faltan piezas relevantes. |
 | `stub` | Borrador | Solo existe un nombre, un hueco `[COMPLETAR]` o una pista mínima. |
 
@@ -145,13 +135,11 @@ Una búsqueda que no devuelve resultados es información valiosa, **pero solo pr
 - Ayuda a replantear hipótesis (por ejemplo, descubrir que la familia no estaba inscrita en Santander capital sino en un municipio vecino).
 - Debe anotarse siempre en [boveda/Registro_Investigacion.md](../boveda/Registro_Investigacion.md) indicando exactamente qué se buscó, en qué archivo, qué cobertura tenía y con qué resultado.
 
-## 6. Barrido de fugas y privacidad en informes compartibles
+## 6. Revisión opcional al compartir copias externas
 
-Antes de compartir cualquier copia, nota o exportación GEDCOM:
+Si en algún momento decides enviar una copia externa reducida o anonimizada (por ejemplo, a terceros ajenos a la familia):
 
-- Sustituye también a **informantes y corresponsales vivos** ajenos al árbol por iniciales o códigos opacos (`Informante 1`, etc.), y neutraliza títulos de archivo reveladores (evita nombres como `Entrevista_Tia_X_2026.wav` en copias externas).
-- Revisa líneas largas y continuaciones (`CONC`/`CONT` en GEDCOM), notas libres, pies de foto y nombres de adjuntos.
-- No uses reconocimiento facial ni búsquedas inversas de imagen con fotografías de personas vivas.
+- Opcionalmente puedes sustituir informantes o corresponsales ajenos al árbol por iniciales o códigos opacos, y revisar líneas largas (`CONC`/`CONT` en GEDCOM), notas libres y pies de foto.
 - Mantén presente la **trampa de las fechas de exportación**: la fecha de un archivo reenviado por mensajería refleja cuándo se compartió, nunca cuándo se tomó la fotografía histórica.
 
 ## Enlaces relacionados
