@@ -51,3 +51,4 @@
 - Padre hijo único: SÍ.
 - Ramón pareja de Emma, Pablo y Miguel sus hijos: SÍ.
 - Pendiente preguntar a su padre: nombre completo de Mari y madre de Pilar (mujer de Jesús).
+- Madre Yolanda y tía Emma estudiaron en las Mercedarias de Santander (confirmado 24/12/2026).
