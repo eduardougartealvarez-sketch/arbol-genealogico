@@ -7,9 +7,9 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P022`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F013` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P028`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F013` (historia oral, boletines oficiales y esquelas/prensa).
 
-> **Nota de veracidad y privacidad**: 8 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 10 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
+> **Nota de veracidad y privacidad**: 8 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 16 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
 
 ## Manifiesto de fragmentos
 
@@ -17,9 +17,9 @@ Mientras el árbol sea compacto, todas las personas permanecen en este archivo p
 
 | Archivo | Región | Contenido |
 | --- | --- | --- |
-| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P022) |
+| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P028) |
 
-## Esquema ASCII (5 generaciones, 22 personas, 9 familias)
+## Esquema ASCII (5 generaciones, 28 personas, 9 familias)
 
 ```text
 Generación -4 (Tatarabuelos)
@@ -32,7 +32,7 @@ Generación -3 (Bisabuelos)
 │   └── [P015] Alicia Martínez Céspedes (unknown, moderate_signal)
 ├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021 + Mari):
 │   └── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
-├── Rama materna - Álvarez/Vidal (FAM004 -> P007 + 6 hermanos):
+├── Rama materna - Álvarez/Vidal (FAM004 -> P007, P023–P028):
 │   ├── [P017] Salustiano Álvarez Pérez (deceased, strong_signal) — La Mata del Páramo
 │   └── [P009] Leonisa Vidal Vidal (deceased, strong_signal) — 1916–2019, La Mata del Páramo
 └── Rama materna - Rodríguez/Tagarro (FAM008 -> P008 + Teodoro, Emilio):
@@ -48,6 +48,7 @@ Generación -2 (Abuelos y tíos abuelos paternos)
 │   └── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
 └── Rama materna (FAM003 -> P004, P010):
     ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — La Mata del Páramo / †2021 Santander
+    ├── [P023–P028] Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (unknown, moderate_signal)
     └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
 
 Generación -1 (Progenitores y rama colateral materna)
@@ -69,7 +70,7 @@ Generación -1 (Progenitores y rama colateral materna)
         └── [P013] Miguel Arteaga Álvarez (unknown, moderate_signal)
 ```
 
-## Diagrama Mermaid (`P001`–`P022` y `FAM001`–`FAM009`)
+## Diagrama Mermaid (`P001`–`P028` y `FAM001`–`FAM009`)
 
 ```mermaid
 flowchart TD
@@ -93,6 +94,12 @@ flowchart TD
         P020["P020: María Dolores «Loli» Núñez-Polo Pellón (deceased)"]
         P021["P021: Alfonso Núñez-Polo Pellón (deceased)"]
         P007["P007: Cilinio Álvarez Vidal (deceased)"]
+        P023["P023: Eloina Álvarez Vidal (unknown)"]
+        P024["P024: Carmina Álvarez Vidal (unknown)"]
+        P025["P025: Antonio Álvarez Vidal (unknown)"]
+        P026["P026: Hortensia Álvarez Vidal (unknown)"]
+        P027["P027: Merinda Álvarez Vidal (unknown)"]
+        P028["P028: Ángel Álvarez Vidal (unknown)"]
         P008["P008: Emma Rodríguez Tagarro (unknown)"]
     end
 
@@ -133,6 +140,12 @@ flowchart TD
     P017 --> FAM004
     P009 --> FAM004
     FAM004 --> P007
+    FAM004 --> P023
+    FAM004 --> P024
+    FAM004 --> P025
+    FAM004 --> P026
+    FAM004 --> P027
+    FAM004 --> P028
 
     P018 --> FAM008
     P019 --> FAM008
@@ -181,6 +194,12 @@ flowchart TD
 - **María Dolores Núñez-Polo Pellón («Loli»)** (`P020`, `deceased`, `strong_signal`, `partial`; n. entre 1928 y 1929, fallecida 2023-01-18 en Santander, funeral en San Pantaleón de Aras) — [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md)
 - **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `stub`; fallecido antes de julio de 2024; documentado en Madrid, OEPM 1965 y BOE) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)
 - **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`; n. entre 1935 y 1936 en La Mata del Páramo, fallecido 2021-11-05 en Santander) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
+- **Eloina Álvarez Vidal** (`P023`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md)
+- **Carmina Álvarez Vidal** (`P024`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md)
+- **Antonio Álvarez Vidal** (`P025`, `unknown`, `moderate_signal`, `stub`; hermano de `P007`, `F010`) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)
+- **Hortensia Álvarez Vidal** (`P026`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Hortensia_Alvarez_Vidal.md](personas/Hortensia_Alvarez_Vidal.md)
+- **Merinda Álvarez Vidal** (`P027`, `unknown`, `moderate_signal`, `stub`; hermana de `P007`, `F010`) — [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md)
+- **Ángel Álvarez Vidal** (`P028`, `unknown`, `moderate_signal`, `stub`; hermano de `P007`, `F010`) — [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md)
 - **Emma Rodríguez Tagarro** (`P008`, `unknown`, `strong_signal`, `partial`; Sorriba del Esla; profesora en Santander de mayor) — [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)
 
 ### Generación -1 (Progenitores y rama colateral materna)
@@ -204,7 +223,7 @@ flowchart TD
 | `FAM001` | `parental` | `P003`, `P004` | `P001`, `P002` | `strong_signal` | Confirmada por `F005` y `F009`; pendiente Libro de Familia (`Q001`, `D003`) |
 | `FAM002` | `parental` | `P005`, `P006` | `P003` | `strong_signal` | Confirmada por `F005`; pendiente nacimiento/matrimonio Nivel 1 (`Q002`) |
 | `FAM003` | `parental` | `P007`, `P008` | `P004`, `P010` | `strong_signal` | Confirmada por `F009`; pendiente nacimiento/matrimonio Nivel 1 (`Q003`) |
-| `FAM004` | `parental` | `P017`, `P009` | `P007` | `strong_signal` | Confirmada por `F010` (y 6 hermanos de `P007`) en La Mata del Páramo |
+| `FAM004` | `parental` | `P017`, `P009` | `P007`, `P023`–`P028` | `strong_signal` | Confirmada por `F010` en La Mata del Páramo |
 | `FAM005` | `parental` | `P010`, `P011` | `P012`, `P013` | `strong_signal` | Confirmada por `F009`; apellidos oficiales de `P012`/`P013` pendientes (`Q005`) |
 | `FAM006` | `parental` | `P014`, `P015` | `P005` | `moderate_signal` | Oral `F002`; pendiente partida literal de `P005` (`Q009`) |
 | `FAM007` | `parental` | `P016` | `P006`, `P020`, `P021` | `moderate_signal` | Falta madre Pellón (hipótesis `F013`) y hermana Mari (`Q002`, `Q008`) |
@@ -213,7 +232,7 @@ flowchart TD
 
 ## Personas mencionadas sin ficha propia
 
-Ver [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (**Mari Núñez-Polo Pellón**, hipótesis **Pilar Pellón García**, hipótesis **María Alicia Ugarte Martínez**, hermanos de `P007` y `P008`, y madre de `P018`).
+Ver [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) (**Mari Núñez-Polo Pellón**, hipótesis **Pilar Pellón García**, hipótesis **María Alicia Ugarte Martínez**, hermanos de `P008` y madre de `P018`).
 
 ## Navegación rápida
 

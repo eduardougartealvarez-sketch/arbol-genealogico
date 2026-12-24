@@ -682,14 +682,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Eloina_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y reportajes de prensa de su madre (F010; citada con 84 años en marzo de 2018). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     },
     {
       "id": "P024",
@@ -710,14 +710,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Carmina_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     },
     {
       "id": "P025",
@@ -738,14 +738,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Antonio_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     },
     {
       "id": "P026",
@@ -766,14 +766,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Hortensia_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     },
     {
       "id": "P027",
@@ -794,14 +794,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Merinda_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     },
     {
       "id": "P028",
@@ -822,14 +822,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "La Mata del Páramo",
+      "origen": "La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]",
       "residencia_actual": "[COMPLETAR]",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Ángel_Alvarez_Vidal.md",
       "fuentes": [
-        "F002"
+        "F010"
       ],
-      "notas": "Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio."
+      "notas": "Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown)."
     }
   ],
   "familias": [
@@ -908,7 +908,13 @@ window.ARBOL_DATA = {
         "P009"
       ],
       "hijos": [
-        "P007"
+        "P007",
+        "P023",
+        "P024",
+        "P025",
+        "P026",
+        "P027",
+        "P028"
       ],
       "matrimonio": {
         "fecha": "[COMPLETAR]",
@@ -919,7 +925,7 @@ window.ARBOL_DATA = {
         "F002",
         "F010"
       ],
-      "notas": "Padres de Cilinio Álvarez Vidal (P007) y de sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal) en La Mata del Páramo, San Pedro Bercianos, León (F010)."
+      "notas": "Padres de Cilinio Álvarez Vidal (P007) y de sus seis hermanos: Eloina (P023), Carmina (P024), Antonio (P025), Hortensia (P026), Merinda (P027) y Ángel Álvarez Vidal (P028) en La Mata del Páramo, San Pedro Bercianos, León (F010)."
     },
     {
       "id": "FAM005",

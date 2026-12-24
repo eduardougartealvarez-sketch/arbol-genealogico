@@ -1,12 +1,189 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Árbol Genealógico</title></head><body>
-<h1>Árbol Genealógico Ugarte Álvarez</h1>
-<ul>
-<li><a href="visualizacion/">Visualización del árbol</a></li>
-<li><a href="EMPEZAR_AQUI.md">Empezar aquí</a></li>
-<li><a href="boveda/Arbol_Familiar.md">Árbol familiar</a></li>
-<li><a href="boveda/Preguntas_Abiertas.md">Preguntas abiertas</a></li>
-<li><a href="boveda/Registro_Investigacion.md">Registro de investigación</a></li>
-<li><a href="boveda/Estrategia_Investigacion.md">Estrategia de investigación</a></li>
-<li><a href="guias/como-investigar-y-anadir-personas.md">Cómo investigar</a></li>
-<li><a href="guias/archivos-espana-cantabria.md">Archivos España/Cantabria</a></li>
-</ul></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árbol Genealógico — Eduardo Ugarte Álvarez</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f2ea;
+      --card: #ffffff;
+      --border: #ddd5c6;
+      --text: #22201c;
+      --muted: #665f53;
+      --accent: #2c4c3b;
+      --accent-soft: #e6efe9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3.5rem;
+    }
+    header {
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 2rem;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 1.1rem;
+      padding: 0.7rem 1.2rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .cta:hover { filter: brightness(1.08); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 0.75rem;
+      margin: 1.5rem 0 2rem;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+    }
+    .stat-value {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.2rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); }
+    .updated {
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .pill {
+      display: inline-block;
+      margin-left: 0.5rem;
+      padding: 0.15rem 0.5rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 id="page-title">Árbol Genealógico Ugarte Álvarez</h1>
+      <p class="subtitle">Archivo de investigación genealógica verificable con fuentes jerarquizadas y protección de privacidad para personas vivas.</p>
+      <a class="cta" href="visualizacion/">Abrir visualización interactiva del árbol</a>
+    </header>
+
+    <section class="stats" aria-label="Resumen actualizado del árbol">
+      <div class="stat"><span class="stat-value" id="stat-personas">—</span><span class="stat-label">Personas</span></div>
+      <div class="stat"><span class="stat-value" id="stat-deceased">—</span><span class="stat-label">Fallecidas</span></div>
+      <div class="stat"><span class="stat-value" id="stat-familias">—</span><span class="stat-label">Familias</span></div>
+      <div class="stat"><span class="stat-value" id="stat-fuentes">—</span><span class="stat-label">Fuentes</span></div>
+      <div class="stat"><span class="stat-value" id="stat-preguntas">—</span><span class="stat-label">Preguntas abiertas</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Bóveda de investigación</h2>
+      <ul>
+        <li><a href="boveda/_Indice.md">Índice maestro de la bóveda</a></li>
+        <li><a href="boveda/Arbol_Familiar.md">Árbol familiar (ASCII, Mermaid e índice narrativo)</a></li>
+        <li><a href="boveda/Linea_Temporal.md">Línea temporal documentada</a></li>
+        <li><a href="boveda/Registro_Investigacion.md">Registro de investigación (hallazgos y negativos)</a></li>
+        <li><a href="boveda/Inventario_Datos.md">Inventario de fuentes y documentos</a></li>
+        <li><a href="boveda/Preguntas_Abiertas.md">Preguntas abiertas</a></li>
+        <li><a href="boveda/Personas_Sin_Resolver.md">Personas sin resolver e hipótesis</a></li>
+        <li><a href="boveda/Estrategia_Investigacion.md">Estrategia de investigación</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Datos y guías</h2>
+      <ul>
+        <li><a href="EMPEZAR_AQUI.md">Empezar aquí</a></li>
+        <li><a href="datos/arbol.ged">Exportación GEDCOM 5.5.1 protegida (<code>datos/arbol.ged</code>)</a> <span class="pill">Privacidad</span></li>
+        <li><a href="datos/arbol.json">Espejo JSON (<code>datos/arbol.json</code>)</a></li>
+        <li><a href="guias/como-investigar-y-anadir-personas.md">Cómo investigar y añadir personas</a></li>
+        <li><a href="guias/archivos-espana-cantabria.md">Archivos de España, Cantabria, Castilla y León y Madrid</a></li>
+      </ul>
+    </section>
+
+    <p class="updated" id="last-updated">Datos sincronizados desde <code>visualizacion/datos_arbol.js</code>.</p>
+  </main>
+
+  <script src="./visualizacion/datos_arbol.js"></script>
+  <script>
+    (function () {
+      var data = window.ARBOL_DATA;
+      if (!data || !Array.isArray(data.personas)) return;
+      var personas = data.personas;
+      var deceased = personas.filter(function (p) { return p.estado_vital === "deceased"; }).length;
+      var familias = Array.isArray(data.familias) ? data.familias.length : 0;
+      var fuentes = Array.isArray(data.fuentes) ? data.fuentes.length : 0;
+      var preguntas = Array.isArray(data.preguntas_abiertas)
+        ? data.preguntas_abiertas.filter(function (q) { return q.estado !== "resuelta"; }).length
+        : 0;
+      if (data.meta && data.meta.titulo) {
+        document.getElementById("page-title").textContent = data.meta.titulo;
+      }
+      document.getElementById("stat-personas").textContent = String(personas.length);
+      document.getElementById("stat-deceased").textContent = String(deceased);
+      document.getElementById("stat-familias").textContent = String(familias);
+      document.getElementById("stat-fuentes").textContent = String(fuentes);
+      document.getElementById("stat-preguntas").textContent = String(preguntas);
+      if (data.meta && data.meta.actualizado) {
+        document.getElementById("last-updated").textContent =
+          "Última actualización de datos: " + data.meta.actualizado + " (sincronizado automáticamente con visualizacion/datos_arbol.js).";
+      }
+    })();
+  </script>
+</body>
+</html>

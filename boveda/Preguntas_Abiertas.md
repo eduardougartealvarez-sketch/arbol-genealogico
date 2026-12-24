@@ -9,7 +9,7 @@ tags: [genealogia, preguntas-abiertas, investigacion, pendientes]
 
 Lista maestra y priorizada de las **9 preguntas abiertas (`Q001`–`Q009`)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
 
-> **Restricción vigente de privacidad**: las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 10 personas `unknown` (`P003`, `P004`, `P008`, `P012`–`P015`, `P018`, `P019`, `P022`) están bloqueadas para búsquedas web nominales. Solo las **8 personas `deceased` confirmadas** (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) admiten búsqueda documental `online`.
+> **Restricción vigente de privacidad**: las 4 personas `living` (`P001`, `P002`, `P010`, `P011`) y las 16 personas `unknown` (`P003`, `P004`, `P008`, `P012`–`P015`, `P018`, `P019`, `P022`–`P028`) están bloqueadas para búsquedas web nominales. Solo las **8 personas `deceased` confirmadas** (`P005`, `P006`, `P007`, `P009`, `P016`, `P017`, `P020`, `P021`) admiten búsqueda documental `online`.
 
 ## Resumen ejecutivo
 

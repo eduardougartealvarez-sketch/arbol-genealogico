@@ -13,41 +13,57 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (4 generaciones, 28 personas)
+## Estado actual del árbol (5 generaciones, 28 personas)
 
-El punto de partida combina los hechos iniciales (`F001`) y las notas dictadas de historia oral recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3, pendientes de verificación documental). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`, `[?]` o `[ortografía por confirmar]`:
+El punto de partida combina los hechos iniciales (`F001`), las notas dictadas de historia oral recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental inicial (`F003`–`F012`, Nivel 1 y 2; ver también hipótesis terciarias en `F013`). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
 
 ```text
-Generación -3 (Bisabuelos)
-└── [P009] Leonisa [?] [COMPLETAR] (unknown, speculative) ──(FAM004)──┐
-                                                                       │
-Generación -2 (Abuelos)                                                ▼
-├── Rama paterna (FAM002):
-│   ├── [P005] Eduardo [COMPLETAR] (veterinario en Cantabria, unknown)
-│   └── [P006] Pilar [COMPLETAR] (ayudaba en veterinaria; vivió en Madrid, unknown)
-└── Rama materna (FAM003):
-    ├── [P007] Cilinio [?] [COMPLETAR] (origen: La Mata, Castilla y León [por confirmar], unknown)
-    └── [P008] Emma [COMPLETAR] (profesora en Santander; hipótesis molino cerca de Cistierna, unknown)
-          │
-          ├──(FAM002 -> P003)   (FAM003 -> P004, P010)
+Generación -4 (Tatarabuelos)
+└── [P022] Samuel Rodríguez [COMPLETAR] (unknown, moderate_signal) — Molino de Sorriba del Esla
+          │ (FAM009)
           ▼
+Generación -3 (Bisabuelos)
+├── Rama paterna - Ugarte/Martínez (FAM006 -> P005):
+│   ├── [P014] José Ugarte Ruiz (unknown, moderate_signal)
+│   └── [P015] Alicia Martínez Céspedes (unknown, moderate_signal)
+├── Rama paterna - Núñez-Polo/Pellón (FAM007 -> P006, P020, P021 + Mari):
+│   └── [P016] Jesús Núñez-Polo Gómez de Zamora (deceased, strong_signal) — Prisiones, 1901
+├── Rama materna - Álvarez/Vidal (FAM004 -> P007, P023–P028):
+│   ├── [P017] Salustiano Álvarez Pérez (deceased, strong_signal) — La Mata del Páramo
+│   └── [P009] Leonisa Vidal Vidal (deceased, strong_signal) — 1916–2019, La Mata del Páramo
+└── Rama materna - Rodríguez/Tagarro (FAM008 -> P008 + Teodoro, Emilio):
+    ├── [P018] Teodoro Rodríguez Andrés (unknown, strong_signal) — Molino de Teodoro, Sorriba
+    └── [P019] Elvia Tagarro Martínez (unknown, moderate_signal) — Molino de Teodoro, Sorriba
+
+Generación -2 (Abuelos y tíos abuelos)
+├── Rama paterna (FAM002 -> P003):
+│   ├── [P005] Eduardo Ugarte Martínez (deceased, strong_signal) — Veterinario, Cantabria
+│   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
+├── Hermanos de P006 (FAM007):
+│   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
+│   └── [P021] Alfonso Núñez-Polo Pellón (deceased, strong_signal) — Madrid, †antes de 2024
+└── Rama materna (FAM003 -> P004, P010):
+    ├── [P007] Cilinio Álvarez Vidal (deceased, strong_signal) — La Mata del Páramo / †2021 Santander
+    ├── [P023–P028] Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (unknown)
+    └── [P008] Emma Rodríguez Tagarro (unknown, strong_signal) — Sorriba del Esla / Prof. Santander
+
 Generación -1 (Progenitores y rama colateral materna)
-├── [P003] Eduardo Ugarte Núñezpolo Martínez Pellón [ortografía por confirmar] (Ampuero/Laredo/Limpias, unknown)
-├── [P004] Yolanda Álvarez Rodríguez Vidal (unknown)
-│         │
-│         ▼  (FAM001)
+├── [P003] Eduardo Ugarte Núñez-Polo (unknown, strong_signal) — [D003]
+├── [P004] Yolanda Álvarez Rodríguez (unknown, strong_signal)
+│         │ (FAM001 -> P001, P002)
+│         ▼
 │   Generación 0 (Titular y hermano)
-│   ├── [P001] Eduardo Ugarte Álvarez (living | origen: Cantabria, Santander | residencia: Madrid)
-│   └── [P002] Juan Ugarte Álvarez (living)
+│   ├── [P001] Eduardo Ugarte Álvarez (living, strong_signal) — raíz; Cantabria / Madrid
+│   └── [P002] Juan Ugarte Álvarez (living, strong_signal)
 │
-└── Rama colateral materna (FAM005, vínculo/filiación por confirmar):
-    ├── [P010] Emma [COMPLETAR] (tía materna, living | Santander | Directora de Quinta Porrúa)
-    └── [P011] Ramón Arteaga Ranero (tío político [por confirmar], living | abogado en Santander)
+└── Rama colateral materna (FAM005 -> P012, P013):
+    ├── [P010] María Emma Álvarez Rodríguez (living, strong_signal) — Santander
+    └── [P011] Ramón Arteaga Ranero (living, strong_signal) — Abogado, Santander
               │
               ▼
-        Generación 0 (Primos maternos, filiación por confirmar)
-        ├── [P012] Pablo [COMPLETAR] (unknown)
-        └── [P013] Miguel [COMPLETAR] (unknown)
+        Generación 0 (Primos maternos)
+        ├── [P012] Pablo Arteaga Álvarez (unknown, moderate_signal)
+        └── [P013] Miguel Arteaga Álvarez (unknown, moderate_signal)
 ```
 
 ## Estructura del repositorio
@@ -60,7 +76,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P028, FAM001–FAM005, F001–F002, Q001–Q006)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P028, FAM001–FAM009, F001–F013, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente
@@ -68,11 +84,11 @@ arbol-genealogico/
 │   ├── _Indice.md                      # Índice maestro de la bóveda
 │   ├── Arbol_Familiar.md               # Árbol ASCII, diagrama Mermaid, índice de fragmentos y narrativa
 │   ├── Registro_Investigacion.md       # Diario cronológico de búsquedas positivas y negativas
-│   ├── Preguntas_Abiertas.md           # Preguntas de investigación priorizadas (Q001–Q006)
+│   ├── Preguntas_Abiertas.md           # Preguntas de investigación priorizadas (Q001–Q009)
 │   ├── Inventario_Datos.md             # Inventario de documentos, fotos y certificados
 │   ├── Linea_Temporal.md               # Línea cronológica verificada
 │   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
-│   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Loli y Mari)
+│   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Mari)
 │   ├── Estrategia_Investigacion.md     # Plan por fases para Cantabria, Castilla y León y Madrid
 │   ├── personas/                       # 28 fichas individuales (P001–P028 y futuras incorporaciones)
 │   ├── regiones/                       # Guías locales (Cantabria_Santander.md, Castilla_y_Leon.md, Madrid.md)

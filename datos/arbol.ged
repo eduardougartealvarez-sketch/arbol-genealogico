@@ -308,55 +308,61 @@
 2 GIVN Eloina
 2 SURN Álvarez Vidal
 1 SEX F
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y reportajes de prensa de su madre (F010; citada con 84 años en marzo de 2018). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @P024@ INDI
 1 NAME Carmina /Álvarez Vidal/
 2 GIVN Carmina
 2 SURN Álvarez Vidal
 1 SEX F
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @P025@ INDI
 1 NAME Antonio /Álvarez Vidal/
 2 GIVN Antonio
 2 SURN Álvarez Vidal
 1 SEX M
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @P026@ INDI
 1 NAME Hortensia /Álvarez Vidal/
 2 GIVN Hortensia
 2 SURN Álvarez Vidal
 1 SEX F
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @P027@ INDI
 1 NAME Merinda /Álvarez Vidal/
 2 GIVN Merinda
 2 SURN Álvarez Vidal
 1 SEX F
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hija de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermana de Cilinio Álvarez Vidal (P007). Documentada en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @P028@ INDI
 1 NAME Ángel /Álvarez Vidal/
 2 GIVN Ángel
 2 SURN Álvarez Vidal
 1 SEX M
+1 FAMC @FAM004@
 1 NOTE Privacidad: persona viva o estado vital desconocido; datos sensibles protegidos
-1 NOTE Origen: La Mata del Páramo
-1 NOTE Hijo/a de Salustiano y Leonisa, hermano/a de Cilinio.
-1 SOUR @F002@
+1 NOTE Origen: La Mata del Páramo, San Pedro Bercianos, León, España [lugar de nacimiento por confirmar]
+1 NOTE Hijo de Salustiano Álvarez Pérez (P017) y Leonisa Vidal Vidal (P009); hermano de Cilinio Álvarez Vidal (P007). Documentado en la esquela y prensa de su madre (F010). Sin fechas exactas ni búsqueda web por privacidad (estado_vital: unknown).
+1 SOUR @F010@
 0 @FAM001@ FAM
 1 HUSB @P003@
 1 WIFE @P004@
@@ -386,7 +392,13 @@
 1 HUSB @P017@
 1 WIFE @P009@
 1 CHIL @P007@
-1 NOTE Padres de Cilinio Álvarez Vidal (P007) y de sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal) en La Mata del Páramo, San Pedro Bercianos, León (F010).
+1 CHIL @P023@
+1 CHIL @P024@
+1 CHIL @P025@
+1 CHIL @P026@
+1 CHIL @P027@
+1 CHIL @P028@
+1 NOTE Padres de Cilinio Álvarez Vidal (P007) y de sus seis hermanos: Eloina (P023), Carmina (P024), Antonio (P025), Hortensia (P026), Merinda (P027) y Ángel Álvarez Vidal (P028) en La Mata del Páramo, San Pedro Bercianos, León (F010).
 1 SOUR @F002@
 1 SOUR @F010@
 0 @FAM005@ FAM
