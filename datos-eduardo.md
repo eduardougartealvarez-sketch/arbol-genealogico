@@ -60,3 +60,4 @@
 - Mercedarias Santander confirmado.
 - Hipótesis bisabuela Pilar Pellón García correcta (según Eduardo).
 - MOLINUM confirma cadena Samuel → Teodoro/Elvia → Emma/Teodoro/Emilio, expropiación 1994.
+- Cilinio 16-9-1936, Emma abuela 5-7-1943, tía Emma 26-10-1968, Eduardo 22-10-2003, Juan 2-10-2005.
