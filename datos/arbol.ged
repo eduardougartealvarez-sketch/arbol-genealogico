@@ -386,13 +386,13 @@
 1 BIRT
 2 DATE BET 1923 AND 1924
 1 DEAT
-2 DATE NOV 2014
+2 DATE 16 NOV 2014
 2 PLAC Ampuero, Cantabria, España
 1 FAMC @FAM006@
 1 NOTE Origen: Ampuero, Cantabria, España
-1 NOTE Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Confirmada por la familia el 24/12/2026 (F002). Según la referencia de esquela en El Diario Montañés (noviembre de 2014, F013), falleció en Ampuero a los 90 años (nacimiento estimado entre 1923 y 1924), viuda de Agapito Barriocanal Arriola. Pendiente de cotejar la esquela completa y partida literal (Q009).
+1 NOTE Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Filiación confirmada por la familia el 24/12/2026 (F002). Según esquela en El Diario Montañés (F015), falleció en Ampuero el 16 de noviembre de 2014 a los 90 años (nacimiento estimado entre noviembre de 1923 y noviembre de 1924), viuda de Agapito Barriocanal Arriola; cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años; no se crean fichas de colaterales por privacidad).
 1 SOUR @F002@
-1 SOUR @F013@
+1 SOUR @F015@
 0 @P031@ INDI
 1 NAME María /Núñez-Polo Pellón/
 2 GIVN María
@@ -455,9 +455,9 @@
 1 WIFE @P015@
 1 CHIL @P005@
 1 CHIL @P030@
-1 NOTE Padres del abuelo paterno Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030, confirmada por la familia el 24/12/2026, F002/F013). Pendiente localizar documentación Nivel 1 (Q009).
+1 NOTE Padres del abuelo paterno Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030, confirmada por la familia, F002/F015). Pendiente localizar documentación Nivel 1 (Q009).
 1 SOUR @F002@
-1 SOUR @F013@
+1 SOUR @F015@
 0 @FAM007@ FAM
 1 HUSB @P016@
 1 WIFE @P029@
@@ -514,8 +514,8 @@
 1 NOTE PDFs oficiales cotejados (se corrige la nota previa de «cordón de zapatos / 1965»). Modelo de Utilidad n.º 209013 solicitado por D. Alfonso Núñez-Polo Pellón (Madrid, Reina Victoria, 4) y D. Tito Mazzi Lavagna (Lope de Rueda, 34) por un «Dispositivo antideslumbrante para vehículos automóviles» (abril de 1975 en OCR). Sentencia del BOE de 23/01/1962 sobre arrendamientos urbanos de Productos S. Arango, S.L. (Cea Bermúdez, Madrid, laboratorio químico-farmacéutico/veterinario constituido el 23/03/1946): refleja escritura de 17/06/1957 por la que D. Alfonso Núñez-Polo Pellón adquirió las acciones y derechos de D.ª Lucía Casarrubios Pérez.
 0 @F008@ SOUR
 1 TITL BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) — Veterinarios Titulares
-1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: boe.es (BOE núm. 104 de 01/05/1962 y BOE núm. 214 de 07/09/1978)
-1 NOTE Resolución D.G. Sanidad 25/04/1962 (BOE 01/05/1962) y Orden 08/08/1978 (BOE 07/09/1978): incluyen a Eduardo Ugarte Martínez como aspirante admitido a pruebas del Cuerpo de Veterinarios Titulares.
+1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: https://www.boe.es/boe/dias/1962/05/01/pdfs/A05760-05780.pdf y https://www.boe.es/boe/dias/1978/09/07/pdfs/A20950-20961.pdf
+1 NOTE PDFs oficiales cotejados. Resolución D.G. Sanidad 25/04/1962 (BOE 01/05/1962, pág. 5760) y Orden 08/08/1978 (BOE 07/09/1978): incluyen a «Eduardo Ugarte Martínez» (P005) como aspirante admitido a pruebas del Cuerpo de Veterinarios Titulares. (No se transcribe el DNI visible en el BOE de 1978 por prudencia).
 0 @F009@ SOUR
 1 TITL Esquela de Cilinio Álvarez Vidal (5 de noviembre de 2021)
 1 NOTE Nivel 2 | Tipo: prensa_esquela | Ubicación: El Diario Montañés
@@ -540,4 +540,8 @@
 1 TITL Gaceta de Madrid núm. 183, 2 de julio de 1929 — Real Orden núm. 850 (Prisiones)
 1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: https://www.boe.es/gazeta/dias/1929/07/02/pdfs/GMD-1929-183.pdf (pág. 15)
 1 NOTE PDF oficial cotejado. Real Orden núm. 850 de 22 de junio de 1929 aprobando la propuesta del Tribunal de oposiciones a plazas de aspirantes a Ayudantes del Cuerpo de Prisiones (convocadas por RO de 4 de febrero de 1929). D. Jesús Núñez Polo (P016) figura aprobado con el n.º 7.
+0 @F015@ SOUR
+1 TITL Esquela de María Alicia Ugarte Martínez (16 de noviembre de 2014)
+1 NOTE Nivel 2 | Tipo: prensa_esquela | Ubicación: https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html (El Diario Montañés)
+1 NOTE Fallecida en Ampuero el 16/11/2014 a los 90 años (n. est. 1923–1924), viuda de Agapito Barriocanal Arriola. Cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años). Promovida desde F013; acceso HTTP directo devuelve 403 (respetado sin evadir), datos verificados por índice público.
 0 TRLR

@@ -39,7 +39,7 @@ Generación -3 (Bisabuelos)
 Generación -2 (Abuelos y tíos abuelos)
 ├── Rama paterna (FAM002 -> P003):
 │   ├── [P005] Eduardo Ugarte Martínez (deceased, strong_signal) — Veterinario, Cantabria
-│   ├── [P030] María Alicia Ugarte Martínez (deceased, moderate_signal) — †2014 Ampuero
+│   ├── [P030] María Alicia Ugarte Martínez (deceased, strong_signal) — †2014-11-16 Ampuero
 │   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
 ├── Hermanos de P006 (FAM007):
 │   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
@@ -79,7 +79,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y privacidad)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F014, Q001–Q009)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P031, FAM001–FAM009, F001–F015, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 protegida generada automáticamente

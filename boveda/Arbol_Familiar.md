@@ -7,7 +7,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F014` (historia oral, boletines oficiales y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P031`, `FAM001`–`FAM009`, 5 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F015` (historia oral, boletines oficiales y esquelas/prensa).
 
 > **Nota de veracidad y privacidad**: 15 personas constan confirmadas como `deceased` (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`), 4 como `living` (`P001`, `P002`, `P010`, `P011`) y 12 como `unknown`. No se incluyen fechas exactas de nacimiento ni datos de contacto de personas `living` o `unknown`.
 
@@ -43,7 +43,7 @@ Generación -3 (Bisabuelos)
 Generación -2 (Abuelos y tíos abuelos)
 ├── Rama paterna (FAM002 -> P003):
 │   ├── [P005] Eduardo Ugarte Martínez (deceased, strong_signal) — Veterinario, Cantabria
-│   ├── [P030] María Alicia Ugarte Martínez (deceased, moderate_signal) — †2014 Ampuero
+│   ├── [P030] María Alicia Ugarte Martínez (deceased, strong_signal) — †2014-11-16 Ampuero
 │   └── [P006] Pilar Núñez-Polo Pellón (deceased, strong_signal) — †2024 Laredo/Ampuero
 ├── Hermanos de P006 (FAM007):
 │   ├── [P020] María Dolores Núñez-Polo Pellón «Loli» (deceased, strong_signal) — †2023 Santander/Voto
@@ -200,7 +200,7 @@ flowchart TD
 ### Generación -2 (Abuelos y tíos abuelos paternos)
 
 - **Eduardo Ugarte Martínez** (`P005`, `deceased`, `strong_signal`, `partial`; fallecido antes de julio de 2024; veterinario en Cantabria, BOE 1962 y 1978) — [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md)
-- **María Alicia Ugarte Martínez** (`P030`, `deceased`, `moderate_signal`, `partial`; n. est. 1923–1924, f. nov. 2014 en Ampuero, hermana de `P005`) — [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md)
+- **María Alicia Ugarte Martínez** (`P030`, `deceased`, `strong_signal`, `partial`; n. est. 1923–1924, f. 2014-11-16 en Ampuero, hermana de `P005`) — [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md)
 - **Pilar Núñez-Polo Pellón** (`P006`, `deceased`, `strong_signal`, `partial`; fallecida 2024-07-12 en Laredo, funeral e inhumación en Ampuero) — [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md)
 - **María Dolores Núñez-Polo Pellón («Loli»)** (`P020`, `deceased`, `strong_signal`, `partial`; n. entre 1928 y 1929, fallecida 2023-01-18 en Santander, funeral en San Pantaleón de Aras) — [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md)
 - **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `stub`; fallecido antes de enero de 2023; documentado en Madrid, *Productos S. Arango, S.L.* 1957 y OEPM 1975) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)

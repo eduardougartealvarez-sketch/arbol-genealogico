@@ -63,7 +63,7 @@ Abuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 |---|---|---|---|---|
 | `F002` | Notas dictadas y confirmación familiar | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 | `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024) | 2 (prensa/esquela) | `ESQ-2024-PILAR` | *El Diario Montañés* / Funeraria La Montañesa |
-| `F008` | BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) | 1 (boletín oficial) | `OFIC-BOE-VET` | `boe.es` |
+| `F008` | BOE núm. 104 (01/05/1962, pág. 5760) y núm. 214 (07/09/1978) | 1 (boletín oficial) | `OFIC-BOE-VET` | [BOE 1962](https://www.boe.es/boe/dias/1962/05/01/pdfs/A05760-05780.pdf) · [BOE 1978](https://www.boe.es/boe/dias/1978/09/07/pdfs/A20950-20961.pdf) |
 
 ## Discrepancias de datos
 

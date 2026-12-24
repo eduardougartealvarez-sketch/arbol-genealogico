@@ -742,14 +742,14 @@ personas:
     nombre_completo: "María Alicia Ugarte Martínez"
     sexo: "F"
     estado_vital: "deceased"
-    nivel_evidencia: "moderate_signal"
+    nivel_evidencia: "strong_signal"
     estado_perfil: "partial"
     generacion: -2
     nacimiento:
       fecha: "entre 1923 y 1924"
       lugar: "[COMPLETAR]"
     defuncion:
-      fecha: "2014-11"
+      fecha: "2014-11-16"
       lugar: "Ampuero, Cantabria, España"
     origen: "Ampuero, Cantabria, España"
     residencia_actual: null
@@ -757,8 +757,8 @@ personas:
     ficha_boveda: "boveda/personas/Maria_Alicia_Ugarte_Martinez.md"
     fuentes:
       - "F002"
-      - "F013"
-    notas: "Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Confirmada por la familia el 24/12/2026 (F002). Según la referencia de esquela en El Diario Montañés (noviembre de 2014, F013), falleció en Ampuero a los 90 años (nacimiento estimado entre 1923 y 1924), viuda de Agapito Barriocanal Arriola. Pendiente de cotejar la esquela completa y partida literal (Q009)."
+      - "F015"
+    notas: "Tía abuela paterna, hija de José Ugarte Ruiz (P014) y Alicia Martínez Céspedes (P015), y hermana de Eduardo Ugarte Martínez (P005). Filiación confirmada por la familia el 24/12/2026 (F002). Según esquela en El Diario Montañés (F015), falleció en Ampuero el 16 de noviembre de 2014 a los 90 años (nacimiento estimado entre noviembre de 1923 y noviembre de 1924), viuda de Agapito Barriocanal Arriola; cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años; no se crean fichas de colaterales por privacidad)."
 
   - id: "P031"
     nombre: "María"
@@ -891,8 +891,8 @@ familias:
     nivel_evidencia: "moderate_signal"
     fuentes:
       - "F002"
-      - "F013"
-    notas: "Padres del abuelo paterno Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030, confirmada por la familia el 24/12/2026, F002/F013). Pendiente localizar documentación Nivel 1 (Q009)."
+      - "F015"
+    notas: "Padres del abuelo paterno Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030, confirmada por la familia, F002/F015). Pendiente localizar documentación Nivel 1 (Q009)."
 
   - id: "FAM007"
     tipo: "parental"
@@ -1009,8 +1009,8 @@ fuentes:
     nivel: 1
     tipo: "boletin_oficial"
     fecha_registro: "2026-12-24"
-    ubicacion: "boe.es (BOE núm. 104 de 01/05/1962 y BOE núm. 214 de 07/09/1978)"
-    notas: "Resolución D.G. Sanidad 25/04/1962 (BOE 01/05/1962) y Orden 08/08/1978 (BOE 07/09/1978): incluyen a Eduardo Ugarte Martínez como aspirante admitido a pruebas del Cuerpo de Veterinarios Titulares."
+    ubicacion: "https://www.boe.es/boe/dias/1962/05/01/pdfs/A05760-05780.pdf y https://www.boe.es/boe/dias/1978/09/07/pdfs/A20950-20961.pdf"
+    notas: "PDFs oficiales cotejados. Resolución D.G. Sanidad 25/04/1962 (BOE 01/05/1962, pág. 5760) y Orden 08/08/1978 (BOE 07/09/1978): incluyen a «Eduardo Ugarte Martínez» (P005) como aspirante admitido a pruebas del Cuerpo de Veterinarios Titulares. (No se transcribe el DNI visible en el BOE de 1978 por prudencia)."
 
   - id: "F009"
     titulo: "Esquela de Cilinio Álvarez Vidal (5 de noviembre de 2021)"
@@ -1059,6 +1059,14 @@ fuentes:
     fecha_registro: "2026-12-24"
     ubicacion: "https://www.boe.es/gazeta/dias/1929/07/02/pdfs/GMD-1929-183.pdf (pág. 15)"
     notas: "PDF oficial cotejado. Real Orden núm. 850 de 22 de junio de 1929 aprobando la propuesta del Tribunal de oposiciones a plazas de aspirantes a Ayudantes del Cuerpo de Prisiones (convocadas por RO de 4 de febrero de 1929). D. Jesús Núñez Polo (P016) figura aprobado con el n.º 7."
+
+  - id: "F015"
+    titulo: "Esquela de María Alicia Ugarte Martínez (16 de noviembre de 2014)"
+    nivel: 2
+    tipo: "prensa_esquela"
+    fecha_registro: "2026-12-24"
+    ubicacion: "https://esquelas.eldiariomontanes.es/necrologicas/maria-alicia-ugarte-martinez-214750.html (El Diario Montañés)"
+    notas: "Fallecida en Ampuero el 16/11/2014 a los 90 años (n. est. 1923–1924), viuda de Agapito Barriocanal Arriola. Cita a sus hijos Agapito, M.ª Alicia, Mercedes y José Eduardo (fallecido el 27/11/2020 a los 60 años). Promovida desde F013; acceso HTTP directo devuelve 403 (respetado sin evadir), datos verificados por índice público."
 
 discrepancias:
   - id: "D001"

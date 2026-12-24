@@ -18,10 +18,10 @@ Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincroniz
 | Generaciones | 5 | De Generación `-4` (tatarabuelos) a Generación `0` (titular, hermano y primos) |
 | Personas registradas | 31 | `P001`–`P031` (4 `living`, 15 `deceased`, 12 `unknown`) |
 | Familias registradas | 9 | `FAM001`–`FAM009` (todas de tipo `parental`) |
-| Fuentes registradas | 14 | `F001`–`F014` (5 Nivel 1, 6 Nivel 2, 3 Nivel 3) |
+| Fuentes registradas | 15 | `F001`–`F015` (5 Nivel 1, 7 Nivel 2, 3 Nivel 3) |
 | Discrepancias formales | 3 | `D001`–`D003` (todas `abierta`) |
 | Preguntas abiertas | 8 | `Q001`–`Q006`, `Q008`–`Q009` (`Q007` resuelta el 24/12/2026) |
-| Calidad de evidencia (`evidence_tier`) | 17 / 14 / 0 | 17 `strong_signal`, 14 `moderate_signal`, 0 `speculative` |
+| Calidad de evidencia (`evidence_tier`) | 18 / 13 / 0 | 18 `strong_signal`, 13 `moderate_signal`, 0 `speculative` |
 | Completitud (`profile_status`) | 0 / 18 / 13 | 0 `complete`, 18 `partial`, 13 `stub` |
 
 *Nota sobre independencia de fuentes*: `F001` (`ORAL-F001`) y `F002` (`ORAL-F002`) comparten el mismo informante principal (`P001`), pero en la sesión del `2026-12-24` se han incorporado fuentes independientes de Nivel 1 y Nivel 2 (`F003`–`F012`).
@@ -67,7 +67,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | `P018` | -3 | Teodoro Rodríguez Andrés (Bisabuelo materno) | `deceased` | `strong_signal` | `partial` | [Teodoro_Rodríguez.md](personas/Teodoro_Rodríguez.md) |
 | `P019` | -3 | Elvia Tagarro Martínez (Bisabuela materna) | `deceased` | `moderate_signal` | `partial` | [Elvia_Tagarro.md](personas/Elvia_Tagarro.md) |
 | `P005` | -2 | Eduardo Ugarte Martínez (Abuelo paterno) | `deceased` | `strong_signal` | `partial` | [Eduardo_Abuelo_Paterno.md](personas/Eduardo_Abuelo_Paterno.md) |
-| `P030` | -2 | María Alicia Ugarte Martínez (Tía abuela paterna) | `deceased` | `moderate_signal` | `partial` | [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md) |
+| `P030` | -2 | María Alicia Ugarte Martínez (Tía abuela paterna) | `deceased` | `strong_signal` | `partial` | [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md) |
 | `P006` | -2 | Pilar Núñez-Polo Pellón (Abuela paterna) | `deceased` | `strong_signal` | `partial` | [Pilar_Abuela_Paterna.md](personas/Pilar_Abuela_Paterna.md) |
 | `P020` | -2 | María Dolores Núñez-Polo Pellón («Loli», tía abuela paterna) | `deceased` | `strong_signal` | `partial` | [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md) |
 | `P021` | -2 | Alfonso Núñez-Polo Pellón (Tío abuelo paterno) | `deceased` | `strong_signal` | `stub` | [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md) |

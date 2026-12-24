@@ -16,7 +16,7 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
   - `living`: **4 personas** (`P001`, `P002`, `P010`, `P011`) — **bloqueadas** para búsqueda web.
   - `unknown`: **12 personas** (`P003`, `P004`, `P008`, `P012`, `P013`, `P023`–`P028`, `P031`) — **bloqueadas** para búsqueda web nominal hasta confirmar fallecimiento.
   - `deceased` confirmados: **15 personas** (`P005`, `P006`, `P007`, `P009`, `P014`, `P015`, `P016`, `P017`, `P018`, `P019`, `P020`, `P021`, `P022`, `P029`, `P030`) — habilitadas para verificación en archivos y en línea.
-- **Fuentes**: **14 fuentes** (`F001`–`F014`: 5 Nivel 1, 6 Nivel 2, 3 Nivel 3).
+- **Fuentes**: **15 fuentes** (`F001`–`F015`: 5 Nivel 1, 7 Nivel 2, 3 Nivel 3).
 - **Pendientes**: **8 preguntas abiertas** (`Q001`–`Q006`, `Q008`–`Q009`; `Q007` resuelta) y **3 discrepancias** (`D001`–`D003`).
 
 ## Prioridades inmediatas por eje geográfico
