@@ -52,3 +52,10 @@
 - Ramón pareja de Emma, Pablo y Miguel sus hijos: SÍ.
 - Pendiente preguntar a su padre: nombre completo de Mari y madre de Pilar (mujer de Jesús).
 - Madre Yolanda y tía Emma estudiaron en las Mercedarias de Santander (confirmado 24/12/2026).
+
+## Confirmaciones 24/12/2026
+- Madre: Yolanda Álvarez Rodríguez. Padre: Eduardo Ugarte Núñez-Polo.
+- Eduardo de Ampuero; padre vivió Ampuero y Laredo, trabaja en MAPFRE; madre en Banco Santander; Pellón en San Pantaleón de Aras correcto.
+- Tía: María Emma Álvarez Rodríguez; primos Pablo y Miguel Arteaga Álvarez.
+- Mercedarias Santander confirmado.
+- Hipótesis bisabuela Pilar Pellón García correcta (según Eduardo).
