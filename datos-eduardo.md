@@ -67,3 +67,4 @@
 - Miguel Arteaga Álvarez 30-12-2002.
 - Leonisa Vidal Vidal falleció La Mata del Páramo 21-9-2019, 103 años (infoesquelas).
 - Eduardo y Juan: CEIP Miguel Primo de Rivera e IES José del Campo, Ampuero.
+- Confirmado: María Alicia Ugarte Martínez es hermana del abuelo Eduardo.
