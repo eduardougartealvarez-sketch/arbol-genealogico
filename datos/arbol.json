@@ -618,26 +618,27 @@
       "sexo": "M",
       "estado_vital": "deceased",
       "nivel_evidencia": "strong_signal",
-      "estado_perfil": "stub",
+      "estado_perfil": "partial",
       "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
       "defuncion": {
-        "fecha": "antes de 2023",
+        "fecha": "entre 1988 y 2023",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "[COMPLETAR] (documentado en Madrid en 1957–1975)",
+      "origen": "[COMPLETAR] (documentado en Madrid en 1953–1989)",
       "residencia_actual": null,
-      "ocupacion": "Socio / administrador en Productos S. Arango, S.L. (Madrid)",
+      "ocupacion": "Inventor (7 patentes y modelos de utilidad OEPM, 1953–1989); socio / administrador en Productos S. Arango, S.L. (Madrid)",
       "ficha_boveda": "boveda/personas/Alfonso_Nunez-Polo_Pellon.md",
       "fuentes": [
         "F005",
         "F006",
-        "F007"
+        "F007",
+        "F027"
       ],
-      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y María/Mari P031). Citado como «Alfonso (†)» tanto en la esquela de María Dolores (18/01/2023, F006) como en la de Pilar (12/07/2024, F005), por lo que falleció antes del 18 de enero de 2023. Documentado en Madrid (Avda. de Reina Victoria, n.º 4) en el Modelo de Utilidad OEPM ES-0209013-U junto a Tito Mazzi Lavagna («Dispositivo antideslumbrante para vehículos automóviles», 1975) y en sentencia del BOE de 23/01/1962 relativa a Productos S. Arango, S.L. (escritura de 17/06/1957, adquisición de participaciones de Lucía Casarrubios Pérez) (F007)."
+      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y María/Mari P031). Citado como «Alfonso (†)» tanto en la esquela de María Dolores (18/01/2023, F006) como en la de Pilar (12/07/2024, F005), por lo que falleció antes del 18 de enero de 2023; su última solicitud oficial localizada en la OEPM es del 29/08/1988 (publicada y concedida en 1989, F027), acotando su defunción a «entre 1988 y 2023». Documentado en Madrid durante más de tres décadas como inventor de 7 patentes y modelos de utilidad cotejados en la OEPM/INVENES (1953–1989, F007 y F027): soporte/peana para balanzas (ES0038628 U, 1953), enchufe hembra portátil (ES0042709 U, 1954), nivel e inclinómetro de burbuja (ES0231456 A1, 1956), perfeccionamiento pendular de nivel (ES0254990 A1, 1960), interruptores/conmutadores/pulsadores eléctricos junto a Tito Mazzi Lavagna (ES0297985 A1, 1964), dispositivo antideslumbrante con luz polarizada junto a Tito Mazzi Lavagna (ES0209013 U, 1975–1976) y autorradio perfeccionado con regleta extraíble antirrobo (ES1007596 U, 1988–1989). Evolución de domicilios en Madrid: c/ Teruel 2 / 2-2.º (1953–1954), c/ Ríos Rosas 15 dupl. (1960), c/ Ríos Rosas 31 (1964) y Avda. Reina Victoria 4 (1975–1989); agente de la propiedad industrial Víctor Gil Vega (en 1960, 1964 y 1988). Además consta en sentencia del BOE de 23/01/1962 relativa a Productos S. Arango, S.L. (escritura de 17/06/1957, adquisición de participaciones de Lucía Casarrubios Pérez) (F007)."
     },
     {
       "id": "P022",
@@ -4488,12 +4489,12 @@
     },
     {
       "id": "F007",
-      "titulo": "OEPM (ES-0209013-U, 1975) y BOE (23/01/1962) — Alfonso Núñez-Polo Pellón",
+      "titulo": "OEPM (ES-0209013-U, 1975–1976) y BOE (23/01/1962) — Alfonso Núñez-Polo Pellón",
       "nivel": 1,
       "tipo": "registro_oficial",
       "fecha_registro": "2026-12-24",
       "ubicacion": "http://www.oepm.es/pdf/ES/0000/000/00/20/90/ES-0209013_U.pdf y https://www.boe.es/boe/dias/1962/01/23/pdfs/A01080-01094.pdf",
-      "notas": "PDFs oficiales cotejados (se corrige la nota previa de «cordón de zapatos / 1965»). Modelo de Utilidad n.º 209013 solicitado por D. Alfonso Núñez-Polo Pellón (Madrid, Reina Victoria, 4) y D. Tito Mazzi Lavagna (Lope de Rueda, 34) por un «Dispositivo antideslumbrante para vehículos automóviles» (abril de 1975 en OCR). Sentencia del BOE de 23/01/1962 sobre arrendamientos urbanos de Productos S. Arango, S.L. (Cea Bermúdez, Madrid, laboratorio químico-farmacéutico/veterinario constituido el 23/03/1946): refleja escritura de 17/06/1957 por la que D. Alfonso Núñez-Polo Pellón adquirió las acciones y derechos de D.ª Lucía Casarrubios Pérez."
+      "notas": "PDFs oficiales cotejados (se corrige la nota previa de «cordón de zapatos / 1965» y la lectura OCR «abril de 1975»). Modelo de Utilidad ES0209013 (solicitud U0209013 de 11/01/1975, publicación U 01/04/1976, concesión manuscrita en portada 25/06/1976 y publicación Y 16/08/1976 según INVENES, F027) solicitado por D. Alfonso Núñez-Polo Pellón (Madrid, Reina Victoria, 4) y D. Tito Mazzi Lavagna (Lope de Rueda, 34) por un «Dispositivo antideslumbrante para vehículos automóviles». Sentencia del BOE de 23/01/1962 sobre arrendamientos urbanos de Productos S. Arango, S.L. (Cea Bermúdez, Madrid, laboratorio químico-farmacéutico/veterinario constituido el 23/03/1946): refleja escritura de 17/06/1957 por la que D. Alfonso Núñez-Polo Pellón adquirió las acciones y derechos de D.ª Lucía Casarrubios Pérez."
     },
     {
       "id": "F008",
@@ -4665,6 +4666,15 @@
       "fecha_registro": "2026-12-25",
       "ubicacion": "https://www.familysearch.org/es/tree/person/details/G2K3-MNT",
       "notas": "Extraído el 24/12/2026. Rama Tagarro (León), personas P100–P119 y vínculo con Elvia Tagarro Martínez (P019, 1915–1976 según FamilySearch). Árbol de terceros; Nivel 3, pendiente de verificación documental (Nivel 1/2)."
+    },
+    {
+      "id": "F027",
+      "titulo": "OEPM / INVENES — Catálogo de 7 patentes y modelos de utilidad de Alfonso Núñez-Polo Pellón (1953–1989)",
+      "nivel": 1,
+      "tipo": "registro_oficial",
+      "fecha_registro": "2026-12-25",
+      "ubicacion": "https://consultas2.oepm.es/InvenesWeb/detalle?referencia=U0038628 · http://www.oepm.es/pdf/ES/0000/000/00/03/86/ES-0038628_U.pdf · http://www.oepm.es/pdf/ES/0000/000/00/04/27/ES-0042709_U.pdf · http://www.oepm.es/pdf/ES/0000/000/00/23/14/ES-0231456_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/25/49/ES-0254990_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/29/79/ES-0297985_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/20/90/ES-0209013_U.pdf · http://www.oepm.es/pdf/ES/0000/000/01/00/75/ES-1007596_U.pdf",
+      "notas": "Cotejo de PDFs oficiales de la OEPM y fichas bibliográficas de INVENES (consultado el 25/12/2026) para los 7 expedientes de P021 en Madrid (1953–1989): (1) ES0038628 / U0038628 (sol. 26/08/1953, pub. U 16/11/1953, Y 01/03/1954), «Soporte o peana supletoria para las patas de balanzas comerciales de mostrador o domésticas de mesa», c/ Teruel 2; (2) ES0042709 / U0042709 (sol. 25/06/1954, pub. U 16/08/1954, Y 01/02/1955), «Enchufe hembra portátil adaptable a cualquier cable de conducción eléctrica», c/ Teruel 2-2.º (corrige OCR 8-2.º); (3) ES0231456 / P0231456 (sol. 19/10/1956, pub. A1 01/04/1957, CIP G01), «Un aparato para determinar niveles y medir inclinaciones en grados, así como en centímetros por metro lineal», Madrid; (4) ES0254990 / P0254990 (sol. 15/01/1960, pub. A1 01/07/1960, CIP G01C 9/00), «Perfeccionamientos en aparatos para determinar niveles y medir inclinaciones» (mejora pendular de la patente 231.456; corrige OCR 251.456), c/ Ríos Rosas 15 dupl., agente Víctor Gil Vega; (5) ES0297985 / P0297985 (sol. 24/03/1964, pub. A1 16/05/1964, CIP H01H/H01R/H02), «Perfeccionamientos en la fabricación de dispositivos interruptores, conmutadores y pulsadores de timbre eléctricos», junto a Tito Mazzi Lavagna (c/ Lope/López de Rueda 34), c/ Ríos Rosas 31, agente Víctor Gil Vega; (6) ES0209013 / U0209013 (sol. 11/01/1975, pub. U 01/04/1976, concesión manuscrita 25/06/1976, Y 16/08/1976, CIP B60J 3/06 / B60R), «Dispositivo antideslumbrante para vehículos automóviles», junto a Tito Mazzi Lavagna (Lope de Rueda 34), Avda. Reina Victoria 4; (7) ES1007596 / U8802619 (sol. 29/08/1988, pub. U 16/02/1989, Y 16/08/1989, CIP B60R 11/02), «Autorradio perfeccionado» (regleta frontal extraíble de bolsillo antirrobo), Avda. Reina Victoria 4 (28003 Madrid), agente Víctor Gil Vega. Límites técnicos respetados: ceo.oepm.es devuelve HTTP 404/F5 y el buscador interactivo de InvenesWeb exige reCAPTCHA."
     }
   ],
   "discrepancias": [

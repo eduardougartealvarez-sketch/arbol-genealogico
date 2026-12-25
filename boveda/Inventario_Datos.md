@@ -1,13 +1,13 @@
 ---
 type: data_inventory
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, inventario, fuentes, documentos, privacidad]
 ---
 
 # Inventario de datos y fuentes
 
-Control centralizado de las **24 fuentes registradas (`F001`–`F024`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
+Control centralizado de las **27 fuentes registradas (`F001`–`F027`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
 ## 1. Fuentes registradas en `datos/arbol.yaml`
 
@@ -19,7 +19,7 @@ Control centralizado de las **24 fuentes registradas (`F001`–`F024`)** en [dat
 | `F004` | BOE 06/03/1939 y refs. 27–30/04/1937, Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-BOE-1939-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: El Dueso (Santoña), separación 1939, ref. Málaga 1937 |
 | `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024, *El Diario Montañés* / Funeraria La Montañesa) | 2 | `prensa_esquela` | `ESQ-2024-PILAR` | `transcription` | `secondary` | `direct` | `P006`, `P005`, `P003`, `P004`, `P001`, `P002`, `P020`, `P021`, Mari |
 | `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2023-MDOLORES` | `transcription` | `secondary` | `direct` | `P020`: Santander / San Pantaleón de Aras (Voto), 94 años |
-| `F007` | OEPM (`ES-0209013-U`, 1975) y BOE (`23/01/1962`) — Alfonso Núñez-Polo Pellón | 1 | `registro_oficial` | `OFIC-OEPM-BOE-ALFONSO` | `original` (PDFs) | `primary` | `direct` | `P021`: Madrid (Reina Victoria 4), *Dispositivo antideslumbrante*, *Productos S. Arango, S.L.* (1957) |
+| `F007` | OEPM (`ES-0209013-U`, 1975–1976) y BOE (`23/01/1962`) — Alfonso Núñez-Polo Pellón | 1 | `registro_oficial` | `OFIC-OEPM-BOE-ALFONSO` | `original` (PDFs) | `primary` | `direct` | `P021`: Madrid (Reina Victoria 4), *Dispositivo antideslumbrante* (sol. `11/01/1975`, pub. `01/04/1976`, conc. `25/06/1976`), *Productos S. Arango, S.L.* (1957) |
 | `F008` | BOE núm. 104 (01/05/1962) y núm. 214 (07/09/1978) — Veterinarios Titulares | 1 | `boletin_oficial` | `OFIC-BOE-VET` | `original` (PDFs) | `primary` | `direct` | `P005`: admitido a oposiciones del Cuerpo de Veterinarios Titulares |
 | `F009` | Esquela de Cilinio Álvarez Vidal (05/11/2021, *El Diario Montañés*) | 2 | `prensa_esquela` | `ESQ-2021-CILINIO` | `transcription` | `secondary` | `direct` | `P007`, `P008`, `P004`, `P010`–`P013`, `P003`, `P001`, `P002` |
 | `F010` | Esquela y prensa leonesa de Leonisa Vidal y Vidal (2016–2019) | 2 | `prensa_y_esquela` | `ESQ-2019-LEONISA` | `transcription` *(íntegra)* | `secondary` | `direct` | `P009`, `P017`, `P007`, `P023`–`P028` (`P025`/`P026`/`P028` †) en La Mata del Páramo |
@@ -37,6 +37,9 @@ Control centralizado de las **24 fuentes registradas (`F001`–`F024`)** en [dat
 | `F022` | BOE 07/09/1977 y esquela de Juan Carlos Ateca Núñez-Polo (31/08/2019) | 1 | `boletin_y_esquela` | `OFIC-BOE-1977-ATECA` | `original` (PDF BOE) + `transcription` | `primary` | `direct` | `P054` (BOE 1977; †31/08/2019 Santander, PP. Franciscanos) |
 | `F023` | Registros públicos y culturales de nietos Ateca Núñez-Polo (Madrid, UPV/UV, FELISA) | 1 | `registro_y_publicaciones` | `OFIC-MAD-2026-ATECA` | `original` (PDF) + `secondary` | `primary` | `direct` | `P062` (UPV/UV), `P063` (Comunidad de Madrid 2026), `P064` (FELISA / Premios) |
 | `F024` | BOE 24/02/1989 — Teodoro Rodríguez Tagarro (Salto de Peñacorada, río Esla) | 1 | `boletin_oficial` | `OFIC-BOE-1989-PENACORADA` | `original` (PDF BOE) | `primary` | `direct` | `P068`: exp. `CE-739`, aprovechamiento hidroeléctrico Peñacorada (DNI omitido) |
+| `F025` | Árbol de antepasados de María Dolores Pilar Pellón García (`LZQ5-D9Q`) en FamilySearch | 3 | `arbol_terceros_familysearch` | `TERC-FS-PELLON` | `derivative` | `indeterminable` | `lead-only` | `P070`–`P099` y vínculo con `P029` (rama Pellón, pendiente de verificación Nivel 1/2) |
+| `F026` | Árbol de antepasados de Elvia Tagarro Martínez (`G2K3-MNT`) en FamilySearch | 3 | `arbol_terceros_familysearch` | `TERC-FS-TAGARRO` | `derivative` | `indeterminable` | `lead-only` | `P100`–`P119` y vínculo con `P019` (rama Tagarro, pendiente de verificación Nivel 1/2) |
+| `F027` | OEPM / INVENES — Catálogo de 7 patentes y modelos de utilidad de Alfonso Núñez-Polo Pellón (1953–1989) | 1 | `registro_oficial` | `OFIC-OEPM-INVENES-P021` | `original` (PDFs + INVENES) | `primary` | `direct` | `P021`: `ES0038628 U`, `ES0042709 U`, `ES0231456 A1`, `ES0254990 A1`, `ES0297985 A1`, `ES0209013 U`, `ES1007596 U` (Madrid, 1953–1989) |
 
 ## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 

@@ -7,7 +7,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P119`, `FAM001`–`FAM048`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F026` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P119`, `FAM001`–`FAM048`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F027` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
 
 > **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **75** personas `deceased`, **21** `living` y **23** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3): rama Pellón hasta la generación -7 y rama Tagarro hasta la -9.
 
@@ -77,7 +77,7 @@ Generación -2 -> -1 -> 0 -> +1 (Ramas principales y colaterales)
 - **Cilinio Álvarez Vidal** (`P007`, `deceased`, `strong_signal`, `partial`, n. 1936-09-16, f. 2021-11-05) — [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md)
 - **Emma Rodríguez Tagarro** (`P008`, `living`, `strong_signal`, `partial`, n. 1943-07-05) — [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md)
 - **María Dolores Núñez-Polo Pellón** (`P020`, `deceased`, `strong_signal`, `partial`, n. entre 1928 y 1929, f. 2023-01-18) — [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md)
-- **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `stub`, f. antes de 2023) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)
+- **Alfonso Núñez-Polo Pellón** (`P021`, `deceased`, `strong_signal`, `partial`, f. entre 1988 y 2023) — [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md)
 - **Eloina Álvarez Vidal** (`P023`, `unknown`, `moderate_signal`, `stub`, n. entre 1933 y 1934) — [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md)
 - **Carmina Álvarez Vidal** (`P024`, `unknown`, `moderate_signal`, `stub`) — [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md)
 - **Antonio Álvarez Vidal** (`P025`, `deceased`, `moderate_signal`, `stub`, f. antes de 2019) — [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md)

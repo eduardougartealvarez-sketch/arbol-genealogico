@@ -1,7 +1,7 @@
 ---
 type: research_log
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, registro, investigacion, fuentes, negativos, citas]
 ---
 
@@ -75,7 +75,23 @@ Diario cronológico de sesiones, aportes de fuentes y búsquedas (positivas, hip
 | `2026-12-24` | `Q009` / `P018`, `P019`, `P022` | Web abierta (`molinosacem.com`, `molinologia.es`) | `"MOLINUM" "43" "Sorriba del Esla" "Beatriz Rodríguez Rodríguez"` | El buscador devuelve referencias al portal ACEM/repositorio pero no indexa el texto íntegro del artículo. | `parcial` / `bloqueado` | `WEB-PARC-2026-MOLINUM` | Consultar directamente el PDF en `molinologia.es` o biblioteca ACEM para resolver `D002`. |
 | `2026-12-24` | Expansión colaterales (`P032`, `P009`, `P011`) | Prensa y esquelas digitales (Cantabria y León) | `"José Ugarte Martínez" Ampuero`; `"Honorio/Lino/Ricardo/Antonio Francisco" "La Mata del Páramo"`; `"Antonio/Hortensia/Ángel Álvarez Vidal" León esquela`; `"Arteaga Ranero" esquela Santander` | No se hallaron esquelas digitales para esos nombres exactos (posibles fechas anteriores a digitalización o diferencias de apellido; `P011` sigue vivo en activo). | `negativo verificado` (solo ámbito web) | `WEB-NEG-2026-EXPANSION` | Completar por vía registral (Ampuero, San Pedro Bercianos) o entrevista familiar. |
 
-## 3. Enlaces relacionados
+## 3. Sesión de investigación web (`2026-12-25`)
+
+### A. Hallazgos positivos y correcciones (`F027`, `F007`)
+
+| Fecha | ID / Grupo | Objetivo (`Q###` / `P###`) | Fuente / archivo | Hallazgo verificado (cita por capas resumida) | Resultado | Implicación y siguiente paso |
+|---|---|---|---|---|---|---|
+| `2026-12-25` | `F027` / `OFIC-OEPM-INVENES-P021` | `Q002`, `Q008` / `P021` | OEPM (`oepm.es/pdf/`) e INVENES (`consultas2.oepm.es/InvenesWeb/detalle`) | Cotejados los PDFs oficiales y fichas bibliográficas de **7 patentes y modelos de utilidad** de D. Alfonso Núñez-Polo Pellón en Madrid (1953–1989): `ES0038628 U` (sol. `26/08/1953`, pub. U `16/11/1953`, Y `01/03/1954`, soporte/peana para balanzas, c/ Teruel 2); `ES0042709 U` (sol. `25/06/1954`, pub. U `16/08/1954`, Y `01/02/1955`, enchufe hembra portátil, c/ Teruel 2-2.º); `ES0231456 A1` (sol. `19/10/1956`, pub. A1 `01/04/1957`, nivel e inclinómetro de burbuja); `ES0254990 A1` (sol. `15/01/1960`, pub. A1 `01/07/1960`, nivel pendular que perfecciona la `231.456`, c/ Ríos Rosas 15 dupl., agente Víctor Gil Vega); `ES0297985 A1` (sol. `24/03/1964`, pub. A1 `16/05/1964`, interruptores/conmutadores/pulsadores eléctricos junto a Tito Mazzi Lavagna, c/ Ríos Rosas 31, agente Víctor Gil Vega); `ES0209013 U` (sol. `11/01/1975`, pub. U `01/04/1976`, concesión ms. `25/06/1976`, Y `16/08/1976`, dispositivo antideslumbrante con luz polarizada junto a Tito Mazzi Lavagna, Avda. Reina Victoria 4); `ES1007596 U` (sol. `29/08/1988`, pub. U `16/02/1989`, Y `16/08/1989`, autorradio perfeccionado con regleta frontal extraíble antirrobo, Avda. Reina Victoria 4, agente Víctor Gil Vega); consultado el 2026-12-25. | `positivo` (Nivel 1) | Eleva `P021` de `stub` a `partial`, acota su defunción a `entre 1988 y 2023` y documenta 36 años de actividad inventiva en Madrid. Solicitar partida literal en Registro Civil Único de Madrid para nacimiento/defunción. |
+| `2026-12-25` | `F007` / corrección OCR | `Q002`, `Q008` / `P021` | OEPM / INVENES (`U0209013`, `P0254990`, `U0042709`) | Correcciones verificadas visualmente sobre portada PDF y ficha INVENES: (1) `ES0209013 U` fue solicitado el `11/01/1975` (no «abril de 1975»), publicado `01/04/1976`, concedido `25/06/1976` (anotación manuscrita `F.c. 25-6-1976`) y `Y` `16/08/1976`; (2) en `ES0254990 A1` la patente previa citada es `231.456` (no OCR `251.456`); (3) en `ES0042709 U` el domicilio es `calle de Teruel, número 2 - 2.º` (no OCR `8 - 2.º`). | `positivo` / `corrección` (Nivel 1) | Corrige `F007` y los datos OCR en `datos/arbol.yaml` y en la ficha de `P021`. |
+
+### B. Homónimos descartados y resultados negativos / bloqueos técnicos (`2026-12-25`)
+
+| Fecha | Objetivo (`Q###` / `P###`) | Fuente / archivo | Consulta exacta / observación | Cobertura verificada y lagunas | Resultado | `independence_group` | Implicación y siguiente paso |
+|---|---|---|---|---|---|---|---|
+| `2026-12-25` | `P021` (homónimos) | Google Patents, Patentados.com, archivos de Getafe | `"Alfonso Núñez-Polo" patent OR invención`; `"Alfonso Núñez-Polo"` (1912–1926) | **Miguel Núñez Polo** (inventor contemporáneo de aerogeneradores en *Acciona Windpower* / *Nordex Energy Spain*) y **Alfonso Núñez-Polo Velázquez** (concejal y director de banda municipal en Getafe, 1912–1926). | `descartado` | `DESCARTADOS-P021` | Sin vínculo documentado con `P021` (`Núñez-Polo Pellón`). |
+| `2026-12-25` | `P021` (patentes internacionales, marcas y diseños) | Google Patents, Espacenet, WIPO PATENTSCOPE, Lens.org, Patentados.com, `oepm.es`, `ceo.oepm.es`, `InvenesWeb` | Búsquedas por `"Núñez-Polo Pellón"`, `"Nuñez-Polo Pellon"`, `"Alfonso Núñez-Polo"`, `"Tito Mazzi Lavagna"`, `"Reina Victoria, 4"`, `"Ríos Rosas"`, `"Teruel, 2"` y exclusiones por número de expediente | Sin resultados atribuibles a `P021` en bases internacionales ni en marcas/diseños industriales o índices públicos del BOPI. **Límites técnicos respetados:** `ceo.oepm.es` devolvió HTTP 404/F5 y el buscador interactivo de `InvenesWeb` exige reCAPTCHA (no evadido). | `negativo verificado` / `bloqueado` | `WEB-NEG-2026-P021-PATENTES` | Podrían existir expedientes antiguos adicionales no indexados o con OCR degradado; si se desea exhaustividad absoluta, consultar manualmente el buscador de `InvenesWeb` o el archivo histórico de la OEPM. |
+
+## 4. Enlaces relacionados
 
 - Inventario de fuentes: [Inventario_Datos.md](./Inventario_Datos.md)
 - Preguntas abiertas (`Q001`–`Q009`): [Preguntas_Abiertas.md](./Preguntas_Abiertas.md)

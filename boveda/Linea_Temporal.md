@@ -1,7 +1,7 @@
 ---
 type: timeline
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, linea-temporal, cronologia, metodologia]
 ---
 
@@ -26,21 +26,27 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `1941-09-13` | [Agapito Barriocanal Arriola](personas/Agapito_Barriocanal_Arriola.md) (`P033`, `deceased`) | Cofundador de los Encierros de Ampuero (traslado de vaquillas tras la inundación de 1941). | Ampuero, Cantabria | `F021` | 2 |
 | `1943-07-05` | [Emma Rodríguez Tagarro](personas/Emma_Abuela_Materna.md) (`P008`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1949–1950` *(est.)* | [Bernardo Argos Ortiz](personas/Bernardo_Argos_Ortiz.md) (`P038`, `deceased`) | Nacimiento estimado (71 años al fallecer en mayo de 2021). | `[COMPLETAR]` | `F020` | 2 |
+| `1953-08-26` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES0038628 U` (*Soporte o peana supletoria para las patas de balanzas*); pub. U `16/11/1953`, Y `01/03/1954`. | Madrid (c/ Teruel, 2) | `F027` | 1 |
+| `1954-06-25` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES0042709 U` (*Enchufe hembra portátil adaptable a cualquier cable*); pub. U `16/08/1954`, Y `01/02/1955`. | Madrid (c/ Teruel, 2-2.º) | `F027` | 1 |
+| `1956-10-19` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Patente de Invención OEPM `ES0231456 A1` (*Aparato para determinar niveles y medir inclinaciones*); pub. A1 `01/04/1957`. | Madrid | `F027` | 1 |
 | `1957-06-17` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Escritura de prórroga y adquisición de participaciones de *Productos S. Arango, S.L.* (citada en sentencia BOE de 23/01/1962). | Madrid | `F007` | 1 |
 | `1958–1959` *(est.)* | [Maribel Francisco Álvarez](personas/Maribel_Francisco_Alvarez.md) (`P065`, `living`) | Nacimiento estimado (59 años en marzo de 2018). | La Mata del Páramo, León | `F010` | 2 |
 | `1959–1960` *(est.)* | [José Eduardo Barriocanal Ugarte](personas/Jose_Eduardo_Barriocanal_Ugarte.md) (`P037`, `deceased`) | Nacimiento estimado (60 años al fallecer en noviembre de 2020). | Ampuero, Cantabria | `F021` | 2 |
+| `1960-01-15` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Patente de Invención OEPM `ES0254990 A1` (*Perfeccionamientos en aparatos para determinar niveles y medir inclinaciones*, mejora pendular de `231.456`); pub. A1 `01/07/1960`. | Madrid (c/ Ríos Rosas, 15 dupl.) | `F027` | 1 |
 | `1960-07-22` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Depósito de `28.547` pesetas en la Caja General de Depósitos por «Obras Base Aérea de Matacán (Salamanca)» (publicado en BOE `1982-09-02`). | Salamanca | `F017` | 1 |
 | `1962-05-01` | [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`P005`, `deceased`) | Admitido a oposiciones del Cuerpo de Veterinarios Titulares (BOE núm. 104). | España | `F008` | 1 |
+| `1964-03-24` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Patente de Invención OEPM `ES0297985 A1` (*Interruptores, conmutadores y pulsadores de timbre eléctricos*) junto a Tito Mazzi Lavagna; pub. A1 `16/05/1964`. | Madrid (c/ Ríos Rosas, 31) | `F027` | 1 |
 | `1965` | [Agapito Barriocanal Arriola](personas/Agapito_Barriocanal_Arriola.md) (`P033`, `deceased`) | Patrono fundador de la *Fundación Nuestra Señora Bien Aparecida* (origen del IES José del Campo). | Ampuero, Cantabria | `F021` | 2 |
 | `1965-07-26` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) (`P003`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1968-10-26` | [María Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) (`P010`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `1970-09-28` | [Yolanda Álvarez Rodríguez](personas/Madre_Alvarez.md) (`P004`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
-| `1975-04` *(OCR)* | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES-0209013-U` (*Dispositivo antideslumbrante para vehículos automóviles*) junto a Tito Mazzi Lavagna. | Madrid | `F007` | 1 |
+| `1975-01-11` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES0209013 U` (*Dispositivo antideslumbrante para vehículos automóviles*) junto a Tito Mazzi Lavagna; pub. U `01/04/1976`, conc. ms. `25/06/1976`, Y `16/08/1976`. | Madrid (Avda. Reina Victoria, 4) | `F007`, `F027` | 1 |
 | `1977-09-07` | [Juan Carlos Ateca Núñez-Polo](personas/Juan_Carlos_Ateca_Nunez-Polo.md) (`P054`, `deceased`) | Convocatoria oficial en BOE (`A20061-20071.pdf`, n.º 4). | España | `F022` | 1 |
 | `1978-09-07` | [Eduardo Ugarte Martínez](personas/Eduardo_Abuelo_Paterno.md) (`P005`, `deceased`) | Admitido a pruebas selectivas del Cuerpo de Veterinarios Titulares (BOE núm. 214). | España | `F008` | 1 |
 | `1980-02-12` | [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`P007`, `deceased`) | Lista provisional de excluidos (apdo. 2.1.C) en oposición a Gestión de la Hacienda Pública / Gestión Aduanera (BOE). | España | `F016` | 1 |
 | `1980-03-29` | [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`P007`, `deceased`) | Alta como colegiado n.º `1059` en el COITMinas de Castilla y León y Cantabria (demarcación Cantabria). | Cantabria | `F018` | 1 |
 | `1984–1985` *(est.)* | [Camino Javares Francisco](personas/Camino_Javares_Francisco.md) (`P066`, `living`) | Nacimiento estimado (33 años en marzo de 2018). | La Mata del Páramo, León | `F010` | 2 |
+| `1988-08-29` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES1007596 U` (*Autorradio perfeccionado*, regleta extraíble antirrobo); pub. U `16/02/1989`, Y `16/08/1989`. | Madrid (Avda. Reina Victoria, 4) | `F027` | 1 |
 | `1989-02-24` | [Teodoro Rodríguez Tagarro](personas/Teodoro_Rodriguez_Tagarro.md) (`P068`, `unknown`) | Expediente `CE-739` en BOE sobre el aprovechamiento hidroeléctrico de Peñacorada en el río Esla. | Cistierna, León | `F024` | 1 |
 | `1993-01-29` | Molino de Teodoro (`P018`, `F011`) | Resolución CHD de 11/01/1993 (BOE núm. 25): convoca a `P018` el **02/03/1993 (10:45 h)** en Cistierna para acta previa a la ocupación (proyecto aprobado `1989-04-29`, cota 920,80 m). | Sorriba del Esla, Cistierna, León | `F011` | 1 |
 | `1994` / `~2002` *(D002)* | Molino de Teodoro (`F002` vs. `F012`) | Expropiación (`1994`), litigios de reversión (`~2002`) y negativa oficial CHD (`2008-03`). | Sorriba del Esla, Cistierna, León | `F002`, `F012` | 2 / 3 |

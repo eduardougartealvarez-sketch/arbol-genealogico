@@ -1,7 +1,7 @@
 ---
 type: index
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, indice, boveda, ugarte, alvarez]
 ---
 
@@ -60,7 +60,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | `P007` | -2 | Cilinio Álvarez Vidal | `deceased` | `strong_signal` | `partial` | [Cilinio_Abuelo_Materno.md](personas/Cilinio_Abuelo_Materno.md) |
 | `P008` | -2 | Emma Rodríguez Tagarro | `living` | `strong_signal` | `partial` | [Emma_Abuela_Materna.md](personas/Emma_Abuela_Materna.md) |
 | `P020` | -2 | María Dolores Núñez-Polo Pellón | `deceased` | `strong_signal` | `partial` | [Maria_Dolores_Nunez-Polo_Pellon.md](personas/Maria_Dolores_Nunez-Polo_Pellon.md) |
-| `P021` | -2 | Alfonso Núñez-Polo Pellón | `deceased` | `strong_signal` | `stub` | [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md) |
+| `P021` | -2 | Alfonso Núñez-Polo Pellón | `deceased` | `strong_signal` | `partial` | [Alfonso_Nunez-Polo_Pellon.md](personas/Alfonso_Nunez-Polo_Pellon.md) |
 | `P023` | -2 | Eloina Álvarez Vidal | `unknown` | `moderate_signal` | `stub` | [Eloina_Alvarez_Vidal.md](personas/Eloina_Alvarez_Vidal.md) |
 | `P024` | -2 | Carmina Álvarez Vidal | `unknown` | `moderate_signal` | `stub` | [Carmina_Alvarez_Vidal.md](personas/Carmina_Alvarez_Vidal.md) |
 | `P025` | -2 | Antonio Álvarez Vidal | `deceased` | `moderate_signal` | `stub` | [Antonio_Alvarez_Vidal.md](personas/Antonio_Alvarez_Vidal.md) |

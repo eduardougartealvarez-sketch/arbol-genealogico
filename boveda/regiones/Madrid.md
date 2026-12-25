@@ -1,20 +1,20 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, regiones, espana, madrid]
 evidence_tier: "strong_signal"
 ---
 
 # Madrid
 
-Madrid aparece en el árbol familiar en varias generaciones y fuentes independientes (`F001`, `F002`, `F003`, `F007`).
+Madrid aparece en el árbol familiar en varias generaciones y fuentes independientes (`F001`, `F002`, `F003`, `F007`, `F027`).
 
 ## Anclajes geográficos conocidos
 
 - **Residencia actual (`F001`)**: [Eduardo Ugarte Álvarez](../personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`).
 - **Etapa juvenil de la rama Núñez-Polo Pellón (`F002`)**: [Pilar Núñez-Polo Pellón](../personas/Pilar_Abuela_Paterna.md) (`P006`), [María Dolores Núñez-Polo Pellón](../personas/Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`) y **Mari** vivieron de jóvenes juntas en Madrid.
-- **Alfonso Núñez-Polo Pellón (`F007`, Nivel 1)**: documentado en Madrid (Avenida de Reina Victoria, n.º 4) en agosto de 1965 en la OEPM (modelo de utilidad) y en el BOE en actos societarios de *Productos S. Arango, S.L.* (años 50–60) ([Alfonso_Nunez-Polo_Pellon.md](../personas/Alfonso_Nunez-Polo_Pellon.md), `P021`).
+- **Alfonso Núñez-Polo Pellón (`F007`, `F027`, Nivel 1)**: documentado en Madrid durante **1953–1989** en **7 patentes y modelos de utilidad de la OEPM/INVENES** (c/ Teruel, 2 / 2-2.º en 1953–1954; c/ Ríos Rosas, 15 dupl. en 1960; c/ Ríos Rosas, 31 en 1964; Avda. de Reina Victoria, 4 en 1975–1989) y en el BOE de `23/01/1962` por actos societarios de *Productos S. Arango, S.L.* (c/ Cea Bermúdez, escritura de `17/06/1957`) ([Alfonso_Nunez-Polo_Pellon.md](../personas/Alfonso_Nunez-Polo_Pellon.md), `P021`).
 - **Jesús Núñez-Polo Gómez de Zamora (`F002`, `F003`)**: destino/función administrativa en Prisiones en Madrid según tradición oral (`F002`); figura en el Escalafón General del Cuerpo de Prisiones publicado en la *Gaceta de Madrid* de 1933 (`F003`).
 
 ## Archivos y registros clave en Madrid
