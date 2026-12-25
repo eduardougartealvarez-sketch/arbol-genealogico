@@ -25,7 +25,7 @@ meta:
   titulo: Árbol Genealógico — Eduardo Ugarte Álvarez
   persona_raiz: P001
   version_esquema: '1.0'
-  actualizado: '2026-12-24'
+  actualizado: '2026-12-25'
   privacidad_personas_vivas: false
   marcador_pendiente: '[COMPLETAR]'
 personas:
@@ -492,10 +492,10 @@ personas:
   estado_perfil: partial
   generacion: -3
   nacimiento:
-    fecha: '[COMPLETAR]'
+    fecha: '1915-11-11'
     lugar: '[COMPLETAR]'
   defuncion:
-    fecha: '[COMPLETAR]'
+    fecha: '1976-07-03'
     lugar: '[COMPLETAR]'
   origen: Sorriba del Esla, Cistierna, León, España [lugar de nacimiento por confirmar]
   residencia_actual: null
@@ -505,7 +505,8 @@ personas:
   - F002
   - F012
   - F013
-  notas: 'Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según referencia a MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; pendientes de verificación en Registro Civil de Cistierna / AHDL antes de pasarlas a campos vitales.'
+  - F026
+  notas: 'Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según referencia a MOLINUM (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; actualizadas desde FamilySearch F026 (G2K3-MNT: n. 11/11/1915 Nava de los Caballeros, Gradefes, León; † 3/7/1976 Sorriba, Cistierna, León), pendientes de verificación en Registro Civil de Cistierna / AHDL antes de pasarlas a campos vitales.'
 - id: P020
   nombre: María Dolores
   primer_apellido: Núñez-Polo
@@ -742,6 +743,7 @@ personas:
   - F002
   - F006
   - F013
+  - F025
   notas: Bisabuela paterna, esposa de Jesús Núñez-Polo Gómez de Zamora (P016) y madre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Identidad y vínculo con San Pantaleón de Aras (Voto, Cantabria) confirmados por la familia el 24/12/2026 (F002), concordando con el registro de geneanet.org (F013) y el lugar del funeral de su hija María Dolores (F006). Estado vital deceased confirmado por la familia; pendiente de verificación documental Nivel 1 en San Pantaleón de Aras / AHD Santander (Q008).
 - id: P030
   nombre: María Alicia
@@ -1700,6 +1702,1156 @@ personas:
   - F002
   - F012
   notas: Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Teodoro (P068). Copropietario del Molino de Teodoro y portavoz familiar en las reclamaciones ante la CHD (2008). En julio de 2014 patrocinó, diseñó y costeó la recuperación de la Cruz del Molino en Sorriba del Esla en homenaje a sus antepasados molineros (F012).
+- id: P070
+  nombre: Genaro Agapito
+  primer_apellido: Pellón
+  segundo_apellido: García
+  nombre_completo: Genaro Agapito Pellón García
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -4
+  nacimiento:
+    fecha: '1864'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1942'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Genaro_Agapito_Pellon_Garcia.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Matrimonio con Dolores García Cagiga el 8/10/1892 en San Miguel de Aras (Cantabria), según FamilySearch. Hijo/a documentado en el árbol: Pilar Pellón García (P029). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P071
+  nombre: Dolores
+  primer_apellido: García
+  segundo_apellido: Cagiga
+  nombre_completo: Dolores García Cagiga
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -4
+  nacimiento:
+    fecha: '1870'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Dolores_Garcia_Cagiga.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Pilar Pellón García (P029). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P072
+  nombre: Rafael José Doroteo
+  primer_apellido: Martínez del Pellón
+  segundo_apellido: de los Cuetos
+  nombre_completo: Rafael José Doroteo Martínez del Pellón de los Cuetos
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '1829'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1870'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Rafael_Jose_Doroteo_Martinez_del_Pellon_de_los_Cuetos.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Agapito Pellón García (P070). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P073
+  nombre: Jacinta
+  primer_apellido: García
+  segundo_apellido: Pereda
+  nombre_completo: Jacinta García Pereda
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '1829'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1893'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Jacinta_Garcia_Pereda.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Agapito Pellón García (P070). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P074
+  nombre: Leonardo
+  primer_apellido: García
+  segundo_apellido: Conde
+  nombre_completo: Leonardo García Conde
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '1829'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Leonardo_Garcia_Conde.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Dolores García Cagiga (P071). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P075
+  nombre: Ruperta Isidora
+  primer_apellido: de la Cagiga
+  segundo_apellido: de la Torre
+  nombre_completo: Ruperta Isidora de la Cagiga de la Torre
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '1830'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1885'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Ruperta_Isidora_de_la_Cagiga_de_la_Torre.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Dolores García Cagiga (P071). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P076
+  nombre: Genaro Luis
+  primer_apellido: Martínez del Pellón
+  segundo_apellido: Alvarado
+  nombre_completo: Genaro Luis Martínez del Pellón Alvarado
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1794'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1830'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Genaro_Luis_Martinez_del_Pellon_Alvarado.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Rafael José Doroteo Martínez del Pellón de los Cuetos (P072). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P077
+  nombre: Juana
+  primer_apellido: de los Cuetos
+  segundo_apellido: Arce
+  nombre_completo: Juana de los Cuetos Arce
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1801'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1875'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juana_de_los_Cuetos_Arce.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Rafael José Doroteo Martínez del Pellón de los Cuetos (P072). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P078
+  nombre: Juan
+  primer_apellido: García Diego
+  segundo_apellido: Rebuelta
+  nombre_completo: Juan García Diego Rebuelta
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1791'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1864'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juan_Garcia_Diego_Rebuelta.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Jacinta García Pereda (P073). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P079
+  nombre: Thomasa
+  primer_apellido: Martínez de Pereda Gutiérrez
+  segundo_apellido: de Cubas
+  nombre_completo: Thomasa Martínez de Pereda Gutiérrez de Cubas
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1791'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Thomasa_Martinez_de_Pereda_Gutierrez_de_Cubas.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Jacinta García Pereda (P073). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P080
+  nombre: José
+  primer_apellido: García
+  segundo_apellido: Gutiérrez
+  nombre_completo: José García Gutiérrez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1791'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1885'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Jose_Garcia_Gutierrez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Leonardo García Conde (P074). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P081
+  nombre: Teresa
+  primer_apellido: Conde
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Teresa Conde
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1767'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1861'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Teresa_Conde.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Leonardo García Conde (P074). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P082
+  nombre: Felipe
+  primer_apellido: Cagiga
+  segundo_apellido: Gómez
+  nombre_completo: Felipe Cagiga Gómez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1801'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1853'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Felipe_Cagiga_Gomez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Ruperta Isidora de la Cagiga de la Torre (P075). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P083
+  nombre: Manuela
+  primer_apellido: de la Torre
+  segundo_apellido: Trecha
+  nombre_completo: Manuela de la Torre Trecha
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1800'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Manuela_de_la_Torre_Trecha.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Ruperta Isidora de la Cagiga de la Torre (P075). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P084
+  nombre: Juan Antonio
+  primer_apellido: Martínez del Pellón
+  segundo_apellido: de la Torre
+  nombre_completo: Juan Antonio Martínez del Pellón de la Torre
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1757'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1831'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juan_Antonio_Martinez_del_Pellon_de_la_Torre.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Luis Martínez del Pellón Alvarado (P076). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P085
+  nombre: María
+  primer_apellido: de Alvarado
+  segundo_apellido: del Cerro
+  nombre_completo: María de Alvarado del Cerro
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1829'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Maria_de_Alvarado_del_Cerro.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Luis Martínez del Pellón Alvarado (P076). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P086
+  nombre: Simón Eusebio
+  primer_apellido: Gutiérrez de Solana
+  segundo_apellido: Díez
+  nombre_completo: Simón Eusebio Gutiérrez de Solana Díez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1777'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1865'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Simon_Eusebio_Gutierrez_de_Solana_Diez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Juana de los Cuetos Arce (P077). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P087
+  nombre: Severina
+  primer_apellido: de los Cuetos
+  segundo_apellido: de Otero
+  nombre_completo: Severina de los Cuetos de Otero
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1773'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1840'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Severina_de_los_Cuetos_de_Otero.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Juana de los Cuetos Arce (P077). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P088
+  nombre: Fernando León
+  primer_apellido: García Diego
+  segundo_apellido: Gómez
+  nombre_completo: Fernando León García Diego Gómez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1754'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1806'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Fernando_Leon_Garcia_Diego_Gomez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Juan García Diego Rebuelta (P078). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P089
+  nombre: Josepha
+  primer_apellido: Rebuelta
+  segundo_apellido: del Peral
+  nombre_completo: Josepha Rebuelta del Peral
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1756'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1822'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Josepha_Rebuelta_del_Peral.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Juan García Diego Rebuelta (P078). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P090
+  nombre: Juan Manuel
+  primer_apellido: de Pereda Castillo
+  segundo_apellido: de Valle
+  nombre_completo: Juan Manuel de Pereda Castillo de Valle
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1760'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1838'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juan_Manuel_de_Pereda_Castillo_de_Valle.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Thomasa Martínez de Pereda Gutiérrez de Cubas (P079). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P091
+  nombre: Ramona
+  primer_apellido: Gutiérrez de Cubas Gutiérrez
+  segundo_apellido: de Solana
+  nombre_completo: Ramona Gutiérrez de Cubas Gutiérrez de Solana
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1762'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1812'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Ramona_Gutierrez_de_Cubas_Gutierrez_de_Solana.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Thomasa Martínez de Pereda Gutiérrez de Cubas (P079). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P092
+  nombre: Vicente
+  primer_apellido: García
+  segundo_apellido: Fernández
+  nombre_completo: Vicente García Fernández
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1766'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Vicente_Garcia_Fernandez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: José García Gutiérrez (P080). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P093
+  nombre: Josefa
+  primer_apellido: Gutiérrez
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Josefa Gutiérrez
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1766'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Josefa_Gutierrez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: José García Gutiérrez (P080). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P094
+  nombre: Antonio
+  primer_apellido: Conde
+  segundo_apellido: de Iturralde
+  nombre_completo: Antonio Conde de Iturralde
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1747'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Antonio_Conde_de_Iturralde.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Teresa Conde (P081). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P095
+  nombre: Francisca
+  primer_apellido: Gómez
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Francisca Gómez
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1755'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1790'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Francisca_Gomez.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Teresa Conde (P081). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P096
+  nombre: Juan José
+  primer_apellido: de la Cagiga
+  segundo_apellido: y de Alvear
+  nombre_completo: Juan José de la Cagiga y de Alvear
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1780'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1857'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juan_Jose_de_la_Cagiga_y_de_Alvear.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Felipe Cagiga Gómez (P082). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P097
+  nombre: Juana
+  primer_apellido: Gómez de Hermosa
+  segundo_apellido: de la Lastra
+  nombre_completo: Juana Gómez de Hermosa de la Lastra
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1771'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1843'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juana_Gomez_de_Hermosa_de_la_Lastra.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Felipe Cagiga Gómez (P082). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P098
+  nombre: Juan
+  primer_apellido: de la Torre
+  segundo_apellido: del Árbol
+  nombre_completo: Juan de la Torre del Árbol
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1760'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1833'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Juan_de_la_Torre_del_Arbol.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Manuela de la Torre Trecha (P083). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P099
+  nombre: Theresa Lorenza
+  primer_apellido: Trecha
+  segundo_apellido: de Trebilla
+  nombre_completo: Theresa Lorenza Trecha de Trebilla
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1767'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1804'
+    lugar: '[COMPLETAR]'
+  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Theresa_Lorenza_Trecha_de_Trebilla.md
+  fuentes:
+  - F025
+  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Manuela de la Torre Trecha (P083). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P100
+  nombre: Gaspar
+  primer_apellido: Tagarro
+  segundo_apellido: Alonso
+  nombre_completo: Gaspar Tagarro Alonso
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -4
+  nacimiento:
+    fecha: '1889'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Gaspar_Tagarro_Alonso.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Elvia Tagarro Martínez (P019). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P101
+  nombre: Áurea
+  primer_apellido: Martínez
+  segundo_apellido: de Paz
+  nombre_completo: Áurea Martínez de Paz
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -4
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Aurea_Martinez_de_Paz.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Elvia Tagarro Martínez (P019). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P102
+  nombre: David
+  primer_apellido: Tagarro
+  segundo_apellido: Tejedor
+  nombre_completo: David Tagarro Tejedor
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '1856'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/David_Tagarro_Tejedor.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Gaspar Tagarro Alonso (P100). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P103
+  nombre: María
+  primer_apellido: Alonso
+  segundo_apellido: Yende
+  nombre_completo: María Alonso Yende
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Maria_Alonso_Yende.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Gaspar Tagarro Alonso (P100). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P104
+  nombre: Rafael
+  primer_apellido: Martínez
+  segundo_apellido: Paz
+  nombre_completo: Rafael Martínez Paz
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Rafael_Martinez_Paz.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Áurea Martínez de Paz (P101). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P105
+  nombre: Bonifacia
+  primer_apellido: Paz
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Bonifacia Paz
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -5
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Bonifacia_Paz.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Áurea Martínez de Paz (P101). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P106
+  nombre: Froilán
+  primer_apellido: Tagarro
+  segundo_apellido: Martínez
+  nombre_completo: Froilán Tagarro Martínez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '1825'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Froilan_Tagarro_Martinez.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: David Tagarro Tejedor (P102). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P107
+  nombre: Ángela Isabel
+  primer_apellido: Tejedor
+  segundo_apellido: Casado
+  nombre_completo: Ángela Isabel Tejedor Casado
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Angela_Isabel_Tejedor_Casado.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: David Tagarro Tejedor (P102). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P108
+  nombre: Lorenzo
+  primer_apellido: Alonso
+  segundo_apellido: Fernández
+  nombre_completo: Lorenzo Alonso Fernández
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Lorenzo_Alonso_Fernandez.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: María Alonso Yende (P103). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P109
+  nombre: Isabel
+  primer_apellido: Yende
+  segundo_apellido: Espada
+  nombre_completo: Isabel Yende Espada
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -6
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Isabel_Yende_Espada.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: María Alonso Yende (P103). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P110
+  nombre: Cornelio Cipriano
+  primer_apellido: Tagarro
+  segundo_apellido: Gorgojo
+  nombre_completo: Cornelio Cipriano Tagarro Gorgojo
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Cornelio_Cipriano_Tagarro_Gorgojo.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Froilán Tagarro Martínez (P106). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P111
+  nombre: Eugenia
+  primer_apellido: Martínez
+  segundo_apellido: Ámez
+  nombre_completo: Eugenia Martínez Ámez
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Eugenia_Martinez_Amez.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Froilán Tagarro Martínez (P106). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P112
+  nombre: Pedro Antonio
+  primer_apellido: Tejedor
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Pedro Antonio Tejedor
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Pedro_Antonio_Tejedor.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Ángela Isabel Tejedor Casado (P107). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P113
+  nombre: Marcela
+  primer_apellido: Casado
+  segundo_apellido: '[COMPLETAR]'
+  nombre_completo: Marcela Casado
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -7
+  nacimiento:
+    fecha: '1817'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '1872'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Marcela_Casado.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Ángela Isabel Tejedor Casado (P107). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P114
+  nombre: Melchor
+  primer_apellido: Tagarro
+  segundo_apellido: Rodríguez
+  nombre_completo: Melchor Tagarro Rodríguez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -8
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Melchor_Tagarro_Rodriguez.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Cornelio Cipriano Tagarro Gorgojo (P110). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P115
+  nombre: Teresa
+  primer_apellido: Gorgojo
+  segundo_apellido: Macías
+  nombre_completo: Teresa Gorgojo Macías
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -8
+  nacimiento:
+    fecha: '1758'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Teresa_Gorgojo_Macias.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Cornelio Cipriano Tagarro Gorgojo (P110). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P116
+  nombre: Isidoro
+  primer_apellido: Tagarro
+  segundo_apellido: Pérez
+  nombre_completo: Isidoro Tagarro Pérez
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -9
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Isidoro_Tagarro_Perez.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Melchor Tagarro Rodríguez (P114). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P117
+  nombre: Isidora
+  primer_apellido: Rodríguez
+  segundo_apellido: del Egido-García
+  nombre_completo: Isidora Rodríguez del Egido-García
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -9
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Isidora_Rodriguez_del_Egido_Garcia.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Melchor Tagarro Rodríguez (P114). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P118
+  nombre: Francisco
+  primer_apellido: Gorgojo
+  segundo_apellido: Aguilera
+  nombre_completo: Francisco Gorgojo Aguilera
+  sexo: M
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -9
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Francisco_Gorgojo_Aguilera.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Teresa Gorgojo Macías (P115). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+- id: P119
+  nombre: Ana
+  primer_apellido: Macías
+  segundo_apellido: Delamata
+  nombre_completo: Ana Macías Delamata
+  sexo: F
+  estado_vital: deceased
+  nivel_evidencia: moderate_signal
+  estado_perfil: partial
+  generacion: -9
+  nacimiento:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  defuncion:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  origen: León, España [por confirmar]
+  residencia_actual: null
+  ocupacion: '[COMPLETAR]'
+  ficha_boveda: boveda/personas/Ana_Macias_Delamata.md
+  fuentes:
+  - F026
+  notas: 'Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Teresa Gorgojo Macías (P115). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
 familias:
 - id: FAM001
   tipo: parental
@@ -2069,6 +3221,356 @@ familias:
   fuentes:
   - F010
   notas: Línea materna de Camino Javares Francisco (P066) a su hijo Nicolás Javares (P067), tataranieto de Leonisa Vidal Vidal (P009).
+- id: FAM024
+  tipo: parental
+  progenitores:
+  - P070
+  - P071
+  hijos:
+  - P029
+  matrimonio:
+    fecha: '1892-10-08'
+    lugar: San Miguel de Aras, Cantabria, España
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM025
+  tipo: parental
+  progenitores:
+  - P072
+  - P073
+  hijos:
+  - P070
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM026
+  tipo: parental
+  progenitores:
+  - P074
+  - P075
+  hijos:
+  - P071
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM027
+  tipo: parental
+  progenitores:
+  - P076
+  - P077
+  hijos:
+  - P072
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM028
+  tipo: parental
+  progenitores:
+  - P078
+  - P079
+  hijos:
+  - P073
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM029
+  tipo: parental
+  progenitores:
+  - P080
+  - P081
+  hijos:
+  - P074
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM030
+  tipo: parental
+  progenitores:
+  - P082
+  - P083
+  hijos:
+  - P075
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM031
+  tipo: parental
+  progenitores:
+  - P084
+  - P085
+  hijos:
+  - P076
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM032
+  tipo: parental
+  progenitores:
+  - P086
+  - P087
+  hijos:
+  - P077
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM033
+  tipo: parental
+  progenitores:
+  - P088
+  - P089
+  hijos:
+  - P078
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM034
+  tipo: parental
+  progenitores:
+  - P090
+  - P091
+  hijos:
+  - P079
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM035
+  tipo: parental
+  progenitores:
+  - P092
+  - P093
+  hijos:
+  - P080
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM036
+  tipo: parental
+  progenitores:
+  - P094
+  - P095
+  hijos:
+  - P081
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM037
+  tipo: parental
+  progenitores:
+  - P096
+  - P097
+  hijos:
+  - P082
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM038
+  tipo: parental
+  progenitores:
+  - P098
+  - P099
+  hijos:
+  - P083
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F025
+  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM039
+  tipo: parental
+  progenitores:
+  - P100
+  - P101
+  hijos:
+  - P019
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM040
+  tipo: parental
+  progenitores:
+  - P102
+  - P103
+  hijos:
+  - P100
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM041
+  tipo: parental
+  progenitores:
+  - P104
+  - P105
+  hijos:
+  - P101
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM042
+  tipo: parental
+  progenitores:
+  - P106
+  - P107
+  hijos:
+  - P102
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM043
+  tipo: parental
+  progenitores:
+  - P108
+  - P109
+  hijos:
+  - P103
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM044
+  tipo: parental
+  progenitores:
+  - P110
+  - P111
+  hijos:
+  - P106
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM045
+  tipo: parental
+  progenitores:
+  - P112
+  - P113
+  hijos:
+  - P107
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM046
+  tipo: parental
+  progenitores:
+  - P114
+  - P115
+  hijos:
+  - P110
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM047
+  tipo: parental
+  progenitores:
+  - P116
+  - P117
+  hijos:
+  - P114
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+- id: FAM048
+  tipo: parental
+  progenitores:
+  - P118
+  - P119
+  hijos:
+  - P115
+  matrimonio:
+    fecha: '[COMPLETAR]'
+    lugar: '[COMPLETAR]'
+  nivel_evidencia: moderate_signal
+  fuentes:
+  - F026
+  notas: Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental.
 fuentes:
 - id: F001
   titulo: Declaración inicial de datos conocidos
@@ -2238,6 +3740,20 @@ fuentes:
   fecha_registro: '2026-12-24'
   ubicacion: https://boe.es/boe/dias/1989/02/24/pdfs/A05438-05438.pdf
   notas: 'PDF oficial del BOE cotejado (24/02/1989): expediente CE-739 a nombre de «Teodoro Rodríguez Tagarro» (P068), relativo al aprovechamiento hidroeléctrico de Peñacorada en el río Esla (Cistierna, León). DNI omitido por prudencia.'
+- id: F025
+  titulo: Árbol de antepasados de María Dolores Pilar Pellón García (LZQ5-D9Q) en FamilySearch
+  nivel: 3
+  tipo: arbol_terceros_familysearch
+  fecha_registro: '2026-12-25'
+  ubicacion: https://www.familysearch.org/es/tree/person/details/LZQ5-D9Q
+  notas: Extraído el 24/12/2026. Rama Pellón (San Pantaleón de Aras, Voto, Cantabria), personas P070–P099 y vínculo con Pilar Pellón García (P029). Árbol de terceros sin fuentes adjuntas en su mayoría; Nivel 3, pendiente de verificación en registro parroquial/civil (Nivel 1/2).
+- id: F026
+  titulo: Árbol de antepasados de Elvia Tagarro Martínez (G2K3-MNT) en FamilySearch
+  nivel: 3
+  tipo: arbol_terceros_familysearch
+  fecha_registro: '2026-12-25'
+  ubicacion: https://www.familysearch.org/es/tree/person/details/G2K3-MNT
+  notas: Extraído el 24/12/2026. Rama Tagarro (León), personas P100–P119 y vínculo con Elvia Tagarro Martínez (P019, 1915–1976 según FamilySearch). Árbol de terceros; Nivel 3, pendiente de verificación documental (Nivel 1/2).
 discrepancias:
 - id: D001
   persona_id: P016

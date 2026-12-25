@@ -12,9 +12,9 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (6 generaciones, 69 personas, 23 familias, 24 fuentes)
+## Estado actual del árbol (11 generaciones, 119 personas, 48 familias, 26 fuentes)
 
-El punto de partida combina los hechos iniciales (`F001`), las notas dictadas y confirmaciones familiares recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental (`F003`–`F012`, Nivel 1 y 2; ver también `F013`). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
+El punto de partida combina los hechos iniciales (`F001`), las notas dictadas y confirmaciones familiares recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental (`F003`–`F012`, Nivel 1 y 2; ver también `F013`); el 25/12/2026 se propagaron a la fuente de verdad las 50 personas `P070`–`P119` extraídas de FamilySearch (`F025` rama Pellón y `F026` rama Tagarro, Nivel 3, pendientes de verificación documental). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
 
 ```text
 Generación -4 (Tatarabuelos)
@@ -78,7 +78,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y política abierta)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P069, FAM001–FAM023, F001–F024, Q001–Q009)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P119, FAM001–FAM048, F001–F026, Q001–Q009)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 completa generada automáticamente
@@ -92,7 +92,7 @@ arbol-genealogico/
 │   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
 │   ├── Personas_Sin_Resolver.md        # Personas mencionadas en relatos/documentos aún sin resolver (p. ej. Mari)
 │   ├── Estrategia_Investigacion.md     # Plan por fases para Cantabria, Castilla y León y Madrid
-│   ├── personas/                       # 69 fichas individuales (P001–P069 y futuras incorporaciones)
+│   ├── personas/                       # 119 fichas individuales (P001–P119)
 │   ├── regiones/                       # Guías locales (Cantabria_Santander.md, Castilla_y_Leon.md, Madrid.md)
 │   ├── apellidos/                      # Notas por apellido (Ugarte.md, Alvarez.md)
 │   └── plantillas/                     # 8 plantillas reutilizables (persona, certificado, entrevista, etc.)

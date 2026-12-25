@@ -42,7 +42,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) | Menciones sin identificar o pendientes de padre/cónyuge |
 | [Estrategia_Investigacion.md](./Estrategia_Investigacion.md) | Plan de investigación por fases para Cantabria, Castilla y León y Madrid |
 
-## Fichas de personas (`boveda/personas/` — 69 personas)
+## Fichas de personas (`boveda/personas/` — 119 personas)
 
 | ID | Gen. | Persona | Estado vital | `evidence_tier` | `profile_status` | Ficha |
 | --- | ---: | --- | --- | --- | --- | --- |
@@ -115,6 +115,57 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | `P064` | 0 | Ángela Arambarri Ateca | `living` | `strong_signal` | `partial` | [Angela_Arambarri_Ateca.md](personas/Angela_Arambarri_Ateca.md) |
 | `P066` | 0 | Camino Javares Francisco | `living` | `strong_signal` | `partial` | [Camino_Javares_Francisco.md](personas/Camino_Javares_Francisco.md) |
 | `P067` | 1 | Nicolás Javares [COMPLETAR] | `living` | `strong_signal` | `partial` | [Nicolas_Javares.md](personas/Nicolas_Javares.md) |
+
+| `P070` | -4 | Genaro Agapito Pellón García | `deceased` | `moderate_signal` | `partial` | [Genaro_Agapito_Pellon_Garcia.md](personas/Genaro_Agapito_Pellon_Garcia.md) |
+| `P071` | -4 | Dolores García Cagiga | `deceased` | `moderate_signal` | `partial` | [Dolores_Garcia_Cagiga.md](personas/Dolores_Garcia_Cagiga.md) |
+| `P072` | -5 | Rafael José Doroteo Martínez del Pellón de los Cuetos | `deceased` | `moderate_signal` | `partial` | [Rafael_Jose_Doroteo_Martinez_del_Pellon_de_los_Cuetos.md](personas/Rafael_Jose_Doroteo_Martinez_del_Pellon_de_los_Cuetos.md) |
+| `P073` | -5 | Jacinta García Pereda | `deceased` | `moderate_signal` | `partial` | [Jacinta_Garcia_Pereda.md](personas/Jacinta_Garcia_Pereda.md) |
+| `P074` | -5 | Leonardo García Conde | `deceased` | `moderate_signal` | `partial` | [Leonardo_Garcia_Conde.md](personas/Leonardo_Garcia_Conde.md) |
+| `P075` | -5 | Ruperta Isidora de la Cagiga de la Torre | `deceased` | `moderate_signal` | `partial` | [Ruperta_Isidora_de_la_Cagiga_de_la_Torre.md](personas/Ruperta_Isidora_de_la_Cagiga_de_la_Torre.md) |
+| `P076` | -6 | Genaro Luis Martínez del Pellón Alvarado | `deceased` | `moderate_signal` | `partial` | [Genaro_Luis_Martinez_del_Pellon_Alvarado.md](personas/Genaro_Luis_Martinez_del_Pellon_Alvarado.md) |
+| `P077` | -6 | Juana de los Cuetos Arce | `deceased` | `moderate_signal` | `partial` | [Juana_de_los_Cuetos_Arce.md](personas/Juana_de_los_Cuetos_Arce.md) |
+| `P078` | -6 | Juan García Diego Rebuelta | `deceased` | `moderate_signal` | `partial` | [Juan_Garcia_Diego_Rebuelta.md](personas/Juan_Garcia_Diego_Rebuelta.md) |
+| `P079` | -6 | Thomasa Martínez de Pereda Gutiérrez de Cubas | `deceased` | `moderate_signal` | `partial` | [Thomasa_Martinez_de_Pereda_Gutierrez_de_Cubas.md](personas/Thomasa_Martinez_de_Pereda_Gutierrez_de_Cubas.md) |
+| `P080` | -6 | José García Gutiérrez | `deceased` | `moderate_signal` | `partial` | [Jose_Garcia_Gutierrez.md](personas/Jose_Garcia_Gutierrez.md) |
+| `P081` | -6 | Teresa Conde | `deceased` | `moderate_signal` | `partial` | [Teresa_Conde.md](personas/Teresa_Conde.md) |
+| `P082` | -6 | Felipe Cagiga Gómez | `deceased` | `moderate_signal` | `partial` | [Felipe_Cagiga_Gomez.md](personas/Felipe_Cagiga_Gomez.md) |
+| `P083` | -6 | Manuela de la Torre Trecha | `deceased` | `moderate_signal` | `partial` | [Manuela_de_la_Torre_Trecha.md](personas/Manuela_de_la_Torre_Trecha.md) |
+| `P084` | -7 | Juan Antonio Martínez del Pellón de la Torre | `deceased` | `moderate_signal` | `partial` | [Juan_Antonio_Martinez_del_Pellon_de_la_Torre.md](personas/Juan_Antonio_Martinez_del_Pellon_de_la_Torre.md) |
+| `P085` | -7 | María de Alvarado del Cerro | `deceased` | `moderate_signal` | `partial` | [Maria_de_Alvarado_del_Cerro.md](personas/Maria_de_Alvarado_del_Cerro.md) |
+| `P086` | -7 | Simón Eusebio Gutiérrez de Solana Díez | `deceased` | `moderate_signal` | `partial` | [Simon_Eusebio_Gutierrez_de_Solana_Diez.md](personas/Simon_Eusebio_Gutierrez_de_Solana_Diez.md) |
+| `P087` | -7 | Severina de los Cuetos de Otero | `deceased` | `moderate_signal` | `partial` | [Severina_de_los_Cuetos_de_Otero.md](personas/Severina_de_los_Cuetos_de_Otero.md) |
+| `P088` | -7 | Fernando León García Diego Gómez | `deceased` | `moderate_signal` | `partial` | [Fernando_Leon_Garcia_Diego_Gomez.md](personas/Fernando_Leon_Garcia_Diego_Gomez.md) |
+| `P089` | -7 | Josepha Rebuelta del Peral | `deceased` | `moderate_signal` | `partial` | [Josepha_Rebuelta_del_Peral.md](personas/Josepha_Rebuelta_del_Peral.md) |
+| `P090` | -7 | Juan Manuel de Pereda Castillo de Valle | `deceased` | `moderate_signal` | `partial` | [Juan_Manuel_de_Pereda_Castillo_de_Valle.md](personas/Juan_Manuel_de_Pereda_Castillo_de_Valle.md) |
+| `P091` | -7 | Ramona Gutiérrez de Cubas Gutiérrez de Solana | `deceased` | `moderate_signal` | `partial` | [Ramona_Gutierrez_de_Cubas_Gutierrez_de_Solana.md](personas/Ramona_Gutierrez_de_Cubas_Gutierrez_de_Solana.md) |
+| `P092` | -7 | Vicente García Fernández | `deceased` | `moderate_signal` | `partial` | [Vicente_Garcia_Fernandez.md](personas/Vicente_Garcia_Fernandez.md) |
+| `P093` | -7 | Josefa Gutiérrez | `deceased` | `moderate_signal` | `partial` | [Josefa_Gutierrez.md](personas/Josefa_Gutierrez.md) |
+| `P094` | -7 | Antonio Conde de Iturralde | `deceased` | `moderate_signal` | `partial` | [Antonio_Conde_de_Iturralde.md](personas/Antonio_Conde_de_Iturralde.md) |
+| `P095` | -7 | Francisca Gómez | `deceased` | `moderate_signal` | `partial` | [Francisca_Gomez.md](personas/Francisca_Gomez.md) |
+| `P096` | -7 | Juan José de la Cagiga y de Alvear | `deceased` | `moderate_signal` | `partial` | [Juan_Jose_de_la_Cagiga_y_de_Alvear.md](personas/Juan_Jose_de_la_Cagiga_y_de_Alvear.md) |
+| `P097` | -7 | Juana Gómez de Hermosa de la Lastra | `deceased` | `moderate_signal` | `partial` | [Juana_Gomez_de_Hermosa_de_la_Lastra.md](personas/Juana_Gomez_de_Hermosa_de_la_Lastra.md) |
+| `P098` | -7 | Juan de la Torre del Árbol | `deceased` | `moderate_signal` | `partial` | [Juan_de_la_Torre_del_Arbol.md](personas/Juan_de_la_Torre_del_Arbol.md) |
+| `P099` | -7 | Theresa Lorenza Trecha de Trebilla | `deceased` | `moderate_signal` | `partial` | [Theresa_Lorenza_Trecha_de_Trebilla.md](personas/Theresa_Lorenza_Trecha_de_Trebilla.md) |
+| `P100` | -4 | Gaspar Tagarro Alonso | `deceased` | `moderate_signal` | `partial` | [Gaspar_Tagarro_Alonso.md](personas/Gaspar_Tagarro_Alonso.md) |
+| `P101` | -4 | Áurea Martínez de Paz | `deceased` | `moderate_signal` | `partial` | [Aurea_Martinez_de_Paz.md](personas/Aurea_Martinez_de_Paz.md) |
+| `P102` | -5 | David Tagarro Tejedor | `deceased` | `moderate_signal` | `partial` | [David_Tagarro_Tejedor.md](personas/David_Tagarro_Tejedor.md) |
+| `P103` | -5 | María Alonso Yende | `deceased` | `moderate_signal` | `partial` | [Maria_Alonso_Yende.md](personas/Maria_Alonso_Yende.md) |
+| `P104` | -5 | Rafael Martínez Paz | `deceased` | `moderate_signal` | `partial` | [Rafael_Martinez_Paz.md](personas/Rafael_Martinez_Paz.md) |
+| `P105` | -5 | Bonifacia Paz | `deceased` | `moderate_signal` | `partial` | [Bonifacia_Paz.md](personas/Bonifacia_Paz.md) |
+| `P106` | -6 | Froilán Tagarro Martínez | `deceased` | `moderate_signal` | `partial` | [Froilan_Tagarro_Martinez.md](personas/Froilan_Tagarro_Martinez.md) |
+| `P107` | -6 | Ángela Isabel Tejedor Casado | `deceased` | `moderate_signal` | `partial` | [Angela_Isabel_Tejedor_Casado.md](personas/Angela_Isabel_Tejedor_Casado.md) |
+| `P108` | -6 | Lorenzo Alonso Fernández | `deceased` | `moderate_signal` | `partial` | [Lorenzo_Alonso_Fernandez.md](personas/Lorenzo_Alonso_Fernandez.md) |
+| `P109` | -6 | Isabel Yende Espada | `deceased` | `moderate_signal` | `partial` | [Isabel_Yende_Espada.md](personas/Isabel_Yende_Espada.md) |
+| `P110` | -7 | Cornelio Cipriano Tagarro Gorgojo | `deceased` | `moderate_signal` | `partial` | [Cornelio_Cipriano_Tagarro_Gorgojo.md](personas/Cornelio_Cipriano_Tagarro_Gorgojo.md) |
+| `P111` | -7 | Eugenia Martínez Ámez | `deceased` | `moderate_signal` | `partial` | [Eugenia_Martinez_Amez.md](personas/Eugenia_Martinez_Amez.md) |
+| `P112` | -7 | Pedro Antonio Tejedor | `deceased` | `moderate_signal` | `partial` | [Pedro_Antonio_Tejedor.md](personas/Pedro_Antonio_Tejedor.md) |
+| `P113` | -7 | Marcela Casado | `deceased` | `moderate_signal` | `partial` | [Marcela_Casado.md](personas/Marcela_Casado.md) |
+| `P114` | -8 | Melchor Tagarro Rodríguez | `deceased` | `moderate_signal` | `partial` | [Melchor_Tagarro_Rodriguez.md](personas/Melchor_Tagarro_Rodriguez.md) |
+| `P115` | -8 | Teresa Gorgojo Macías | `deceased` | `moderate_signal` | `partial` | [Teresa_Gorgojo_Macias.md](personas/Teresa_Gorgojo_Macias.md) |
+| `P116` | -9 | Isidoro Tagarro Pérez | `deceased` | `moderate_signal` | `partial` | [Isidoro_Tagarro_Perez.md](personas/Isidoro_Tagarro_Perez.md) |
+| `P117` | -9 | Isidora Rodríguez del Egido-García | `deceased` | `moderate_signal` | `partial` | [Isidora_Rodriguez_del_Egido_Garcia.md](personas/Isidora_Rodriguez_del_Egido_Garcia.md) |
+| `P118` | -9 | Francisco Gorgojo Aguilera | `deceased` | `moderate_signal` | `partial` | [Francisco_Gorgojo_Aguilera.md](personas/Francisco_Gorgojo_Aguilera.md) |
+| `P119` | -9 | Ana Macías Delamata | `deceased` | `moderate_signal` | `partial` | [Ana_Macias_Delamata.md](personas/Ana_Macias_Delamata.md) |
 
 ## Regiones documentadas (`boveda/regiones/`)
 

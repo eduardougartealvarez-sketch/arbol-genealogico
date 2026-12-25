@@ -1,15 +1,15 @@
 ---
 type: tree
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, arbol, ugarte, alvarez, estructura]
 ---
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P069`, `FAM001`–`FAM023`, 6 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F024` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P119`, `FAM001`–`FAM048`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F026` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
 
-> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **25** personas `deceased`, **21** `living` y **23** `unknown`.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **75** personas `deceased`, **21** `living` y **23** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3): rama Pellón hasta la generación -7 y rama Tagarro hasta la -9.
 
 ## Manifiesto de fragmentos
 
@@ -17,9 +17,9 @@ Mientras el árbol sea compacto, todas las personas permanecen en este archivo p
 
 | Archivo | Región | Contenido |
 | --- | --- | --- |
-| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P069) |
+| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P119) |
 
-## Esquema ASCII resumido (6 generaciones, 69 personas, 23 familias)
+## Esquema ASCII resumido (11 generaciones, 119 personas, 48 familias; detalle P070–P119 en _Indice.md)
 
 ```text
 Generación -4 (Tatarabuelos)
