@@ -1,7 +1,7 @@
 ---
 type: witness_network
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, testigos, informantes, fan-club, privacidad]
 ---
 
@@ -15,7 +15,7 @@ Seguimiento de informantes orales, posibles entrevistados familiares y entorno a
 
 | ID | Persona | Estado vital | Fuentes / `independence_group` | Alcance |
 |---|---|---|---|---|
-| `P001` | [Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md) | `living` | `F001` (`ORAL-F001`), `F002` (`ORAL-F002`) | Titular del árbol; confirma datos dictados el 23/12/2026, fechas familiares del 24/12/2026 y parentesco de Beatriz Rodríguez Rodríguez. Mismo informante en ambas fuentes. |
+| `P001` | [Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md) | `living` | `F001` (`ORAL-F001`), `F002` (`ORAL-F002`) | Titular del árbol; confirma datos dictados el 23/12/2026, fechas familiares del 24/12/2026, parentesco de Beatriz Rodríguez Rodríguez y respuestas del 25/12/2026 (`P014` México 1940–1950, `P021` inventos, `P031` viva en Ampuero). Mismo informante en ambas fuentes. |
 
 ## 2. Posibles informantes familiares a entrevistar (`offline`)
 
@@ -23,7 +23,8 @@ Seguimiento de informantes orales, posibles entrevistados familiares y entorno a
 |---|---|---|---|---|
 | — *(sin ID aún)* | **Beatriz Rodríguez Rodríguez** *(prioritaria rama Sorriba del Esla)* | `unknown` | Prima carnal de `P004` (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro — padre exacto `[COMPLETAR]`) | **`Q009` y `D002`**: autora del artículo de *MOLINUM* (nov-dic 2011, n.º 29) sobre el Molino de Teodoro; informante familiar prioritaria para obtener el texto íntegro, aclarar la cronología `1993`–`1994`–`2002`–`2008`, identificar a la madre de `P018` (`[COMPLETAR] Andrés`), datos de `P022` (gen `-4`) y confirmar quién es su padre (Teodoro vs. Emilio Rodríguez Tagarro). |
 | `P002` | [Juan Ugarte Álvarez](personas/Hermano_Ugarte_Alvarez.md) | `living` | Hermano (`FAM001`) | `Q001`, `Q006` (documentos domésticos). |
-| `P003` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) | `living` | Padre (`FAM001`) | `Q001` (`D003`), `Q002` (estado vital de `P031` Mari, nac. `P005`/`P006`), `Q004`, `Q006`, `Q008` (`P029`). |
+| `P003` | [Eduardo Ugarte Núñez-Polo](personas/Padre_Ugarte.md) | `living` | Padre (`FAM001`) | `Q001` (`D003`), `Q002` (nac. `P005`/`P006`), `Q004`, `Q006`, `Q008` (`P029`). |
+| `P031` | [María Núñez-Polo Pellón («Mari»)](personas/Maria_Nunez-Polo_Pellon.md) | `living` | Tía abuela paterna (`FAM007`, reside en Ampuero) | `Q002`, `Q008` (informante directa de la rama Núñez-Polo Pellón: nacimientos de `P006`/`P020`/`P021`/`P031`, etapa en Madrid y datos de `P016`/`P029`). |
 | `P004` | [Yolanda Álvarez Rodríguez](personas/Madre_Alvarez.md) | `living` | Madre (`FAM001`) | `Q001`, `Q003` (`P007`, `P008`, `P009`, `P017`), `Q005`, `Q006`, `Q009` (molino de Sorriba y contacto de su prima carnal Beatriz). |
 | `P010` | [María Emma Álvarez Rodríguez](personas/Emma_Tia_Materna.md) | `living` | Tía materna (`FAM003`, `FAM005`) | `Q003`, `Q006`, `Q009` (contacto y recuerdos de la rama Rodríguez Tagarro). |
 

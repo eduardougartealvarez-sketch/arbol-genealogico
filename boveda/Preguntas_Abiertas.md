@@ -16,7 +16,7 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 | ID | Prioridad | Estado | Personas vinculadas | Estado GPS orientativo | Vía de acceso |
 |---|---|---|---|---|---|
 | `Q001` | `alta` | `en_progreso` | `P002`, `P003`, `P004` | `Probable` / `Unresolved` (`D003`) | `offline` / `hybrid` |
-| `Q002` | `alta` | `en_progreso` | `P003`, `P005`, `P006`, `P020`, `P021`, `P031` | `Probable` / `Unresolved` (estado vital `P031`) | `offline` / `hybrid` |
+| `Q002` | `alta` | `en_progreso` | `P003`, `P005`, `P006`, `P020`, `P021`, `P031` | `Probable` / `Unresolved` (nac./def. `P005`/`P006`, nac. `P031`) | `offline` / `hybrid` |
 | `Q003` | `alta` | `en_progreso` | `P007`, `P008`, `P009`, `P017` | `Probable` / `Unresolved` (Nivel 1) | `offline` / `hybrid` |
 | `Q008` | `alta` | `en_progreso` | `P016`, `P029`, `P006`, `P020`, `P021`, `P031` | `Unresolved` (Nivel 1 `P029`, nac./def. `P016`; `D001` resuelta) | `hybrid` / `online` (`deceased`) |
 | `Q004` | `media` | `abierta` | `P003`, `P005`, `P006`, `P008`, `P020` | `Unresolved` | `offline` / `hybrid` |
@@ -36,11 +36,11 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 - **Siguiente paso**: Consultar Libro de Familia, DNI/certificados literales de nacimiento y entrevista familiar (`offline`/`hybrid`).
 - **Criterio de refutación**: el certificado literal de nacimiento determina la forma registral oficial.
 
-### Q002 — Nacimientos de `P005`/`P006`, defunción de `P005` y nombre completo de Mari
+### Q002 — Nacimientos de `P005`/`P006`/`P031` y defunción de `P005`
 
-- **Estado**: `en_progreso` (`P020` Loli = María Dolores y `P021` Alfonso ya promovidos; `P006` falleció 2024-07-12 en Laredo; `P005` fallecido antes de julio de 2024).
-- **Pregunta**: Completar lugares/fechas de nacimiento de `P005` y `P006`, fecha exacta de defunción de `P005`, confirmar si `P003` es hijo único y averiguar el nombre legal completo y estado vital de **Mari Núñez-Polo Pellón** (única hermana de `P006` aún en [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md)).
-- **Siguiente paso**: Entrevista familiar + Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de `P006`/`P020`/Mari) y Colegio Oficial de Veterinarios de Cantabria.
+- **Estado**: `en_progreso` (`P020` Loli = María Dolores y `P021` Alfonso ya promovidos; `P006` falleció 2024-07-12 en Laredo; `P005` fallecido antes de julio de 2024; el `2026-12-25` la familia confirmó en `F002` que `P031` María Núñez-Polo Pellón «Mari» está viva en Ampuero y que `P021` Alfonso vivía de inventos).
+- **Pregunta**: Completar lugares/fechas de nacimiento de `P005`, `P006` y `P031`, y fecha exacta de defunción de `P005`. *(Estado vital `living` y residencia en Ampuero de `P031` ya confirmados el `2026-12-25` en `F002`.)*
+- **Siguiente paso**: Entrevista familiar (incluyendo a `P031` María Núñez-Polo Pellón «Mari», informante directa de la rama Núñez-Polo Pellón) + Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de `P006`/`P020`/`P031`) y Colegio Oficial de Veterinarios de Cantabria.
 
 ### Q003 — Partidas Nivel 1 de la rama materna (`P007`, `P008`, `P009`, `P017`)
 
@@ -84,9 +84,9 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 
 - **Estado**: `en_progreso` · **Prioridad**: `media`.
 - **Actualización `2026-12-24`**: la familia confirmó que **Beatriz Rodríguez Rodríguez** (autora del artículo de *MOLINUM* sobre el molino) es **prima carnal de `P004`** (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro, padre exacto `[COMPLETAR]`), convirtiéndola en la informante familiar prioritaria. Además, se verificó en `molinosacem.com` que el número de **noviembre-diciembre de 2011** corresponde a ***MOLINUM* n.º 29** (aunque el enlace de la web de ACEM apunta por error al PDF del n.º 30 y el n.º 43 es de octubre de 2013).
-- **Actualización `2026-12-25`**: se integró en `P014` el apunte oral familiar (`F002`, [datos-eduardo.md](../datos-eduardo.md)) sobre su estancia en México *«sobre los 40-50»* (pendiente aclarar si se refiere a edad o décadas de 1940–1950). La búsqueda web abierta en México y España sobre negocios, sociedades o naturalización arrojó **negativo verificado** (con bloqueos HTTP 403 en `pares.mcu.es/MovimientosMigratorios/` y `navegante.es`), seis grupos de homónimos descartados y una pista contextual indirecta (Nivel 3, sin parentesco probado) de emigrantes *Ugarte Ruiz* de **Ramales [de la Victoria]** en Veracruz en 1897.
-- **Pregunta**: Localizar fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de `P014` en México («sobre los 40-50», ciudad y ramo), documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), confirmar cuál de los dos tíos (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz, obtener el texto íntegro de *MOLINUM* n.º 29 y resolver la discrepancia `D002` (1994 vs. ~2002).
-- **Siguiente paso**: Aclarar con la familia el viaje de `P014` a México (edad vs. décadas, ciudad y negocio); consultar manualmente PARES Movimientos Migratorios Iberoamericanos, el Registro Nacional de Extranjeros (AGN/INM México), la Fundación Archivo de Indianos (Colombres) y el RPPC estatal; solicitar partidas literales en Ampuero/Laredo (revisando también Ramales de la Victoria). Entrevistar a Beatriz Rodríguez Rodríguez (`offline`, [Red_Testigos.md](./Red_Testigos.md)); solicitar partidas literales en el Registro Civil de Cistierna y AHDL; pedir copia de *MOLINUM* n.º 29 a ACEM si la familia no la conserva.
+- **Actualización `2026-12-25`**: la familia confirmó (`F002`, [datos-eduardo.md](../datos-eduardo.md)) que la estancia de `P014` en México corresponde a las **décadas de 1940–1950** (ciudad y negocio/ramo desconocidos). La búsqueda web abierta en México y España sobre negocios, sociedades o naturalización arrojó **negativo verificado** (con bloqueos HTTP 403 en `pares.mcu.es/MovimientosMigratorios/` y `navegante.es`), seis grupos de homónimos descartados y una pista contextual indirecta (Nivel 3, sin parentesco probado) de emigrantes *Ugarte Ruiz* de **Ramales [de la Victoria]** en Veracruz en 1897.
+- **Pregunta**: Localizar fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de `P014` en México en las **décadas de 1940–1950** (ciudad y ramo desconocidos), documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), confirmar cuál de los dos tíos (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz, obtener el texto íntegro de *MOLINUM* n.º 29 y resolver la discrepancia `D002` (1994 vs. ~2002).
+- **Siguiente paso**: Centrar las consultas de archivo de `P014` en México en el periodo **1940–1950**: PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros (AGN/INM México), Fundación Archivo de Indianos (Colombres) y RPPC estatal; solicitar partidas literales en Ampuero/Laredo (revisando también Ramales de la Victoria). Entrevistar a Beatriz Rodríguez Rodríguez (`offline`, [Red_Testigos.md](./Red_Testigos.md)); solicitar partidas literales en el Registro Civil de Cistierna y AHDL; pedir copia de *MOLINUM* n.º 29 a ACEM si la familia no la conserva.
 
 ## Enlaces relacionados
 

@@ -75,3 +75,4 @@
 - María Dolores Pilar Pellón García LZQ5-D9Q, n.29-4-1900 San Pantaleón de Aras, padres Genaro Agapito Pellón García 1864-1942 y Dolores García Cagiga 1870-.
 - Árbol Pellón FamilySearch LZQ5-D9Q: padres Genaro/Dolores, abuelos Rafael/Jacinta y Leonardo/Ruperta, bisabuelos y tatarabuelos hasta 1747 (detalle en chat 24-12).
 - Árbol Elvia FamilySearch hasta Isidoro Tagarro, detalle chat 24-12.
+- José México década 1940-50, ciudad/negocio desconocidos. Alfonso vivía de inventos. Mari viva en Ampuero.

@@ -1,7 +1,7 @@
 ---
 type: unresolved-persons
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, personas-sin-resolver, desambiguacion, pendientes, hipotesis]
 ---
 
@@ -20,7 +20,7 @@ Seguimiento de menciones incompletas, promociones recientes a `datos/arbol.yaml`
 | **Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal** (hermanos de `P007`) | **Promovidos** | `P023`–`P028` · [Eloina](personas/Eloina_Alvarez_Vidal.md), [Carmina](personas/Carmina_Alvarez_Vidal.md), [Antonio](personas/Antonio_Alvarez_Vidal.md), [Hortensia](personas/Hortensia_Alvarez_Vidal.md), [Merinda](personas/Merinda_Alvarez_Vidal.md), [Ángel](personas/Ángel_Alvarez_Vidal.md) (`P025`/`P026`/`P028` `deceased`, resto `unknown`) | `F010` |
 | **Pilar Pellón García** | **Promovida** (confirmada por la familia el 24/12/2026) | `P029` · [Pilar_Pellon_Garcia.md](personas/Pilar_Pellon_Garcia.md) (`deceased`, San Pantaleón de Aras, pendiente Nivel 1) | `F002`, `F006`, `F013` |
 | **María Alicia Ugarte Martínez** | **Promovida** (confirmada como hermana de `P005` el 24/12/2026) | `P030` · [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md) (`deceased`, nov. 2014 Ampuero, pendiente cotejo esquela) | `F002`, `F013` |
-| **Mari Núñez-Polo Pellón** | **Promovida** (nombre legal confirmado el 24/12/2026) | `P031` · [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md) (`unknown`) | `F002`, `F005` |
+| **Mari Núñez-Polo Pellón** | **Promovida** (nombre legal confirmado el 24/12/2026) | `P031` · [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md) (`living`, Ampuero; confirmado el 25/12/2026) | `F002`, `F005` |
 
 ## 2. Personas sin resolver (aún sin ID `P032+`)
 

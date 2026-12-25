@@ -9,7 +9,7 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 Vista estructural y narrativa del árbol familiar (`P001`–`P119`, `FAM001`–`FAM048`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F027` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
 
-> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **75** personas `deceased`, **21** `living` y **23** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3): rama Pellón hasta la generación -7 y rama Tagarro hasta la -9.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **75** personas `deceased`, **22** `living` y **22** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3): rama Pellón hasta la generación -7 y rama Tagarro hasta la -9.
 
 ## Manifiesto de fragmentos
 
@@ -85,7 +85,7 @@ Generación -2 -> -1 -> 0 -> +1 (Ramas principales y colaterales)
 - **Merinda Álvarez Vidal** (`P027`, `unknown`, `moderate_signal`, `stub`) — [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md)
 - **Ángel Álvarez Vidal** (`P028`, `deceased`, `moderate_signal`, `stub`, f. antes de 2019) — [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md)
 - **María Alicia Ugarte Martínez** (`P030`, `deceased`, `strong_signal`, `partial`, n. entre 1923 y 1924, f. 2014-11-16) — [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md)
-- **María Núñez-Polo Pellón** (`P031`, `unknown`, `strong_signal`, `stub`) — [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md)
+- **María Núñez-Polo Pellón** (`P031`, `living`, `strong_signal`, `partial`) — [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md)
 - **José Ugarte Martínez** (`P032`, `deceased`, `strong_signal`, `stub`, f. antes de 2014) — [Jose_Ugarte_Martinez.md](personas/Jose_Ugarte_Martinez.md)
 - **Agapito Barriocanal Arriola** (`P033`, `deceased`, `strong_signal`, `partial`, f. antes de 2009) — [Agapito_Barriocanal_Arriola.md](personas/Agapito_Barriocanal_Arriola.md)
 - **Ángel Ateca [COMPLETAR]** (`P051`, `deceased`, `strong_signal`, `stub`, f. antes de 2023) — [Angel_Ateca.md](personas/Angel_Ateca.md)

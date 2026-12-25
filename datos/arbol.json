@@ -426,7 +426,7 @@
       "fuentes": [
         "F002"
       ],
-      "notas": "Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Dato de historia oral familiar (F002, datos-eduardo.md): fue a México «sobre los 40-50» (pendiente confirmar en familia si se refiere a su edad o a las décadas de 1940–1950, así como ciudad y posibles negocios). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Pista contextual indirecta sin parentesco probado: emigrantes Gabriel y Pedro Ugarte Ruiz (naturales de Ramales, Cantabria) en el censo español de Veracruz de 1897 y Manuel Ugarte Ruiz en Guardamino (Ramales de la Victoria). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano)."
+      "notas": "Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Dato de historia oral familiar (F002, datos-eduardo.md): confirmado por la familia el 25/12/2026 que su estancia en México corresponde a las décadas de 1940–1950 (ciudad y negocio/ramo desconocidos). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Pista contextual indirecta sin parentesco probado: emigrantes Gabriel y Pedro Ugarte Ruiz (naturales de Ramales, Cantabria) en el censo español de Veracruz de 1897 y Manuel Ugarte Ruiz en Guardamino (Ramales de la Victoria). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano)."
     },
     {
       "id": "P015",
@@ -630,15 +630,16 @@
       },
       "origen": "[COMPLETAR] (documentado en Madrid en 1953–1989)",
       "residencia_actual": null,
-      "ocupacion": "Inventor (7 patentes y modelos de utilidad OEPM, 1953–1989); socio / administrador en Productos S. Arango, S.L. (Madrid)",
+      "ocupacion": "Inventor (confirmado por la familia el 25/12/2026 que vivía de sus inventos, F002; 7 patentes y modelos de utilidad OEPM, 1953–1989); socio / administrador en Productos S. Arango, S.L. (Madrid)",
       "ficha_boveda": "boveda/personas/Alfonso_Nunez-Polo_Pellon.md",
       "fuentes": [
+        "F002",
         "F005",
         "F006",
         "F007",
         "F027"
       ],
-      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y María/Mari P031). Citado como «Alfonso (†)» tanto en la esquela de María Dolores (18/01/2023, F006) como en la de Pilar (12/07/2024, F005), por lo que falleció antes del 18 de enero de 2023; su última solicitud oficial localizada en la OEPM es del 29/08/1988 (publicada y concedida en 1989, F027), acotando su defunción a «entre 1988 y 2023». Documentado en Madrid durante más de tres décadas como inventor de 7 patentes y modelos de utilidad cotejados en la OEPM/INVENES (1953–1989, F007 y F027): soporte/peana para balanzas (ES0038628 U, 1953), enchufe hembra portátil (ES0042709 U, 1954), nivel e inclinómetro de burbuja (ES0231456 A1, 1956), perfeccionamiento pendular de nivel (ES0254990 A1, 1960), interruptores/conmutadores/pulsadores eléctricos junto a Tito Mazzi Lavagna (ES0297985 A1, 1964), dispositivo antideslumbrante con luz polarizada junto a Tito Mazzi Lavagna (ES0209013 U, 1975–1976) y autorradio perfeccionado con regleta extraíble antirrobo (ES1007596 U, 1988–1989). Evolución de domicilios en Madrid: c/ Teruel 2 / 2-2.º (1953–1954), c/ Ríos Rosas 15 dupl. (1960), c/ Ríos Rosas 31 (1964) y Avda. Reina Victoria 4 (1975–1989); agente de la propiedad industrial Víctor Gil Vega (en 1960, 1964 y 1988). Además consta en sentencia del BOE de 23/01/1962 relativa a Productos S. Arango, S.L. (escritura de 17/06/1957, adquisición de participaciones de Lucía Casarrubios Pérez) (F007)."
+      "notas": "Tío abuelo paterno (hermano de Pilar P006, María Dolores P020 y María/Mari P031). Citado como «Alfonso (†)» tanto en la esquela de María Dolores (18/01/2023, F006) como en la de Pilar (12/07/2024, F005), por lo que falleció antes del 18 de enero de 2023; su última solicitud oficial localizada en la OEPM es del 29/08/1988 (publicada y concedida en 1989, F027), acotando su defunción a «entre 1988 y 2023». El 25/12/2026 la familia confirmó de forma independiente (F002) que Alfonso «vivía de inventos», lo que corrobora la identificación entre el hermano Alfonso de las esquelas (F005/F006) y el titular de las 7 patentes y modelos de utilidad de Madrid (F007, F027). Documentado en Madrid durante más de tres décadas como inventor de 7 patentes y modelos de utilidad cotejados en la OEPM/INVENES (1953–1989, F007 y F027): soporte/peana para balanzas (ES0038628 U, 1953), enchufe hembra portátil (ES0042709 U, 1954), nivel e inclinómetro de burbuja (ES0231456 A1, 1956), perfeccionamiento pendular de nivel (ES0254990 A1, 1960), interruptores/conmutadores/pulsadores eléctricos junto a Tito Mazzi Lavagna (ES0297985 A1, 1964), dispositivo antideslumbrante con luz polarizada junto a Tito Mazzi Lavagna (ES0209013 U, 1975–1976) y autorradio perfeccionado con regleta extraíble antirrobo (ES1007596 U, 1988–1989). Evolución de domicilios en Madrid: c/ Teruel 2 / 2-2.º (1953–1954), c/ Ríos Rosas 15 dupl. (1960), c/ Ríos Rosas 31 (1964) y Avda. Reina Victoria 4 (1975–1989); agente de la propiedad industrial Víctor Gil Vega (en 1960, 1964 y 1988). Además consta en sentencia del BOE de 23/01/1962 relativa a Productos S. Arango, S.L. (escritura de 17/06/1957, adquisición de participaciones de Lucía Casarrubios Pérez) (F007)."
     },
     {
       "id": "P022",
@@ -906,27 +907,27 @@
       "segundo_apellido": "Pellón",
       "nombre_completo": "María Núñez-Polo Pellón",
       "sexo": "F",
-      "estado_vital": "unknown",
+      "estado_vital": "living",
       "nivel_evidencia": "strong_signal",
-      "estado_perfil": "stub",
+      "estado_perfil": "partial",
       "generacion": -2,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
       "defuncion": {
-        "fecha": "[COMPLETAR]",
-        "lugar": "[COMPLETAR]"
+        "fecha": null,
+        "lugar": null
       },
       "origen": "[COMPLETAR] (vivió de joven en Madrid)",
-      "residencia_actual": "[COMPLETAR]",
+      "residencia_actual": "Ampuero, Cantabria, España",
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/Maria_Nunez-Polo_Pellon.md",
       "fuentes": [
         "F002",
         "F005"
       ],
-      "notas": "Tía abuela paterna (conocida familiarmente como «Mari»), hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029), y hermana de Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021). Vivió de joven en Madrid con sus hermanas Pilar y Loli (F002) y figura citada como «Mari» (sin cruz †) en la esquela de Pilar (F005). Nombre legal completo («María Núñez-Polo Pellón») confirmado por la familia en diciembre de 2026 (F002). Estado vital: unknown (sin restricciones de búsqueda ni fechas)."
+      "notas": "Tía abuela paterna (conocida familiarmente como «Mari»), hija de Jesús Núñez-Polo Gómez de Zamora (P016) y Pilar Pellón García (P029), y hermana de Pilar (P006), María Dolores/Loli (P020) y Alfonso (P021). Vivió de joven en Madrid con sus hermanas Pilar y Loli (F002) y figura citada como «Mari» (sin cruz †) en la esquela de Pilar (F005). Nombre legal completo («María Núñez-Polo Pellón») confirmado por la familia en diciembre de 2026 (F002). Estado vital living y residencia actual en Ampuero (Cantabria) confirmados por la familia el 25/12/2026 (F002)."
     },
     {
       "id": "P032",
@@ -4449,7 +4450,7 @@
       "tipo": "historia_oral",
       "fecha_registro": "2026-12-23",
       "ubicacion": "datos-eduardo.md",
-      "notas": "Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades), confirmación de Eduardo descartando el homónimo veterinario de La Barraca y confirmaciones familiares del 24/12/2026 (incluyendo fechas de nacimiento y el apunte sobre el viaje de José Ugarte Ruiz, P014, a México «sobre los 40-50», pendiente de aclarar si se refiere a edad o décadas). Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero)."
+      "notas": "Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades), confirmación de Eduardo descartando el homónimo veterinario de La Barraca, confirmaciones familiares del 24/12/2026 (incluyendo fechas de nacimiento) y confirmaciones del 25/12/2026 (estancia de José Ugarte Ruiz, P014, en México en las décadas de 1940–1950 con ciudad y negocio desconocidos; confirmación de que Alfonso Núñez-Polo Pellón, P021, vivía de inventos; y confirmación de que María Núñez-Polo Pellón «Mari», P031, está viva y reside en Ampuero). Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero)."
     },
     {
       "id": "F003",
@@ -4736,8 +4737,8 @@
         "P021",
         "P031"
       ],
-      "pregunta": "Completar lugares/fechas de nacimiento de P005 y P006, fecha exacta de defunción de P005 (anterior a julio de 2024) y estado vital/residencia de María Núñez-Polo Pellón «Mari» (P031). (P003 ya confirmado como hijo único y nombre legal de P031 confirmado el 24/12/2026 en F002).",
-      "siguiente_paso": "Consulta del Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de P006/P020/P031) y expediente del Colegio Oficial de Veterinarios de Cantabria.",
+      "pregunta": "Completar lugares/fechas de nacimiento de P005, P006 y P031, y fecha exacta de defunción de P005 (anterior a julio de 2024). (P003 ya confirmado como hijo único; nombre legal de P031 confirmado el 24/12/2026 y su estado vital living y residencia en Ampuero confirmados el 25/12/2026 en F002; también confirmado el 25/12/2026 que P021 vivía de inventos).",
+      "siguiente_paso": "Entrevista familiar (incluyendo a P031 María Núñez-Polo Pellón «Mari», informante directa de la rama Núñez-Polo Pellón), consulta del Registro Civil de Laredo/Ampuero, Registro Civil de Madrid (etapa juvenil de P006/P020/P031) y expediente del Colegio Oficial de Veterinarios de Cantabria.",
       "estado": "en_progreso"
     },
     {
@@ -4830,8 +4831,8 @@
         "P019",
         "P022"
       ],
-      "pregunta": "Localizar fuentes Nivel 1 para los bisabuelos P014 (José Ugarte Ruiz) y P015 (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de P014 en México («sobre los 40-50» según F002, aclarando si se refiere a edad o décadas 1940–1950, ciudad y ramo; negativo web el 25/12/2026), verificar la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030, confirmada como hermana de P005 el 24/12/2026), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, confirmar qué hijo de P018 —Teodoro o Emilio Rodríguez Tagarro— es el padre de Beatriz Rodríguez Rodríguez [confirmada el 24/12/2026 como prima carnal de P004], obtener el artículo completo de MOLINUM n.º 29 [nov-dic 2011] y resolver discrepancia D002).",
-      "siguiente_paso": "Confirmar en entrevista familiar si el viaje de P014 a México («sobre los 40-50») alude a edad o años 1940–1950, ciudad y negocio; consultar manualmente PARES Movimientos Migratorios Iberoamericanos, el Registro Nacional de Extranjeros (AGN/INM México), la Fundación Archivo de Indianos (Colombres) y el RPPC estatal; solicitar partidas literales de P005/P030 en Ampuero/Laredo (revisando también Ramales de la Victoria por la pista indirecta de emigrantes Ugarte Ruiz a Veracruz en 1897). Entrevistar a Beatriz Rodríguez Rodríguez (informante familiar prioritaria para D002, MOLINUM n.º 29 y gen -4); solicitar partidas literales en Cistierna, AHDL y copia de MOLINUM n.º 29 a ACEM (enlace roto al n.º 30 en molinosacem.com).",
+      "pregunta": "Localizar fuentes Nivel 1 para los bisabuelos P014 (José Ugarte Ruiz) y P015 (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de P014 en México en las décadas de 1940–1950 (confirmado el 25/12/2026 en F002; ciudad y ramo desconocidos; negativo web el 25/12/2026), verificar la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030, confirmada como hermana de P005 el 24/12/2026), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, confirmar qué hijo de P018 —Teodoro o Emilio Rodríguez Tagarro— es el padre de Beatriz Rodríguez Rodríguez [confirmada el 24/12/2026 como prima carnal de P004], obtener el artículo completo de MOLINUM n.º 29 [nov-dic 2011] y resolver discrepancia D002).",
+      "siguiente_paso": "Centrar las consultas de archivo de P014 en México en el periodo 1940–1950 (PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros AGN/INM México, Fundación Archivo de Indianos en Colombres y RPPC estatal); solicitar partidas literales de P005/P030 en Ampuero/Laredo (revisando también Ramales de la Victoria por la pista indirecta de emigrantes Ugarte Ruiz a Veracruz en 1897). Entrevistar a Beatriz Rodríguez Rodríguez (informante familiar prioritaria para D002, MOLINUM n.º 29 y gen -4); solicitar partidas literales en Cistierna, AHDL y copia de MOLINUM n.º 29 a ACEM (enlace roto al n.º 30 en molinosacem.com).",
       "estado": "en_progreso"
     }
   ]

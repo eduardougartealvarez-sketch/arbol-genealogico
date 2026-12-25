@@ -68,7 +68,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | `P027` | -2 | Merinda Álvarez Vidal | `unknown` | `moderate_signal` | `stub` | [Merinda_Alvarez_Vidal.md](personas/Merinda_Alvarez_Vidal.md) |
 | `P028` | -2 | Ángel Álvarez Vidal | `deceased` | `moderate_signal` | `stub` | [Ángel_Alvarez_Vidal.md](personas/Ángel_Alvarez_Vidal.md) |
 | `P030` | -2 | María Alicia Ugarte Martínez | `deceased` | `strong_signal` | `partial` | [Maria_Alicia_Ugarte_Martinez.md](personas/Maria_Alicia_Ugarte_Martinez.md) |
-| `P031` | -2 | María Núñez-Polo Pellón | `unknown` | `strong_signal` | `stub` | [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md) |
+| `P031` | -2 | María Núñez-Polo Pellón | `living` | `strong_signal` | `partial` | [Maria_Nunez-Polo_Pellon.md](personas/Maria_Nunez-Polo_Pellon.md) |
 | `P032` | -2 | José Ugarte Martínez | `deceased` | `strong_signal` | `stub` | [Jose_Ugarte_Martinez.md](personas/Jose_Ugarte_Martinez.md) |
 | `P033` | -2 | Agapito Barriocanal Arriola | `deceased` | `strong_signal` | `partial` | [Agapito_Barriocanal_Arriola.md](personas/Agapito_Barriocanal_Arriola.md) |
 | `P051` | -2 | Ángel Ateca [COMPLETAR] | `deceased` | `strong_signal` | `stub` | [Angel_Ateca.md](personas/Angel_Ateca.md) |

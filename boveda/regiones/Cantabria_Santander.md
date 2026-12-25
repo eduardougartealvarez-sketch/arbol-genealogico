@@ -1,7 +1,7 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, regiones, espana, cantabria, santander, ampuero, laredo, limpias, voto, santona]
 evidence_tier: "strong_signal"
 ---
@@ -23,6 +23,7 @@ Cantabria es el eje principal de residencia y memoria documental de las ramas pa
 - [Pilar Núñez-Polo Pellón](../personas/Pilar_Abuela_Paterna.md) (`P006`) — fallecida en **Laredo** el 12 de julio de 2024; funeral e inhumación en la **iglesia parroquial de Santa María de Ampuero** y cementerio de Ampuero (`F005`).
 - [Eduardo Ugarte Martínez](../personas/Eduardo_Abuelo_Paterno.md) (`P005`) — veterinario en la zona de Ampuero y Laredo (`F002`, `F005`, `F008`).
 - [Eduardo Ugarte Núñez-Polo](../personas/Padre_Ugarte.md) (`P003`) — infancia en Ampuero y Laredo; instituto en Laredo y colegio de curas de Limpias; pasabolo y frontón (`F002`).
+- [María Núñez-Polo Pellón («Mari»)](../personas/Maria_Nunez-Polo_Pellon.md) (`P031`, `living`) — residente actual en **Ampuero** (`F002`, confirmado el 25/12/2026).
 - *Hipótesis `F013`*: María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años; posible hermana de `P005`).
 
 ### San Pantaleón de Aras (municipio de Voto)

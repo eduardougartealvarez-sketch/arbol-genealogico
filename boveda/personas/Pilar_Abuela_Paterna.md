@@ -74,4 +74,4 @@ Abuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 
 1. Confirmar fecha y lugar exactos de nacimiento (¿Madrid o Cantabria?).
 2. Confirmar el nombre completo de la madre de apellido Pellón (`Q008`, hipótesis terciaria `Pilar Pellón García`, `F013`).
-3. Confirmar el nombre legal completo y estado vital de su hermana **Mari** en [Personas_Sin_Resolver.md](../Personas_Sin_Resolver.md) (`Q002`).
+3. Confirmar fecha y lugar de nacimiento de su hermana [María Núñez-Polo Pellón](./Maria_Nunez-Polo_Pellon.md) (`P031`, confirmada `living` en Ampuero el 25/12/2026, `F002`, `Q002`).

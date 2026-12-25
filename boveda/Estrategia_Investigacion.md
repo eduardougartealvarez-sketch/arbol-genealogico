@@ -1,7 +1,7 @@
 ---
 type: research-strategy
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-25"
 tags: [genealogia, estrategia, metodologia, privacidad, fases]
 ---
 
@@ -23,7 +23,7 @@ Plan maestro de investigación genealógica para el árbol de **Eduardo Ugarte �
 
 ### 1. Entrevistas familiares (`offline`, `Q001`, `Q002`, `Q005`, `Q006`, `Q007`)
 - Confirmar composición registral de apellidos de `P003` (`D003`) y `P004`, y apellidos/estado vital de `P012` y `P013`.
-- Obtener el nombre legal completo y estado vital de **Mari Núñez-Polo Pellón** (`Q002`).
+- Entrevistar a `P031` María Núñez-Polo Pellón («Mari», confirmada `living` en Ampuero el 25/12/2026) sobre nacimientos y recuerdos de la rama Núñez-Polo Pellón (`Q002`, `Q008`).
 - Confirmar si `P005` tuvo una hermana llamada María Alicia Ugarte Martínez (`F013`, Ampuero).
 - Confirmar colegio de las Mercedarias (`Q007`) e inventariar documentos domésticos (`Q006`).
 
