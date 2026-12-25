@@ -7,14 +7,14 @@ tags: [genealogia, inventario, fuentes, documentos, privacidad]
 
 # Inventario de datos y fuentes
 
-Control centralizado de las **27 fuentes registradas (`F001`–`F027`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
+Control centralizado de las **30 fuentes registradas (`F001`–`F030`)** en [datos/arbol.yaml](../datos/arbol.yaml) y lista de documentación física o familiar pendiente de localizar (`Q006`).
 
 ## 1. Fuentes registradas en `datos/arbol.yaml`
 
 | ID | Título y ubicación | Nivel | Tipo | `independence_group` | Originalidad | Calidad de info | Tipo de evidencia | Cobertura principal |
 |---|---|---|---|---|---|---|---|---|
 | `F001` | Declaración inicial de datos conocidos ([Registro_Investigacion.md](./Registro_Investigacion.md)) | 3 | `historia_oral` | `ORAL-F001` | `derivative` | `primary` (`P001`) / `secondary` (terceros) | `direct` (`P001`) / `lead-only` | Base `P001`–`P004`, Cantabria/Madrid |
-| `F002` | Notas dictadas por Eduardo y confirmaciones ([datos-eduardo.md](../datos-eduardo.md)) | 3 | `historia_oral` | `ORAL-F002` *(mismo informante `P001`)* | `transcription` | `secondary` / `primary` (recuerdos directos) | `lead-only` | Dictado 23/12/2026, respuestas nocturnas, descarte *La Barraca* y confirmaciones 24–25/12/2026 (`P014` México 1940–50, `P021` inventos, `P031` viva en Ampuero) |
+| `F002` | Notas dictadas por Eduardo y confirmaciones ([datos-eduardo.md](../datos-eduardo.md)) | 3 | `historia_oral` | `ORAL-F002` *(mismo informante `P001`)* | `transcription` | `secondary` / `primary` (recuerdos directos) | `lead-only` | Dictado 23/12/2026, respuestas nocturnas, descarte *La Barraca* y confirmaciones 24–25/12/2026 (`P014` México 1940–50, `P021` inventos, `P031` viva en Ampuero, fratría Ugarte Ruiz `P120`–`P122`/`P014` de Ramales/Veracruz) |
 | `F003` | *Gaceta de Madrid* núm. 129 (09/05/1933), Escalafón de Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-GACETA-1933-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: nacimiento 14/03/1901, «Gómez de Zamora» (`D001`) |
 | `F004` | BOE 06/03/1939 y refs. 27–30/04/1937, Prisiones (`boe.es`) | 1 | `boletin_oficial` | `OFIC-BOE-1939-PRIS` | `index` *(cotejar PDF)* | `primary` | `direct` | `P016`: El Dueso (Santoña), separación 1939, ref. Málaga 1937 |
 | `F005` | Esquela de Pilar Núñez-Polo Pellón (12/07/2024, *El Diario Montañés* / Funeraria La Montañesa) | 2 | `prensa_esquela` | `ESQ-2024-PILAR` | `transcription` | `secondary` | `direct` | `P006`, `P005`, `P003`, `P004`, `P001`, `P002`, `P020`, `P021`, Mari |
@@ -40,14 +40,18 @@ Control centralizado de las **27 fuentes registradas (`F001`–`F027`)** en [dat
 | `F025` | Árbol de antepasados de María Dolores Pilar Pellón García (`LZQ5-D9Q`) en FamilySearch | 3 | `arbol_terceros_familysearch` | `TERC-FS-PELLON` | `derivative` | `indeterminable` | `lead-only` | `P070`–`P099` y vínculo con `P029` (rama Pellón, pendiente de verificación Nivel 1/2) |
 | `F026` | Árbol de antepasados de Elvia Tagarro Martínez (`G2K3-MNT`) en FamilySearch | 3 | `arbol_terceros_familysearch` | `TERC-FS-TAGARRO` | `derivative` | `indeterminable` | `lead-only` | `P100`–`P119` y vínculo con `P019` (rama Tagarro, pendiente de verificación Nivel 1/2) |
 | `F027` | OEPM / INVENES — Catálogo de 7 patentes y modelos de utilidad de Alfonso Núñez-Polo Pellón (1953–1989) | 1 | `registro_oficial` | `OFIC-OEPM-INVENES-P021` | `original` (PDFs + INVENES) | `primary` | `direct` | `P021`: `ES0038628 U`, `ES0042709 U`, `ES0231456 A1`, `ES0254990 A1`, `ES0297985 A1`, `ES0209013 U`, `ES1007596 U` (Madrid, 1953–1989) |
+| `F028` | Padrón de españoles residentes en el distrito consular de Veracruz (31/12/1897) — fondo AGA indexado en `navegante.es` | 2 | `indice_padron_consular` | `IND-AGA-VERACRUZ-1897` | `index` | `secondary` | `direct` | `P120` (Gabriel, 23 años) y `P121` (Pedro, 14 años), naturales de Ramales; `ES. 28005. AGA B-06-021-19669-0001-170` |
+| `F029` | *Censo de Represaliados de la UGT* — Ficha `11111`: Manuel Ugarte Ruiz (AGM Guadalajara, Caja 275, Exp. 6684) | 2 | `base_datos_archivistica` | `ARCH-UGT-11111` | `index` | `secondary` | `direct` | `P122`: Guardamino (ver `D004`), prensista, Vocal UGT 1932, concejal Ramales, Consejo Guerra `Santander - 9`, 30 años RM -> 6 años Pm |
+| `F030` | BOE `16/12/1940` (`BOE-A-1940-12557`), `26/03/1942` (`BOE-C-1942-53254`) y `16/09/1945` (`BOE-C-1945-53764`) — Manuel Ugarte Ruiz | 1 | `boletin_oficial` | `OFIC-BOE-MANUEL-UR` | `original` (3 PDFs BOE) | `primary` | `direct` | `P122`: libertad condicional El Dueso (1940), labrador casado vecino de Guardamino R. P. `15.543` (1942), sobreseimiento y exención en Ramales (1945) |
 
 ## 2. Documentos físicos y de archivo pendientes de localizar (`Q006`, `Q008`, `Q009`)
 
 | Categoría | Documento a localizar | Personas / familias objetivo | Preguntas | Estado |
 |---|---|---|---|---|
 | **Libro de Familia** | Libro de Familia de `FAM001`, `FAM002` y `FAM003` | `P001`–`P010` | `Q001`–`Q003`, `Q006` | pendiente `[COMPLETAR]` |
-| **Certificados literales** | Nacimiento y matrimonio de `P003`, `P004`, `P005`, `P006`, `P007`, `P016` | `FAM001`–`FAM004`, `FAM006`, `FAM007` | `Q001`–`Q004`, `Q008`, `Q009` | pendiente `[COMPLETAR]` |
-| **Expediente AGA** | Expediente personal de Prisiones de `P016` (Jesús Núñez-Polo Gómez de Zamora) | `P016` | `Q008` | pendiente `[COMPLETAR]` |
+| **Certificados literales** | Nacimiento y matrimonio de `P003`, `P004`, `P005`, `P006`, `P007`, `P016`, y fratría `P120`/`P121`/`P122`/`P014` (Ramales de la Victoria) | `FAM001`–`FAM004`, `FAM006`, `FAM007`, `FAM049` | `Q001`–`Q004`, `Q008`, `Q009` | pendiente `[COMPLETAR]` |
+| **Expediente AGA (Prisiones y Padrón Veracruz)** | Expediente personal de Prisiones de `P016` y copia íntegra del Padrón consular de Veracruz `31/12/1897` (`ES. 28005. AGA B-06-021-19669-0001-170`) | `P016`, `P120`, `P121` | `Q008`, `Q009` | pendiente `[COMPLETAR]` |
+| **Expediente militar Guadalajara** | Archivo General Militar de Guadalajara, Sección Ordinarias, Caja `275`, Expediente `6684` | `P122` (y progenitores `FAM049`, esposa) | `Q009` | pendiente `[COMPLETAR]` |
 | **PDFs oficiales** | Imágenes PDF originales de `F003` (1933), `F004` (1937/1939), `F008` (1962/1978), `F011` (1993) | `P005`, `P016`, `P018` | `Q008`, `Q009` | pendiente `[COMPLETAR]` |
 | **Artículo revista** | Texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011, Beatriz Rodríguez Rodríguez, ACEM) | `P008`, `P018`, `P019`, `P022` | `Q009`, `D002` | pendiente `[COMPLETAR]` |
 | **Colegio Veterinarios** | Expediente colegial de `P005` en Cantabria | `P005` | `Q002`, `Q004`, `Q006` | pendiente `[COMPLETAR]` |

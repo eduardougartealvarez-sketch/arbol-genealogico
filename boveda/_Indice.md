@@ -15,14 +15,14 @@ Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincroniz
 
 | Indicador | Valor actual | Detalle |
 | --- | ---: | --- |
-| Generaciones | 6 | De Generación `-4` (tatarabuelos) a Generación `+1` (quinta generación descendiente) |
-| Personas registradas | 69 | `P001`–`P069` (21 `living`, 25 `deceased`, 23 `unknown`) |
-| Familias registradas | 23 | `FAM001`–`FAM023` (21 `parental`, 2 `conyugal`) |
-| Fuentes registradas | 24 | `F001`–`F024` (12 Nivel 1, 9 Nivel 2, 3 Nivel 3) |
-| Discrepancias formales | 3 | `D002`–`D003` abiertas (`D001` resuelta el 24/12/2026) |
+| Generaciones | 11 | De Generación `-9` (antepasados Tagarro, `F026`) a Generación `+1` (quinta generación descendiente) |
+| Personas registradas | 122 | `P001`–`P122` (22 `living`, 78 `deceased`, 22 `unknown`) |
+| Familias registradas | 49 | `FAM001`–`FAM049` (47 `parental`, 2 `conyugal`) |
+| Fuentes registradas | 30 | `F001`–`F030` (14 Nivel 1, 11 Nivel 2, 5 Nivel 3) |
+| Discrepancias formales | 4 | `D002`–`D003` abiertas (`D001` resuelta el 24/12/2026; `D004` resuelta el 25/12/2026) |
 | Preguntas abiertas | 7 | `Q001`–`Q004`, `Q006`, `Q008`–`Q009` (`Q005` y `Q007` resueltas el 24/12/2026) |
-| Calidad de evidencia (`evidence_tier`) | 49 / 20 / 0 | 49 `strong_signal`, 20 `moderate_signal`, 0 `speculative` |
-| Completitud (`profile_status`) | 0 / 33 / 36 | 0 `complete`, 33 `partial`, 36 `stub` |
+| Calidad de evidencia (`evidence_tier`) | 52 / 70 / 0 | 52 `strong_signal`, 70 `moderate_signal`, 0 `speculative` |
+| Completitud (`profile_status`) | 0 / 89 / 33 | 0 `complete`, 89 `partial`, 33 `stub` |
 
 ## Modelo desacoplado de evaluación (`evidence_tier` y `profile_status`)
 
@@ -33,22 +33,25 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | Archivo | Función principal |
 | --- | --- |
 | [_Indice.md](./_Indice.md) | Este índice maestro de navegación y métricas actuales |
-| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, manifiesto de fragmentos e índice narrativo `P001`–`P069` |
+| [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, manifiesto de fragmentos e índice narrativo `P001`–`P122` |
 | [Registro_Investigacion.md](./Registro_Investigacion.md) | Diario cronológico de búsquedas positivas, hipótesis descartadas y negativos verificados |
 | [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 9 preguntas (`Q001`–`Q009`) |
-| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F024` y documentos físicos pendientes |
+| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F030` y documentos físicos pendientes |
 | [Linea_Temporal.md](./Linea_Temporal.md) | Cronología por etapas vitales e hitos documentados |
 | [Red_Testigos.md](./Red_Testigos.md) | Padrinos, testigos, informantes y personas clave del entorno documental |
 | [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) | Menciones sin identificar o pendientes de padre/cónyuge |
 | [Estrategia_Investigacion.md](./Estrategia_Investigacion.md) | Plan de investigación por fases para Cantabria, Castilla y León y Madrid |
 
-## Fichas de personas (`boveda/personas/` — 119 personas)
+## Fichas de personas (`boveda/personas/` — 122 personas)
 
 | ID | Gen. | Persona | Estado vital | `evidence_tier` | `profile_status` | Ficha |
 | --- | ---: | --- | --- | --- | --- | --- |
 | `P022` | -4 | Samuel Rodríguez [COMPLETAR] | `deceased` | `moderate_signal` | `stub` | [Samuel_Rodriguez.md](personas/Samuel_Rodriguez.md) |
 | `P009` | -3 | Leonisa Vidal Vidal | `deceased` | `strong_signal` | `partial` | [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md) |
-| `P014` | -3 | José Ugarte Ruiz | `deceased` | `moderate_signal` | `stub` | [José_Ugarte.md](personas/José_Ugarte.md) |
+| `P014` | -3 | José Ugarte Ruiz | `deceased` | `moderate_signal` | `partial` | [José_Ugarte.md](personas/José_Ugarte.md) |
+| `P120` | -3 | Gabriel Ugarte Ruiz | `deceased` | `strong_signal` | `partial` | [Gabriel_Ugarte_Ruiz.md](personas/Gabriel_Ugarte_Ruiz.md) |
+| `P121` | -3 | Pedro Ugarte Ruiz | `deceased` | `strong_signal` | `partial` | [Pedro_Ugarte_Ruiz.md](personas/Pedro_Ugarte_Ruiz.md) |
+| `P122` | -3 | Manuel Ugarte Ruiz | `deceased` | `strong_signal` | `partial` | [Manuel_Ugarte_Ruiz.md](personas/Manuel_Ugarte_Ruiz.md) |
 | `P015` | -3 | Alicia Martínez Céspedes | `deceased` | `moderate_signal` | `stub` | [Alicia_Martínez.md](personas/Alicia_Martínez.md) |
 | `P016` | -3 | Jesús Núñez-Polo Gómez de Zamora | `deceased` | `strong_signal` | `partial` | [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md) |
 | `P017` | -3 | Salustiano Álvarez Pérez | `deceased` | `strong_signal` | `partial` | [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md) |
@@ -169,7 +172,7 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 
 ## Regiones documentadas (`boveda/regiones/`)
 
-- [Cantabria_Santander.md](regiones/Cantabria_Santander.md) — Santander, Ampuero, Laredo, Limpias, San Pantaleón de Aras (Voto), Santa Cruz de Bezana y Santoña.
+- [Cantabria_Santander.md](regiones/Cantabria_Santander.md) — Santander, Ampuero, Laredo, Limpias, Ramales de la Victoria / Guardamino, San Pantaleón de Aras (Voto), Santa Cruz de Bezana y Santoña.
 - [Castilla_y_Leon.md](regiones/Castilla_y_Leon.md) — La Mata del Páramo (San Pedro Bercianos, León) y Sorriba del Esla (Cistierna, León — Molino de Teodoro).
 - [Madrid.md](regiones/Madrid.md) — Residencia actual de `P001`, etapa juvenil de `P006`/`P020`/`P031`, registros de `P021`, `P016` y `P063`.
 

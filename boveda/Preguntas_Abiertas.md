@@ -9,7 +9,7 @@ tags: [genealogia, preguntas-abiertas, investigacion, pendientes]
 
 Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en progreso, 2 resueltas)** registradas en [datos/arbol.yaml](../datos/arbol.yaml).
 
-> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan 9 personas `living`, 18 `deceased` y 4 `unknown`.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **22** personas `living`, **78** `deceased` y **22** `unknown` (`122` personas totales).
 
 ## Resumen ejecutivo
 
@@ -23,7 +23,7 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 | `Q005` | `media` | `resuelta` | `P010`, `P011`, `P012`, `P013` | `Confirmada familiar` (`F002`, `F009`) | `offline` |
 | `Q006` | `media` | `abierta` | `P001`, `P003`, `P004` | `Unresolved` | `offline` |
 | `Q007` | `media` | `resuelta` | `P004`, `P010` | `Confirmada oral` (Mercedarias de Santander) | `offline` |
-| `Q009` | `media` | `en_progreso` | `P014`, `P015`, `P005`, `P030`, `P018`, `P019`, `P022` | `Unresolved` (`D002`, Nivel 1/2) | `online` (`deceased`) / `hybrid` |
+| `Q009` | `media` | `en_progreso` | `P014`, `P120`, `P121`, `P122`, `P015`, `P005`, `P030`, `P018`, `P019`, `P022` | `Unresolved` (`D002`, gen `-4` `FAM049`, Nivel 1/2) | `online` (`deceased`) / `hybrid` |
 
 ---
 
@@ -80,13 +80,13 @@ Lista maestra y priorizada de las **9 preguntas (`Q001`–`Q009`: 7 abiertas/en 
 - **Estado**: `resuelta` (`2026-12-24`, `F002`).
 - **Resolución**: Confirmado por la familia que Yolanda (`P004`) y María Emma (`P010`) estudiaron en el **colegio de las Mercedarias de Santander**.
 
-### Q009 — Bisabuelos sin rastro web (`P014`, `P015`), estancia de `P014` en México y molino de Sorriba del Esla (`P018`, `P019`, `P022`, `D002`)
+### Q009 — Fratría Ugarte Ruiz (`P014`, `P120`, `P121`, `P122`), `P015`, estancia de `P014` en México y molino de Sorriba del Esla (`P018`, `P019`, `P022`, `D002`)
 
 - **Estado**: `en_progreso` · **Prioridad**: `media`.
 - **Actualización `2026-12-24`**: la familia confirmó que **Beatriz Rodríguez Rodríguez** (autora del artículo de *MOLINUM* sobre el molino) es **prima carnal de `P004`** (nieta de `P018`/`P019`, bisnieta de `P022`; hija de Teodoro o Emilio Rodríguez Tagarro, padre exacto `[COMPLETAR]`), convirtiéndola en la informante familiar prioritaria. Además, se verificó en `molinosacem.com` que el número de **noviembre-diciembre de 2011** corresponde a ***MOLINUM* n.º 29** (aunque el enlace de la web de ACEM apunta por error al PDF del n.º 30 y el n.º 43 es de octubre de 2013).
-- **Actualización `2026-12-25`**: la familia confirmó (`F002`, [datos-eduardo.md](../datos-eduardo.md)) que la estancia de `P014` en México corresponde a las **décadas de 1940–1950** (ciudad y negocio/ramo desconocidos). La búsqueda web abierta en México y España sobre negocios, sociedades o naturalización arrojó **negativo verificado** (con bloqueos HTTP 403 en `pares.mcu.es/MovimientosMigratorios/` y `navegante.es`), seis grupos de homónimos descartados y una pista contextual indirecta (Nivel 3, sin parentesco probado) de emigrantes *Ugarte Ruiz* de **Ramales [de la Victoria]** en Veracruz en 1897.
-- **Pregunta**: Localizar fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de `P014` en México en las **décadas de 1940–1950** (ciudad y ramo desconocidos), documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), confirmar cuál de los dos tíos (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz, obtener el texto íntegro de *MOLINUM* n.º 29 y resolver la discrepancia `D002` (1994 vs. ~2002).
-- **Siguiente paso**: Centrar las consultas de archivo de `P014` en México en el periodo **1940–1950**: PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros (AGN/INM México), Fundación Archivo de Indianos (Colombres) y RPPC estatal; solicitar partidas literales en Ampuero/Laredo (revisando también Ramales de la Victoria). Entrevistar a Beatriz Rodríguez Rodríguez (`offline`, [Red_Testigos.md](./Red_Testigos.md)); solicitar partidas literales en el Registro Civil de Cistierna y AHDL; pedir copia de *MOLINUM* n.º 29 a ACEM si la familia no la conserva.
+- **Actualización `2026-12-25`**: la familia confirmó (`F002`, [datos-eduardo.md](../datos-eduardo.md)) que: (1) la estancia de `P014` en México corresponde a las **décadas de 1940–1950** (ciudad y negocio/ramo desconocidos; negativo web abierto con bloqueos HTTP 403 en `pares.mcu.es/MovimientosMigratorios/` y `navegante.es`); y (2) la fratría **Ugarte Ruiz** procede de **Ramales de la Victoria / Guardamino (Cantabria)** con conexión migratoria en **Veracruz (México)**, integrándose los hermanos **Gabriel (`P120`, n. est. 1874, `F028`)**, **Pedro (`P121`, n. est. 1883, `F028`)** y **Manuel (`P122`, `F029`, `F030`, `D004` resuelta)** en `FAM049`.
+- **Pregunta**: Localizar los progenitores comunes de `FAM049` (`gen -4`, apellidos Ugarte y Ruiz), fuentes Nivel 1 para `P014` (José Ugarte Ruiz) y `P015` (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de `P014` en México en las **décadas de 1940–1950**, identificar a la esposa de `P122` (casado según BOE `26/03/1942`), documentar a `P018`, `P019` y `P022` (más madre de `P018` de apellido Andrés), confirmar cuál de los dos tíos (Teodoro o Emilio Rodríguez Tagarro) es el padre de Beatriz, obtener el texto íntegro de *MOLINUM* n.º 29 y resolver la discrepancia `D002` (1994 vs. ~2002).
+- **Siguiente paso**: Priorizar: (1) partidas literales de nacimiento en el **Registro Civil / archivo parroquial de Ramales de la Victoria** (`P120` hacia 1874, `P121` hacia 1883, `P122` y `P014`) para identificar a los progenitores comunes de `FAM049` (`gen -4`); (2) copia íntegra del **padrón consular de Veracruz de 1897** en el **AGA** (`ES. 28005. AGA B-06-021-19669-0001-170`) y consultas de archivo de `P014`/`P120`/`P121` en México (PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros AGN/INM, Fundación Archivo de Indianos en Colombres y RPPC estatal); (3) expediente militar de `P122` en el **Archivo General Militar de Guadalajara** (Sección Ordinarias, Caja `275`, Exp. `6684`) para fecha de nacimiento, padres y esposa; (4) partidas literales de `P005`/`P030` en Ampuero/Laredo; y (5) entrevistar a Beatriz Rodríguez Rodríguez (`offline`, [Red_Testigos.md](./Red_Testigos.md)), solicitar partidas literales en el Registro Civil de Cistierna y AHDL y pedir copia de *MOLINUM* n.º 29 a ACEM.
 
 ## Enlaces relacionados
 

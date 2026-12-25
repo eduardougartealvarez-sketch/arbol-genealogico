@@ -7,7 +7,7 @@ died: "[COMPLETAR]"
 life_status: "deceased"
 family: "Ugarte"
 evidence_tier: "moderate_signal"
-profile_status: "stub"
+profile_status: "partial"
 sources:
   - "F002"
 created: "2026-12-23"
@@ -31,9 +31,10 @@ tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 | Nacimiento (lugar) | `[COMPLETAR]` | — |
 | Defunción (fecha) | `[COMPLETAR]` | — |
 | Defunción (lugar) | `[COMPLETAR]` | — |
-| Origen familiar | `[COMPLETAR]` | — |
+| Origen familiar | Ramales de la Victoria, Cantabria, España | `F002` |
 | Ocupación | `[COMPLETAR]` | — |
 | Cónyuge | [Alicia Martínez Céspedes](./Alicia_Martínez.md) (`P015`) | `F002` |
+| Hermanos (`FAM049`) | [Gabriel Ugarte Ruiz](./Gabriel_Ugarte_Ruiz.md) (`P120`), [Pedro Ugarte Ruiz](./Pedro_Ugarte_Ruiz.md) (`P121`), [Manuel Ugarte Ruiz](./Manuel_Ugarte_Ruiz.md) (`P122`) | `F002`, `F028`, `F029`, `F030` |
 | Hijos | [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`), [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`), [José Ugarte Martínez «Joselín»](./Jose_Ugarte_Martinez.md) (`P032`) | `F002`, `F015` |
 
 ## Biografía
@@ -47,7 +48,11 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 - **Límites técnicos respetados (sin evadir)**:
   - `pares.mcu.es/MovimientosMigratorios/buscadorRaw.form` (Portal de Movimientos Migratorios Iberoamericanos / fichas del Registro Nacional de Extranjeros en México) devolvió **HTTP 403 Forbidden**.
   - `navegante.es` (Asociación Navegantes) devolvió **HTTP 403 Forbidden**.
-- **Pista contextual indirecta (Nivel 3, sin parentesco probado)**: en los índices web de `navegante.es` figura el **Censo de españoles residentes en Veracruz (31/12/1897)** (fondos consulares en AGA) con dos emigrantes naturales de **Ramales [de la Victoria] (Cantabria)** —municipio vecino de Ampuero en el valle del Asón— apellidados *Ugarte Ruiz*: **Gabriel Ugarte Ruiz** (23 años, n. est. 1874) y **Pedro Ugarte Ruiz** (14 años, n. est. 1883). Asimismo, en `censorepresaliadosugt.es` consta **Manuel Ugarte Ruiz**, natural de Guardamino (Ramales de la Victoria). No existe parentesco probado con `P014`; únicamente orienta a revisar también Ramales de la Victoria en futuras consultas de archivo.
+- **Hermanos y origen familiar confirmados (`F002`, `25/12/2026`)**: la familia confirmó que la línea **Ugarte Ruiz** procede de **Ramales de la Victoria / Guardamino (Cantabria)** —municipio vecino de Ampuero en el valle del Asón— con conexión migratoria en **Veracruz (México)**, y que sus tres hermanos (`FAM049`) son:
+  - [Gabriel Ugarte Ruiz](./Gabriel_Ugarte_Ruiz.md) (`P120`, n. est. hacia `1874`), registrado con 23 años en el padrón consular español de **Veracruz** (`31/12/1897`, `F028`).
+  - [Pedro Ugarte Ruiz](./Pedro_Ugarte_Ruiz.md) (`P121`, n. est. hacia `1882–1883`), registrado con 14 años en el mismo padrón consular de **Veracruz** (`31/12/1897`, `F028`).
+  - [Manuel Ugarte Ruiz](./Manuel_Ugarte_Ruiz.md) (`P122`), natural y vecino de **Guardamino (Ramales de la Victoria)**, prensista/labrador, vocal de la UGT desde 1932 y concejal de Ramales (`F029`, `F030`).
+  - La emigración temprana de Gabriel y Pedro a Veracruz en 1897 encuadra el contexto migratorio familiar cántabro-mexicano en el que se inserta la estancia posterior de José (`P014`) en México durante las décadas de `1940–1950`.
 - **Homónimos descartados o no vinculados (`25/12/2026`, `F013`)**:
   - **José Ugarte Ruiz (Tijuana, Baja California / México)**: casado con Martha Peña Sahagún (Acatlán de Pérez Figueroa, Oaxaca), padre del concejal de Los Ángeles José Ugarte Peña (`wikipedia.org`, `losangelespress.org`, `imparcialoaxaca.mx`).
   - **José María de Ugarte y Ruiz de Colunga / «José Ugarte Ruiz» (España, BOE)**: capitán del Arma de Aviación fallecido en acción el `14/09/1938`, viuda María de los Ángeles Montero (`boe.es`, `combatientes.es`).
@@ -58,7 +63,7 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 
 ## Evaluación de evidencia (GPS orientativo)
 
-- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: stub`)*: `Unresolved` (confirmado por historia oral familiar `F002`, pero sin respaldo documental Nivel 1 ni Nivel 2).
+- **Equivalencia orientativa** *(no sustituye `evidence_tier: moderate_signal` ni `profile_status: partial`)*: `Unresolved` (confirmado por historia oral familiar `F002`, pero sin respaldo documental Nivel 1 ni Nivel 2 para el propio `P014`).
 - **Verificación arista por arista**: la partida literal de nacimiento o matrimonio de `P005` permitirá confirmar la paternidad de `P014`, su unión con `P015` y sus propios padres (abuelos paternos de `P005`).
 
 ## Fuentes documentales
@@ -75,6 +80,6 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 
 ## Qué completar en esta ficha
 
-1. Solicitar el certificado literal de nacimiento de [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) o de [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) en Ampuero o Laredo (y revisar también **Ramales de la Victoria** si procede, por la pista indirecta de emigrantes `Ugarte Ruiz` en Veracruz en 1897) para obtener la naturaleza, profesión y padres de `P014` (`Q009`).
-2. Confirmado el arco temporal **1940–1950** (`F002`, 25/12/2026), con ciudad y negocio desconocidos en memoria familiar, centrar la búsqueda documental en registros migratorios y mercantiles de esas décadas en México y España.
-3. Una vez precisada la época y la ciudad, consultar manualmente el **Portal de Movimientos Migratorios Iberoamericanos (PARES)**, el **Registro Nacional de Extranjeros (AGN / INM de México)**, la **Fundación Archivo de Indianos (Colombres)** y el **Registro Público de la Propiedad y de Comercio (RPPC)** del estado mexicano correspondiente.
+1. Solicitar las partidas literales de nacimiento en el **Registro Civil / archivo parroquial de Ramales de la Victoria** para `P014` y sus hermanos (`P120` hacia 1874, `P121` hacia 1883, `P122`), así como el expediente militar de `P122` en Guadalajara (Caja 275, Exp. 6684), para identificar a los progenitores comunes de `FAM049` (`gen -4`, apellidos Ugarte y Ruiz).
+2. Solicitar el certificado literal de nacimiento de [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) o de [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) en Ampuero o Laredo para confirmar la naturaleza, profesión y matrimonio de `P014` con `P015` (`Q009`).
+3. Confirmado el arco temporal **1940–1950** (`F002`, 25/12/2026) y el antecedente familiar en **Veracruz** (`F028`, 1897), consultar manualmente el **Portal de Movimientos Migratorios Iberoamericanos (PARES)**, el **Registro Nacional de Extranjeros (AGN / INM de México)**, la **Fundación Archivo de Indianos (Colombres)** y el **Registro Público de la Propiedad y de Comercio (RPPC)** del estado mexicano correspondiente (priorizando Veracruz).

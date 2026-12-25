@@ -412,7 +412,7 @@ window.ARBOL_DATA = {
       "sexo": "M",
       "estado_vital": "deceased",
       "nivel_evidencia": "moderate_signal",
-      "estado_perfil": "stub",
+      "estado_perfil": "partial",
       "generacion": -3,
       "nacimiento": {
         "fecha": "[COMPLETAR]",
@@ -422,14 +422,14 @@ window.ARBOL_DATA = {
         "fecha": "[COMPLETAR]",
         "lugar": "[COMPLETAR]"
       },
-      "origen": "[COMPLETAR]",
+      "origen": "Ramales de la Victoria, Cantabria, España",
       "residencia_actual": null,
       "ocupacion": "[COMPLETAR]",
       "ficha_boveda": "boveda/personas/José_Ugarte.md",
       "fuentes": [
         "F002"
       ],
-      "notas": "Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Dato de historia oral familiar (F002, datos-eduardo.md): confirmado por la familia el 25/12/2026 que su estancia en México corresponde a las décadas de 1940–1950 (ciudad y negocio/ramo desconocidos). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Pista contextual indirecta sin parentesco probado: emigrantes Gabriel y Pedro Ugarte Ruiz (naturales de Ramales, Cantabria) en el censo español de Veracruz de 1897 y Manuel Ugarte Ruiz en Guardamino (Ramales de la Victoria). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano)."
+      "notas": "Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Origen familiar y fratría confirmados por la familia el 25/12/2026 (F002): familia Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria) con conexión migratoria en Veracruz (México); hermanos de P014 en FAM049: Gabriel Ugarte Ruiz (P120, n. est. 1874, Veracruz 1897), Pedro Ugarte Ruiz (P121, n. est. 1883, Veracruz 1897) y Manuel Ugarte Ruiz (P122, Guardamino/Ramales). Dato de historia oral familiar (F002, datos-eduardo.md): confirmado por la familia el 25/12/2026 que su estancia en México corresponde a las décadas de 1940–1950 (ciudad y negocio/ramo desconocidos). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano)."
     },
     {
       "id": "P015",
@@ -3428,6 +3428,94 @@ window.ARBOL_DATA = {
         "F026"
       ],
       "notas": "Antepasado en la rama Tagarro (León) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Teresa Gorgojo Macías (P115). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2."
+    },
+    {
+      "id": "P120",
+      "nombre": "Gabriel",
+      "primer_apellido": "Ugarte",
+      "segundo_apellido": "Ruiz",
+      "nombre_completo": "Gabriel Ugarte Ruiz",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -3,
+      "nacimiento": {
+        "fecha": "hacia 1874",
+        "lugar": "Ramales de la Victoria, Cantabria, España"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ramales de la Victoria, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Gabriel_Ugarte_Ruiz.md",
+      "fuentes": [
+        "F002",
+        "F028"
+      ],
+      "notas": "Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Pedro (P121) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 23 años de edad (nacimiento estimado hacia 1874) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Pedro (P121, 14 años). Pendiente consultar el padrón íntegro en el AGA, PARES y los registros civiles/parroquiales de Ramales de la Victoria y Veracruz para documentar progenitores (gen -4), profesión, estado civil y defunción (Q009). Homónimo descartado: economista chileno contemporáneo Gabriel Ugarte Ruiz / Gabriel Ugarte V. (CEP Chile)."
+    },
+    {
+      "id": "P121",
+      "nombre": "Pedro",
+      "primer_apellido": "Ugarte",
+      "segundo_apellido": "Ruiz",
+      "nombre_completo": "Pedro Ugarte Ruiz",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -3,
+      "nacimiento": {
+        "fecha": "hacia 1883",
+        "lugar": "Ramales de la Victoria, Cantabria, España"
+      },
+      "defuncion": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Ramales de la Victoria, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "[COMPLETAR]",
+      "ficha_boveda": "boveda/personas/Pedro_Ugarte_Ruiz.md",
+      "fuentes": [
+        "F002",
+        "F028"
+      ],
+      "notas": "Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 14 años de edad (nacimiento estimado hacia 1882–1883) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Gabriel (P120, 23 años). Pendiente consultar el padrón íntegro en el AGA, PARES y los registros civiles/parroquiales de Ramales de la Victoria y Veracruz para documentar progenitores (gen -4), profesión, estado civil y defunción (Q009). Homónimo descartado: escritor y periodista bilbaíno Pedro Ugarte Ruiz / Pedro Ugarte (n. 1963)."
+    },
+    {
+      "id": "P122",
+      "nombre": "Manuel",
+      "primer_apellido": "Ugarte",
+      "segundo_apellido": "Ruiz",
+      "nombre_completo": "Manuel Ugarte Ruiz",
+      "sexo": "M",
+      "estado_vital": "deceased",
+      "nivel_evidencia": "strong_signal",
+      "estado_perfil": "partial",
+      "generacion": -3,
+      "nacimiento": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "Guardamino, Ramales de la Victoria, Cantabria, España"
+      },
+      "defuncion": {
+        "fecha": "después de 1942",
+        "lugar": "[COMPLETAR]"
+      },
+      "origen": "Guardamino, Ramales de la Victoria, Cantabria, España",
+      "residencia_actual": null,
+      "ocupacion": "Prensista (expediente militar 1937) / labrador (BOE 1942); vocal de la UGT desde 1932 y concejal de Ramales durante la Guerra Civil",
+      "ficha_boveda": "boveda/personas/Manuel_Ugarte_Ruiz.md",
+      "fuentes": [
+        "F002",
+        "F029",
+        "F030"
+      ],
+      "notas": "Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Pedro (P121) Ugarte Ruiz (FAM049; parentesco y vínculo con Ramales confirmados por la familia el 25/12/2026, F002). Natural y vecino de Guardamino (barrio de Ramales de la Victoria, Cantabria; ver discrepancia resuelta D004 sobre la codificación provincial errónea «Álava/Araba» en F029). Según el Censo de Represaliados de la UGT (F029, item 11111, basado en Archivo General Militar de Guadalajara, Sección Ordinarias, Caja 275, Expediente 6684): de profesión prensista, afiliado a la UGT de la que fue Vocal desde 1932, concejal de Ramales y miliciano durante la Guerra Civil; ingresó en prisión en agosto de 1937, procesado en Consejo de Guerra (Santander - 9) por «adhesión a la rebelión» con condena de 30 años de reclusión mayor (30 años RM) conmutada a 6 años de prisión menor (6 años Pm). Cotejados tres PDFs oficiales del BOE (F030): (1) BOE núm. 351 de 16/12/1940 (pág. 8613, BOE-A-1940-12557, Ministerio de Justicia): concesión de libertad condicional como penado en la Colonia Penitenciaria del Dueso (Santoña, Santander; coincidencia histórica: el otro bisabuelo paterno P016 Jesús Núñez-Polo Gómez de Zamora había sido Subdirector-Administrador del Dueso hasta su separación en marzo de 1939, F004); (2) BOE núm. 85 de 26/03/1942 (Anexo único, pág. 1583, BOE-C-1942-53254, R. P. 15.543): «Manuel Ugarte Ruiz, labrador, casado, vecino de Guardamino» (confirma estado civil casado; cónyuge [COMPLETAR]); (3) BOE núm. 259 de 16/09/1945 (pág. 645, BOE-C-1945-53764, Tribunal de Responsabilidades Políticas de Santander): declarado exento de responsabilidad política, sobreseyéndose su expediente («Manuel Ugarte Ruiz, de Ramales»). Homónimo descartado: Capitán/Comandante de Aviación Manuel Ugarte Ruiz / Manuel Ugarte Ruiz de Colunga (Gaceta de la República 19/02/1937; BOE 1939–1940, Badajoz / Jerez de la Frontera)."
     }
   ],
   "familias": [
@@ -4434,6 +4522,29 @@ window.ARBOL_DATA = {
         "F026"
       ],
       "notas": "Familia extraída del árbol de FamilySearch (F026, Nivel 3) el 24/12/2026; pendiente de verificación documental."
+    },
+    {
+      "id": "FAM049",
+      "tipo": "parental",
+      "progenitores": [],
+      "hijos": [
+        "P120",
+        "P121",
+        "P122",
+        "P014"
+      ],
+      "matrimonio": {
+        "fecha": "[COMPLETAR]",
+        "lugar": "[COMPLETAR]"
+      },
+      "nivel_evidencia": "moderate_signal",
+      "fuentes": [
+        "F002",
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "notas": "Fratría Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria): Gabriel (P120, n. est. 1874, Veracruz 1897), Pedro (P121, n. est. 1883, Veracruz 1897), Manuel (P122, Guardamino/Ramales) y José Ugarte Ruiz (P014, bisabuelo paterno). Parentesco fraternal y conexión Ramales–Veracruz confirmados por la familia el 25/12/2026 (F002). Progenitores comunes (generación -4, apellidos Ugarte y Ruiz) pendientes de localizar en el Registro Civil / archivo parroquial de Ramales de la Victoria (Q009)."
     }
   ],
   "fuentes": [
@@ -4453,7 +4564,7 @@ window.ARBOL_DATA = {
       "tipo": "historia_oral",
       "fecha_registro": "2026-12-23",
       "ubicacion": "datos-eduardo.md",
-      "notas": "Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades), confirmación de Eduardo descartando el homónimo veterinario de La Barraca, confirmaciones familiares del 24/12/2026 (incluyendo fechas de nacimiento) y confirmaciones del 25/12/2026 (estancia de José Ugarte Ruiz, P014, en México en las décadas de 1940–1950 con ciudad y negocio desconocidos; confirmación de que Alfonso Núñez-Polo Pellón, P021, vivía de inventos; y confirmación de que María Núñez-Polo Pellón «Mari», P031, está viva y reside en Ampuero). Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero)."
+      "notas": "Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades), confirmación de Eduardo descartando el homónimo veterinario de La Barraca, confirmaciones familiares del 24/12/2026 (incluyendo fechas de nacimiento) y confirmaciones del 25/12/2026 (estancia de José Ugarte Ruiz, P014, en México en las décadas de 1940–1950 con ciudad y negocio desconocidos; confirmación de que Alfonso Núñez-Polo Pellón, P021, vivía de inventos; confirmación de que María Núñez-Polo Pellón «Mari», P031, está viva y reside en Ampuero; y confirmación de la fratría de P014 con Gabriel P120, Pedro P121 y Manuel P122 Ugarte Ruiz, originarios de Ramales de la Victoria / Guardamino en Cantabria y con conexión migratoria en Veracruz, México). Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero)."
     },
     {
       "id": "F003",
@@ -4679,6 +4790,33 @@ window.ARBOL_DATA = {
       "fecha_registro": "2026-12-25",
       "ubicacion": "https://consultas2.oepm.es/InvenesWeb/detalle?referencia=U0038628 · http://www.oepm.es/pdf/ES/0000/000/00/03/86/ES-0038628_U.pdf · http://www.oepm.es/pdf/ES/0000/000/00/04/27/ES-0042709_U.pdf · http://www.oepm.es/pdf/ES/0000/000/00/23/14/ES-0231456_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/25/49/ES-0254990_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/29/79/ES-0297985_A1.pdf · http://www.oepm.es/pdf/ES/0000/000/00/20/90/ES-0209013_U.pdf · http://www.oepm.es/pdf/ES/0000/000/01/00/75/ES-1007596_U.pdf",
       "notas": "Cotejo de PDFs oficiales de la OEPM y fichas bibliográficas de INVENES (consultado el 25/12/2026) para los 7 expedientes de P021 en Madrid (1953–1989): (1) ES0038628 / U0038628 (sol. 26/08/1953, pub. U 16/11/1953, Y 01/03/1954), «Soporte o peana supletoria para las patas de balanzas comerciales de mostrador o domésticas de mesa», c/ Teruel 2; (2) ES0042709 / U0042709 (sol. 25/06/1954, pub. U 16/08/1954, Y 01/02/1955), «Enchufe hembra portátil adaptable a cualquier cable de conducción eléctrica», c/ Teruel 2-2.º (corrige OCR 8-2.º); (3) ES0231456 / P0231456 (sol. 19/10/1956, pub. A1 01/04/1957, CIP G01), «Un aparato para determinar niveles y medir inclinaciones en grados, así como en centímetros por metro lineal», Madrid; (4) ES0254990 / P0254990 (sol. 15/01/1960, pub. A1 01/07/1960, CIP G01C 9/00), «Perfeccionamientos en aparatos para determinar niveles y medir inclinaciones» (mejora pendular de la patente 231.456; corrige OCR 251.456), c/ Ríos Rosas 15 dupl., agente Víctor Gil Vega; (5) ES0297985 / P0297985 (sol. 24/03/1964, pub. A1 16/05/1964, CIP H01H/H01R/H02), «Perfeccionamientos en la fabricación de dispositivos interruptores, conmutadores y pulsadores de timbre eléctricos», junto a Tito Mazzi Lavagna (c/ Lope/López de Rueda 34), c/ Ríos Rosas 31, agente Víctor Gil Vega; (6) ES0209013 / U0209013 (sol. 11/01/1975, pub. U 01/04/1976, concesión manuscrita 25/06/1976, Y 16/08/1976, CIP B60J 3/06 / B60R), «Dispositivo antideslumbrante para vehículos automóviles», junto a Tito Mazzi Lavagna (Lope de Rueda 34), Avda. Reina Victoria 4; (7) ES1007596 / U8802619 (sol. 29/08/1988, pub. U 16/02/1989, Y 16/08/1989, CIP B60R 11/02), «Autorradio perfeccionado» (regleta frontal extraíble de bolsillo antirrobo), Avda. Reina Victoria 4 (28003 Madrid), agente Víctor Gil Vega. Límites técnicos respetados: ceo.oepm.es devuelve HTTP 404/F5 y el buscador interactivo de InvenesWeb exige reCAPTCHA."
+    },
+    {
+      "id": "F028",
+      "titulo": "Padrón de españoles residentes en el distrito consular de Veracruz (31/12/1897) — fondo AGA indexado en navegante.es",
+      "nivel": 2,
+      "tipo": "indice_padron_consular",
+      "fecha_registro": "2026-12-25",
+      "ubicacion": "Archivo General de la Administración (ES. 28005. AGA B-06-021-19669-0001-170); índices web de navegante.es",
+      "notas": "Padrón de españoles con residencia permanente o accidental en el distrito de Veracruz al 31/12/1897 (Consulado de España en México, fondo AGA). Registra a Gabriel Ugarte Ruiz (P120, 23 años, n. est. 1874) y Pedro Ugarte Ruiz (P121, 14 años, n. est. 1883), ambos naturales de Ramales [de la Victoria] (Cantabria). Acceso directo a navegante.es bloqueado por HTTP 403 (respetado); pendiente solicitar copia del padrón completo en el AGA para profesión, estado civil, instrucción y último domicilio."
+    },
+    {
+      "id": "F029",
+      "titulo": "Censo de Represaliados de la UGT — Ficha 11111: Manuel Ugarte Ruiz (Archivo General Militar de Guadalajara, Caja 275, Exp. 6684)",
+      "nivel": 2,
+      "tipo": "base_datos_archivistica",
+      "fecha_registro": "2026-12-25",
+      "ubicacion": "https://censorepresaliadosugt.es/s/public/item/11111 (API: https://censorepresaliadosugt.es/api/items/11111)",
+      "notas": "Ficha consultada directamente vía API el 25/12/2026. Fuente primaria citada: Archivo Militar de Guadalajara, Sección Ordinarias, Caja 275, Expediente 6684. Recoge: Manuel Ugarte Ruiz, hombre, lugar de nacimiento Guardamino (la base de datos codifica erróneamente la provincia como Álava/Araba; ver D004), profesión prensista, afiliado a la UGT (Vocal desde 1932), concejal de Ramales y miliciano durante la Guerra Civil; ingreso en prisión en agosto de 1937; Consejo de Guerra Santander - 9 por adhesión a la rebelión; sentencia 30 años RM conmutada a 6 años Pm."
+    },
+    {
+      "id": "F030",
+      "titulo": "Boletín Oficial del Estado (BOE) — 16/12/1940 (libertad condicional El Dueso), 26/03/1942 y 16/09/1945 (Responsabilidades Políticas): Manuel Ugarte Ruiz",
+      "nivel": 1,
+      "tipo": "boletin_oficial",
+      "fecha_registro": "2026-12-25",
+      "ubicacion": "https://www.boe.es/datos/pdfs/BOE/1940/351/A08612-08614.pdf · https://www.boe.es/datos/pdfs/BOE/1942/085/C01574-01590.pdf · https://www.boe.es/datos/pdfs/BOE/1945/259/C00639-00652.pdf",
+      "notas": "Tres PDFs oficiales del BOE descargados y cotejados el 25/12/2026 para Manuel Ugarte Ruiz (P122): (1) BOE núm. 351 de 16/12/1940, pág. 8613 (BOE-A-1940-12557, Ministerio de Justicia, Orden de 13/12/1940): concesión de libertad condicional como penado de la Colonia Penitenciaria del Dueso (Santander); (2) BOE núm. 85 de 26/03/1942, Anexo único, pág. 1583 (BOE-C-1942-53254, R. P. 15.543): «Manuel Ugarte Ruiz, labrador, casado, vecino de Guardamino»; (3) BOE núm. 259 de 16/09/1945, pág. 645 (BOE-C-1945-53764, Tribunal de Responsabilidades Políticas de Santander): declarado exento de responsabilidad política con sobreseimiento de su expediente («Manuel Ugarte Ruiz, de Ramales»)."
     }
   ],
   "discrepancias": [
@@ -4714,6 +4852,17 @@ window.ARBOL_DATA = {
       "valor_b": "Núñez-Polo (forma habitual de dos apellidos: Eduardo Ugarte Núñez-Polo)",
       "resolucion": "Compatible con el uso habitual en España (dos apellidos en prensa vs. cuatro en contexto familiar); pendiente de confirmar en DNI/certificado literal si en Registro Civil constan dos apellidos o unión/inversión de los cuatro.",
       "estado": "abierta"
+    },
+    {
+      "id": "D004",
+      "persona_id": "P122",
+      "campo": "provincia_nacimiento",
+      "fuente_a": "F029",
+      "valor_a": "Guardamino, provincia de Álava/Araba (etiqueta de la base de datos Censo de Represaliados de la UGT)",
+      "fuente_b": "F030",
+      "valor_b": "Guardamino / Ramales de la Victoria, Cantabria (provincia de Santander; edictos BOE 26/03/1942 y 16/09/1945 y geografía oficial)",
+      "resolucion": "Resuelta el 25/12/2026: prevalece F030 (Nivel 1) junto con la confirmación familiar (F002) y el nomenclátor oficial. Guardamino es un barrio de Ramales de la Victoria (Cantabria, antigua provincia de Santander), donde Manuel Ugarte Ruiz fue concejal y vecino; la asignación a Álava/Araba en F029 es un error de codificación provincial de la base de datos.",
+      "estado": "resuelta"
     }
   ],
   "preguntas_abiertas": [
@@ -4827,6 +4976,9 @@ window.ARBOL_DATA = {
       "prioridad": "media",
       "persona_ids": [
         "P014",
+        "P120",
+        "P121",
+        "P122",
         "P015",
         "P005",
         "P030",
@@ -4834,8 +4986,8 @@ window.ARBOL_DATA = {
         "P019",
         "P022"
       ],
-      "pregunta": "Localizar fuentes Nivel 1 para los bisabuelos P014 (José Ugarte Ruiz) y P015 (Alicia Martínez Céspedes), verificar la estancia y posibles negocios de P014 en México en las décadas de 1940–1950 (confirmado el 25/12/2026 en F002; ciudad y ramo desconocidos; negativo web el 25/12/2026), verificar la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030, confirmada como hermana de P005 el 24/12/2026), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, confirmar qué hijo de P018 —Teodoro o Emilio Rodríguez Tagarro— es el padre de Beatriz Rodríguez Rodríguez [confirmada el 24/12/2026 como prima carnal de P004], obtener el artículo completo de MOLINUM n.º 29 [nov-dic 2011] y resolver discrepancia D002).",
-      "siguiente_paso": "Centrar las consultas de archivo de P014 en México en el periodo 1940–1950 (PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros AGN/INM México, Fundación Archivo de Indianos en Colombres y RPPC estatal); solicitar partidas literales de P005/P030 en Ampuero/Laredo (revisando también Ramales de la Victoria por la pista indirecta de emigrantes Ugarte Ruiz a Veracruz en 1897). Entrevistar a Beatriz Rodríguez Rodríguez (informante familiar prioritaria para D002, MOLINUM n.º 29 y gen -4); solicitar partidas literales en Cistierna, AHDL y copia de MOLINUM n.º 29 a ACEM (enlace roto al n.º 30 en molinosacem.com).",
+      "pregunta": "Fratría Ugarte Ruiz de Ramales de la Victoria / Guardamino confirmada el 25/12/2026 (FAM049: Gabriel P120, Pedro P121, Manuel P122 y José P014). Pendiente localizar los progenitores comunes (gen -4, apellidos Ugarte y Ruiz), fuentes Nivel 1 de P014 y P015 (Alicia Martínez Céspedes), la estancia y posibles negocios de P014 en México en las décadas de 1940–1950 (ciudad y ramo desconocidos; negativo web el 25/12/2026), el nombre de la esposa de P122 (casado según BOE 26/03/1942), la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, confirmar qué hijo de P018 —Teodoro o Emilio Rodríguez Tagarro— es el padre de Beatriz Rodríguez Rodríguez, obtener el artículo completo de MOLINUM n.º 29 [nov-dic 2011] y resolver discrepancia D002).",
+      "siguiente_paso": "Priorizar: (1) partidas literales de nacimiento en el Registro Civil / archivo parroquial de Ramales de la Victoria (P120 hacia 1874, P121 hacia 1883, P122 y P014) para identificar a los progenitores comunes (gen -4, apellidos Ugarte y Ruiz); (2) copia íntegra del padrón consular de Veracruz de 1897 en el AGA (ES. 28005. AGA B-06-021-19669-0001-170) y consultas de archivo de P014/P120/P121 en México (PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros AGN/INM, Fundación Archivo de Indianos en Colombres y RPPC estatal); (3) expediente militar de P122 en el Archivo General Militar de Guadalajara (Sección Ordinarias, Caja 275, Exp. 6684) para fecha de nacimiento, padres y esposa; (4) partidas literales de P005/P030 en Ampuero/Laredo; y (5) entrevistar a Beatriz Rodríguez Rodríguez (D002, MOLINUM n.º 29 y gen -4), solicitar partidas literales en Cistierna, AHDL y copia de MOLINUM n.º 29 a ACEM.",
       "estado": "en_progreso"
     }
   ]

@@ -7,9 +7,9 @@ tags: [genealogia, arbol, ugarte, alvarez, estructura]
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P119`, `FAM001`–`FAM048`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F027` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P122`, `FAM001`–`FAM049`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F030` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
 
-> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **75** personas `deceased`, **22** `living` y **22** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3): rama Pellón hasta la generación -7 y rama Tagarro hasta la -9.
+> **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **78** personas `deceased`, **22** `living` y **22** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3) y se añadieron los tres hermanos confirmados de `P014` (`P120`–`P122`, `FAM049`: Gabriel, Pedro y Manuel Ugarte Ruiz, Ramales de la Victoria / Veracruz).
 
 ## Manifiesto de fragmentos
 
@@ -17,9 +17,9 @@ Mientras el árbol sea compacto, todas las personas permanecen en este archivo p
 
 | Archivo | Región | Contenido |
 | --- | --- | --- |
-| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P119) |
+| [[Arbol_Familiar]] | Principal | Árbol familiar completo (P001–P122) |
 
-## Esquema ASCII resumido (11 generaciones, 119 personas, 48 familias; detalle P070–P119 en _Indice.md)
+## Esquema ASCII resumido (11 generaciones, 122 personas, 49 familias; detalle P070–P119 en _Indice.md)
 
 ```text
 Generación -4 (Tatarabuelos)
@@ -27,6 +27,7 @@ Generación -4 (Tatarabuelos)
           │ (FAM009)
           ▼
 Generación -3 (Bisabuelos)
+├── Fratría Ugarte Ruiz (FAM049, Ramales de la Victoria / Guardamino; Veracruz): [P120] Gabriel (~1874), [P121] Pedro (~1883), [P122] Manuel, [P014] José
 ├── Ugarte / Martínez (FAM006 -> P005, P030, P032): [P014] José Ugarte Ruiz + [P015] Alicia Martínez Céspedes
 ├── Núñez-Polo / Pellón (FAM007 -> P006, P020, P021, P031): [P016] Jesús Núñez-Polo Gómez de Zamora + [P029] Pilar Pellón García
 ├── Álvarez / Vidal (FAM004 -> P007, P023–P028): [P017] Salustiano Álvarez Pérez + [P009] Leonisa Vidal Vidal (1916–2019)
@@ -62,7 +63,10 @@ Generación -2 -> -1 -> 0 -> +1 (Ramas principales y colaterales)
 ### Generación -3 (Bisabuelos)
 
 - **Leonisa Vidal Vidal** (`P009`, `deceased`, `strong_signal`, `partial`, n. 1916-03-07, f. 2019-09-21) — [Leonisa_Bisabuela_Materna.md](personas/Leonisa_Bisabuela_Materna.md)
-- **José Ugarte Ruiz** (`P014`, `deceased`, `moderate_signal`, `stub`) — [José_Ugarte.md](personas/José_Ugarte.md)
+- **José Ugarte Ruiz** (`P014`, `deceased`, `moderate_signal`, `partial`) — [José_Ugarte.md](personas/José_Ugarte.md)
+- **Gabriel Ugarte Ruiz** (`P120`, `deceased`, `strong_signal`, `partial`, n. hacia 1874) — [Gabriel_Ugarte_Ruiz.md](personas/Gabriel_Ugarte_Ruiz.md)
+- **Pedro Ugarte Ruiz** (`P121`, `deceased`, `strong_signal`, `partial`, n. hacia 1883) — [Pedro_Ugarte_Ruiz.md](personas/Pedro_Ugarte_Ruiz.md)
+- **Manuel Ugarte Ruiz** (`P122`, `deceased`, `strong_signal`, `partial`, f. después de 1942) — [Manuel_Ugarte_Ruiz.md](personas/Manuel_Ugarte_Ruiz.md)
 - **Alicia Martínez Céspedes** (`P015`, `deceased`, `moderate_signal`, `stub`) — [Alicia_Martínez.md](personas/Alicia_Martínez.md)
 - **Jesús Núñez-Polo Gómez de Zamora** (`P016`, `deceased`, `strong_signal`, `partial`, n. 1901-03-14, f. después de 1960) — [Jesús_Núñez-Polo.md](personas/Jesús_Núñez-Polo.md)
 - **Salustiano Álvarez Pérez** (`P017`, `deceased`, `strong_signal`, `partial`, f. antes de 2019) — [Salustiano_Álvarez.md](personas/Salustiano_Álvarez.md)

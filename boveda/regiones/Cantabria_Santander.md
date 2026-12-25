@@ -2,11 +2,11 @@
 type: region
 created: "2026-12-23"
 updated: "2026-12-25"
-tags: [genealogia, regiones, espana, cantabria, santander, ampuero, laredo, limpias, voto, santona]
+tags: [genealogia, regiones, espana, cantabria, santander, ampuero, laredo, limpias, ramales, guardamino, voto, santona]
 evidence_tier: "strong_signal"
 ---
 
-# Cantabria (Santander, Ampuero, Laredo, Limpias, Voto y Santoña)
+# Cantabria (Santander, Ampuero, Laredo, Limpias, Ramales de la Victoria, Voto y Santoña)
 
 Cantabria es el eje principal de residencia y memoria documental de las ramas paterna y materna desde el siglo XX.
 
@@ -26,18 +26,24 @@ Cantabria es el eje principal de residencia y memoria documental de las ramas pa
 - [María Núñez-Polo Pellón («Mari»)](../personas/Maria_Nunez-Polo_Pellon.md) (`P031`, `living`) — residente actual en **Ampuero** (`F002`, confirmado el 25/12/2026).
 - *Hipótesis `F013`*: María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años; posible hermana de `P005`).
 
+### Ramales de la Victoria y Guardamino (Comarca Asón-Agüera)
+- [José Ugarte Ruiz](../personas/José_Ugarte.md) (`P014`, `deceased`) — origen familiar confirmado en Ramales de la Victoria / Guardamino (`F002`, 25/12/2026).
+- [Gabriel Ugarte Ruiz](../personas/Gabriel_Ugarte_Ruiz.md) (`P120`, `deceased`, n. est. hacia `1874`) y [Pedro Ugarte Ruiz](../personas/Pedro_Ugarte_Ruiz.md) (`P121`, `deceased`, n. est. hacia `1882–1883`) — naturales de Ramales, emigrantes registrados en Veracruz en 1897 (`F002`, `F028`).
+- [Manuel Ugarte Ruiz](../personas/Manuel_Ugarte_Ruiz.md) (`P122`, `deceased`) — natural y vecino de **Guardamino** (barrio de Ramales de la Victoria; ver `D004` resuelta), vocal de la UGT desde 1932 y concejal de Ramales durante la Guerra Civil (`F002`, `F029`, `F030`).
+
 ### San Pantaleón de Aras (municipio de Voto)
 - [María Dolores Núñez-Polo Pellón](../personas/Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`) — funeral con cenizas celebrado el 19 de enero de 2023 en la **iglesia parroquial de San Pantaleón de Aras** (`F006`).
 - *Hipótesis `F013`*: referencia en `geneanet.org` al matrimonio de Jesús Núñez-Polo (`P016`) y **Pilar Pellón García** en San Pantaleón de Aras (`Q008`).
 
 ### Santoña (Colonia Penitenciaria del Dueso)
 - [Jesús Núñez-Polo Gómez de Zamora](../personas/Jesús_Núñez-Polo.md) (`P016`) — Subdirector-Administrador de Prisiones en la **Colonia Penitenciaria del Dueso** (separado del servicio por Orden publicada en el BOE de 6 de marzo de 1939, `F004`).
+- [Manuel Ugarte Ruiz](../personas/Manuel_Ugarte_Ruiz.md) (`P122`) — penado en la **Colonia Penitenciaria del Dueso**, donde obtuvo la **libertad condicional** por Orden del Ministerio de Justicia publicada en el BOE núm. 351 de 16 de diciembre de 1940 (`F030`). *(Coincidencia institucional sin trato personal documentado entre `P016` y `P122`.)*
 
 ## Archivos y registros clave en Cantabria
 
 | Institución / Fondo | Cobertura | Prioridad actual |
 |---|---|---|
-| **Registro Civil / Juzgados de Paz de Laredo, Ampuero y Voto** | 1871–presente | Nacimiento/defunción de `P005` (`P014`/`P015`), matrimonio `FAM002`, nacimiento de `P003`, actas Pellón (`Q002`, `Q004`, `Q008`, `Q009`). |
+| **Registro Civil / Juzgados de Paz de Ramales de la Victoria, Laredo, Ampuero y Voto** | 1871–presente | Actas literales de la fratría Ugarte Ruiz (`P120`, `P121`, `P122`, `P014` y gen `-4` en Ramales), nacimiento/defunción de `P005` (`P014`/`P015`), matrimonio `FAM002`, nacimiento de `P003`, actas Pellón (`Q002`, `Q004`, `Q008`, `Q009`). |
 | **Registro Civil Único de Santander** | 1871–presente | Verificación de `P004`, `P007`, `P020`. |
 | **Archivo Histórico Diocesano de Santander (Santillana del Mar)** | ~1550–s. XX | Libros de San Pantaleón de Aras (rama Pellón), Santa María de Ampuero y Laredo. |
 | **Archivo Histórico Provincial de Cantabria (AHPC)** | s. XVI–XX | Protocolos notariales, padrones y fondos judiciales. |

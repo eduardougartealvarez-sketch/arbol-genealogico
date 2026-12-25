@@ -76,3 +76,4 @@
 - Árbol Pellón FamilySearch LZQ5-D9Q: padres Genaro/Dolores, abuelos Rafael/Jacinta y Leonardo/Ruperta, bisabuelos y tatarabuelos hasta 1747 (detalle en chat 24-12).
 - Árbol Elvia FamilySearch hasta Isidoro Tagarro, detalle chat 24-12.
 - José México década 1940-50, ciudad/negocio desconocidos. Alfonso vivía de inventos. Mari viva en Ampuero.
+- Confirmado (25/12/2026): Gabriel, Pedro y Manuel Ugarte Ruiz son hermanos de José Ugarte Ruiz (Ramales de la Victoria / Guardamino, Cantabria; Veracruz, México).
