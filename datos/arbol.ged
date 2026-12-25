@@ -210,7 +210,7 @@
 1 SEX M
 1 DEAT Y
 1 FAMS @FAM006@
-1 NOTE Bisabuelo paterno, padre de Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030) según F002. Estado vital deceased confirmado por la familia el 24/12/2026. Un capitán José Ugarte Ruiz del BOE/Wikipedia es homónimo no vinculado (F013).
+1 NOTE Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Dato de historia oral familiar (F002, datos-eduardo.md): fue a México «sobre los 40-50» (pendiente confirmar en familia si se refiere a su edad o a las décadas de 1940–1950, así como ciudad y posibles negocios). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Pista contextual indirecta sin parentesco probado: emigrantes Gabriel y Pedro Ugarte Ruiz (naturales de Ramales, Cantabria) en el censo español de Veracruz de 1897 y Manuel Ugarte Ruiz en Guardamino (Ramales de la Victoria). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano).
 1 SOUR @F002@
 0 @P015@ INDI
 1 NAME Alicia /Martínez Céspedes/
@@ -1806,7 +1806,7 @@
 0 @F002@ SOUR
 1 TITL Notas dictadas por Eduardo Ugarte Álvarez y confirmaciones (23/12/2026)
 1 NOTE Nivel 3 | Tipo: historia_oral | Ubicación: datos-eduardo.md
-1 NOTE Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades) y confirmación de Eduardo descartando el homónimo veterinario de La Barraca. Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero).
+1 NOTE Incluye dictado inicial, respuestas de la noche del 23/12/2026 (identificación de padres, abuelos, bisabuelos y localidades), confirmación de Eduardo descartando el homónimo veterinario de La Barraca y confirmaciones familiares del 24/12/2026 (incluyendo fechas de nacimiento y el apunte sobre el viaje de José Ugarte Ruiz, P014, a México «sobre los 40-50», pendiente de aclarar si se refiere a edad o décadas). Mismo informante que F001 (ORAL-F002). Recoge también notas de una búsqueda previa (BOE 1937/1939, MOLINUM nov-dic 2011, colvet.es sobre Quinta Porrúa y despacho de Ramón Arteaga Ranero).
 0 @F003@ SOUR
 1 TITL Gaceta de Madrid núm. 129, 9 de mayo de 1933 — Escalafón del Cuerpo de Prisiones
 1 NOTE Nivel 1 | Tipo: boletin_oficial | Ubicación: https://www.boe.es/gazeta/dias/1933/05/09/pdfs/C00209-00240.pdf
