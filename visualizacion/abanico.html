@@ -815,6 +815,208 @@
 
     .vault-link:hover { background: #162C49; }
 
+    /* =====================================================================
+       Tarjeta editorial de fotografía en el panel lateral
+       ===================================================================== */
+    .drawer-photo-card {
+      margin: 0 0 14px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(30, 41, 59, 0.06);
+    }
+
+    .drawer-photo-frame {
+      position: relative;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-hairline);
+      line-height: 0;
+    }
+
+    .drawer-photo-card.no-caption .drawer-photo-frame {
+      border-bottom: none;
+    }
+
+    .drawer-photo-img {
+      display: block;
+      width: 100%;
+      max-height: 248px;
+      object-fit: cover;
+      object-position: 50% 22%;
+      cursor: zoom-in;
+      transition: filter 0.16s ease;
+    }
+
+    .drawer-photo-img.is-contain {
+      object-fit: contain;
+      object-position: 50% 50%;
+      background: var(--bg-subtle);
+    }
+
+    .drawer-photo-img:hover {
+      filter: brightness(0.96);
+    }
+
+    .drawer-photo-zoom-btn {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      border: 1px solid rgba(30, 41, 59, 0.22);
+      border-radius: var(--radius-pill);
+      background: rgba(255, 254, 250, 0.9);
+      color: var(--ink-primary);
+      font-size: 0.7rem;
+      font-weight: 600;
+      line-height: 1.2;
+      box-shadow: 0 2px 6px rgba(30, 41, 59, 0.14);
+      backdrop-filter: blur(4px);
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .drawer-photo-zoom-btn:hover {
+      background: var(--bg-surface);
+      border-color: var(--accent-root);
+      color: var(--accent-root);
+    }
+
+    .drawer-photo-caption {
+      padding: 9px 11px 10px;
+      line-height: 1.4;
+    }
+
+    .drawer-photo-pie {
+      font-family: var(--font-serif);
+      font-size: 0.84rem;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    .drawer-photo-pie:last-child {
+      margin-bottom: 0;
+    }
+
+    .drawer-photo-meta {
+      font-size: 0.71rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .drawer-photo-source {
+      margin-top: 2px;
+      font-size: 0.69rem;
+      color: var(--ink-faint);
+      line-height: 1.3;
+    }
+
+    .tt-photo-badge {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       Modal lightbox accesible de fotografía
+       ===================================================================== */
+    .photo-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      background: rgba(20, 24, 30, 0.88);
+      backdrop-filter: blur(5px);
+    }
+
+    .photo-lightbox[hidden] { display: none; }
+
+    .lightbox-dialog {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 94vw;
+      max-height: 94vh;
+      gap: 10px;
+    }
+
+    .lightbox-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img {
+      display: block;
+      max-width: 92vw;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 254, 250, 0.16);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.5);
+      background: #1B1F26;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 95;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 254, 250, 0.36);
+      background: rgba(20, 24, 30, 0.72);
+      color: #FFFEFA;
+      font-size: 1.5rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .lightbox-close:hover,
+    .lightbox-close:focus-visible {
+      background: rgba(255, 254, 250, 0.18);
+      border-color: #FFFEFA;
+    }
+
+    .lightbox-meta {
+      max-width: min(820px, 92vw);
+      text-align: center;
+      color: #F4EFE4;
+    }
+
+    .lightbox-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #FFFEFA;
+      margin-bottom: 2px;
+    }
+
+    .lightbox-caption {
+      font-family: var(--font-serif);
+      font-size: 0.86rem;
+      color: #E7E0D1;
+      line-height: 1.4;
+      margin-bottom: 2px;
+    }
+
+    .lightbox-credit {
+      font-size: 0.74rem;
+      color: #C3BCAE;
+      line-height: 1.35;
+    }
+
     /* Estado vacío / error */
     .empty-state {
       position: absolute;
@@ -922,6 +1124,8 @@
       .tooltip,
       .lineage-banner,
       .photo-exit-btn,
+      .photo-lightbox,
+      .wedge-photo-dot,
       .toast,
       .empty-state {
         display: none !important;
@@ -1100,6 +1304,19 @@
   </button>
 
   <div class="tooltip" id="tooltip" hidden role="tooltip"></div>
+  <div class="photo-lightbox" id="photo-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar fotografía">×</button>
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" class="lightbox-img" alt="">
+      </div>
+      <div class="lightbox-meta">
+        <div class="lightbox-title" id="lightbox-title"></div>
+        <div class="lightbox-caption" id="lightbox-caption" hidden></div>
+        <div class="lightbox-credit" id="lightbox-credit" hidden></div>
+      </div>
+    </div>
+  </div>
   <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 
   <!-- Carga offline compatible con file:// y servidor HTTP -->
@@ -1321,6 +1538,71 @@
         return "../" + s.replace(/^\.\//, "");
       }
 
+      /* Resolución segura de fotografías locales (100% offline, compatible con file:// y HTTP) */
+      function resolvePhotoSrc(foto) {
+        var raw = typeof foto === "string"
+          ? foto
+          : (foto && typeof foto === "object" ? foto.ruta : null);
+        if (isMissing(raw)) return null;
+        var s = String(raw).trim();
+        if (!s) return null;
+        /* Bloqueo estricto: caracteres de control, barras invertidas, esquemas URL, rutas absolutas y traversal */
+        if (/[\u0000-\u001f\u007f\\]/.test(s)) return null;
+        if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(s)) return null;
+        if (s.charAt(0) === "/") return null;
+        if (/%(2e|2f|5c)/i.test(s)) return null;
+
+        var stripped = s.replace(/^\.\//, "");
+        if (!stripped) return null;
+        var cleanPath = stripped.split("#")[0].split("?")[0];
+        if (!cleanPath) return null;
+
+        var segs = cleanPath.split("/");
+        var normalized = [];
+        for (var i = 0; i < segs.length; i++) {
+          var seg = segs[i];
+          if (seg === ".." || seg === "") return null;
+          if (seg === ".") continue;
+          normalized.push(seg);
+        }
+        if (normalized.length === 0) return null;
+
+        var rel = normalized.join("/");
+        if (rel.indexOf("visualizacion/") === 0) {
+          var rest = rel.slice("visualizacion/".length);
+          return rest ? "./" + rest : null;
+        }
+        return "./" + rel;
+      }
+
+      function getPhotoInfo(person) {
+        if (!person || person.foto === null || person.foto === undefined) return null;
+        var foto = person.foto;
+        var src = resolvePhotoSrc(foto);
+        if (!src) return null;
+        if (typeof foto === "string") {
+          return { src: src, pie: "", fecha: null, fuente: null, credito: null };
+        }
+        if (typeof foto !== "object") return null;
+
+        var pie = isMissing(foto.pie) ? "" : String(foto.pie).trim();
+        var fecha = isMissing(foto.fecha) ? null : String(foto.fecha).trim();
+        var fuenteRaw = isMissing(foto.fuente) ? null : String(foto.fuente).trim();
+        var fuente = (fuenteRaw && /^F[0-9]{3,}$/.test(fuenteRaw)) ? fuenteRaw : null;
+        var credito = isMissing(foto.credito) ? null : String(foto.credito).trim();
+        return {
+          src: src,
+          pie: pie,
+          fecha: fecha,
+          fuente: fuente,
+          credito: credito
+        };
+      }
+
+      function hasPhoto(person) {
+        return getPhotoInfo(person) !== null;
+      }
+
       /* Construcción ESTRICTA del árbol Ahnentafel (solo antepasados directos) */
       function buildAhnentafel(data) {
         var personas = Array.isArray(data && data.personas) ? data.personas : [];
@@ -1494,22 +1776,35 @@
         ].join(" ");
       }
 
-      /* Anillos concéntricos proporcionados según número de generaciones visibles */
+      /* Anillos concéntricos proporcionados según número de generaciones visibles (G-1 a G-12+) */
       function computeRings(maxGen, rFan) {
+        var safeMaxGen = Math.max(1, parseInt(maxGen, 10) || 1);
         var weights = [1.46, 0.96, 1.00, 1.04, 1.02, 1.05, 1.08, 1.12, 1.16, 1.20];
         var used = [];
         var sum = 0;
-        for (var g = 0; g <= maxGen; g++) {
-          var w = g < weights.length ? weights[g] : 1.15;
-          /* Al haber menos generaciones, el medallón central se siente aún más armonioso */
-          if (g === 0 && maxGen <= 5) w = 1.32;
-          if (g >= 4 && maxGen >= 8) w = w * 1.05;
+        for (var g = 0; g <= safeMaxGen; g++) {
+          var w;
+          if (g === 0) {
+            /* Mantiene un medallón central legible incluso con 10–12+ generaciones */
+            if (safeMaxGen <= 5) w = 1.32;
+            else if (safeMaxGen <= 7) w = 1.46;
+            else if (safeMaxGen <= 9) w = 1.56;
+            else w = 1.66 + Math.min(0.28, (safeMaxGen - 10) * 0.08);
+          } else if (g < weights.length) {
+            w = weights[g];
+          } else {
+            /* Progresión suave para G-10, G-11, G-12+ sin saltos ni colapso */
+            w = 1.20 + Math.min(0.28, (g - 9) * 0.04);
+          }
+          if (g >= 4 && safeMaxGen >= 8) {
+            w = w * 1.04;
+          }
           used.push(w);
           sum += w;
         }
         var rings = [];
         var r = 0;
-        for (var i = 0; i <= maxGen; i++) {
+        for (var i = 0; i <= safeMaxGen; i++) {
           var thickness = (used[i] / sum) * rFan;
           rings.push({
             gen: i,
@@ -1625,14 +1920,15 @@
         if (gen === 0) {
           var given = isMissing(person.nombre) ? "" : String(person.nombre).trim();
           var surnames = [person.primer_apellido, person.segundo_apellido].filter(function (v) { return !isMissing(v); }).join(" ");
+          var k = Math.max(0.62, Math.min(1.0, rOut / 88));
           return {
             mode: "center",
             cx: cx,
             cy: cy,
             lines: [
-              { text: given || buildDisplayName(person), size: 17.5, weight: "700", dy: -46 },
-              { text: surnames, size: 13.5, weight: "600", dy: -26 },
-              { text: years || "Ahn 1", size: 10.5, weight: "400", dy: -9, isYear: true }
+              { text: given || buildDisplayName(person), size: round2(17.5 * k), weight: "700", dy: round2(-44 * k) },
+              { text: surnames, size: round2(13.5 * k), weight: "600", dy: round2(-25 * k) },
+              { text: years || "Ahn 1", size: round2(10.5 * k), weight: "400", dy: round2(-9 * k), isYear: true }
             ]
           };
         }
@@ -1644,7 +1940,8 @@
           var fsName = gen === 1 ? 14.2 : (gen === 2 ? 11.2 : 10.0);
           if (availArc < 95 && fsName > 10.5) fsName = 10.5;
           if (availArc < 62 && fsName > 9.0) fsName = 8.8;
-          var fsYear = Math.max(7.6, fsName - 2.3);
+          fsName = Math.min(fsName, Math.max(7.6, thickness * 0.34));
+          var fsYear = Math.min(Math.max(7.2, fsName - 2.3), Math.max(6.8, thickness * 0.24));
           var maxChars = Math.max(4, Math.floor(availArc / (fsName * 0.52)));
           var maxYearChars = Math.max(4, Math.floor(availArc / (fsYear * 0.52)));
 
@@ -1725,10 +2022,10 @@
         var geometry = opts.geometry === "compact" ? "compact" : "classic";
         var sweepDeg = opts.angle === 210 ? 210 : 180;
         var maxDocGen = Math.max(1, tree.maxDocGen || 1);
-        var maxGen = opts.gens === "all" ? maxDocGen : Math.min(maxDocGen, Math.max(1, parseInt(opts.gens, 10) || 7));
-        if (opts.gens !== "all" && parseInt(opts.gens, 10) > maxDocGen) {
-          maxGen = parseInt(opts.gens, 10);
-        }
+        var parsedGens = parseInt(opts.gens, 10);
+        var maxGen = opts.gens === "all"
+          ? maxDocGen
+          : Math.max(1, isNaN(parsedGens) ? 7 : parsedGens);
         var palette = opts.palette || "branches";
 
         var cx = PLATE_W / 2;
@@ -1765,7 +2062,9 @@
             stroke: colors.stroke,
             ink: colors.ink,
             yearInk: colors.yearInk,
-            strokeWidth: isEmpty ? (gen >= 7 ? 0.35 : 0.55) : (gen >= 7 ? 0.65 : (gen <= 2 ? 1.15 : 0.85)),
+            strokeWidth: isEmpty
+              ? (gen >= 10 ? 0.22 : (gen >= 7 ? 0.35 : 0.55))
+              : (gen >= 10 ? 0.35 : (gen >= 7 ? 0.65 : (gen <= 2 ? 1.15 : 0.85))),
             textSpec: textSpec
           });
         }
@@ -1898,6 +2197,9 @@
         formatYears: formatYears,
         abbreviateName: abbreviateName,
         sanitizeRelativeHref: sanitizeRelativeHref,
+        resolvePhotoSrc: resolvePhotoSrc,
+        getPhotoInfo: getPhotoInfo,
+        hasPhoto: hasPhoto,
         QUADRANT_META: QUADRANT_META
       };
 
@@ -1964,6 +2266,8 @@
         palette: "branches",
         selectedAhn: null,
         hoveredAhn: null,
+        failedPhotoSrcs: new Set(),
+        lastFocusedBeforeLightbox: null,
         view: { x: 0, y: 0, scale: 1 },
         isDragging: false,
         dragMoved: false,
@@ -1982,6 +2286,12 @@
       var lineageBannerEl = document.getElementById("lineage-banner");
       var lineageBannerTextEl = document.getElementById("lineage-banner-text");
       var zoomReadoutEl = document.getElementById("zoom-readout");
+      var lightboxEl = document.getElementById("photo-lightbox");
+      var lightboxImgEl = document.getElementById("lightbox-img");
+      var lightboxTitleEl = document.getElementById("lightbox-title");
+      var lightboxCaptionEl = document.getElementById("lightbox-caption");
+      var lightboxCreditEl = document.getElementById("lightbox-credit");
+      var lightboxCloseEl = document.getElementById("lightbox-close");
       var toastEl = document.getElementById("toast");
       var toastTimer = null;
 
@@ -2232,6 +2542,39 @@
               }
             }
           }
+
+          /* Indicador discreto en sectores con fotografía válida (se excluye en exportaciones limpias) */
+          if (!w.isEmpty && w.node && w.node.person) {
+            var pInfo = getPhotoInfo(w.node.person);
+            if (pInfo && !state.failedPhotoSrcs.has(pInfo.src)) {
+              var spanDeg = w.endDeg - w.startDeg;
+              var thick = w.rOut - w.rIn;
+              var outerArcLen = w.rOut * degToRad(spanDeg);
+              var dotR = w.gen === 0
+                ? Math.max(2.8, Math.min(4.0, w.rOut * 0.048))
+                : Math.max(1.7, Math.min(3.6, Math.min(thick * 0.14, outerArcLen * 0.24)));
+              var dotPos;
+              if (w.gen === 0) {
+                dotPos = { x: layout.cx, y: layout.cy - w.rOut + Math.max(8, dotR + 5) };
+              } else {
+                var rDot = w.rOut - Math.max(dotR + 1.8, Math.min(9, thick * 0.14));
+                var dotDeg = w.gen <= 3
+                  ? w.midDeg
+                  : (w.midDeg + (spanDeg > 2.2 ? Math.min(spanDeg * 0.26, 2.2) : 0));
+                dotPos = polar(layout.cx, layout.cy, rDot, dotDeg);
+              }
+              el("circle", {
+                class: "wedge-photo-dot",
+                cx: round2(dotPos.x),
+                cy: round2(dotPos.y),
+                r: round2(dotR),
+                fill: w.gen === 0 ? "#E6BA6E" : "#B07A2A",
+                stroke: w.gen === 0 ? "#142944" : "#FFFEFA",
+                "stroke-width": round2(Math.max(0.55, dotR * 0.28)),
+                "pointer-events": "none"
+              }, g);
+            }
+          }
         }
 
         /* Líneas divisorias sutiles de los 4 cuadrantes (desde G1 al exterior) */
@@ -2382,6 +2725,7 @@
         /* Numeración discreta de anillos (G-1..G-n) en los extremos si hay sitio */
         if (layout.sweepDeg === 180) {
           var ringMarkG = el("g", { id: "layer-ring-nums", "pointer-events": "none" }, svgEl);
+          var ringFontSize = layout.maxGen >= 10 ? 7.2 : 8.4;
           for (var rg = 1; rg <= layout.maxGen; rg++) {
             var rr = layout.rings[rg];
             var lbl = el("text", {
@@ -2389,7 +2733,7 @@
               y: round2(layout.cy + 14),
               "text-anchor": "middle",
               "font-family": FONT_SANS,
-              "font-size": 8.4,
+              "font-size": ringFontSize,
               fill: inkSoft,
               opacity: 0.72
             }, ringMarkG);
@@ -2399,7 +2743,7 @@
               y: round2(layout.cy + 14),
               "text-anchor": "middle",
               "font-family": FONT_SANS,
-              "font-size": 8.4,
+              "font-size": ringFontSize,
               fill: inkSoft,
               opacity: 0.72
             }, ringMarkG);
@@ -2507,8 +2851,14 @@
             formatFullDatePlace(p.defuncion)
           ]));
         }
+        var ttPhoto = getPhotoInfo(p);
+        var ttHasPhoto = Boolean(ttPhoto && !state.failedPhotoSrcs.has(ttPhoto.src));
+        var ttLeft = h("span", null, [document.createTextNode(qMeta)]);
+        if (ttHasPhoto) {
+          ttLeft.appendChild(h("span", { class: "tt-photo-badge", text: " · Con foto" }));
+        }
         tooltipEl.appendChild(h("div", { class: "tt-branch" }, [
-          h("span", { text: qMeta }),
+          ttLeft,
           h("span", { text: "Clic para resaltar línea" })
         ]));
 
@@ -2547,6 +2897,141 @@
         lineageBannerEl.hidden = false;
       }
 
+      function formatPhotoMetaParts(photoInfo) {
+        var metaParts = [];
+        if (photoInfo.fecha) metaParts.push(photoInfo.fecha);
+        if (photoInfo.credito) metaParts.push(photoInfo.credito);
+        var sourceText = "";
+        if (photoInfo.fuente) {
+          var srcObj = state.tree && state.tree.fuentesById ? state.tree.fuentesById.get(photoInfo.fuente) : null;
+          sourceText = "Fuente " + photoInfo.fuente + (srcObj && srcObj.titulo ? " — " + srcObj.titulo : "");
+        }
+        return {
+          metaLine: metaParts.join(" · "),
+          sourceLine: sourceText
+        };
+      }
+
+      function openLightbox(photoInfo, personName) {
+        if (!photoInfo || !photoInfo.src || !lightboxEl) return;
+        state.lastFocusedBeforeLightbox = document.activeElement;
+        lightboxImgEl.alt = photoInfo.pie
+          ? (personName + ": " + photoInfo.pie)
+          : ("Fotografía de " + personName);
+        lightboxImgEl.src = photoInfo.src;
+        lightboxTitleEl.textContent = personName;
+
+        if (photoInfo.pie) {
+          lightboxCaptionEl.textContent = photoInfo.pie;
+          lightboxCaptionEl.hidden = false;
+        } else {
+          lightboxCaptionEl.textContent = "";
+          lightboxCaptionEl.hidden = true;
+        }
+
+        var parts = formatPhotoMetaParts(photoInfo);
+        var creditLine = [parts.metaLine, parts.sourceLine].filter(Boolean).join(" · ");
+        if (creditLine) {
+          lightboxCreditEl.textContent = creditLine;
+          lightboxCreditEl.hidden = false;
+        } else {
+          lightboxCreditEl.textContent = "";
+          lightboxCreditEl.hidden = true;
+        }
+
+        lightboxEl.hidden = false;
+        lightboxCloseEl.focus();
+      }
+
+      function closeLightbox() {
+        if (!lightboxEl || lightboxEl.hidden) return;
+        lightboxEl.hidden = true;
+        lightboxImgEl.removeAttribute("src");
+        var prev = state.lastFocusedBeforeLightbox;
+        state.lastFocusedBeforeLightbox = null;
+        if (prev && typeof prev.focus === "function" && document.contains(prev)) {
+          prev.focus();
+        }
+      }
+
+      function createDrawerPhotoCard(photoInfo, personName, ahn) {
+        var meta = formatPhotoMetaParts(photoInfo);
+        var hasCaption = Boolean(photoInfo.pie || meta.metaLine || meta.sourceLine);
+        var figure = h("figure", { class: "drawer-photo-card" + (hasCaption ? "" : " no-caption") });
+
+        var img = h("img", {
+          class: "drawer-photo-img",
+          src: photoInfo.src,
+          alt: photoInfo.pie ? (personName + ": " + photoInfo.pie) : ("Fotografía de " + personName),
+          loading: "lazy"
+        });
+
+        img.addEventListener("load", function () {
+          if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+            var ratio = img.naturalWidth / img.naturalHeight;
+            /* Fotos muy panorámicas o muy verticales se muestran enteras sin recortar */
+            if (ratio > 1.55 || ratio < 0.65) {
+              img.classList.add("is-contain");
+            }
+          }
+        });
+
+        img.addEventListener("error", function () {
+          state.failedPhotoSrcs.add(photoInfo.src);
+          if (figure.parentNode) figure.parentNode.removeChild(figure);
+          var dot = svgEl.querySelector('.wedge-group[data-ahn="' + ahn + '"] .wedge-photo-dot');
+          if (dot && dot.parentNode) dot.parentNode.removeChild(dot);
+        });
+
+        img.addEventListener("click", function () {
+          openLightbox(photoInfo, personName);
+        });
+
+        var zoomIcon = el("svg", {
+          viewBox: "0 0 16 16",
+          width: 12,
+          height: 12,
+          fill: "none",
+          stroke: "currentColor",
+          "stroke-width": 1.6,
+          "stroke-linecap": "round",
+          "stroke-linejoin": "round",
+          "aria-hidden": "true"
+        });
+        el("circle", { cx: 7, cy: 7, r: 4.5 }, zoomIcon);
+        el("path", { d: "M10.5 10.5L14 14M7 5v4M5 7h4" }, zoomIcon);
+
+        var zoomBtn = h("button", {
+          type: "button",
+          class: "drawer-photo-zoom-btn",
+          "aria-label": "Ampliar fotografía de " + personName
+        }, [
+          zoomIcon,
+          document.createTextNode("Ampliar")
+        ]);
+        zoomBtn.addEventListener("click", function () {
+          openLightbox(photoInfo, personName);
+        });
+
+        figure.appendChild(h("div", { class: "drawer-photo-frame" }, [img, zoomBtn]));
+
+        if (hasCaption) {
+          var capChildren = [];
+          if (photoInfo.pie) {
+            capChildren.push(h("div", { class: "drawer-photo-pie", text: photoInfo.pie }));
+          }
+          if (meta.metaLine) {
+            capChildren.push(h("div", { class: "drawer-photo-meta", text: meta.metaLine }));
+          }
+          if (meta.sourceLine) {
+            capChildren.push(h("div", { class: "drawer-photo-source", text: meta.sourceLine }));
+          }
+          figure.appendChild(h("figcaption", { class: "drawer-photo-caption" }, capChildren));
+        }
+
+        return figure;
+      }
+
       function selectAncestor(ahn) {
         if (!state.tree || !ahn || !state.tree.byAhn.has(ahn)) {
           state.selectedAhn = null;
@@ -2557,12 +3042,19 @@
         state.selectedAhn = ahn;
         var node = state.tree.byAhn.get(ahn);
         var p = node.person;
+        var displayName = buildDisplayName(p);
 
         drawerKickerEl.textContent = "Ahnentafel " + node.ahn + " · Generación " + node.gen + " · " + p.id;
-        drawerNameEl.textContent = buildDisplayName(p);
+        drawerNameEl.textContent = displayName;
         drawerRelEl.textContent = getKinshipLabel(node.ahn, p.sexo);
 
         while (drawerBodyEl.firstChild) drawerBodyEl.removeChild(drawerBodyEl.firstChild);
+
+        /* Fotografía editorial (si existe y es segura) */
+        var photoInfo = getPhotoInfo(p);
+        if (photoInfo && !state.failedPhotoSrcs.has(photoInfo.src)) {
+          drawerBodyEl.appendChild(createDrawerPhotoCard(photoInfo, displayName, node.ahn));
+        }
 
         /* Badges */
         var evCls = p.nivel_evidencia === "strong_signal" ? "strong" : (p.nivel_evidencia === "moderate_signal" ? "moderate" : (p.nivel_evidencia === "speculative" ? "speculative" : "neutral"));
@@ -2688,10 +3180,14 @@
         clone.removeAttribute("style");
         clone.removeAttribute("class");
 
-        /* En la copia exportada siempre se muestra la lámina limpia (sin atenuación) */
+        /* En la copia exportada siempre se muestra la lámina limpia (sin atenuación ni puntos de foto) */
         var groups = clone.querySelectorAll(".wedge-group");
         for (var i = 0; i < groups.length; i++) {
           groups[i].removeAttribute("class");
+        }
+        var dots = clone.querySelectorAll(".wedge-photo-dot");
+        for (var d = 0; d < dots.length; d++) {
+          if (dots[d].parentNode) dots[d].parentNode.removeChild(dots[d]);
         }
         return new XMLSerializer().serializeToString(clone);
       }
@@ -2773,6 +3269,7 @@
         document.body.classList.toggle("photo-mode", next);
         tooltipEl.hidden = true;
         if (next) {
+          closeLightbox();
           state.selectedAhn = null;
           drawerEl.hidden = true;
           renderPlate();
@@ -2834,6 +3331,20 @@
         document.getElementById("btn-print").addEventListener("click", function () { window.print(); });
         document.getElementById("drawer-close").addEventListener("click", function () { selectAncestor(null); });
         document.getElementById("btn-clear-lineage").addEventListener("click", function () { selectAncestor(null); });
+        lightboxCloseEl.addEventListener("click", closeLightbox);
+        lightboxEl.addEventListener("click", function (ev) {
+          if (!ev.target || !ev.target.closest || !ev.target.closest(".lightbox-img, .lightbox-meta, .lightbox-close")) {
+            closeLightbox();
+          }
+        });
+        lightboxImgEl.addEventListener("error", function () {
+          if (!lightboxEl.hidden) {
+            var badSrc = lightboxImgEl.getAttribute("src");
+            if (badSrc) state.failedPhotoSrcs.add(badSrc);
+            closeLightbox();
+            showToast("No se pudo cargar la fotografía.");
+          }
+        });
 
         /* Zoom con rueda centrado en el cursor */
         viewportEl.addEventListener("wheel", function (ev) {
@@ -2905,6 +3416,13 @@
 
         /* Atajos de teclado */
         window.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape") {
+            if (lightboxEl && !lightboxEl.hidden) {
+              closeLightbox();
+              return;
+            }
+          }
+          if (lightboxEl && !lightboxEl.hidden) return;
           if (ev.target && (ev.target.tagName === "INPUT" || ev.target.tagName === "SELECT" || ev.target.tagName === "TEXTAREA")) return;
           if (ev.key === "Escape") {
             if (document.body.classList.contains("photo-mode")) togglePhotoMode(false);
@@ -2934,10 +3452,27 @@
         state.data = data;
         state.tree = buildAhnentafel(data);
 
-        /* Poblar selector "Todas" con el número exacto de generaciones documentadas */
+        /* Poblar dinámicamente opciones G-9..maxDocGen si el árbol supera G-8 */
+        var gensSelect = document.getElementById("select-gens");
         var allOpt = document.querySelector('#select-gens option[value="all"]');
-        if (allOpt && state.tree.maxDocGen > 0) {
-          allOpt.textContent = "Todas (G-0 a G-" + state.tree.maxDocGen + ")";
+        if (gensSelect && allOpt) {
+          var oldDyn = gensSelect.querySelectorAll('option[data-dynamic="true"]');
+          for (var oi = 0; oi < oldDyn.length; oi++) {
+            gensSelect.removeChild(oldDyn[oi]);
+          }
+          if (state.tree.maxDocGen > 8) {
+            for (var gOpt = 9; gOpt <= state.tree.maxDocGen; gOpt++) {
+              var opt = h("option", {
+                value: String(gOpt),
+                "data-dynamic": "true",
+                text: gOpt + " (G-0 a G-" + gOpt + ")"
+              });
+              gensSelect.insertBefore(opt, allOpt);
+            }
+          }
+          if (state.tree.maxDocGen > 0) {
+            allOpt.textContent = "Todas (G-0 a G-" + state.tree.maxDocGen + ")";
+          }
         }
 
         document.getElementById("empty-state").hidden = true;
