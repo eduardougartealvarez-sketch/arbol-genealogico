@@ -12,7 +12,7 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (11 generaciones, 119 personas, 48 familias, 26 fuentes)
+## Estado actual del árbol (11 generaciones, 122 personas, 49 familias, 30 fuentes)
 
 El punto de partida combina los hechos iniciales (`F001`), las notas dictadas y confirmaciones familiares recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental (`F003`–`F012`, Nivel 1 y 2; ver también `F013`); el 25/12/2026 se propagaron a la fuente de verdad las 50 personas `P070`–`P119` extraídas de FamilySearch (`F025` rama Pellón y `F026` rama Tagarro, Nivel 3, pendientes de verificación documental). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
 
