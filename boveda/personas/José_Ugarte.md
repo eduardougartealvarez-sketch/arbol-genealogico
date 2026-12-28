@@ -10,8 +10,9 @@ evidence_tier: "moderate_signal"
 profile_status: "partial"
 sources:
   - "F002"
+  - "F040"
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, persona, ugarte, cantabria, bisabuelo-paterno]
 ---
 
@@ -53,6 +54,7 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
   - [Pedro Ugarte Ruiz](./Pedro_Ugarte_Ruiz.md) (`P121`, n. est. hacia `1882–1883`), registrado con 14 años en el mismo padrón consular de **Veracruz** (`31/12/1897`, `F028`).
   - [Manuel Ugarte Ruiz](./Manuel_Ugarte_Ruiz.md) (`P122`), natural y vecino de **Guardamino (Ramales de la Victoria)**, prensista/labrador, vocal de la UGT desde 1932 y concejal de Ramales (`F029`, `F030`).
   - La emigración temprana de Gabriel y Pedro a Veracruz en 1897 encuadra el contexto migratorio familiar cántabro-mexicano en el que se inserta la estancia posterior de José (`P014`) en México durante las décadas de `1940–1950`.
+- **Hallazgo archivístico clave — Santa María de Guardamino frente a San Pedro de Ramales (`F040`)**: aplicando la regla previa de inventario parroquial de `spgallego/family-tree` sobre la *Guía de los Archivos de la Iglesia en España* (2001, Diócesis de Santander, pág. 703), la parroquia matriz de **San Pedro de Ramales** carece de libros sacramentales prebélicos en el cuadro diocesano, pero la parroquia de **Santa María de Guardamino** (barrio exacto de su hermano `P122`) **conserva series completas desde el siglo XVIII**: **Bautismos `1747`, Confirmaciones `1748`, Matrimonios `1744`, Defunciones `1748` y Fábrica `1843`** (y la vecina **Gibaja** desde `B 1652, M 1652, D 1852`). Esto redirige la búsqueda parroquial de `FAM049` (`Q009`) directamente a **Santa María de Guardamino** en el AHD de Santander.
 - **Homónimos descartados o no vinculados (`25/12/2026`, `F013`)**:
   - **José Ugarte Ruiz (Tijuana, Baja California / México)**: casado con Martha Peña Sahagún (Acatlán de Pérez Figueroa, Oaxaca), padre del concejal de Los Ángeles José Ugarte Peña (`wikipedia.org`, `losangelespress.org`, `imparcialoaxaca.mx`).
   - **José María de Ugarte y Ruiz de Colunga / «José Ugarte Ruiz» (España, BOE)**: capitán del Arma de Aviación fallecido en acción el `14/09/1938`, viuda María de los Ángeles Montero (`boe.es`, `combatientes.es`).
@@ -71,6 +73,7 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 | ID | Documento | Nivel (1–3) | Grupo de independencia | Ubicación |
 |---|---|---|---|---|
 | `F002` | Notas dictadas y respuestas familiares | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
+| `F040` | *Guía de los Archivos de la Iglesia en España* (2001, Diócesis de Santander, pág. 703: Santa María de Guardamino `B 1747, M 1744, D 1748`) | 1 (guía archivística oficial) | `OFIC-GUIA-IGLESIA-2001` | [PDF Ministerio de Cultura](https://www.cultura.gob.es/dam/jcr:f28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf) |
 
 ## Discrepancias de datos
 
@@ -80,6 +83,6 @@ Bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md), esp
 
 ## Qué completar en esta ficha
 
-1. Solicitar las partidas literales de nacimiento en el **Registro Civil / archivo parroquial de Ramales de la Victoria** para `P014` y sus hermanos (`P120` hacia 1874, `P121` hacia 1883, `P122`), así como el expediente militar de `P122` en Guadalajara (Caja 275, Exp. 6684), para identificar a los progenitores comunes de `FAM049` (`gen -4`, apellidos Ugarte y Ruiz).
+1. Consultar en el **Archivo Histórico Diocesano de Santander** los libros de **Santa María de Guardamino (`B 1747, M 1744, D 1748`, `F040`)** —dado que San Pedro de Ramales no conserva libros prebélicos— y solicitar las partidas literales en el **Registro Civil de Ramales de la Victoria** para `P014` y sus hermanos (`P120` hacia 1874, `P121` hacia 1883, `P122`), así como el expediente militar de `P122` en Guadalajara (Caja 275, Exp. 6684), para identificar a los progenitores comunes de `FAM049` (`gen -4`, apellidos Ugarte y Ruiz).
 2. Solicitar el certificado literal de nacimiento de [Eduardo Ugarte Martínez](./Eduardo_Abuelo_Paterno.md) (`P005`) o de [María Alicia Ugarte Martínez](./Maria_Alicia_Ugarte_Martinez.md) (`P030`) en Ampuero o Laredo para confirmar la naturaleza, profesión y matrimonio de `P014` con `P015` (`Q009`).
 3. Confirmado el arco temporal **1940–1950** (`F002`, 25/12/2026) y el antecedente familiar en **Veracruz** (`F028`, 1897), consultar manualmente el **Portal de Movimientos Migratorios Iberoamericanos (PARES)**, el **Registro Nacional de Extranjeros (AGN / INM de México)**, la **Fundación Archivo de Indianos (Colombres)** y el **Registro Público de la Propiedad y de Comercio (RPPC)** del estado mexicano correspondiente (priorizando Veracruz).

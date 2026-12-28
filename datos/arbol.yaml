@@ -229,7 +229,7 @@ personas:
     fecha: null
     lugar: null
   origen: Sorriba del Esla, Cistierna, León, España
-  residencia_actual: '[COMPLETAR]'
+  residencia_actual: Camargo, Cantabria, España
   ocupacion: Profesora en Santander (de mayor)
   ficha_boveda: boveda/personas/Emma_Abuela_Materna.md
   fuentes:
@@ -237,7 +237,8 @@ personas:
   - F009
   - F012
   - F032
-  notas: Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Nacimiento (5 de julio de 1943) y estado vital living confirmados por la familia el 24/12/2026 (F002). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032), que documenta que el molino permaneció activo y en buen estado hasta finales de los años ochenta ya como propiedad de los Rodríguez Tagarro (ver también D005 sobre el derribo del azud en 2016, sin corroborar). Su sobrina Beatriz Rodríguez Rodríguez (autora del artículo de MOLINUM) fue confirmada por la familia el 24/12/2026 como prima carnal de P004, hija de Teodoro o Emilio Rodríguez Tagarro (padre exacto [COMPLETAR]). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009).
+  - F036
+  notas: 'Abuela materna de Eduardo Ugarte Álvarez (madre de P004 y P010). Hija de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019). Nacimiento (5 de julio de 1943) y estado vital living confirmados por la familia el 24/12/2026 (F002). Vivió en el Molino de Teodoro de Sorriba del Esla (Cistierna, León) y fue copropietaria junto a sus hermanos Teodoro y Emilio Rodríguez Tagarro según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032), que documenta que el molino permaneció activo y en buen estado hasta finales de los años ochenta ya como propiedad de los Rodríguez Tagarro (ver también D005 sobre el derribo del azud en 2016, sin corroborar). Primer documento oficial Nivel 1 a su nombre localizado en BOE núm. 117 de 17/05/2021 (BOE-B-2021-24551, ADIF, expropiación P.K. 56/060 línea Matallana–Valmaseda en T. M. de Cistierna, F036): figura como titular actual («Rodriguez tagarro emma») de la finca X-24.0567-0005 (Polígono 202, Parcela 2, 3.907 m² de expropiación en Cistierna/Sorriba del Esla), con domicilio en Bo. Ladredo, Camargo (39609, Cantabria; número de portal omitido por prudencia). Su sobrina Beatriz Rodríguez Rodríguez (autora del artículo de MOLINUM) fue confirmada por la familia el 24/12/2026 como prima carnal de P004, hija de Teodoro o Emilio Rodríguez Tagarro (padre exacto [COMPLETAR]). Profesora en Santander de mayor (F002). Consta como esposa supérstite en la esquela de Cilinio Álvarez Vidal en noviembre de 2021 (F009).'
 - id: P009
   nombre: Leonisa
   primer_apellido: Vidal
@@ -261,7 +262,8 @@ personas:
   fuentes:
   - F002
   - F010
-  notas: Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno Cilinio Álvarez Vidal, P007). Natural y vecina de La Mata del Páramo (San Pedro Bercianos, León). Nació el 7 de marzo de 1916 y falleció el 21 de septiembre de 2019 a los 103 años; viuda de Salustiano Álvarez Pérez (P017). La prensa leonesa cubrió su centenario en 2016 y sus 102 años en marzo de 2018 al frente de cinco generaciones (F010). Madre de Cilinio (P007) y de Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (F010).
+  - F040
+  notas: 'Bisabuela materna de Eduardo Ugarte Álvarez (madre del abuelo materno Cilinio Álvarez Vidal, P007). Natural y vecina de La Mata del Páramo (San Pedro Bercianos, León). Nació el 7 de marzo de 1916 y falleció el 21 de septiembre de 2019 a los 103 años; viuda de Salustiano Álvarez Pérez (P017). La prensa leonesa cubrió su centenario en 2016 y sus 102 años en marzo de 2018 al frente de cinco generaciones (F010). Madre de Cilinio (P007) y de Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel Álvarez Vidal (F010). Según la Guía de los Archivos de la Iglesia en España (2001, pág. 414, F040), la parroquia de La Mata del Páramo pertenece a la Diócesis de León (no a Astorga) y conserva libros sacramentales desde B 1685, M 1861, D 1861 y F 1695 (y San Pedro Bercianos desde B 1703, M 1708, D 1853).'
 - id: P010
   nombre: María Emma
   primer_apellido: Álvarez
@@ -285,7 +287,8 @@ personas:
   fuentes:
   - F002
   - F009
-  notas: 'Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de octubre de 1968 (F002). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta).'
+  - F041
+  notas: 'Tía materna de Eduardo Ugarte Álvarez (hermana de P004). Confirmada como «María Emma», hija de Cilinio Álvarez Vidal (P007) y Emma Rodríguez Tagarro (P008), en F009 (noviembre de 2021). Nacimiento confirmado por la familia el 24/12/2026: 26 de octubre de 1968 (F002). Reside en Santander y trabaja en Quinta Porrúa (directora según dictado / jefa de estudios según colvet.es en F002). Estudió en el colegio de las Mercedarias de Santander con su hermana Yolanda (Q007 resuelta). Documentada en tres resoluciones oficiales Nivel 1 del Ministerio de Educación y Cultura (BOE núm. 14 de 16/01/1998, BOE-A-1998-971; núm. 99 de 26/04/1999, BOE-A-1999-9264; y núm. 145 de 18/06/1999, BOE-A-1999-13531, F041; DNI cántabro omitido por prudencia): declarada apta en la fase teórico-práctica del Curso de Especialización en Lengua Extranjera (Inglés) en la Universidad de Cantabria (promoción 1995/1997, convocatoria 17/06/1996) y beneficiaria de ayudas de formación del profesorado de lenguas extranjeras en 1999.'
 - id: P011
   nombre: Ramón
   primer_apellido: Arteaga
@@ -380,7 +383,8 @@ personas:
   ficha_boveda: boveda/personas/José_Ugarte.md
   fuentes:
   - F002
-  notas: 'Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Origen familiar y fratría confirmados por la familia el 25/12/2026 (F002): familia Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria) con conexión migratoria en Veracruz (México); hermanos de P014 en FAM049: Gabriel Ugarte Ruiz (P120, n. est. 1874, Veracruz 1897), Pedro Ugarte Ruiz (P121, n. est. 1883, Veracruz 1897) y Manuel Ugarte Ruiz (P122, Guardamino/Ramales). Dato de historia oral familiar (F002, datos-eduardo.md): confirmado por la familia el 25/12/2026 que su estancia en México corresponde a las décadas de 1940–1950 (ciudad y negocio/ramo desconocidos). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano).'
+  - F040
+  notas: 'Bisabuelo paterno, esposo de Alicia Martínez Céspedes (P015) y padre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez («Aliciuca», P030, n. est. 1923–1924) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Origen familiar y fratría confirmados por la familia el 25/12/2026 (F002): familia Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria) con conexión migratoria en Veracruz (México); hermanos de P014 en FAM049: Gabriel Ugarte Ruiz (P120, n. est. 1874, Veracruz 1897), Pedro Ugarte Ruiz (P121, n. est. 1883, Veracruz 1897) y Manuel Ugarte Ruiz (P122, Guardamino/Ramales). Hallazgo archivístico clave aplicando el método previo de inventario parroquial (Guía de los Archivos de la Iglesia en España, 2001, Diócesis de Santander, pág. 703, F040): la parroquia de San Pedro de Ramales no conserva libros sacramentales anteriores a la Guerra Civil en el cuadro diocesano, pero la parroquia de Santa María de Guardamino (barrio de origen de P122) SÍ conserva series completas desde el siglo XVIII (Bautismos 1747, Confirmaciones 1748, Matrimonios 1744, Defunciones 1748, Fábrica 1843; y la vecina Gibaja desde B 1652, M 1652, D 1852), lo que convierte a Santa María de Guardamino en el objetivo prioritario del AHD de Santander para identificar a los progenitores de FAM049 (Q009). Dato de historia oral familiar (F002, datos-eduardo.md): confirmado por la familia el 25/12/2026 que su estancia en México corresponde a las décadas de 1940–1950 (ciudad y negocio/ramo desconocidos). Resultado negativo verificado en web abierta (25/12/2026): no se hallaron registros de negocios, sociedades, naturalización ni estancia en México a su nombre (bloqueos HTTP 403 respetados en pares.mcu.es/MovimientosMigratorios/ y navegante.es). Homónimos descartados o no vinculados: capitán José María de Ugarte y Ruiz de Colunga (Armada/Aviación, fallecido 14/09/1938, BOE), José Ugarte Ruiz de Tijuana/Los Ángeles (padre de José Ugarte Peña), José Ugarte de «La Carrocería Vizcaína» (CDMX, época revolucionaria ~1910–1920, SciELO/Mora), periodista José Ugarte («Jorge Useta», Veracruz/CDMX 1914–1915), José Ugarte Peña/Macías en el DOF (años 50), Ugarte Hermanos (Tampico, Porfiriato) y Agencia Aduanal Ugarte (1974, Luis Ugarte Romano).'
 - id: P015
   nombre: Alicia
   primer_apellido: Martínez
@@ -404,7 +408,9 @@ personas:
   fuentes:
   - F002
   - F035
-  notas: 'Bisabuela paterna, madre de Eduardo Ugarte Martínez (P005) y de María Alicia Ugarte Martínez (P030) según F002. Estado vital deceased confirmado por la familia el 24/12/2026. Homónima deportiva contemporánea en Murcia descartada (F013). Pista contextual sin parentesco probado (28/12/2026, F035, ASCAGEN n.º 5, págs. 112 y 122): entre los candidatos no electos por Marrón (Ampuero) en las municipales repetidas de mayo de 1931 figuran «José Martínez Céspedes» y «Eduardo Céspedes Avendaño», y según Arriba (30/05/1935) los dirigentes falangistas en Ampuero en 1935 eran «Céspedes y Ángel Ruiz Amado». Esto prueba que el apellido compuesto Martínez Céspedes existía en Ampuero/Marrón en 1931, pero NO prueba parentesco con Alicia Martínez Céspedes; solo pista y pregunta para la familia (Q010).'
+  - F040
+  - F043
+  notas: 'Bisabuela paterna, madre de Eduardo Ugarte Martínez (P005), María Alicia Ugarte Martínez (P030) y José Ugarte Martínez («Joselín», P032) según F002 y F015. Estado vital deceased confirmado por la familia el 24/12/2026. Homónima deportiva contemporánea en Murcia descartada (F013). Pistas contextuales en Ampuero/Marrón sin parentesco probado (Q010): (1) en ASCAGEN n.º 5 (págs. 112 y 122, F035), entre los candidatos no electos por Marrón (Ampuero) en mayo de 1931 figuran «José Martínez Céspedes» y «Eduardo Céspedes Avendaño» (y en Arriba, 30/05/1935, dirigentes falangistas en Ampuero «Céspedes y Ángel Ruiz Amado»); (2) crónicas locales del Gran Cinema de Ampuero (ampuerobrera.blogspot.com y prospectosdecine.com, F043) identifican a José Martínez Céspedes («Pepe, el del cine», fallecido en Ampuero en 1959), cofundador en 1941 del Gran Cinema de Ampuero junto a José M.ª Gredilla Manero y padre de José Ángel («Pepe Ángel») Martínez Aparicio. Aunque la coincidencia del apellido compuesto en el mismo municipio y la onomástica de los dos hijos varones de P015 (José y Eduardo) son muy llamativas, NO prueban parentesco con Alicia Martínez Céspedes ni que el candidato de Marrón (1931) y el fundador del cine (1941) sean la misma persona; se conserva únicamente como pregunta concreta para P003 (Q010). Cobertura parroquial verificada (F040): Santa María de Ampuero (B 1548, M 1710, D 1646), Santa María de Marrón (B 1844, M 1852, D 1852) y San Pedro de Hoz de Marrón (B 1597, M 1607, D 1603).'
 - id: P016
   nombre: Jesús
   primer_apellido: Núñez-Polo
@@ -423,7 +429,7 @@ personas:
     lugar: '[COMPLETAR]'
   origen: '[COMPLETAR]'
   residencia_actual: null
-  ocupacion: Funcionario del Cuerpo de Prisiones (Jefe de Servicios, 1937; Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña); depósito en 1960 por obras en Base Aérea de Matacán
+  ocupacion: Funcionario del Cuerpo de Prisiones (Jefe de Servicios, 1933–1937; Subdirector-Administrador, Colonia Penitenciaria del Dueso en Santoña, 1939); depósito en 1960 por obras en Base Aérea de Matacán
   ficha_boveda: boveda/personas/Jesús_Núñez-Polo.md
   fuentes:
   - F002
@@ -433,7 +439,9 @@ personas:
   - F014
   - F017
   - F031
-  notas: 'Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Discrepancia D001 resuelta el 24/12/2026: la familia confirmó que «Gómez de Zamora» es únicamente su segundo apellido compuesto (no procedencia de Zamora), en consonancia con F003 y F017. Ingresó en el Cuerpo de Aspirantes a Ayudantes del Cuerpo de Prisiones con el n.º 7 (RO núm. 850 de 22/06/1929, Gaceta de Madrid núm. 183 de 02/07/1929, F014). En el Escalafón General cerrado a 1 de marzo de 1933 (Gaceta de Madrid núm. 129, 09/05/1933, F003) figura nacido el 14/03/1901 y destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid). Localizados el 28/12/2026 los dos BOE de abril de 1937 (F031): (1) BOE núm. 189 (27/04/1937, págs. 1137–1138), orden firmada en Burgos el 26/04/1937 por Fidel Dávila reintegrándolo al servicio activo con su categoría y sueldo como «Jefe de servicios del Cuerpo de Prisiones» tras información favorable sobre su conducta (acredita ese rango intermedio entre 1933 y 1939 y que estaba apartado antes de esa fecha, pero no prueba cuándo ni por qué fue apartado); (2) BOE núm. 192 (30/04/1937), orden de Burgos de 27/04/1937 destinándolo a la Prisión Provincial de Málaga al día siguiente de la reintegración. Por Orden de 01/03/1939 (Vitoria, Tomás Domínguez Arévalo; BOE de 06/03/1939, págs. 1301–1302, F004), fue separado definitivamente del servicio como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña). Vía de archivo concreta en el AGA: expedientes gubernativos de la Dirección General de Prisiones (1936–1980), inventarios IDD (07)015.003 y 015.004 (F031). En 1960 (depósito de 22/07/1960 publicado en BOE de 02/09/1982, F017) consta como titular de un depósito de 28.547 pesetas por «Obras Base Aérea de Matacán (Salamanca)», lo que acota su defunción a después de julio de 1960. El conflicto del año de matrimonio Jesús/Pilar (1926 vs. 1927) sigue sin resolverse en web abierta (depende del acta de San Pantaleón de Aras / Registro Civil de Voto).'
+  - F037
+  - F043
+  notas: 'Bisabuelo paterno, esposo de Pilar Pellón García (P029) y padre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Discrepancia D001 resuelta el 24/12/2026: la familia confirmó que «Gómez de Zamora» es únicamente su segundo apellido compuesto (no procedencia de Zamora), en consonancia con F003 y F017. En Gaceta de Madrid núm. 125 de 05/05/1929 (pág. 799, F037) figura ya como opositor n.º 200 (impreso «290» por errata tipográfica entre el 199 y el 201) bajo «Núñez Polo, Jesús» a plazas de Ayudantes del Cuerpo de Prisiones, aprobando después con el n.º 7 (RO núm. 850 de 22/06/1929, Gaceta núm. 183 de 02/07/1929, F014). Cotejo literal completo de las columnas de F003 (Gaceta núm. 129, 09/05/1933, Anexo único, pág. 224, F037): el escalafón cerrado a 01/03/1933 solo tiene 4 columnas (Número en la categoría | Nombres | Fecha de nacimiento | Destino, sin lugar de nacimiento) y su epígrafe es literalmente «JEFES DE SERVICIO» («15 | Jesús Núñez Polo Gómez de Zamora | 14 Marzo 1901 | Escuela de Alcalá»), lo que precisa F031: ya ostentaba la categoría de Jefe de Servicios el 01/03/1933, fue reintegrado en ese mismo grado el 26/04/1937 (BOE núm. 189 de 27/04/1937, págs. 1137–1138, y destinado a la Prisión Provincial de Málaga por orden de 27/04/1937, BOE núm. 192 de 30/04/1937, F031) y ascendió a Subdirector-Administrador entre mayo de 1937 y marzo de 1939. Cotejo literal de F004 (BOE núm. 65 de 06/03/1939, págs. 1301–1302, BOE-A-1939-2180, F037): Orden de 01/03/1939 (Vitoria, Tomás Domínguez Arévalo) separándolo definitivamente del escalafón por expediente gubernativo sobre su gestión en la Colonia Penitenciaria del Dueso (Santoña), invocando «falta de probidad» (art. 440 apdo. XI y art. 441 del Reglamento de Prisiones). (Nota contextual sin vínculo probado: en BOE núm. 294 de 21/10/1939, pág. 5892, figura otro empleado de Prisiones con el mismo apellido compuesto, Aureliano Gómez de Zamora y Mora de Granados, Maestro de Taller Zapatero, F037). Vía de archivo concreta en el AGA: expedientes gubernativos DGP (1936–1980), inventarios IDD (07)015.003 y 015.004 (F031). En 1960 (depósito de 22/07/1960 en BOE de 02/09/1982, F017) consta como titular de un depósito de 28.547 ptas. por «Obras Base Aérea de Matacán (Salamanca)», acotando su defunción a después de julio de 1960. Hipótesis onomástica con incertidumbre preservada (Q011, aplicando la pauta española «hermanos y nombres»): dado que la hija mayor María Dolores (P020) lleva el nombre de la abuela materna Dolores García Cagiga (P071), el nombre del único hijo varón Alfonso (P021) apunta como indicio probable a un abuelo paterno llamado Alfonso Núñez-Polo casado con [?] Gómez de Zamora (cronológicamente compatible con Alfonso Núñez-Polo Velázquez, sacristán, fundador/director de la banda municipal y concejal de Getafe hacia 1912–1926, F043; parentesco NO probado, pendiente de preguntar a P031 «Mari» y verificar en el AGA). El conflicto del año de matrimonio Jesús/Pilar (1926 vs. 1927) sigue pendiente del acta de Voto.'
 - id: P017
   nombre: Salustiano
   primer_apellido: Álvarez
@@ -457,7 +465,9 @@ personas:
   fuentes:
   - F002
   - F010
-  notas: Bisabuelo materno, esposo de Leonisa Vidal Vidal (P009) y padre de Cilinio Álvarez Vidal (P007) y sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel). Fallecido antes de septiembre de 2019, cuando Leonisa consta como su viuda en la esquela (F010). Sin rastro adicional en prensa digital ni BOP de León.
+  - F040
+  - F042
+  notas: 'Bisabuelo materno, esposo de Leonisa Vidal Vidal (P009) y padre de Cilinio Álvarez Vidal (P007) y sus seis hermanos (Eloina, Carmina, Antonio, Hortensia, Merinda y Ángel). Fallecido antes de septiembre de 2019, cuando Leonisa consta como su viuda en la esquela (F010). Pista terciaria en FamilySearch (perfil G2VB-L1L, recogido en datos-eduardo.md y F042): le atribuye fallecimiento en 1962, dato que se mantiene en notas sin pasar al campo defuncion.fecha («antes de 2019») hasta verificar el certificado literal en el Registro Civil / Juzgado de Paz de San Pedro Bercianos. Según la Guía de los Archivos de la Iglesia en España (2001, pág. 414, F040), las parroquias de La Mata del Páramo (B 1685, M 1861, D 1861) y San Pedro Bercianos (B 1703, M 1708, D 1853) pertenecen a la Diócesis de León (AHDL). Sin rastro en BOE/Gazeta ni BOP de León digitalizado.'
 - id: P018
   nombre: Teodoro
   primer_apellido: Rodríguez
@@ -472,7 +482,7 @@ personas:
     fecha: '[COMPLETAR]'
     lugar: '[COMPLETAR]'
   defuncion:
-    fecha: '[COMPLETAR]'
+    fecha: antes de 2021
     lugar: '[COMPLETAR]'
   origen: Sorriba del Esla, Cistierna, León, España
   residencia_actual: null
@@ -485,7 +495,10 @@ personas:
   - F032
   - F033
   - F034
-  notas: 'Bisabuelo materno, hijo de Samuel Rodríguez (P022), esposo de Elvia Tagarro Martínez (P019) y padre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Su nieta Beatriz Rodríguez Rodríguez (autora del artículo de MOLINUM sobre el molino) fue confirmada por la familia el 24/12/2026 como prima carnal de P004, hija de Teodoro o Emilio Rodríguez Tagarro (padre exacto [COMPLETAR]), lo que la convierte en informante familiar prioritaria para resolver D002, D005 y la generación -4 (Q009). El 28/12/2026 se localizó en el CSIC el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, F032): molino del Ribero vendido por los Valladares de Vidanes a finales del XIX a Samuel Rodríguez (P022); en 1905 se instaló allí «Fundiciones del Esla»; conjunto autosuficiente con tres muelas y azud de unos 500 m; activo y en buen estado hasta finales de los ochenta, ya de los Rodríguez Tagarro; catalogado en el IPILE como patrimonio etnológico en mayo de 2009; el 14/10/2011 avisaron a los antiguos propietarios del derribo del azud con la reversión aún pendiente. Confirmado en el BOE de enero de 1993 (F011) como titular del aprovechamiento hidráulico en Sorriba del Esla (Cistierna, León) afectado por el azud de toma del Canal Alto de los Payuelos (cota 920,80 m); contexto previo en el BOP de León núm. 26 (31/01/1991, F034): pagos de expropiación del Canal Alto de los Payuelos ya en marcha en Sorriba (no nombra a la familia). Ver discrepancia D002 (año de expropiación) y discrepancia D005 (derribo del azud en 2016 sin corroborar tras la medida ES020_3_DU-6403841 de la Adenda del Plan Hidrológico del Duero 2022–2027, F033).'
+  - F036
+  - F038
+  - F040
+  notas: 'Bisabuelo materno, hijo de Samuel Rodríguez (P022), esposo de Elvia Tagarro Martínez (P019) y padre de Emma (P008), Teodoro (P068) y Emilio (P069) Rodríguez Tagarro (F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026 y corroborado oficialmente en Nivel 1 en BOE núm. 117 de 17/05/2021 (BOE-B-2021-24551, ADIF, expropiación P.K. 56/060 línea Matallana–Valmaseda en T. M. de Cistierna, F036), donde la finca X-24.0567-0002 (Polígono 203, Parcela 5A, 467 m² exprop. en Sorriba del Esla) figura a nombre de «Rodriguez andrés teodoro emilio (hros.) Lg sorriba esla 24815 cistierna (león)», lo que acota documentalmente su defunción a «antes de 2021» (antes del 17/05/2021). Incertidumbre preservada: el catastro consigna «Teodoro Emilio» (lo que explicaría onomásticamente los nombres de sus dos hijos varones, Teodoro P068 y Emilio P069), mientras que F011 (BOE 1993) escribe «Teodoro Rodríguez Andrés»; se mantiene «Teodoro» hasta comprobar en partida literal si tuvo segundo nombre de pila o si el asiento catastral fusionó al causante con su heredero/representante Emilio. Coincidencia militar probable con incertidumbre preservada (BOE núm. 103 de 11/10/1938, págs. 1756–1757, Orden de Burgos de 07/10/1938, F038): promoción a Sargentos provisionales de Infantería para Batallones de Guarnición y Orden Público (antigüedad 29/09/1938, Academia Militar de San Roque), figurando «n.º 202 Teodoro Rodríguez Andrés» destinado «A disposición del General Jefe de la octava Región Militar» (cuya jurisdicción en 1938 incluía León); al omitir filiación y naturaleza, no se da por cerrado sin cotejar expediente en el AGM de Ávila/Guadalajara. Su nieta Beatriz Rodríguez Rodríguez (autora de MOLINUM n.º 29, nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032) fue confirmada el 24/12/2026 como prima carnal de P004. Confirmado en BOE de 29/01/1993 (F011; contexto previo en BOP León 31/01/1991, F034); ver discrepancias D002 y D005 (F033). Cobertura parroquial verificada (F040): mientras Cistierna solo conserva libros desde 1952, la parroquia de Sorriba [del Esla] conserva series completas en la Diócesis de León desde B 1580, C 1605, M 1605, D 1605 y F 1776.'
 - id: P019
   nombre: Elvia
   primer_apellido: Tagarro
@@ -512,7 +525,9 @@ personas:
   - F013
   - F026
   - F032
-  notas: 'Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032; ref. previa F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; actualizadas desde FamilySearch F026 (G2K3-MNT: n. 11/11/1915 Nava de los Caballeros, Gradefes, León; † 3/7/1976 Sorriba, Cistierna, León), pendientes de verificación en Registro Civil de Cistierna / AHDL antes de pasarlas a campos vitales.'
+  - F039
+  - F040
+  notas: 'Bisabuela materna, esposa de Teodoro Rodríguez Andrés (P018) y madre de Emma (P008), Teodoro y Emilio Rodríguez Tagarro; copropietaria del molino de Sorriba del Esla según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032; ref. previa F002, F012). Estado vital deceased confirmado por la familia el 24/12/2026. Pista terciaria sin confirmar (F013, Geni.com, acceso bloqueado por Incapsula): fechas atribuidas 1915–1976; actualizadas desde FamilySearch F026 (G2K3-MNT: n. 11/11/1915 Nava de los Caballeros, Gradefes, León; † 3/7/1976 Sorriba, Cistierna, León), pendientes de verificación en Registro Civil de Gradefes/Cistierna o AHDL. Corroboración contextual y archivística para Nava de los Caballeros (Gradefes): Aurelio Valladares Reguero (2024, págs. 9 y 16, F039) documenta la presencia arraigada del apellido Tagarro en Nava de los Caballeros en los años cuarenta (luchadores leoneses Aureliano y Mariano Tagarro, de Nava), la advocación parroquial de Santa Eufemia y la monografía local offline de M.ª Antonia Domínguez Llanos, Nava de los Caballeros (León). Historia y vida (2010); y la Guía de los Archivos de la Iglesia en España (2001, pág. 408, F040) confirma que Nava de los Caballeros conserva libros parroquiales en la Diócesis de León desde B 1550, C 1726, M 1700, D 1700 y F 1865.'
 - id: P020
   nombre: María Dolores
   primer_apellido: Núñez-Polo
@@ -572,8 +587,8 @@ personas:
   nombre_completo: Samuel Rodríguez [COMPLETAR]
   sexo: M
   estado_vital: deceased
-  nivel_evidencia: moderate_signal
-  estado_perfil: stub
+  nivel_evidencia: strong_signal
+  estado_perfil: partial
   generacion: -4
   nacimiento:
     fecha: '[COMPLETAR]'
@@ -583,13 +598,15 @@ personas:
     lugar: '[COMPLETAR]'
   origen: Sorriba del Esla, Cistierna, León, España
   residencia_actual: null
-  ocupacion: Molinero / propietario del Molino del Ribero o de Teodoro (Sorriba del Esla) y de molinos en Gradefes y Riaño
+  ocupacion: Molinero / propietario del Molino del Ribero o de Teodoro (Sorriba del Esla) y de molinos en Gradefes y Riaño (documentado en arbitrio hidráulico de Gradefes de 1931, BOPL 21/04/1932)
   ficha_boveda: boveda/personas/Samuel_Rodriguez.md
   fuentes:
   - F002
   - F012
   - F032
-  notas: 'Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Estado vital deceased confirmado por la familia el 24/12/2026. Según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032; autora Beatriz Rodríguez Rodríguez, confirmada el 24/12/2026 como bisnieta de P022 y prima carnal de P004, hija de Teodoro o Emilio Rodríguez Tagarro —padre exacto [COMPLETAR]—; F002 y F012), compró el molino del Ribero (Sorriba del Esla) a los Valladares de Vidanes a finales del siglo XIX, era también dueño de molinos en Gradefes y Riaño, y en 1905 se instaló allí la fundición y forja «Fundiciones del Esla»; posteriormente transmitió el molino a su hijo Teodoro Rodríguez y a Elvia Tagarro. Segundo apellido, cónyuge y fechas vitales pendientes de verificación en Nivel 1 (Registro Civil de Cistierna / Archivo Histórico Diocesano de León).'
+  - F039
+  - F040
+  notas: 'Tatarabuelo materno (padre de Teodoro Rodríguez Andrés, P018). Estado vital deceased confirmado por la familia el 24/12/2026. Según el texto íntegro de MOLINUM n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, F032; autora Beatriz Rodríguez Rodríguez, bisnieta de P022), compró el molino del Ribero (Sorriba del Esla) a los Valladares de Vidanes a finales del siglo XIX, era también dueño de molinos en Gradefes y Riaño, y en 1905 se instaló allí «Fundiciones del Esla»; posteriormente transmitió el molino de Sorriba a su hijo Teodoro Rodríguez (P018) y a Elvia Tagarro (P019). Corroboración independiente en fuente fiscal oficial citada por Aurelio Valladares Reguero (Los pueblos del municipio de Gradefes, 2024, pág. 196, F039): en el Boletín Oficial de la Provincia de León (BOPL) núm. 93 de 21/04/1932 (págs. 4–5, relación de arbitrio sobre producción de fuerza hidráulica correspondiente a 1931), entre las cuatro industrias hidráulicas del municipio de Gradefes figura expresamente «la de Samuel Rodríguez en Gradefes» (elevando su perfil a strong_signal / partial). Sucesión posterior del molino de Gradefes con incertidumbre preservada y sin fusión indebida (Valladares Reguero 2024, pág. 247, F039): en el padrón hidráulico de 1944 el molino de Gradefes figura ya a nombre de «Manuel Rodríguez» (lo que sugiere fallecimiento o cesión inter vivos de P022 entre 1931 y 1944; se mantiene defuncion.fecha en [COMPLETAR] al no poder descartarse cesión en vida), y en 1946 pasa de Manuel Rodríguez a «Samuel Rodríguez Grandoso» (activo en 1948), quien por cronología y segundo apellido «Grandoso» NO debe fusionarse con P022 (probable nieto homónimo; registrado junto a Manuel Rodríguez en Personas_Sin_Resolver.md). Libros parroquiales conservados desde B 1580 en Sorriba y B 1659 en Gradefes (F040).'
 - id: P023
   nombre: Eloina
   primer_apellido: Álvarez
@@ -753,7 +770,9 @@ personas:
   - F006
   - F013
   - F025
-  notas: Bisabuela paterna, esposa de Jesús Núñez-Polo Gómez de Zamora (P016) y madre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Identidad y vínculo con San Pantaleón de Aras (Voto, Cantabria) confirmados por la familia el 24/12/2026 (F002), concordando con el registro de geneanet.org (F013) y el lugar del funeral de su hija María Dolores (F006). Estado vital deceased confirmado por la familia; pendiente de verificación documental Nivel 1 en San Pantaleón de Aras / AHD Santander (Q008).
+  - F040
+  - F042
+  notas: 'Bisabuela paterna, esposa de Jesús Núñez-Polo Gómez de Zamora (P016) y madre de Pilar (P006), María Dolores/Loli (P020), Alfonso (P021) y María/Mari (P031). Identidad y vínculo con San Pantaleón de Aras (Voto, Cantabria) confirmados por la familia el 24/12/2026 (F002), concordando con geneanet.org (F013) y el funeral de su hija María Dolores (F006). En FamilySearch (perfil LZQ5-D9Q, recogido en datos-eduardo.md, F025 y F042) figura como «María Dolores Pilar Pellón García» —nombre compuesto coherente con la transmisión de María Dolores a su madre Dolores García Cagiga (P071) y a su hija mayor María Dolores (P020)— con nacimiento atribuido el 29/04/1900 en San Pantaleón de Aras y matrimonio con P016 el 22/02/1927 (frente a la referencia a 1926 en Geneanet F013); por rigor se mantienen nacimiento y matrimonio en [COMPLETAR] hasta verificar las actas originales. Según la Guía de los Archivos de la Iglesia en España (2001, págs. 700 y 704, F040), el AHD de Santander conserva libros de San Pantaleón de Aras desde B 1560, C 1650, M 1603 y D 1608, y de San Miguel de Aras desde B 1547, C 1660, M 1565 y D 1583 (Q008).'
 - id: P030
   nombre: María Alicia
   primer_apellido: Ugarte
@@ -1687,7 +1706,8 @@ personas:
   - F012
   - F024
   - F032
-  notas: 'Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Emilio (P069). Copropietario del Molino de Teodoro en Sorriba del Esla (F002, F012); según el texto íntegro de MOLINUM n.º 29 (CSIC, 28/12/2026, F032), el molino permaneció activo hasta finales de los ochenta ya de los Rodríguez Tagarro, fue catalogado en el IPILE en mayo de 2009 y el 14/10/2011 se avisó a los antiguos propietarios del derribo del azud con la reversión aún pendiente (ver D005). Consta en el BOE de 24/02/1989 (exp. CE-739, F024) en relación con el aprovechamiento hidroeléctrico de Peñacorada en el río Esla.'
+  - F036
+  notas: 'Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Emilio (P069). Copropietario del Molino de Teodoro en Sorriba del Esla (F002, F012); según el texto íntegro de MOLINUM n.º 29 (CSIC, 28/12/2026, F032), el molino permaneció activo hasta finales de los ochenta ya de los Rodríguez Tagarro, fue catalogado en el IPILE en mayo de 2009 y el 14/10/2011 se avisó a los antiguos propietarios del derribo del azud con la reversión aún pendiente (ver D005). Consta en el BOE de 24/02/1989 (exp. CE-739, F024) y en la corrección de errores de BOE núm. 77 de 31/03/1989 (pág. 9375, BOE-A-1989-7149, Orden de 01/02/1989 para la empresa «Teodoro Rodríguez Tagarro», Ley 82/1980) en relación con el aprovechamiento hidroeléctrico de Peñacorada en el río Esla. En el anuncio expropiatorio de ADIF de 17/05/2021 (BOE-B-2021-24551, F036) no figura como titular individual de parcela junto a sus hermanos Emma (P008) y Emilio (P069), mientras otra parcela permanece a nombre de «Rodriguez andrés teodoro emilio (hros.)».'
 - id: P069
   nombre: Emilio
   primer_apellido: Rodríguez
@@ -1705,14 +1725,15 @@ personas:
     fecha: null
     lugar: null
   origen: Sorriba del Esla, Cistierna, León, España
-  residencia_actual: '[COMPLETAR]'
+  residencia_actual: Getxo, Bizkaia, España
   ocupacion: Copropietario del Molino de Teodoro; impulsor de la reconstrucción de la Cruz del Molino en Sorriba del Esla (2014)
   ficha_boveda: boveda/personas/Emilio_Rodriguez_Tagarro.md
   fuentes:
   - F002
   - F012
   - F032
-  notas: 'Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Teodoro (P068). Copropietario del Molino de Teodoro y portavoz familiar en las reclamaciones ante la CHD (2008). En octubre de 2011 (harineras.blogspot.com, reproduciendo Diario de León, F032), en la defensa del azud con apoyo del Ayuntamiento de Cistierna, se cita a un vecino «Emilio Rodríguez» («refugio de las últimas nutrias»): al no figurar el segundo apellido, la identificación con Emilio Rodríguez Tagarro (P069) es probable pero no probada solo con esa nota. En julio de 2014 patrocinó, diseñó y costeó la recuperación de la Cruz del Molino en Sorriba del Esla en homenaje a sus antepasados molineros (F012).'
+  - F036
+  notas: 'Tío abuelo materno; hijo de Teodoro Rodríguez Andrés (P018) y Elvia Tagarro Martínez (P019), hermano de Emma (P008) y Teodoro (P068). Copropietario del Molino de Teodoro y portavoz familiar en las reclamaciones ante la CHD (2008). Primer documento oficial Nivel 1 a su nombre localizado en BOE núm. 117 de 17/05/2021 (BOE-B-2021-24551, ADIF, expropiación P.K. 56/060 línea Matallana–Valmaseda en T. M. de Cistierna, F036): figura como titular actual («Rodriguez tagarro emilio») de la finca X-24.0567-0001 (Polígono 202, Parcela 3, 849 m² de expropiación en Cistierna/Sorriba del Esla), con domicilio en Getxo (48990, Bizkaia; calle y portal omitidos por prudencia). En octubre de 2011 (harineras.blogspot.com, reproduciendo Diario de León, F032), en la defensa del azud con apoyo del Ayuntamiento de Cistierna, se cita a un vecino «Emilio Rodríguez» («refugio de las últimas nutrias»): al no figurar el segundo apellido, la identificación con Emilio Rodríguez Tagarro (P069) es probable pero no probada solo con esa nota. En julio de 2014 patrocinó, diseñó y costeó la recuperación de la Cruz del Molino en Sorriba del Esla en homenaje a sus antepasados molineros (F012).'
 - id: P070
   nombre: Genaro Agapito
   primer_apellido: Pellón
@@ -1724,18 +1745,20 @@ personas:
   estado_perfil: partial
   generacion: -4
   nacimiento:
-    fecha: '1864'
-    lugar: '[COMPLETAR]'
+    fecha: '1864-03-24'
+    lugar: San Miguel de Aras, Voto, Cantabria, España [confirmar en Nivel 1]
   defuncion:
-    fecha: '1942'
+    fecha: '1942-04-18'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Genaro_Agapito_Pellon_Garcia.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Matrimonio con Dolores García Cagiga el 8/10/1892 en San Miguel de Aras (Cantabria), según FamilySearch. Hijo/a documentado en el árbol: Pilar Pellón García (P029). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Tatarabuelo paterno en la rama Pellón (Junta de Voto, Cantabria) según FamilySearch y Geneanet (F025, F042). Nacido el 24/03/1864 en San Miguel de Aras (Voto), casado el 08/10/1892 en San Miguel de Aras con Dolores García Cagiga (P071) y fallecido el 18/04/1942 según índices concordantes de FamilySearch y Geneanet (F042, Nivel 3, pendiente de cotejo de imagen parroquial/civil en Nivel 1). Reconstrucción de su fratría en San Miguel de Aras (hijos de P072 y P073, F042): Adelaida Vicenta (n. 1860), María Magdalena (n. 1862, casada con Federico Gregorio Cuetos Abascal), Genaro Agapito (P070, n. 1864), María Carmen (1868–1956, casada con Román Manteca Puro), Santiago Eduardo (casado en 1882 en San Miguel de Aras con María Concepción García Cagiga, hermana de P071: doble matrimonio entre hermanos) y Aureliano Pastor Pellón García. Hija documentada en el árbol: Pilar Pellón García (P029). Libros de San Miguel de Aras conservados en el AHD de Santander desde B 1547, M 1565 y D 1583 (F040).'
 - id: P071
   nombre: Dolores
   primer_apellido: García
@@ -1748,17 +1771,19 @@ personas:
   generacion: -4
   nacimiento:
     fecha: '1870'
-    lugar: '[COMPLETAR]'
+    lugar: San Miguel de Aras, Voto, Cantabria, España [confirmar en Nivel 1]
   defuncion:
     fecha: '[COMPLETAR]'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Dolores_Garcia_Cagiga.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Pilar Pellón García (P029). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Tatarabuela paterna en la rama Pellón (Junta de Voto, Cantabria) según FamilySearch y Geneanet (F025, F042), donde consta también con la variante «María Dolores García de la Cagiga» (explicando la transmisión onomástica de María Dolores a su hija P029 y a su nieta mayor P020). Casada el 08/10/1892 en San Miguel de Aras con Genaro Agapito Pellón García (P070). Reconstrucción de su fratría en San Miguel de Aras (hijos de P074 Leonardo García Conde y P075 Ruperta Isidora de la Cagiga de la Torre, F042): Manuel (~1859), María Concepción (casada en 1882 con Santiago Eduardo Pellón García, hermano de P070), Leonardo, María Soledad, María Dolores (P071, 1870), Artura y Avela Cristina García de la Cagiga (bautizada y fallecida en 1872 en San Miguel de Aras). Pendiente de cotejo de actas en el AHD de Santander (San Miguel de Aras: B 1547, M 1565, D 1583, F040).'
 - id: P072
   nombre: Rafael José Doroteo
   primer_apellido: Martínez del Pellón
@@ -1770,18 +1795,20 @@ personas:
   estado_perfil: partial
   generacion: -5
   nacimiento:
-    fecha: '1829'
-    lugar: '[COMPLETAR]'
+    fecha: '1829-02-06'
+    lugar: San Miguel de Aras, Voto, Cantabria, España [confirmar en Nivel 1]
   defuncion:
     fecha: '1870'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Rafael_Jose_Doroteo_Martinez_del_Pellon_de_los_Cuetos.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Agapito Pellón García (P070). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Antepasado en la rama Pellón (Voto, Cantabria) según FamilySearch y Geneanet (F025, F042). Nacido el 06/02/1829 en San Miguel de Aras y casado en noviembre de 1853 en San Miguel de Aras con Jacinta García Pereda (P073, FAM025), con seis hijos documentados en índices de San Miguel de Aras (incluyendo a P070 Genaro Agapito Pellón García, F042). Sus padres P076 y P077 pueden verificarse en Nivel 1 tanto en los libros de San Miguel de Aras (B 1547, M 1565, D 1583) como en el Censo de Policía de 1824 de la Junta de Voto (AHPC, Leg. 1397-8, estudiado en ASCAGEN n.º 26, F040).'
 - id: P073
   nombre: Jacinta
   primer_apellido: García
@@ -1798,13 +1825,15 @@ personas:
   defuncion:
     fecha: '1893'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Jacinta_Garcia_Pereda.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Genaro Agapito Pellón García (P070). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Antepasada en la rama Pellón (Voto, Cantabria) según FamilySearch y Geneanet (F025, F042). Casada en noviembre de 1853 en San Miguel de Aras con Rafael José Doroteo Martínez del Pellón de los Cuetos (P072, FAM025); madre de Genaro Agapito Pellón García (P070) y cinco hermanos en San Miguel de Aras (F042). Sus padres P078 y P079 son verificables en los libros de San Miguel de Aras y en el Censo de Policía de 1824 de la Junta de Voto (AHPC, Leg. 1397-8, F040).'
 - id: P074
   nombre: Leonardo
   primer_apellido: García
@@ -1821,13 +1850,15 @@ personas:
   defuncion:
     fecha: '[COMPLETAR]'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Leonardo_Garcia_Conde.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Dolores García Cagiga (P071). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Antepasado en la rama García/Cagiga (Voto, Cantabria) según FamilySearch y Geneanet (F025, F042). Esposo de Ruperta Isidora de la Cagiga de la Torre (P075, FAM026) y padre de Dolores García Cagiga (P071) y seis hermanos documentados en San Miguel de Aras (F042). Sus padres P080 y P081 son verificables en los libros parroquiales de Voto y en el Censo de Policía de 1824 de la Junta de Voto (AHPC, Leg. 1397-8, F040).'
 - id: P075
   nombre: Ruperta Isidora
   primer_apellido: de la Cagiga
@@ -1844,13 +1875,15 @@ personas:
   defuncion:
     fecha: '1885'
     lugar: '[COMPLETAR]'
-  origen: San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
+  origen: San Miguel de Aras / San Pantaleón de Aras, Voto, Cantabria, España [por confirmar]
   residencia_actual: null
   ocupacion: '[COMPLETAR]'
   ficha_boveda: boveda/personas/Ruperta_Isidora_de_la_Cagiga_de_la_Torre.md
   fuentes:
   - F025
-  notas: 'Antepasado en la rama Pellón (San Pantaleón de Aras, Voto, Cantabria) según el árbol de FamilySearch extraído el 24/12/2026. Hijo/a documentado en el árbol: Dolores García Cagiga (P071). Fuente FamilySearch Nivel 3, pendiente de verificación documental Nivel 1/2.'
+  - F040
+  - F042
+  notas: 'Antepasada en la rama García/Cagiga (Voto, Cantabria) según FamilySearch y Geneanet (F025, F042). Esposa de Leonardo García Conde (P074, FAM026) y madre de Dolores García Cagiga (P071) y seis hermanos en San Miguel de Aras (F042). Sus padres P082 y P083 son verificables en los libros parroquiales de Voto y en el Censo de Policía de 1824 de la Junta de Voto (AHPC, Leg. 1397-8, F040).'
 - id: P076
   nombre: Genaro Luis
   primer_apellido: Martínez del Pellón
@@ -2886,7 +2919,8 @@ personas:
   fuentes:
   - F002
   - F028
-  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Pedro (P121) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 23 años de edad (nacimiento estimado hacia 1874) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Pedro (P121, 14 años). Pendiente consultar el padrón íntegro en el AGA, PARES y los registros civiles/parroquiales de Ramales de la Victoria y Veracruz para documentar progenitores (gen -4), profesión, estado civil y defunción (Q009). Homónimo descartado: economista chileno contemporáneo Gabriel Ugarte Ruiz / Gabriel Ugarte V. (CEP Chile).'
+  - F040
+  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Pedro (P121) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 23 años de edad (nacimiento estimado hacia 1874) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Pedro (P121, 14 años). Según la Guía de los Archivos de la Iglesia en España (2001, pág. 703, F040), aunque San Pedro de Ramales no conserva libros sacramentales anteriores a la Guerra Civil, la parroquia del barrio familiar de Santa María de Guardamino conserva bautismos desde 1747 y matrimonios desde 1744 en el AHD de Santander, lo que permite buscar allí su bautismo (~1874) y a los progenitores de FAM049 (Q009). Homónimo descartado: economista chileno contemporáneo Gabriel Ugarte Ruiz / Gabriel Ugarte V. (CEP Chile).'
 - id: P121
   nombre: Pedro
   primer_apellido: Ugarte
@@ -2910,7 +2944,8 @@ personas:
   fuentes:
   - F002
   - F028
-  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 14 años de edad (nacimiento estimado hacia 1882–1883) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Gabriel (P120, 23 años). Pendiente consultar el padrón íntegro en el AGA, PARES y los registros civiles/parroquiales de Ramales de la Victoria y Veracruz para documentar progenitores (gen -4), profesión, estado civil y defunción (Q009). Homónimo descartado: escritor y periodista bilbaíno Pedro Ugarte Ruiz / Pedro Ugarte (n. 1963).'
+  - F040
+  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Manuel (P122) Ugarte Ruiz (FAM049; parentesco y origen Ramales/Veracruz confirmados por la familia el 25/12/2026, F002). Registrado en el Padrón de españoles residentes en el distrito consular de Veracruz al 31 de diciembre de 1897 (Archivo General de la Administración, ES. 28005. AGA B-06-021-19669-0001-170, indexado en navegante.es, F028) con 14 años de edad (nacimiento estimado hacia 1882–1883) y natural de Ramales [de la Victoria] (Cantabria), figurando junto a su hermano Gabriel (P120, 23 años). Según la Guía de los Archivos de la Iglesia en España (2001, pág. 703, F040), aunque San Pedro de Ramales no conserva libros sacramentales anteriores a la Guerra Civil, la parroquia del barrio familiar de Santa María de Guardamino conserva bautismos desde 1747 y matrimonios desde 1744 en el AHD de Santander, además del Registro Civil de Ramales desde 1871 (Q009). Homónimo descartado: escritor y periodista bilbaíno Pedro Ugarte Ruiz / Pedro Ugarte (n. 1963).'
 - id: P122
   nombre: Manuel
   primer_apellido: Ugarte
@@ -2936,7 +2971,8 @@ personas:
   - F029
   - F030
   - F035
-  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Pedro (P121) Ugarte Ruiz (FAM049; parentesco y vínculo con Ramales confirmados por la familia el 25/12/2026, F002). Natural y vecino de Guardamino (barrio de Ramales de la Victoria, Cantabria; ver discrepancia resuelta D004 sobre la codificación provincial errónea «Álava/Araba» en F029). Según el Censo de Represaliados de la UGT (F029, item 11111, basado en Archivo General Militar de Guadalajara, Sección Ordinarias, Caja 275, Expediente 6684): de profesión prensista, afiliado a la UGT de la que fue Vocal desde 1932, concejal de Ramales y miliciano durante la Guerra Civil; ingresó en prisión en agosto de 1937, procesado en Consejo de Guerra (Santander - 9) por «adhesión a la rebelión» con condena de 30 años de reclusión mayor (30 años RM) conmutada a 6 años de prisión menor (6 años Pm). En Pedro Moreno Múgica, ASCAGEN n.º 5 (2011, pág. 137, F035), en el Consejo Municipal de Ramales constituido el 10/02/1937 figura «Manuel Ugrante ¿¿UGARTE??» (lectura dudosa del acta; corroboración débil, no hecho cerrado, que fecharía su cargo de concejal ya recogido en F029). Cotejados tres PDFs oficiales del BOE (F030): (1) BOE núm. 351 de 16/12/1940 (pág. 8613, BOE-A-1940-12557, Ministerio de Justicia): concesión de libertad condicional como penado en la Colonia Penitenciaria del Dueso (Santoña, Santander; coincidencia histórica: el otro bisabuelo paterno P016 Jesús Núñez-Polo Gómez de Zamora había sido Subdirector-Administrador del Dueso hasta su separación en marzo de 1939, F004); (2) BOE núm. 85 de 26/03/1942 (Anexo único, pág. 1583, BOE-C-1942-53254, R. P. 15.543): «Manuel Ugarte Ruiz, labrador, casado, vecino de Guardamino» (confirma estado civil casado; cónyuge [COMPLETAR]); (3) BOE núm. 259 de 16/09/1945 (pág. 645, BOE-C-1945-53764, Tribunal de Responsabilidades Políticas de Santander): declarado exento de responsabilidad política, sobreseyéndose su expediente («Manuel Ugarte Ruiz, de Ramales»). Homónimo descartado: Capitán/Comandante de Aviación Manuel Ugarte Ruiz / Manuel Ugarte Ruiz de Colunga (Gaceta de la República 19/02/1937; BOE 1939–1940, Badajoz / Jerez de la Frontera).'
+  - F040
+  notas: 'Hermano del bisabuelo paterno José Ugarte Ruiz (P014) y hermano de Gabriel (P120) y Pedro (P121) Ugarte Ruiz (FAM049; parentesco y vínculo con Ramales confirmados por la familia el 25/12/2026, F002). Natural y vecino de Guardamino (barrio de Ramales de la Victoria, Cantabria; ver discrepancia resuelta D004 sobre la codificación provincial errónea «Álava/Araba» en F029). Según la Guía de los Archivos de la Iglesia en España (2001, Diócesis de Santander, pág. 703, F040), mientras San Pedro de Ramales carece de libros prebélicos, la parroquia de Santa María de Guardamino conserva libros sacramentales completos desde B 1747, C 1748, M 1744, D 1748 y F 1843, convirtiéndose en la vía parroquial directa para su bautismo, matrimonio y progenitores (Q009). Según el Censo de Represaliados de la UGT (F029, item 11111, basado en Archivo General Militar de Guadalajara, Sección Ordinarias, Caja 275, Expediente 6684): de profesión prensista, afiliado a la UGT de la que fue Vocal desde 1932, concejal de Ramales y miliciano durante la Guerra Civil; ingresó en prisión en agosto de 1937, procesado en Consejo de Guerra (Santander - 9) por «adhesión a la rebelión» con condena de 30 años de reclusión mayor (30 años RM) conmutada a 6 años de prisión menor (6 años Pm). En Pedro Moreno Múgica, ASCAGEN n.º 5 (2011, pág. 137, F035), en el Consejo Municipal de Ramales constituido el 10/02/1937 figura «Manuel Ugrante ¿¿UGARTE??» (lectura dudosa del acta; corroboración débil, no hecho cerrado, que fecharía su cargo de concejal ya recogido en F029). Cotejados tres PDFs oficiales del BOE (F030): (1) BOE núm. 351 de 16/12/1940 (pág. 8613, BOE-A-1940-12557, Ministerio de Justicia): concesión de libertad condicional como penado en la Colonia Penitenciaria del Dueso (Santoña, Santander; coincidencia histórica: el otro bisabuelo paterno P016 Jesús Núñez-Polo Gómez de Zamora había sido Subdirector-Administrador del Dueso hasta su separación en marzo de 1939, F004); (2) BOE núm. 85 de 26/03/1942 (Anexo único, pág. 1583, BOE-C-1942-53254, R. P. 15.543): «Manuel Ugarte Ruiz, labrador, casado, vecino de Guardamino» (confirma estado civil casado; cónyuge [COMPLETAR]); (3) BOE núm. 259 de 16/09/1945 (pág. 645, BOE-C-1945-53764, Tribunal de Responsabilidades Políticas de Santander): declarado exento de responsabilidad política, sobreseyéndose su expediente («Manuel Ugarte Ruiz, de Ramales»). Homónimo descartado: Capitán/Comandante de Aviación Manuel Ugarte Ruiz / Manuel Ugarte Ruiz de Colunga (Gaceta de la República 19/02/1937; BOE 1939–1940, Badajoz / Jerez de la Frontera).'
 familias:
 - id: FAM001
   tipo: parental
@@ -3074,13 +3110,14 @@ familias:
   matrimonio:
     fecha: '[COMPLETAR]'
     lugar: '[COMPLETAR]'
-  nivel_evidencia: moderate_signal
+  nivel_evidencia: strong_signal
   fuentes:
   - F002
   - F012
   - F024
   - F032
-  notas: Padres de Emma Rodríguez Tagarro (P008), Teodoro Rodríguez Tagarro (P068) y Emilio Rodríguez Tagarro (P069), copropietarios del Molino de Teodoro en Sorriba del Esla (Cistierna, León).
+  - F036
+  notas: Padres de Emma Rodríguez Tagarro (P008), Teodoro Rodríguez Tagarro (P068) y Emilio Rodríguez Tagarro (P069), copropietarios del Molino de Teodoro en Sorriba del Esla (Cistierna, León) y titulares colindantes junto a «Rodriguez andrés teodoro emilio (hros.)» en el anuncio expropiatorio de ADIF en BOE de 17/05/2021 (F036).
 - id: FAM009
   tipo: parental
   progenitores:
@@ -3090,12 +3127,13 @@ familias:
   matrimonio:
     fecha: '[COMPLETAR]'
     lugar: '[COMPLETAR]'
-  nivel_evidencia: moderate_signal
+  nivel_evidencia: strong_signal
   fuentes:
   - F002
   - F012
   - F032
-  notas: Transmisión del molino de Sorriba del Esla de Samuel Rodríguez (P022) a su hijo Teodoro Rodríguez Andrés (P018). Madre de P018 (de apellido Andrés) pendiente de identificar (Q009).
+  - F039
+  notas: Transmisión del molino de Sorriba del Esla de Samuel Rodríguez (P022, también documentado con industria hidráulica propia en Gradefes en el BOPL de 21/04/1932, F039) a su hijo Teodoro Rodríguez Andrés (P018). Madre de P018 (de apellido Andrés) pendiente de identificar (Q009).
 - id: FAM010
   tipo: parental
   progenitores:
@@ -3321,7 +3359,8 @@ familias:
   nivel_evidencia: moderate_signal
   fuentes:
   - F025
-  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+  - F042
+  notas: Matrimonio en San Miguel de Aras (Voto, Cantabria) el 08/10/1892 según FamilySearch y Geneanet (F025, F042, Nivel 3; doble matrimonio entre hermanos junto al enlace de 1882 entre Santiago Eduardo Pellón García y María Concepción García Cagiga); pendiente de verificación en acta original del AHD de Santander.
 - id: FAM025
   tipo: parental
   progenitores:
@@ -3330,12 +3369,13 @@ familias:
   hijos:
   - P070
   matrimonio:
-    fecha: '[COMPLETAR]'
-    lugar: '[COMPLETAR]'
+    fecha: 1853-11
+    lugar: San Miguel de Aras, Voto, Cantabria, España
   nivel_evidencia: moderate_signal
   fuentes:
   - F025
-  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+  - F042
+  notas: Matrimonio en noviembre de 1853 en San Miguel de Aras (Voto, Cantabria) según índices concordantes de FamilySearch y Geneanet (F025, F042, Nivel 3), con seis hijos documentados en San Miguel de Aras (Adelaida Vicenta, María Magdalena, Genaro Agapito P070, María Carmen, Santiago Eduardo y Aureliano Pastor Pellón García); pendiente de verificación en Nivel 1.
 - id: FAM026
   tipo: parental
   progenitores:
@@ -3349,7 +3389,8 @@ familias:
   nivel_evidencia: moderate_signal
   fuentes:
   - F025
-  notas: Familia extraída del árbol de FamilySearch (F025, Nivel 3) el 24/12/2026; pendiente de verificación documental.
+  - F042
+  notas: Familia en San Miguel de Aras (Voto, Cantabria) según FamilySearch y Geneanet (F025, F042, Nivel 3), con siete hijos documentados en índices (Manuel, María Concepción, Leonardo, María Soledad, María Dolores P071, Artura y Avela Cristina García de la Cagiga); pendiente de verificación en Nivel 1.
 - id: FAM027
   tipo: parental
   progenitores:
@@ -3675,7 +3716,8 @@ familias:
   - F028
   - F029
   - F030
-  notas: 'Fratría Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria): Gabriel (P120, n. est. 1874, Veracruz 1897), Pedro (P121, n. est. 1883, Veracruz 1897), Manuel (P122, Guardamino/Ramales) y José Ugarte Ruiz (P014, bisabuelo paterno). Parentesco fraternal y conexión Ramales–Veracruz confirmados por la familia el 25/12/2026 (F002). Progenitores comunes (generación -4, apellidos Ugarte y Ruiz) pendientes de localizar en el Registro Civil / archivo parroquial de Ramales de la Victoria (Q009).'
+  - F040
+  notas: 'Fratría Ugarte Ruiz originaria de Ramales de la Victoria / Guardamino (Cantabria): Gabriel (P120, n. est. 1874, Veracruz 1897), Pedro (P121, n. est. 1883, Veracruz 1897), Manuel (P122, Guardamino/Ramales) y José Ugarte Ruiz (P014, bisabuelo paterno). Parentesco fraternal y conexión Ramales–Veracruz confirmados por la familia el 25/12/2026 (F002). Según la Guía de los Archivos de la Iglesia en España (2001, pág. 703, F040), San Pedro de Ramales carece de libros prebélicos pero la parroquia de Santa María de Guardamino conserva libros desde B 1747, M 1744 y D 1748 en el AHD de Santander, siendo el fondo clave junto al Registro Civil de Ramales para localizar a los progenitores comunes (generación -4, apellidos Ugarte y Ruiz, Q009).'
 fuentes:
 - id: F001
   titulo: Declaración inicial de datos conocidos
@@ -3697,14 +3739,14 @@ fuentes:
   tipo: boletin_oficial
   fecha_registro: '2026-12-24'
   ubicacion: https://www.boe.es/gazeta/dias/1933/05/09/pdfs/C00209-00240.pdf
-  notas: PDF oficial cotejado. Escalafón General de funcionarios del Cuerpo de Prisiones cerrado a 1 de marzo de 1933. Registra a «Jesús Núñez Polo Gómez de Zamora» (P016), nacido el 14/03/1901, núm. 15 de su categoría en la Sección Técnica Directiva, destinado en la «Escuela de Alcalá» (Alcalá de Henares, Madrid).
+  notas: 'PDF oficial cotejado literalmente por columnas (Anexo único, pág. 224; ver F037). Escalafón General de funcionarios del Cuerpo de Prisiones cerrado a 1 de marzo de 1933: tabla de 4 columnas (Número en la categoría | Nombres | Fecha de nacimiento | Destino, sin columna de naturaleza) bajo el epígrafe «JEFES DE SERVICIO», asiento «15 | Jesús Núñez Polo Gómez de Zamora | 14 Marzo 1901 | Escuela de Alcalá» (P016).'
 - id: F004
-  titulo: BOE (6 de marzo de 1939; sumario 31 de marzo de 1939; refs. abril 1937) — Cuerpo de Prisiones
+  titulo: BOE núm. 65 (6 de marzo de 1939; sumario 31 de marzo de 1939) — Separación del Cuerpo de Prisiones
   nivel: 1
   tipo: boletin_oficial
   fecha_registro: '2026-12-24'
-  ubicacion: https://www.boe.es/gazeta/dias/1939/03/06/pdfs/BOE-1939-65.pdf (págs. 1301–1302) y https://www.boe.es/gazeta/dias/1939/03/31/pdfs/I01837-01866.pdf
-  notas: PDF oficial cotejado. Orden de 1 de marzo de 1939 (Vitoria, Tomás Domínguez Arévalo, Ministerio de Justicia) disponiendo la separación definitiva del servicio de D. Jesús Núñez Polo (Subdirector-Administrador en la Colonia Penitenciaria del Dueso, Santoña) al amparo del apartado XI del art. 440 y art. 441 del Reglamento de Prisiones vigente. Las dos órdenes de abril de 1937 (27 y 30/04/1937, Málaga), anteriormente pendientes de localizar su PDF exacto, fueron localizadas y catalogadas el 28/12/2026 en F031.
+  ubicacion: https://www.boe.es/datos/pdfs/BOE/1939/065/A01301-01302.pdf y https://www.boe.es/gazeta/dias/1939/03/31/pdfs/I01837-01866.pdf
+  notas: 'PDF oficial cotejado literalmente (págs. 1301–1302, BOE-A-1939-2180; ver F037). Orden de 1 de marzo de 1939 (Vitoria, Tomás Domínguez Arévalo, Ministerio de Justicia) resolviendo el expediente gubernativo instruido para depurar la gestión del Subdirector-Administrador de Prisiones D. Jesús Núñez Polo en la Colonia Penitenciaria del Dueso (Santoña), disponiendo su separación definitiva del escalafón por «falta de probidad» (apartado XI del art. 440 y art. 441 del Reglamento de Prisiones vigente). Las dos órdenes previas de abril de 1937 se catalogan en F031.'
 - id: F005
   titulo: Esquela de Pilar Núñez-Polo Pellón (12 de julio de 2024)
   nivel: 2
@@ -3839,12 +3881,12 @@ fuentes:
   ubicacion: https://www.comunidad.madrid/docs/2026-07/rrhh-20260722-list-def-tco_gest_sist_ti-2025-excl.pdf · upv.es · uv.es · https://felisacantabria.com/noche-palabra-luz/
   notas: 'PDF oficial de la Comunidad de Madrid cotejado (2026): «ATECA CABARGA, CLAUDIA» (P063). Publicaciones científicas UPV/UV: «Juan Carlos Ateca Cabarga» / J.C. Ateca-Cabarga (P062, ingeniería biomédica y resonancia magnética). FELISA / prensa cultural cántabra: «Ángela Arambarri Ateca» (P064, filóloga, profesora IES Augusto González de Linares, poeta Premio José Hierro 2018 y Premio Alegría).'
 - id: F024
-  titulo: BOE de 24 de febrero de 1989 — Teodoro Rodríguez Tagarro (Salto de Peñacorada, río Esla)
+  titulo: BOE de 24 de febrero y 31 de marzo de 1989 — Teodoro Rodríguez Tagarro (Salto de Peñacorada, río Esla)
   nivel: 1
   tipo: boletin_oficial
   fecha_registro: '2026-12-24'
-  ubicacion: https://boe.es/boe/dias/1989/02/24/pdfs/A05438-05438.pdf
-  notas: 'PDF oficial del BOE cotejado (24/02/1989): expediente CE-739 a nombre de «Teodoro Rodríguez Tagarro» (P068), relativo al aprovechamiento hidroeléctrico de Peñacorada en el río Esla (Cistierna, León). DNI omitido por prudencia.'
+  ubicacion: https://boe.es/boe/dias/1989/02/24/pdfs/A05438-05438.pdf · https://www.boe.es/buscar/doc.php?id=BOE-A-1989-7149
+  notas: 'PDFs oficiales del BOE cotejados (24/02/1989 y corrección de errores en BOE núm. 77 de 31/03/1989, pág. 9375, BOE-A-1989-7149, Orden de 01/02/1989): expediente CE-739 a nombre de la empresa «Teodoro Rodríguez Tagarro» (P068), relativo a beneficios de la Ley 82/1980 y aprovechamiento hidroeléctrico de Peñacorada en el río Esla (Cistierna, León). DNI omitido por prudencia.'
 - id: F025
   titulo: Árbol de antepasados de María Dolores Pilar Pellón García (LZQ5-D9Q) en FamilySearch
   nivel: 3
@@ -3922,6 +3964,62 @@ fuentes:
   fecha_registro: '2026-12-28'
   ubicacion: http://docu.unedcantabria.org/cantabria/cantabria_siglos_xix_y_xx/AproximacionALaIIRepublicaYGuerraCivilEnElValleDel-3644917.pdf
   notas: 'Dos menciones contextuales con incertidumbre preservada: (1) pág. 112: candidatos no electos por Marrón (Ampuero) en las elecciones municipales repetidas de mayo de 1931: «José Martínez Céspedes» y «Eduardo Céspedes Avendaño» (y según Arriba, 30/05/1935, pág. 122, los dirigentes falangistas en Ampuero en 1935 eran «Céspedes y Ángel Ruiz Amado»); prueba presencia del apellido Martínez Céspedes en Ampuero/Marrón en 1931 pero NO prueba parentesco con Alicia Martínez Céspedes (P015; solo pista/pregunta Q010); (2) pág. 137: en el Consejo Municipal de Ramales constituido el 10/02/1937 figura «Manuel Ugrante ¿¿UGARTE??» (lectura dudosa del acta), corroboración débil (no hecho cerrado) que fecharía el cargo de concejal de Manuel Ugarte Ruiz (P122, ya recogido en F029).'
+- id: F036
+  titulo: BOE núm. 117, de 17 de mayo de 2021 (BOE-B-2021-24551) — ADIF, expropiación P.K. 56/060 línea Matallana–Valmaseda en Cistierna / Sorriba del Esla
+  nivel: 1
+  tipo: boletin_oficial
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.boe.es/buscar/doc.php?id=BOE-B-2021-24551
+  notas: 'Anuncio oficial de ADIF (Ministerio de Transportes, Movilidad y Agenda Urbana) con relación de bienes y derechos afectados en el T. M. de Cistierna (León) por la supresión del paso a nivel del P.K. 56/060 de la línea Matallana–Valmaseda. Registra tres asientos contiguos de la familia: (1) finca X-24.0567-0001 (Pol. 202, Parc. 3, 849 m² exprop.) a nombre de «Rodriguez tagarro emilio» (P069), con domicilio en Getxo (48990, Bizkaia); (2) finca X-24.0567-0002 (Pol. 203, Parc. 5A, 467 m² exprop., 1 m² serv., 52 m² ocup. temp.) a nombre de «Rodriguez andrés teodoro emilio (hros.) Lg sorriba esla 24815 cistierna (león)» (P018, primera confirmación oficial Nivel 1 de su fallecimiento anterior al 17/05/2021, preservando cautela sobre si «Teodoro Emilio» era nombre compuesto o fusión catastral con el heredero Emilio); y (3) finca X-24.0567-0005 (Pol. 202, Parc. 2, 3.907 m² exprop.) a nombre de «Rodriguez tagarro emma» (P008), con domicilio en Bo. Ladredo, Camargo (39609, Cantabria). Se omiten números exactos de portal privado por prudencia.'
+- id: F037
+  titulo: Gaceta de Madrid núm. 125 (05/05/1929, págs. 798–799) y cotejo literal de columnas de F003 (09/05/1933) y F004 (06/03/1939) — Jesús Núñez-Polo Gómez de Zamora
+  nivel: 1
+  tipo: boletin_oficial
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.boe.es/datos/pdfs/BOE/1929/125/A00798-00799.pdf · https://www.boe.es/gazeta/dias/1933/05/09/pdfs/C00209-00240.pdf · https://www.boe.es/datos/pdfs/BOE/1939/065/A01301-01302.pdf
+  notas: 'Tres verificaciones oficiales en PDF: (1) Gaceta de Madrid núm. 125 de 05/05/1929 (Dirección General de Prisiones, lista de opositores a plazas de Ayudantes del Cuerpo de Prisiones, pág. 799): figura «Núñez Polo, Jesús» (P016) en el puesto correlativo n.º 200 (impreso «290» por errata tipográfica entre «199.—Navas Ventero, Eusebio» y «201.—Núñez de Prado, Andrés»); (2) cierra el pendiente de cotejo literal de columnas de F003 (Gaceta 09/05/1933, Anexo único, pág. 224): consta únicamente de 4 columnas (Número en la categoría | Nombres | Fecha de nacimiento | Destino, sin lugar de nacimiento) bajo el epígrafe «JEFES DE SERVICIO» («15 | Jesús Núñez Polo Gómez de Zamora | 14 Marzo 1901 | Escuela de Alcalá»), precisando que P016 ya era Jefe de Servicios el 01/03/1933 antes de su reintegración en ese mismo grado en abril de 1937 (F031); (3) cierra el cotejo literal de F004 (BOE núm. 65 de 06/03/1939, págs. 1301–1302, BOE-A-1939-2180): separación definitiva del escalafón como Subdirector-Administrador en la Colonia Penitenciaria del Dueso (Santoña) por «falta de probidad» (art. 440.XI y 441 del Reglamento de Prisiones). Incluye nota negativa/contextual de BOE núm. 294 de 21/10/1939 (pág. 5892): menciona a Aureliano Gómez de Zamora y Mora de Granados (Maestro de Taller Zapatero de Prisiones), sin parentesco probado con P016.'
+- id: F038
+  titulo: BOE núm. 103, de 11 de octubre de 1938 (págs. 1756–1757) — Promoción a Sargento provisional de «Teodoro Rodríguez Andrés» (Octava Región Militar; incertidumbre preservada)
+  nivel: 1
+  tipo: boletin_oficial
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.boe.es/datos/pdfs/BOE/1938/103/A01756-01758.pdf
+  notas: 'PDF oficial del BOE cotejado. Orden de Burgos de 07/10/1938 (General de División Luis Orgaz Yoldi, Jefatura de Movilización, Instrucción y Recuperación) promoviendo a alumnos aprobados en la Academia Militar de San Roque al empleo de Sargentos provisionales de Infantería para Batallones de Guarnición y Orden Público (antigüedad 29/09/1938): en el bloque destinado «A disposición del General Jefe de la octava Región Militar» (cuya jurisdicción territorial en 1938 comprendía Galicia, Asturias y León) figura «n.º 202 Teodoro Rodríguez Andrés» (pág. 1757). Coincidencia nominal, cronológica y territorial probable con P018, pero al no consignar naturaleza ni filiación se registra preservando explícitamente la incertidumbre hasta cotejar expediente militar en el AGM de Ávila / Guadalajara.'
+- id: F039
+  titulo: Aurelio Valladares Reguero, Los pueblos del municipio de Gradefes. Lo que va de ayer a hoy (2024), págs. 9, 16, 196 y 247–248 (citando BOPL 21/04/1932 y padrones hidráulicos 1944–1948)
+  nivel: 2
+  tipo: monografia_y_boletin
+  fecha_registro: '2026-12-28'
+  ubicacion: https://aureliovalladaresreguero.com/wp-content/uploads/2024/01/Gradefes-Libro-Completo.pdf
+  notas: 'Monografía histórica documentada sobre archivos oficiales que corrobora de forma independiente F032 para el tatarabuelo materno Samuel Rodríguez (P022): cita el Boletín Oficial de la Provincia de León (BOPL) núm. 93 de 21/04/1932 (págs. 4–5, relación de empresas sujetas al arbitrio sobre producción de fuerza hidráulica de 1931), donde consta expresamente «la de Samuel Rodríguez en Gradefes» entre los cuatro aprovechamientos hidráulicos del municipio (pág. 196). Documenta además la sucesión posterior del molino de Gradefes en el BOPL (pág. 247): en 1944 figura a nombre de «Manuel Rodríguez» y en 1946 pasa de Manuel Rodríguez a «Samuel Rodríguez Grandoso» (activo en 1948); aplicando las reglas de no fusión y onomástica abuelo-nieto, Samuel Rodríguez Grandoso (2.º apellido Grandoso) NO se fusiona con P022 y queda registrado junto a Manuel Rodríguez como pista colateral en Personas_Sin_Resolver.md. Para Nava de los Caballeros (Gradefes, cuna atribuida a P019 en F026) documenta la presencia de la familia Tagarro en los años cuarenta, la parroquia de Santa Eufemia y la monografía offline de M.ª Antonia Domínguez Llanos, Nava de los Caballeros (León). Historia y vida (Madrid: Letra Clara, 2010) (págs. 9 y 16).'
+- id: F040
+  titulo: Ministerio de Cultura / Conferencia Episcopal, Guía de los Archivos de la Iglesia en España (2001, León y Santander) y Censo de Policía de 1824 de la Junta de Voto (ASCAGEN n.º 26, AHPC Leg. 1397-8)
+  nivel: 1
+  tipo: guia_archivistica_oficial
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.cultura.gob.es/dam/jcr:f28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf · https://www.ascagen.es/revista/8-425%20LIBRO%20REVISTA%20ASCAGEN%20WEBB%20(1).pdf
+  notas: 'Aplicación directa del paso metodológico de spgallego/family-tree (mapear años de inicio y dependencias parroquiales antes de pedir partidas) sobre la Guía oficial dirigida por J. M. Martí Bonet (Archivo Diocesano de Barcelona / Ministerio de Educación, Cultura y Deporte, 2001): (1) Diócesis de Santander (págs. 694–705): San Pedro de Ramales no conserva libros prebélicos en la tabla diocesana, mientras Santa María de Guardamino (barrio de FAM049) conserva series completas desde B 1747, C 1748, M 1744, D 1748 y F 1843 (pág. 703; Gibaja: B 1652, M 1652, D 1852); Santa María de Ampuero: B 1548, C 1708, M 1710, D 1646 (pág. 694); Santa María de Marrón: B 1844, C 1850, M 1852, D 1852 y San Pedro de Hoz de Marrón: B 1597, M 1607, D 1603 (pág. 700); La Asunción de Laredo: B 1579, C 1583, M 1578, D 1640 (pág. 699); San Pantaleón de Aras: B 1560, C 1650, M 1603, D 1608 y San Miguel de Aras: B 1547, C 1660, M 1565, D 1583 (págs. 700 y 704); (2) Diócesis de León (págs. 406–415): Cistierna solo conserva libros desde 1952, mientras Sorriba [del Esla] conserva desde B 1580, C 1605, M 1605, D 1605 y F 1776 (pág. 406), Nava de los Caballeros desde B 1550, C 1726, M 1700, D 1700 y F 1865, y Gradefes desde B 1659, M 1661, D 1627 (pág. 408); La Mata del Páramo (B 1685, M 1861, D 1861, F 1695) y San Pedro Bercianos (B 1703, M 1708, D 1853, F 1703) se confirman en la Diócesis de León (pág. 414); (3) Miguel Ángel Sánchez Gómez, ASCAGEN n.º 26 (págs. 10–30), documenta el padrón nominal del Censo de Policía de 1824 de la Junta de Voto en el AHPC (Leg. 1397-8), que cubre San Miguel y San Pantaleón de Aras para verificar P076–P099 en Nivel 1.'
+- id: F041
+  titulo: BOE núm. 14 (16/01/1998), núm. 99 (26/04/1999) y núm. 145 (18/06/1999) — María Emma Álvarez Rodríguez (Universidad de Cantabria / MEC)
+  nivel: 1
+  tipo: boletin_oficial
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.boe.es/buscar/doc.php?id=BOE-A-1998-971 · https://www.boe.es/buscar/doc.php?id=BOE-A-1999-9264 · https://www.boe.es/buscar/doc.php?id=BOE-A-1999-13531
+  notas: 'Resoluciones oficiales del Ministerio de Educación y Cultura: acreditan en Nivel 1 que «Álvarez Rodríguez, María Emma» (P010; DNI cántabro omitido por prudencia) superó la fase teórico-práctica del Curso de Especialización en Lengua Extranjera (Inglés) en la Universidad de Cantabria (promoción 1995/1997, convocatoria de 17/06/1996) y obtuvo ayudas individuales de formación del profesorado de lenguas extranjeras en 1999 (Francia / Reino Unido).'
+- id: F042
+  titulo: Índices y árboles concordantes en FamilySearch y Geneanet — Fratrías de San Miguel de Aras (Voto) y pistas LZQ5-D9Q / G2VB-L1L
+  nivel: 3
+  tipo: indices_genealogicos_web
+  fecha_registro: '2026-12-28'
+  ubicacion: https://www.familysearch.org/es/tree/person/details/LZQ5-D9Q · https://www.familysearch.org/es/tree/person/details/G2VB-L1L · geneanet.org
+  notas: 'Aplicación de la reconstrucción por fratrías completas de spgallego/family-tree sobre índices de bautismos y matrimonios de Cantabria en FamilySearch y árboles concordantes en Geneanet (mantenidos en Nivel 3 / moderate_signal hasta cotejar las imágenes parroquiales en el AHD de Santander): (1) P070 Genaro Agapito Pellón García: n. 24/03/1864 en San Miguel de Aras, † 18/04/1942, y cinco hermanos en San Miguel de Aras (Adelaida Vicenta n. 1860, María Magdalena n. 1862, María Carmen 1868–1956, Santiago Eduardo casado en 1882 con María Concepción García Cagiga, y Aureliano Pastor); (2) P072 Rafael José Doroteo Martínez del Pellón de los Cuetos: n. 06/02/1829 en San Miguel de Aras y matrimonio en noviembre de 1853 en San Miguel de Aras con P073 Jacinta García Pereda (FAM025); (3) P071 Dolores / María Dolores García de la Cagiga y seis hermanos en San Miguel de Aras (Manuel ~1859, María Concepción, Leonardo, María Soledad, Artura y Avela Cristina n./† 1872); (4) pistas de datos-eduardo.md conservadas en notas sin elevar a hecho cerrado: atribución en LZQ5-D9Q para P029 («María Dolores Pilar Pellón García», n. 29/04/1900 en San Pantaleón de Aras, m. 22/02/1927) y atribución en G2VB-L1L de año de defunción 1962 para P017 Salustiano Álvarez Pérez.'
+- id: F043
+  titulo: Crónicas locales del Gran Cinema de Ampuero (1941–1986) y crónicas municipales de Getafe (~1912–1926) — Pistas contextuales y onomásticas sin parentesco probado
+  nivel: 2
+  tipo: cronica_local
+  fecha_registro: '2026-12-28'
+  ubicacion: http://ampuerobrera.blogspot.com/2016/03/el-gran-cinema-i-por-garper.html · https://www.prospectosdecine.com/ampuero-(cantabria)--gran-cinema · https://www.getafe.es
+  notas: 'Dos pistas secundarias documentadas para orientar las preguntas concretas a la familia («¿os suena un tal...?» de spgallego/family-tree), preservando explícitamente que NO prueban parentesco y sin añadir nodos al árbol: (1) Ampuero (Q010, P015): crónicas de Garper en ampuerobrera.blogspot.com (marzo de 2016) y prospectosdecine.com documentan a José Martínez Céspedes («Pepe, el del cine», fallecido en Ampuero en 1959), cofundador en 1941 junto a José M.ª Gredilla Manero del Gran Cinema de Ampuero y padre de José Ángel («Pepe Ángel») Martínez Aparicio; (2) Getafe (Q011, P016): crónicas históricas de Getafe (Misceláneas Getafenses / getafe.es) documentan a Alfonso Núñez-Polo Velázquez, sacristán de La Magdalena, fundador/director de la Banda Municipal de Getafe (~1912) y concejal hasta ~1926 (baja por cambio de residencia), perteneciente por generación a gen -4 (posible generación paterna de P016, n. 1901, compatible con la pista onomástica del nombre Alfonso en P021, sin vínculo probado).'
 discrepancias:
 - id: D001
   persona_id: P016
@@ -3997,8 +4095,8 @@ preguntas_abiertas:
   - P008
   - P009
   - P017
-  pregunta: Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacimiento familiar confirmado 16/09/1936 en La Mata del Páramo) y la defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019), así como lugar de nacimiento de Emma Rodríguez Tagarro (P008; estado vital living y nacimiento 05/07/1943 ya confirmados en F002).
-  siguiente_paso: Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (partido judicial de La Bañeza) y en el Registro Civil de Cistierna (León).
+  pregunta: Confirmar en Nivel 1 la partida de nacimiento y matrimonio de Cilinio Álvarez Vidal (P007, nacimiento familiar confirmado 16/09/1936 en La Mata del Páramo), la fecha exacta de defunción de Salustiano Álvarez Pérez (P017, anterior a septiembre de 2019; pista FamilySearch G2VB-L1L apunta a 1962 sin verificar, F042) y el lugar de nacimiento de Emma Rodríguez Tagarro (P008; nacimiento 05/07/1943 confirmado en F002 y residencia actual en Camargo, Cantabria, acreditada en BOE de 17/05/2021, F036).
+  siguiente_paso: Solicitar partidas literales en el Registro Civil / Juzgado de Paz de San Pedro Bercianos (partido judicial de La Bañeza), en el Archivo Histórico Diocesano de León (confirmado como diócesis de La Mata del Páramo B 1685 y San Pedro Bercianos B 1703 según F040) y en el Registro Civil de Cistierna (León).
   estado: en_progreso
 - id: Q004
   prioridad: media
@@ -4047,8 +4145,8 @@ preguntas_abiertas:
   - P020
   - P021
   - P031
-  pregunta: 'Verificar en Nivel 1 la identidad y matrimonio de Pilar Pellón García (P029, confirmada por la familia el 24/12/2026 en San Pantaleón de Aras, F002/F013; conflicto de año de matrimonio 1926 vs. 1927 sigue sin resolverse en web abierta) y localizar lugar exacto de nacimiento (14/03/1901), padres (gen -4), cuándo y por qué fue apartado antes de abril de 1937 (BOE 189 y 192 de abril de 1937 ya localizados en F031), expediente de Prisiones en el AGA y fecha/lugar de defunción (después de julio de 1960, F017) de Jesús Núñez-Polo Gómez de Zamora (P016). (D001 ya resuelta: «Gómez de Zamora» es solo su segundo apellido compuesto).'
-  siguiente_paso: Consultar expedientes gubernativos de la Dirección General de Prisiones (1936–1980) en el AGA (Alcalá de Henares, inventarios IDD (07)015.003 y 015.004, F031), expediente del depósito de 1960 por obras en Matacán (Salamanca) y actas matrimoniales/bautismales en San Pantaleón de Aras / Registro Civil de Voto (AHD Santander) para resolver 1926 vs. 1927.
+  pregunta: 'Verificar en Nivel 1 la identidad, bautismo (atribuido el 29/04/1900 como «María Dolores Pilar Pellón García» en LZQ5-D9Q, F042) y matrimonio de Pilar Pellón García (P029, confirmada en San Pantaleón de Aras; conflicto 1926 en Geneanet F013 vs. 22/02/1927 en FamilySearch F042) y localizar lugar exacto de nacimiento (14/03/1901), padres (gen -4; ver hipótesis onomástica Q011), cuándo y por qué fue apartado antes de abril de 1937 (ya verificado en F037 que en el escalafón de 01/03/1933 ostentaba el grado de Jefe de Servicios y carece de columna de naturaleza), expediente de Prisiones en el AGA y fecha/lugar de defunción (después de julio de 1960, F017) de Jesús Núñez-Polo Gómez de Zamora (P016).'
+  siguiente_paso: Consultar expedientes gubernativos de la Dirección General de Prisiones (1936–1980) en el AGA (Alcalá de Henares, inventarios IDD (07)015.003 y 015.004, F031), expediente del depósito de 1960 por obras en Matacán (Salamanca), actas en el AHD de Santander / Registro Civil de Voto (San Pantaleón de Aras B 1560, M 1603 y San Miguel de Aras B 1547, M 1565) y Censo de Policía de 1824 de la Junta de Voto en el AHPC (Leg. 1397-8, F040).
   estado: en_progreso
 - id: Q009
   prioridad: media
@@ -4063,8 +4161,8 @@ preguntas_abiertas:
   - P018
   - P019
   - P022
-  pregunta: 'Fratría Ugarte Ruiz de Ramales de la Victoria / Guardamino confirmada el 25/12/2026 (FAM049: Gabriel P120, Pedro P121, Manuel P122 y José P014). Pendiente localizar los progenitores comunes (gen -4, apellidos Ugarte y Ruiz), fuentes Nivel 1 de P014 y P015 (Alicia Martínez Céspedes; ver pista contextual Q010 sin parentesco probado), la estancia y posibles negocios de P014 en México en las décadas de 1940–1950 (ciudad y ramo desconocidos; negativo web el 25/12/2026), el nombre de la esposa de P122 (casado según BOE 26/03/1942), la esquela de noviembre de 2014 de María Alicia Ugarte Martínez (P030), y documentar el molino de Sorriba del Esla (P018, P019, P022, madre de P018 de apellido Andrés, confirmar qué hijo de P018 —Teodoro o Emilio Rodríguez Tagarro— es el padre de Beatriz Rodríguez Rodríguez, resolver discrepancia D002 y verificar D005 sobre el derribo del azud en 2016 sin corroborar). (El texto íntegro de MOLINUM n.º 29 ya se localizó en el CSIC el 28/12/2026, F032).'
-  siguiente_paso: 'Priorizar: (1) partidas literales de nacimiento en el Registro Civil / archivo parroquial de Ramales de la Victoria (P120 hacia 1874, P121 hacia 1883, P122 y P014) para identificar a los progenitores comunes (gen -4, apellidos Ugarte y Ruiz); (2) copia íntegra del padrón consular de Veracruz de 1897 en el AGA (ES. 28005. AGA B-06-021-19669-0001-170) y consultas de archivo de P014/P120/P121 en México (PARES Movimientos Migratorios Iberoamericanos, Registro Nacional de Extranjeros AGN/INM, Fundación Archivo de Indianos en Colombres y RPPC estatal); (3) expediente militar de P122 en el Archivo General Militar de Guadalajara (Sección Ordinarias, Caja 275, Exp. 6684) para fecha de nacimiento, padres y esposa; (4) partidas literales de P005/P030 en Ampuero/Laredo; y (5) entrevistar a Beatriz Rodríguez Rodríguez (D002, D005 y gen -4), solicitar partidas literales en Cistierna y AHDL y consultar a la CHD/Ayuntamiento de Cistierna sobre el estado del azud.'
+  pregunta: 'Fratría Ugarte Ruiz de Ramales de la Victoria / Guardamino confirmada el 25/12/2026 (FAM049: Gabriel P120, Pedro P121, Manuel P122 y José P014). Pendiente localizar progenitores comunes (gen -4, Ugarte y Ruiz), fuentes Nivel 1 de P014 y P015 (ver Q010), estancia de P014 en México en 1940–1950, esposa de P122, y completar la rama del molino de Sorriba del Esla y Gradefes: fechas exactas y madre de apellido Andrés de P018 (defunción ya acotada a «antes de 2021» por BOE 17/05/2021 F036; comprobar si «Teodoro Emilio» era nombre compuesto y si la promoción a Sargento provisional en la Octava Región Militar de BOE 11/10/1938 F038 corresponde a P018), verificar en Nivel 1 fechas de P019 en Nava de los Caballeros/Sorriba, segundo apellido y defunción de P022 (corroborado en Gradefes en 1931 por BOPL 21/04/1932 F039, donde en 1944–1946 le suceden Manuel Rodríguez y Samuel Rodríguez Grandoso), padre exacto de Beatriz Rodríguez Rodríguez y discrepancias D002 y D005.'
+  siguiente_paso: 'Priorizar: (1) en lugar de San Pedro de Ramales (sin libros prebélicos), consultar en el AHD de Santander los libros de Santa María de Guardamino (B 1747, M 1744, D 1748, F040) y el Registro Civil de Ramales para P120 (~1874), P121 (~1883), P122 y P014; (2) padrón consular de Veracruz de 1897 en el AGA (ES. 28005. AGA B-06-021-19669-0001-170) y archivos migratorios mexicanos; (3) expediente militar de P122 en AGM Guadalajara (Caja 275, Exp. 6684) y posible expediente militar de P018 (1938, F038) en AGM Ávila/Guadalajara; (4) partidas de P005/P030 en Santa María de Ampuero (B 1548) o Laredo (B 1579); y (5) en la Diócesis de León (AHDL, F040), consultar Sorriba del Esla (B 1580, M 1605, D 1605 —ya que Cistierna empieza en 1952—), Nava de los Caballeros (B 1550, M 1700) y Gradefes (B 1659), además de Registros Civiles de Cistierna y Gradefes y entrevista a Beatriz Rodríguez Rodríguez.'
   estado: en_progreso
 - id: Q010
   prioridad: media
@@ -4072,6 +4170,18 @@ preguntas_abiertas:
   - P015
   - P014
   - P005
-  pregunta: 'Pista contextual en Ampuero/Marrón (1931): ¿os suena en la familia un José Martínez Céspedes de Marrón/Ampuero (candidato no electo en las municipales repetidas de mayo de 1931 junto a Eduardo Céspedes Avendaño, ASCAGEN n.º 5, p. 112, F035; mención posterior en Arriba 30/05/1935 a dirigentes falangistas «Céspedes y Ángel Ruiz Amado»)? Parentesco con Alicia Martínez Céspedes (P015) NO probado; solo pista/pregunta.'
-  siguiente_paso: Preguntar en casa (familia paterna / P003) si les suena un José Martínez Céspedes de Marrón/Ampuero y comprobar la filiación y naturaleza de P015 mediante las partidas literales de nacimiento de P005/P030 en Ampuero o Laredo y actas de Marrón/Ampuero.
+  pregunta: 'Pista contextual en Ampuero/Marrón (1931–1959, F035 y F043): ¿era la bisabuela Alicia Martínez Céspedes (P015) hermana o pariente de José Martínez Céspedes, candidato en Marrón en mayo de 1931 (junto a Eduardo Céspedes Avendaño, F035) y/o de José Martínez Céspedes («Pepe, el del cine», fallecido en Ampuero en 1959), cofundador en 1941 del Gran Cinema de Ampuero y padre de Pepe Ángel Martínez Aparicio (F043)? Parentesco con P015 NO probado; solo pista y pregunta concreta para casa.'
+  siguiente_paso: Preguntar a P003 si la familia tenía parentesco con «Pepe, el del cine» (José Martínez Céspedes, Gran Cinema de Ampuero) y comprobar la filiación de P015 mediante las partidas literales de nacimiento de P005/P030 en Ampuero o Laredo y los libros parroquiales de Santa María de Ampuero (B 1548) y Santa María de Marrón (B 1844) (F040).
+  estado: abierta
+- id: Q011
+  prioridad: alta
+  persona_ids:
+  - P016
+  - P021
+  - P006
+  - P020
+  - P031
+  - P003
+  pregunta: 'Hipótesis onomástica sobre los padres (gen -4) del bisabuelo Jesús Núñez-Polo Gómez de Zamora (P016, n. 14/03/1901): aplicando la pauta tradicional española («hermanos y nombres»: la hija mayor María Dolores P020 recibió el nombre de su abuela materna Dolores García Cagiga P071), ¿se llamaba el padre de P016 «Alfonso Núñez-Polo» (origen del nombre del único hijo varón Alfonso P021), casado con una «[?] Gómez de Zamora», y guarda alguna relación con Alfonso Núñez-Polo Velázquez (sacristán, director fundador de la Banda Municipal y concejal de Getafe entre ~1912 y 1926, cuando cesó por cambio de residencia, F043), o se trata de otro homónimo sin vínculo?'
+  siguiente_paso: 'Preguntar directamente a la tía abuela viva María Núñez-Polo Pellón «Mari» (P031, en Ampuero) y a P003 cómo se llamaban los padres y de qué localidad procedía P016, y verificar la filiación en Nivel 1 solicitando su expediente personal/gubernativo de Prisiones en el AGA (Alcalá de Henares, IDD (07)015.003 y 015.004, F031) o el acta matrimonial con P029 en Voto (Q008). No añadir ningún nodo gen -4 al árbol sin prueba documental.'
   estado: abierta

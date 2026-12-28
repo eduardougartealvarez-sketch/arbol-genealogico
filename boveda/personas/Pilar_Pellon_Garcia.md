@@ -12,6 +12,9 @@ sources:
   - "F002"
   - "F006"
   - "F013"
+  - "F025"
+  - "F040"
+  - "F042"
 created: "2026-12-24"
 updated: "2026-12-28"
 tags: [genealogia, persona, pellon, garcia, cantabria, voto, san-pantaleon-de-aras, bisabuela-paterna]
@@ -41,6 +44,8 @@ tags: [genealogia, persona, pellon, garcia, cantabria, voto, san-pantaleon-de-ar
 Bisabuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P001`), esposa de [Jesús Núñez-Polo Gómez de Zamora](./Jesús_Núñez-Polo.md) (`P016`) y madre de la generación `P006` / `P020` / `P021` / `P031` (`FAM007`).
 
 - Su identidad y el vínculo del apellido Pellón con **San Pantaleón de Aras** (Voto, Cantabria) fueron confirmados por la familia el 24/12/2026 (`F002`), coincidiendo con la referencia localizada en `geneanet.org` (`F013`) y con la parroquia del funeral de su hija María Dolores (`P020`, `F006`).
+- **Pista terciaria en FamilySearch (`LZQ5-D9Q`, `F025` y `F042`, recogida en `datos-eduardo.md`)**: le atribuye el nombre completo **«María Dolores Pilar Pellón García»** —coherente con la transmisión onomástica de *María Dolores* desde su madre [Dolores García Cagiga](./Dolores_Garcia_Cagiga.md) (`P071`) hasta su hija mayor [María Dolores Núñez-Polo Pellón](./Maria_Dolores_Nunez-Polo_Pellon.md) (`P020`)—, nacimiento el **`29/04/1900` en San Pantaleón de Aras** y matrimonio con `P016` el **`22/02/1927`** (frente a la referencia a `1926` en Geneanet `F013`). Por rigor se mantienen `born` y `FAM007.matrimonio` como `[COMPLETAR]` hasta verificar las actas originales.
+- **Cobertura parroquial verificada (`F040`)**: según la *Guía de los Archivos de la Iglesia en España* (2001, Diócesis de Santander, págs. 700 y 704), el AHD de Santander conserva libros sacramentales de **San Pantaleón de Aras** desde `B 1560, C 1650, M 1603, D 1608` y de **San Miguel de Aras** desde `B 1547, C 1660, M 1565, D 1583`.
 
 ## Fuentes documentales
 
@@ -49,6 +54,9 @@ Bisabuela paterna de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md) (`P0
 | `F002` | Notas dictadas y confirmaciones familiares (24/12/2026) | 3 | `transcription` | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 | `F006` | Esquela de María Dolores Núñez-Polo Pellón (18/01/2023) | 2 | `transcription` | `ESQ-2023-MDOLORES` | *El Diario Montañés* / Esquelas de Cantabria |
 | `F013` | Referencia en `geneanet.org` (matrimonio en San Pantaleón de Aras) | 3 | `derivative` | `TERC-GENEANET-2026` | `geneanet.org` |
+| `F025` | Árbol de antepasados de María Dolores Pilar Pellón García (`LZQ5-D9Q`) en FamilySearch | 3 | `derivative` | `TERC-FS-PELLON` | https://www.familysearch.org/es/tree/person/details/LZQ5-D9Q |
+| `F040` | *Guía de los Archivos de la Iglesia en España* (2001, Diócesis de Santander, págs. 700 y 704) | 1 | `primary` | `OFIC-GUIA-IGLESIA-2001` | https://www.cultura.gob.es/dam/jcr:f28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf |
+| `F042` | Índices y árboles concordantes en FamilySearch y Geneanet para Voto (`LZQ5-D9Q`) | 3 | `derivative` | `TERC-FS-GENEANET-VOTO` | `familysearch.org` / `geneanet.org` |
 
 ## Discrepancias de datos
 

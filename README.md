@@ -12,7 +12,7 @@ Combina una fuente de datos estructurada y editable ([datos/arbol.yaml](datos/ar
 - Para seguir el paso a paso completo sobre cómo entrevistar familiares, añadir personas y validar el árbol, lee [guias/como-investigar-y-anadir-personas.md](guias/como-investigar-y-anadir-personas.md).
 - Para consultar archivos en **Cantabria (Santander, Ampuero, Laredo, Limpias)**, **Castilla y León (León, Cistierna y La Mata)** y **Madrid**, abre [guias/archivos-espana-cantabria.md](guias/archivos-espana-cantabria.md).
 
-## Estado actual del árbol (11 generaciones, 122 personas, 49 familias, 35 fuentes)
+## Estado actual del árbol (11 generaciones, 122 personas, 49 familias, 43 fuentes)
 
 El punto de partida combina los hechos iniciales (`F001`), las notas dictadas y confirmaciones familiares recogidas en [datos-eduardo.md](datos-eduardo.md) (`F002`, Nivel 3) y la verificación documental (`F003`–`F012`, Nivel 1 y 2; ver también `F013`); el 25/12/2026 se propagaron a la fuente de verdad las 50 personas `P070`–`P119` extraídas de FamilySearch (`F025` rama Pellón y `F026` rama Tagarro, Nivel 3, pendientes de verificación documental) y la fratría `P120`–`P122`/`P014` (`FAM049`, `F028`–`F030`), y el 28/12/2026 se añadieron `F031`–`F035`, `D005` y `Q010` (sin nuevas personas; pistas no probadas preservadas como preguntas). Ningún dato ha sido inventado; toda información pendiente de confirmar lleva `[COMPLETAR]`:
 
@@ -78,7 +78,7 @@ arbol-genealogico/
 ├── CLAUDE.md                           # Reglas estrictas para asistentes de IA (cero invenciones y política abierta)
 ├── datos-eduardo.md                    # Notas dictadas originales de historia oral (fuente F002)
 ├── datos/
-│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P122, FAM001–FAM049, F001–F035, Q001–Q010)
+│   ├── arbol.yaml                      # Fuente de verdad editable (P001–P122, FAM001–FAM049, F001–F043, Q001–Q011)
 │   ├── schema.json                     # Esquema JSON (draft 2020-12) del modelo de datos
 │   ├── arbol.json                      # Espejo JSON generado automáticamente desde datos/arbol.yaml
 │   └── arbol.ged                       # Exportación GEDCOM 5.5.1 completa generada automáticamente
@@ -86,7 +86,7 @@ arbol-genealogico/
 │   ├── _Indice.md                      # Índice maestro de la bóveda
 │   ├── Arbol_Familiar.md               # Árbol ASCII, diagrama Mermaid, índice de fragmentos y narrativa
 │   ├── Registro_Investigacion.md       # Diario cronológico de búsquedas positivas y negativas
-│   ├── Preguntas_Abiertas.md           # Preguntas de investigación priorizadas (Q001–Q010)
+│   ├── Preguntas_Abiertas.md           # Preguntas de investigación priorizadas (Q001–Q011)
 │   ├── Inventario_Datos.md             # Inventario de documentos, fotos y certificados
 │   ├── Linea_Temporal.md               # Línea cronológica verificada
 │   ├── Red_Testigos.md                 # Padrinos, testigos e informantes
