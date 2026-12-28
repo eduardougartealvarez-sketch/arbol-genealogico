@@ -1,7 +1,7 @@
 ---
 type: timeline
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, linea-temporal, cronologia, metodologia]
 ---
 
@@ -16,6 +16,8 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `1874` *(est.)* | [Gabriel Ugarte Ruiz](personas/Gabriel_Ugarte_Ruiz.md) (`P120`, `deceased`) | Nacimiento estimado (23 años al `31/12/1897` en el padrón consular de Veracruz). | Ramales de la Victoria, Cantabria | `F002`, `F028` | 2 / 3 |
 | `1882–1883` *(est.)* | [Pedro Ugarte Ruiz](personas/Pedro_Ugarte_Ruiz.md) (`P121`, `deceased`) | Nacimiento estimado (14 años al `31/12/1897` en el padrón consular de Veracruz). | Ramales de la Victoria, Cantabria | `F002`, `F028` | 2 / 3 |
 | `1897-12-31` | [Gabriel](personas/Gabriel_Ugarte_Ruiz.md) (`P120`) y [Pedro Ugarte Ruiz](personas/Pedro_Ugarte_Ruiz.md) (`P121`) | Registrados en el padrón consular de españoles residentes en Veracruz (23 y 14 años, naturales de Ramales; fondo AGA). | Veracruz, México | `F028` | 2 |
+| `finales s. XIX` | [Samuel Rodríguez](personas/Samuel_Rodriguez.md) (`P022`, `deceased`) | Compra el molino del Ribero (Molino de Teodoro) a los Valladares de Vidanes; dueño también de molinos en Gradefes y Riaño. | Sorriba del Esla, León | `F032` | 2 |
+| `1905` | Molino de Teodoro (`P022`) | Se instala allí la fundición y forja *Fundiciones del Esla*. | Sorriba del Esla, León | `F032` | 2 |
 | `1901-03-14` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Nacimiento registrado en el Escalafón General del Cuerpo de Prisiones de 1933 (`D001` resuelta: «Gómez de Zamora» es apellido compuesto). | `[COMPLETAR]` | `F003` | 1 |
 | `1916-03-07` | [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`P009`, `deceased`) | Nacimiento de Leonisa Vidal y Vidal. | La Mata del Páramo, San Pedro Bercianos, León | `F010` | 2 |
 | `1923–1924` *(est.)* | [María Alicia Ugarte Martínez](personas/Maria_Alicia_Ugarte_Martinez.md) (`P030`, `deceased`) | Intervalo estimado de nacimiento (90 años al fallecer en noviembre de 2014). | `[COMPLETAR]` | `F013` | 3 |
@@ -25,7 +27,9 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `1933-05-09` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Escalafón de Prisiones (*Gaceta de Madrid* núm. 129): destinado en la **Escuela de Alcalá**. | Alcalá de Henares, Madrid | `F003` | 1 |
 | `1933–1934` *(est.)* | [Eloina Álvarez Vidal](personas/Eloina_Alvarez_Vidal.md) (`P023`, `unknown`) | Nacimiento estimado (84 años en marzo de 2018). | La Mata del Páramo, León | `F010` | 2 |
 | `1936-09-16` | [Cilinio Álvarez Vidal](personas/Cilinio_Abuelo_Materno.md) (`P007`, `deceased`) | Nacimiento confirmado independientemente por la familia (`F002`), COITMinas Memoria 2021 y Revista MYS n.º 28 (`F018`). | La Mata del Páramo, León | `F002`, `F009`, `F018` | 1 / 2 / 3 |
-| `1937-04` *(refs.)* | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Referencias en BOE (27 y 30 de abril de 1937): reintegración al servicio y destino a Prisión Provincial de Málaga (pendiente de cotejo PDF). | Málaga | `F004` | 1 |
+| `1937-02-10` *(dudosa)* | [Manuel Ugarte Ruiz](personas/Manuel_Ugarte_Ruiz.md) (`P122`, `deceased`) | En el Consejo Municipal de Ramales figura «Manuel Ugrante ¿¿UGARTE??» *(lectura dudosa del acta; corroboración débil, no hecho cerrado, de su cargo de concejal ya recogido en `F029`)*. | Ramales de la Victoria, Cantabria | `F035` | 2 |
+| `1937-04-27` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | BOE núm. 189 (págs. 1137–1138; orden de Burgos `26/04/1937` por Fidel Dávila): reintegrado al servicio activo como **Jefe de Servicios** tras información favorable sobre su conducta *(no prueba cuándo ni por qué fue apartado)*. | Burgos | `F031` | 1 |
+| `1937-04-30` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | BOE núm. 192 (orden de Burgos `27/04/1937`): destinado a la Prisión Provincial de Málaga al día siguiente de la reintegración. | Málaga | `F031` | 1 |
 | `1937-08` | [Manuel Ugarte Ruiz](personas/Manuel_Ugarte_Ruiz.md) (`P122`, `deceased`) | Ingreso en prisión tras la caída del frente norte; Consejo de Guerra `Santander - 9` (30 años RM conmutados a 6 años Pm; AGM Guadalajara Caja 275, Exp. 6684). | Santander / Cantabria | `F029` | 2 |
 | `1939-03-06` | [Jesús Núñez-Polo Gómez de Zamora](personas/Jesús_Núñez-Polo.md) (`P016`, `deceased`) | Orden de 1 de marzo de 1939 (Vitoria) disponiendo su separación definitiva del servicio (Colonia Penitenciaria del Dueso, págs. 1301–1302). | Santoña, Cantabria | `F004` | 1 |
 | `1940-12-16` | [Manuel Ugarte Ruiz](personas/Manuel_Ugarte_Ruiz.md) (`P122`, `deceased`) | Concesión de libertad condicional como penado en la Colonia Penitenciaria del Dueso (BOE núm. 351, `BOE-A-1940-12557`, pág. 8613). | Santoña, Cantabria | `F030` | 1 |
@@ -56,6 +60,7 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `1984–1985` *(est.)* | [Camino Javares Francisco](personas/Camino_Javares_Francisco.md) (`P066`, `living`) | Nacimiento estimado (33 años en marzo de 2018). | La Mata del Páramo, León | `F010` | 2 |
 | `1988-08-29` | [Alfonso Núñez-Polo Pellón](personas/Alfonso_Nunez-Polo_Pellon.md) (`P021`, `deceased`) | Solicitud de Modelo de Utilidad OEPM `ES1007596 U` (*Autorradio perfeccionado*, regleta extraíble antirrobo); pub. U `16/02/1989`, Y `16/08/1989`. | Madrid (Avda. Reina Victoria, 4) | `F027` | 1 |
 | `1989-02-24` | [Teodoro Rodríguez Tagarro](personas/Teodoro_Rodriguez_Tagarro.md) (`P068`, `unknown`) | Expediente `CE-739` en BOE sobre el aprovechamiento hidroeléctrico de Peñacorada en el río Esla. | Cistierna, León | `F024` | 1 |
+| `1991-01-31` | Contexto Sorriba del Esla *(sin nombrar a la familia)* | *BOP de León* núm. 26: pagos de expropiación del Canal Alto de los Payuelos ya en marcha en Sorriba (antes del acta de 1993). | Sorriba del Esla, León | `F034` | 1 |
 | `1993-01-29` | Molino de Teodoro (`P018`, `F011`) | Resolución CHD de 11/01/1993 (BOE núm. 25): convoca a `P018` el **02/03/1993 (10:45 h)** en Cistierna para acta previa a la ocupación (proyecto aprobado `1989-04-29`, cota 920,80 m). | Sorriba del Esla, Cistierna, León | `F011` | 1 |
 | `1994` / `~2002` *(D002)* | Molino de Teodoro (`F002` vs. `F012`) | Expropiación (`1994`), litigios de reversión (`~2002`) y negativa oficial CHD (`2008-03`). | Sorriba del Esla, Cistierna, León | `F002`, `F012` | 2 / 3 |
 | `2000-04-11` | [Pablo Arteaga Álvarez](personas/Pablo_Primo_Materno.md) (`P012`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
@@ -63,9 +68,11 @@ Secuencia cronológica de hitos y nacimientos documentados (`privacidad_personas
 | `2003-10-22` | [Eduardo Ugarte Álvarez](personas/Eduardo_Ugarte_Alvarez.md) (`P001`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `2005-10-02` | [Juan Ugarte Álvarez](personas/Hermano_Ugarte_Alvarez.md) (`P002`, `living`) | Nacimiento confirmado por la familia el 24/12/2026. | `[COMPLETAR]` | `F002` | 3 |
 | `2009-04-21` | [María Alicia Barriocanal Ugarte](personas/Maria_Alicia_Barriocanal_Ugarte.md) (`P034`, `deceased`) | Fallecimiento en Santa Cruz de Bezana; funeral e inhumación en Ampuero (`P033` ya fallecido antes de esta fecha). | Santa Cruz de Bezana / Ampuero | `F019` | 2 |
+| `2009-05` | Molino de Teodoro (patrimonio fluvial) | La Junta de Castilla y León lo considera patrimonio etnológico a proteger (catalogado en el IPILE). | Sorriba del Esla, Cistierna, León | `F032` | 2 |
+| `2011-10-14` | Molino de Teodoro (antiguos propietarios) | Aviso del derribo del azud con la reversión aún pendiente; defensa pública en prensa (`harineras.blogspot.com` / *Diario de León*, con cita a un vecino «Emilio Rodríguez» sin 2.º apellido). | Sorriba del Esla, Cistierna, León | `F032` | 2 |
 | `2014-11-16` | [María Alicia Ugarte Martínez](personas/Maria_Alicia_Ugarte_Martinez.md) (`P030`, `deceased`) | Fallecimiento a los 90 años, viuda de `P033` (constan ya `†` `P005` y `P032`, esquela literal `F015`). | Ampuero, Cantabria | `F002`, `F015` | 2 |
 | `2016` / `2018-03` | [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`P009`, `deceased`) | Centenario (2016) y 102 años al frente de cinco generaciones (`P023`, `P065`, `P066`, `P067`). | La Mata del Páramo, León | `F010` | 2 |
-| `2016` | Molino de Teodoro (patrimonio fluvial) | Derribo del azud del molino por la Confederación Hidrográfica del Duero (CHD). | Sorriba del Esla, Cistierna, León | `F012` | 2 |
+| `2016` *(sin corroborar, `D005`)* | Molino de Teodoro (patrimonio fluvial) | Afirmación previa de derribo del azud por la CHD en 2016 **sin corroborar**: figura como medida `ES020_3_DU-6403841` en la Adenda del Plan Hidrológico del Duero 2022–2027 (`0,116 M€` totales, `0,000 M€` en `2022–2027`), lo que no prueba que se ejecutara ni cuándo. | Sorriba del Esla, Cistierna, León | `F012`, `F033` | 1 / 2 |
 | `2018-02` *(est.)* | [Nicolás Javares](personas/Nicolas_Javares.md) (`P067`, `living`) | Nacimiento estimado (un mes en marzo de 2018; tataranieto de `P009`). | La Mata del Páramo, León | `F010` | 2 |
 | `2019-08-31` | [Juan Carlos Ateca Núñez-Polo](personas/Juan_Carlos_Ateca_Nunez-Polo.md) (`P054`, `deceased`) | Fallecimiento en Santander; funeral en los PP. Franciscanos el `2019-09-02`. | Santander, Cantabria | `F022` | 2 |
 | `2019-09-21` | [Leonisa Vidal Vidal](personas/Leonisa_Bisabuela_Materna.md) (`P009`, `deceased`) | Fallecimiento a los 103 años, viuda de [Salustiano Álvarez Pérez](personas/Salustiano_Álvarez.md) (`P017`, fallecido antes de esta fecha). | La Mata del Páramo, León | `F010` | 2 |

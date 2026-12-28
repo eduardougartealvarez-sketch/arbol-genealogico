@@ -1,13 +1,13 @@
 ---
 type: tree
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, arbol, ugarte, alvarez, estructura]
 ---
 
 # Árbol Familiar — Eduardo Ugarte Álvarez
 
-Vista estructural y narrativa del árbol familiar (`P001`–`P122`, `FAM001`–`FAM049`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F030` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
+Vista estructural y narrativa del árbol familiar (`P001`–`P122`, `FAM001`–`FAM049`, 11 generaciones), sincronizada con [datos/arbol.yaml](../datos/arbol.yaml) y respaldada por las fuentes `F001`–`F035` (historia oral, boletines oficiales, registros públicos y esquelas/prensa).
 
 > **Política de búsqueda y datos**: `privacidad_personas_vivas: false` — sin restricciones de búsqueda (web o archivo) ni de registro de fechas para personas vivas (`living`), sin confirmar (`unknown`) ni fallecidas (`deceased`). Constan **78** personas `deceased`, **22** `living` y **22** `unknown`. El 25/12/2026 se propagaron `P070`–`P119` (FamilySearch `F025`/`F026`, Nivel 3) y se añadieron los tres hermanos confirmados de `P014` (`P120`–`P122`, `FAM049`: Gabriel, Pedro y Manuel Ugarte Ruiz, Ramales de la Victoria / Veracruz).
 

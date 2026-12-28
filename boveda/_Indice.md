@@ -1,7 +1,7 @@
 ---
 type: index
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, indice, boveda, ugarte, alvarez]
 ---
 
@@ -18,9 +18,9 @@ Bóveda de investigación genealógica de **Eduardo Ugarte Álvarez**, sincroniz
 | Generaciones | 11 | De Generación `-9` (antepasados Tagarro, `F026`) a Generación `+1` (quinta generación descendiente) |
 | Personas registradas | 122 | `P001`–`P122` (22 `living`, 78 `deceased`, 22 `unknown`) |
 | Familias registradas | 49 | `FAM001`–`FAM049` (47 `parental`, 2 `conyugal`) |
-| Fuentes registradas | 30 | `F001`–`F030` (14 Nivel 1, 11 Nivel 2, 5 Nivel 3) |
-| Discrepancias formales | 4 | `D002`–`D003` abiertas (`D001` resuelta el 24/12/2026; `D004` resuelta el 25/12/2026) |
-| Preguntas abiertas | 7 | `Q001`–`Q004`, `Q006`, `Q008`–`Q009` (`Q005` y `Q007` resueltas el 24/12/2026) |
+| Fuentes registradas | 35 | `F001`–`F035` (17 Nivel 1, 13 Nivel 2, 5 Nivel 3) |
+| Discrepancias formales | 5 | `D002`, `D003`, `D005` abiertas (`D001` resuelta el 24/12/2026; `D004` resuelta el 25/12/2026) |
+| Preguntas abiertas | 8 | `Q001`–`Q004`, `Q006`, `Q008`–`Q010` (`Q005` y `Q007` resueltas el 24/12/2026) |
 | Calidad de evidencia (`evidence_tier`) | 52 / 70 / 0 | 52 `strong_signal`, 70 `moderate_signal`, 0 `speculative` |
 | Completitud (`profile_status`) | 0 / 89 / 33 | 0 `complete`, 89 `partial`, 33 `stub` |
 
@@ -35,8 +35,8 @@ En este repositorio nunca se mezcla la solidez de la prueba con la cantidad de d
 | [_Indice.md](./_Indice.md) | Este índice maestro de navegación y métricas actuales |
 | [Arbol_Familiar.md](./Arbol_Familiar.md) | Árbol ASCII, manifiesto de fragmentos e índice narrativo `P001`–`P122` |
 | [Registro_Investigacion.md](./Registro_Investigacion.md) | Diario cronológico de búsquedas positivas, hipótesis descartadas y negativos verificados |
-| [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 9 preguntas (`Q001`–`Q009`) |
-| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F030` y documentos físicos pendientes |
+| [Preguntas_Abiertas.md](./Preguntas_Abiertas.md) | Registro priorizado de las 10 preguntas (`Q001`–`Q010`) |
+| [Inventario_Datos.md](./Inventario_Datos.md) | Catálogo de fuentes `F001`–`F035` y documentos físicos pendientes |
 | [Linea_Temporal.md](./Linea_Temporal.md) | Cronología por etapas vitales e hitos documentados |
 | [Red_Testigos.md](./Red_Testigos.md) | Padrinos, testigos, informantes y personas clave del entorno documental |
 | [Personas_Sin_Resolver.md](./Personas_Sin_Resolver.md) | Menciones sin identificar o pendientes de padre/cónyuge |

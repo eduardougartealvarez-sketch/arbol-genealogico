@@ -1,7 +1,7 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, regiones, espana, cantabria, santander, ampuero, laredo, limpias, ramales, guardamino, voto, santona]
 evidence_tier: "strong_signal"
 ---
@@ -24,7 +24,7 @@ Cantabria es el eje principal de residencia y memoria documental de las ramas pa
 - [Eduardo Ugarte Martínez](../personas/Eduardo_Abuelo_Paterno.md) (`P005`) — veterinario en la zona de Ampuero y Laredo (`F002`, `F005`, `F008`).
 - [Eduardo Ugarte Núñez-Polo](../personas/Padre_Ugarte.md) (`P003`) — infancia en Ampuero y Laredo; instituto en Laredo y colegio de curas de Limpias; pasabolo y frontón (`F002`).
 - [María Núñez-Polo Pellón («Mari»)](../personas/Maria_Nunez-Polo_Pellon.md) (`P031`, `living`) — residente actual en **Ampuero** (`F002`, confirmado el 25/12/2026).
-- *Hipótesis `F013`*: María Alicia Ugarte Martínez (fallecida en Ampuero en noviembre de 2014 a los 90 años; posible hermana de `P005`).
+- *Pista contextual `F035` (`Q010`, parentesco NO probado)*: en **Marrón (Ampuero)**, mayo de 1931, figuran como candidatos no electos **José Martínez Céspedes** y Eduardo Céspedes Avendaño (*ASCAGEN* n.º 5, 2011, pág. 112); pregunta para casa sin parentesco probado con `P015`.
 
 ### Ramales de la Victoria y Guardamino (Comarca Asón-Agüera)
 - [José Ugarte Ruiz](../personas/José_Ugarte.md) (`P014`, `deceased`) — origen familiar confirmado en Ramales de la Victoria / Guardamino (`F002`, 25/12/2026).
@@ -47,6 +47,6 @@ Cantabria es el eje principal de residencia y memoria documental de las ramas pa
 | **Registro Civil Único de Santander** | 1871–presente | Verificación de `P004`, `P007`, `P020`. |
 | **Archivo Histórico Diocesano de Santander (Santillana del Mar)** | ~1550–s. XX | Libros de San Pantaleón de Aras (rama Pellón), Santa María de Ampuero y Laredo. |
 | **Archivo Histórico Provincial de Cantabria (AHPC)** | s. XVI–XX | Protocolos notariales, padrones y fondos judiciales. |
-| **Colegio Oficial de Veterinarios de Cantabria / BOP** | s. XX | Destino municipal y expediente de `P005` (`Q004`). |
+| **Colegio Oficial de Veterinarios de Cantabria / BOP** | s. XX | Destino municipal, expediente de `P005` (`Q004`) y consulta offline de **Losada Varea, *Un siglo de profesión veterinaria en Cantabria*** (2009). |
 
 Ver también [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).

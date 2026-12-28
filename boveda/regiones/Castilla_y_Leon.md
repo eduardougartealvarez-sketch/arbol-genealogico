@@ -1,7 +1,7 @@
 ---
 type: region
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-28"
 tags: [genealogia, regiones, espana, castilla-y-leon, leon, zamora]
 evidence_tier: "strong_signal"
 ---
@@ -22,7 +22,7 @@ Castilla y León es el origen geográfico documentado de la rama materna del ár
 
 ### 2. Sorriba del Esla (municipio de Cistierna, León) — Molino de Teodoro
 - **Nivel de evidencia**: `strong_signal` (`F002`, `F011`, `F012`). Resuelve definitivamente la antigua duda sobre el «molino cerca de Cistierna».
-- **Enclave**: **Molino de Teodoro** (también conocido como *Molino del Ribero*), molino harinero a orillas del río Esla documentado desde el Catastro de Ensenada. Afectado por el remanso del azud de toma del Canal Alto de los Payuelos (cota 920,80 m, BOE núm. 25 de enero de 1993, `F011`). Ver discrepancia `D002` sobre el año de expropiación (1994 vs. ~2002).
+- **Enclave**: **Molino de Teodoro** (también conocido como *Molino del Ribero*), molino harinero a orillas del río Esla. Según el texto íntegro de *MOLINUM* n.º 29 (nov-dic 2011, pág. 9, localizado en el CSIC el 28/12/2026, `F032`), fue vendido por los Valladares de Vidanes a finales del siglo XIX a Samuel Rodríguez (`P022`); en 1905 se instaló allí *Fundiciones del Esla*; activo hasta finales de los ochenta; catalogado en el IPILE como patrimonio etnológico en mayo de 2009; aviso de derribo del azud el 14/10/2011. Afectado por el remanso del azud de toma del Canal Alto de los Payuelos (cota 920,80 m, BOE núm. 25 de enero de 1993, `F011`; contexto previo en BOP León 31/01/1991, `F034`). Ver discrepancias `D002` (año de expropiación: 1994 vs. ~2002) y `D005` (supuesto derribo del azud en 2016 **sin corroborar** tras la medida `ES020_3_DU-6403841` de la Adenda PHD 2022–2027, `F033`).
 - **Personas vinculadas**:
   - [Samuel Rodríguez](../personas/Samuel_Rodriguez.md) (`P022`) — propietario anterior (`F002`, `F012`).
   - [Teodoro Rodríguez Andrés](../personas/Teodoro_Rodríguez.md) (`P018`) — titular oficial en el BOE de 1993 (`F011`).
@@ -42,6 +42,6 @@ Castilla y León es el origen geográfico documentado de la rama materna del ár
 | **Archivo Histórico Diocesano de León (AHDL)** | ~1550–s. XX | Libros parroquiales de La Mata del Páramo y Sorriba del Esla. |
 | **Archivo Histórico Provincial de León (AHPL)** | s. XVI–XX | Protocolos notariales y Catastro de Ensenada (incluyendo el molino de Sorriba del Esla). |
 | **Archivo Histórico Provincial / Registro Civil de Salamanca** | s. XX | Comprobar el expediente administrativo del depósito de 1960 por obras en la Base Aérea de Matacán (`F017`, `P016`). |
-| **Repositorio ACEM / `molinologia.es`** | s. XX–XXI | Consulta del texto íntegro de *MOLINUM* n.º 43 (nov-dic 2011, `Q009`, `D002`). |
+| **CSIC — *MOLINUM* n.º 29 (nov-dic 2011, pág. 9)** | s. XIX–XXI | Texto íntegro localizado el `2026-12-28` (`F032`); consulta complementaria en CHD/Cistierna para `D002` y `D005` (`Q009`). |
 
 Ver también [archivos-espana-cantabria.md](../../guias/archivos-espana-cantabria.md).

@@ -1,7 +1,7 @@
 ---
 type: unresolved-persons
 created: "2026-12-23"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, personas-sin-resolver, desambiguacion, pendientes, hipotesis]
 ---
 
@@ -46,6 +46,8 @@ Seguimiento de menciones incompletas, promociones recientes a `datos/arbol.yaml`
 | **Esposa de Manuel Ugarte Ruiz (`P122`)** | Cónyuge de `P122` | Sin resolver | `unknown` | Confirmada su existencia en Nivel 1 (`casado` en BOE `26/03/1942`, `R. P. 15.543`, `F030`). | Nombre completo y posibles hijos en Registro Civil de Ramales de la Victoria o AGM Guadalajara (Caja 275, Exp. 6684). | `Q009` |
 | **Rosario Ugarte Ruiz** *(mención contextual BOE 1943, NO añadir al árbol sin prueba)* | Sin parentesco probado | Pista contextual | `unknown` | Concesión de libertad condicional desde la Prisión Provincial de Santander (`BOE-A-1943-3788`, `17/04/1943`). | Comprobar en archivo si pertenece a la misma rama cántabra Ugarte Ruiz antes de vincular. | `Q009` |
 | **Marcelina Ugarte Ruiz** *(mención contextual BOE 1943, NO añadir al árbol sin prueba)* | Sin parentesco probado | Pista contextual | `unknown` | Citada junto a Tirso Cano Aja como padres de Isidro Cano Ugarte (pensión militar, `BOE-A-1943-4248`, `04/05/1943`). | Comprobar vecindad y filiación antes de vincular con `FAM049`. | `Q009` |
+| **José Martínez Céspedes** *(mención contextual ASCAGEN 1931, NO añadir al árbol sin prueba)* | Sin parentesco probado con `P015` | Pista contextual / pregunta familiar | `unknown` | Candidato no electo por Marrón (Ampuero) en las elecciones municipales repetidas de mayo de 1931 junto a **Eduardo Céspedes Avendaño** (`F035`, *ASCAGEN* n.º 5, pág. 112; *Arriba* `30/05/1935`, pág. 122: dirigentes falangistas en Ampuero «Céspedes y Ángel Ruiz Amado»). Prueba presencia del apellido en Ampuero/Marrón en 1931; **NO prueba parentesco con Alicia Martínez Céspedes (`P015`)**. | Preguntar en casa: ¿os suena un José Martínez Céspedes de Marrón/Ampuero? Verificar con actas de Ampuero/Laredo y Marrón. | `Q010` |
+| **«Emilio Rodríguez»** *(mención de prensa oct. 2011 sin segundo apellido)* | Probable identificación con `P069` (no probada solo con esa nota) | Pista de identificación | `unknown` | Citado en `harineras.blogspot.com` (reproduciendo *Diario de León*, oct. 2011, `F032`) como vecino en defensa del azud del Molino de Teodoro («refugio de las últimas nutrias»). | Confirmar en el recorte original de *Diario de León* o con la familia si se trata de `P069` Emilio Rodríguez Tagarro. | `Q009` |
 
 ## 3. Hipótesis terciarias no confirmadas (`F013`)
 

@@ -13,7 +13,7 @@ sources:
   - "F006"
   - "F013"
 created: "2026-12-24"
-updated: "2026-12-24"
+updated: "2026-12-28"
 tags: [genealogia, persona, pellon, garcia, cantabria, voto, san-pantaleon-de-aras, bisabuela-paterna]
 ---
 
@@ -57,4 +57,5 @@ Sin discrepancias registradas actualmente.
 ## Notas de investigación
 
 - **Criterio de refutación / próximo documento decisivo**: Partida literal de matrimonio con `P016` o bautismo/nacimiento de sus hijos en **San Pantaleón de Aras (Voto)** / Archivo Histórico Diocesano de Santander (`Q008`).
+- **Pendientes verificados (`2026-12-28`)**: el conflicto sobre el año de matrimonio con `P016` (**1926 vs. 1927**) sigue sin resolverse en web abierta (depende del acta de San Pantaleón de Aras / Registro Civil de Voto); búsqueda web sin esquelas nuevas de Pilar Pellón García.
 - Véase también: [Cantabria y Santander](../regiones/Cantabria_Santander.md) · [Preguntas abiertas](../Preguntas_Abiertas.md)

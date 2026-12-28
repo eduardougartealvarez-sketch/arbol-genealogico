@@ -12,8 +12,9 @@ sources:
   - "F002"
   - "F029"
   - "F030"
+  - "F035"
 created: "2026-12-25"
-updated: "2026-12-25"
+updated: "2026-12-28"
 tags: [genealogia, persona, ugarte, ramales, guardamino, cantabria, el-dueso, boe, tio-bisabuelo]
 ---
 
@@ -45,7 +46,7 @@ Tío bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md)
 
 ### Trayectoria documentada en fuentes archivísticas y oficiales (`1932–1945`)
 
-- **Actividad sindical y municipal (`1932–1937`, `F029`)**: según la ficha `11111` del *Censo de Represaliados de la UGT* (consultada vía API el 25/12/2026; fuente primaria citada: **Archivo General Militar de Guadalajara**, Sección Ordinarias, Caja `275`, Expediente `6684`), era de profesión **prensista**, estuvo afiliado a la **UGT** —de la que fue **Vocal desde 1932**— y durante la Guerra Civil fue **concejal de Ramales** y miliciano.
+- **Actividad sindical y municipal (`1932–1937`, `F029`, `F035`)**: según la ficha `11111` del *Censo de Represaliados de la UGT* (consultada vía API el 25/12/2026; fuente primaria citada: **Archivo General Militar de Guadalajara**, Sección Ordinarias, Caja `275`, Expediente `6684`), era de profesión **prensista**, estuvo afiliado a la **UGT** —de la que fue **Vocal desde 1932**— y durante la Guerra Civil fue **concejal de Ramales** y miliciano. En Pedro Moreno Múgica, *ASCAGEN* n.º 5 (2011, pág. 137, `F035`), en el Consejo Municipal de Ramales constituido el **10 de febrero de 1937** figura «Manuel Ugrante ¿¿UGARTE??» *(lectura dudosa del acta; corroboración débil, no hecho cerrado, que fecharía su cargo de concejal ya recogido en `F029`)*.
 - **Prisión y Consejo de Guerra (`1937`, `F029`)**: ingresó en prisión en **agosto de 1937** y fue procesado en el Consejo de Guerra `Santander - 9` por «adhesión a la rebelión», resultando condenado a **30 años de reclusión mayor** (`30 años RM`), pena posteriormente conmutada a **6 años de prisión menor** (`6 años Pm`).
 - **Libertad condicional en la Colonia Penitenciaria del Dueso (`16/12/1940`, `F030`)**: en el **BOE núm. 351 de 16 de diciembre de 1940** (pág. `8613`, ref. `BOE-A-1940-12557`, Ministerio de Justicia, Orden de `13/12/1940`) consta la concesión de **libertad condicional** a **Manuel Ugarte Ruiz**, penado de la **Colonia Penitenciaria del Dueso (Santoña, Santander)**.
   - *Coincidencia institucional documentada*: el otro bisabuelo paterno de Eduardo, [Jesús Núñez-Polo Gómez de Zamora](./Jesús_Núñez-Polo.md) (`P016`), había ejercido como Subdirector-Administrador de Prisiones en la misma Colonia Penitenciaria del Dueso antes de ser separado definitivamente del servicio por Orden publicada el `06/03/1939` (`F004`). No consta trato personal documentado entre ambos.
@@ -67,6 +68,7 @@ Tío bisabuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md)
 | `F002` | Notas dictadas y confirmaciones familiares (`25/12/2026`) | 3 (historia oral) | `ORAL-F002` | [datos-eduardo.md](../../datos-eduardo.md) |
 | `F029` | *Censo de Represaliados de la UGT* — Ficha `11111` (AGM Guadalajara, Caja 275, Exp. 6684) | 2 (base de datos archivística) | `ARCH-UGT-11111` | [Ficha 11111](https://censorepresaliadosugt.es/s/public/item/11111) · [API](https://censorepresaliadosugt.es/api/items/11111) |
 | `F030` | *Boletín Oficial del Estado* (BOE `16/12/1940`, `26/03/1942` y `16/09/1945`) | 1 (boletín oficial) | `OFIC-BOE-MANUEL-UR` | [1940](https://www.boe.es/datos/pdfs/BOE/1940/351/A08612-08614.pdf) · [1942](https://www.boe.es/datos/pdfs/BOE/1942/085/C01574-01590.pdf) · [1945](https://www.boe.es/datos/pdfs/BOE/1945/259/C00639-00652.pdf) |
+| `F035` | Pedro Moreno Múgica, *ASCAGEN* n.º 5 (2011), pág. 137 *(lectura dudosa, corroboración débil)* | 2 (artículo histórico) | `ART-ASCAGEN-2011` | [PDF UNED Cantabria](http://docu.unedcantabria.org/cantabria/cantabria_siglos_xix_y_xx/AproximacionALaIIRepublicaYGuerraCivilEnElValleDel-3644917.pdf) |
 
 ## Discrepancias de datos
 

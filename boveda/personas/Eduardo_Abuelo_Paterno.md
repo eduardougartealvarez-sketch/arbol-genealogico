@@ -14,7 +14,7 @@ sources:
   - "F008"
   - "F015"
 created: "2026-12-23"
-updated: "2026-12-24"
+updated: "2026-12-28"
 tags: [genealogia, persona, ugarte, cantabria, ampuero, laredo, veterinario, abuelo-paterno]
 ---
 
@@ -76,4 +76,5 @@ Abuelo paterno de [Eduardo Ugarte Álvarez](./Eduardo_Ugarte_Alvarez.md).
 ## Qué completar en esta ficha
 
 1. Localizar la fecha y lugar exactos de nacimiento y defunción en los Registros Civiles de Ampuero o Laredo (o en el Colegio Oficial de Veterinarios de Cantabria) (`Q002`, `Q004`).
-2. Comprobar la filiación de `P005` hacia `P014` y `P015` y verificar si María Alicia Ugarte Martínez (`F013`) fue su hermana (`Q009`).
+2. Vía offline recomendada (`28/12/2026`): consultar **Losada Varea, *Un siglo de profesión veterinaria en Cantabria*** (Colegio Oficial Veterinario de Cantabria, 2009), sin texto digitalizado; podría aportar destino y fechas más allá de los BOE de 1962 y 1978 (`F008`).
+3. Comprobar la filiación de `P005` hacia `P014` y `P015` mediante acta literal (`Q009`; `P030` María Alicia ya está confirmada como hermana en `F002`/`F015`).
